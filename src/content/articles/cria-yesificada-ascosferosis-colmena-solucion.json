@@ -1,0 +1,192 @@
+{
+  "id": 160,
+  "slug": "cria-yesificada-ascosferosis-colmena-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Cría Yesificada (Ascosferosis): Causas y Cómo Recuperar la Colmena",
+  "metaDescription": "Relación directa con humedad excesiva, enfriamiento de cría y genética sensible; ventilación y cambio de reina higiénica.",
+  "primaryKeyword": "cria yesificada ascosferosis abejas solucion",
+  "secondaryKeywords": [
+    "cria yesificada ascosferosis abejas solucion guia",
+    "cria yesificada ascosferosis abejas solucion paso a paso",
+    "cria yesificada ascosferosis abejas solucion consejos",
+    "apicultura cria yesificada ascosferosis"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cria yesificada ascosferosis abejas solucion con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Screened Bottom Board",
+    "Nicot Kit"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola (Micosis)",
+    "compatibility": "Todos los formatos de colmena",
+    "materialGrade": "Ventilación + Renovación de cuadros + Reina higiénica",
+    "idealScale": "Prevención y recuperación sin antibióticos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cría yesificada o ascosferosis está causada por el hongo Ascosphaera apis, que prolifera cuando las larvas sufren un enfriamiento brusco combinado con exceso de humedad en la colmena. No existen tratamientos químicos milagrosos ni autorizados: la solución eficaz consiste en mejorar la ventilación (fondo sanitario, ubicación soleada), estrechar el nido retirando cuadros sobrantes y panales muy afectados, y sustituir la reina por una línea genética con alto comportamiento higiénico.",
+  "products": [
+    {
+      "name": "BeeCastle Screened Bottom Board (Fondo Sanitario Ventilado)",
+      "badge": "Mejora Inmediata de Ventilación y Higiene",
+      "bestFor": "Evacuar humedad excesiva y facilitar la caída de momias fuera del nido",
+      "priceRange": "38 – 52 € / USD",
+      "keySpecs": [
+        "Malla metálica galvanizada calibre #8 con amplia ventilación inferior",
+        "Madera tratada por inmersión en cera de abeja",
+        "Bandeja extraíble para regular corrientes en días fríos"
+      ],
+      "pros": [
+        "Reduce la condensación interior en primaveras lluviosas",
+        "Las momias yesificadas caen a través de la malla evitando reinfección en el piso",
+        "Fácil de limpiar raspando la bandeja inferior sin abrir la cámara"
+      ],
+      "cons": [
+        "En noches muy frías de inicio de primavera conviene dejar la bandeja puesta",
+        "Formato específico para colmenas de 10 cuadros Langstroth"
+      ],
+      "analysis": "Uno de los factores que perpetúan la ascosferosis en un colmenar es la acumulación de momias blancas y negras en las esquinas de un fondo macizo húmedo, donde las esporas del hongo siguen activas durante años. Instalar un fondo sanitario con malla #8 como el BeeCastle elimina la humedad estancada y permite que las momias retiradas por las abejas limpiadoras caigan fuera de la colmena.",
+      "queryES": "BeeCastle fondo sanitario antivarroa colmena",
+      "queryUS": "BeeCastle Screened Bottom Board 10 Frame"
+    },
+    {
+      "name": "Nicot Kit Sistema de Cría de Reinas Higiénicas",
+      "badge": "Solución Genética Definitiva",
+      "bestFor": "Reemplazar reinas sensibles a la cría yesificada desde tu mejor colmena",
+      "priceRange": "35 – 55 € / USD",
+      "keySpecs": [
+        "Sistema completo sin traslarve manual (casete, cúpulas y jaulas)",
+        "Plástico alimentario reutilizable compatible con cualquier cuadro",
+        "Permite multiplicar hijas de tu colmena más limpia y sana"
+      ],
+      "pros": [
+        "Evita comprar reinas externas si ya tienes una colonia muy higiénica en tu apiario",
+        "No requiere experiencia previa en aguja de traslarve",
+        "Renueva la genética del colmenar en una sola temporada"
+      ],
+      "cons": [
+        "Exige planificar el calendario de cría durante 2 semanas en primavera",
+        "Las colmenas muy afectadas primero deben fortalecerse antes de criar reinas"
+      ],
+      "analysis": "Cuando una colmena sufre ascosferosis crónica año tras año mientras la de al lado permanece impecable bajo el mismo clima, el problema es genético. Con el sistema Nicot puedes criar reinas nuevas a partir de tu colonia más resistente e higiénica sin necesidad de dominar el traslarve con aguja, cortando de raíz la susceptibilidad a las micosis en tu colmenar.",
+      "queryES": "Nicot kit cria de reinas apicultura",
+      "queryUS": "Nicot queen rearing kit beekeeping"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-reconocer-cria-yesificada",
+      "heading": "Cómo identificar la cría yesificada y distinguirla de otras enfermedades",
+      "level": 2,
+      "paragraphs": [
+        "La ascosferosis es inconfundible en cuanto abres la cámara de cría o miras la piquera. Las larvas infectadas mueren poco después de ser operculadas, se deshidratan y se transforman en 'momias' duras con aspecto de trozo de tiza blanca (cuando solo hay micelio) o gris-negro (cuando el hongo ha producido cuerpos fructíferos cargados de esporas).",
+        "A diferencia de la loque americana, las larvas no forman una masa viscosa filante ni desprenden olor putrefacto a cola de carpintero; al agitar el cuadro ligeramente, las momias suenan como pequeñas piedrecitas dentro de las celdillas y las propias obreras las sacan y las dejan tiradas en la piquera."
+      ],
+      "bullets": [
+        "Aspecto: momias secas, duras, blancas o negras, sueltas dentro de la celda.",
+        "Olor: neutro o ligeramente a humedad/levadura, nunca fétido.",
+        "Ubicación típica: bordes periféricos del nido de cría, donde baja más la temperatura."
+      ]
+    },
+    {
+      "id": "causas-desencadenantes-ascosferosis",
+      "heading": "Por qué aparece: el triángulo humedad, enfriamiento y genética",
+      "level": 2,
+      "paragraphs": [
+        "Las esporas de Ascosphaera apis están presentes de forma latente en casi todos los colmenares, pero solo germinan en el intestino de la larva cuando la temperatura del nido cae por debajo de los 30-32 °C durante unas horas. Eso ocurre típicamente en primaveras húmedas cuando la colmena tiene demasiados cuadros vacíos para su población o tras divisiones mal equilibradas.",
+        "Además, los tratamientos excesivos con antibióticos en el pasado o la presencia de varroa debilitan la inmunidad de la colonia, mientras que ciertas reinas transmiten un comportamiento higiénico lento que permite que las momias negras sigan esparciendo millones de esporas."
+      ],
+      "table": {
+        "headers": [
+          "Factor de riesgo",
+          "Efecto en la colmena",
+          "Acción correctiva directa"
+        ],
+        "rows": [
+          [
+            "Exceso de humedad / sombra",
+            "Condensación en techos y cuadros periféricos",
+            "Mover a zona soleada y abrir piquera/fondo"
+          ],
+          [
+            "Nido demasiado grande",
+            "Las nodrizas no cubren toda la cría en noches frías",
+            "Compactar nido con tabique separador (poniendo solo cuadros cubiertos)"
+          ],
+          [
+            "Panales viejos y oscuros",
+            "Reservorio permanente de esporas de hongos",
+            "Retirar y fundir los cuadros más afectados"
+          ],
+          [
+            "Genética poco higiénica",
+            "Tardan días en desopercular y sacar momias",
+            "Sustituir la reina por línea higiénica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "plan-choque-recuperar-colmena",
+      "heading": "Plan de choque en 4 pasos para recuperar la colmena sin químicos",
+      "level": 2,
+      "paragraphs": [
+        "En primer lugar, evalúa el grado de infección. Si solo ves unas pocas momias en los bordes de un par de cuadros tras una semana de lluvias, basta con retirar los cuadros vacíos sobrantes y estrechar la cámara de cría con un tablero separador para que las abejas mantengan los 35 °C sin esfuerzo.",
+        "Si la infección afecta a más del 20-30 % de la cría, retira y destruye (o funde aparte) los cuadros más cargados de momias negras, limpia a fondo el suelo de la colmena, coloca un fondo sanitario ventilado, aporta un estímulo proteico o jarabe ligero 1:1 si no hay entrada de néctar y programa el cambio de reina."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca reutilices cuadros llenos de momias negras de cría yesificada en núcleos nuevos o colmenas sanas. Las esporas de Ascosphaera apis pueden mantenerse viables en la cera vieja durante más de 15 años."
+      }
+    },
+    {
+      "id": "importancia-reina-higienica",
+      "heading": "El cambio de reina: la solución definitiva en colmenas reincidentes",
+      "level": 2,
+      "paragraphs": [
+        "Las abejas con alto comportamiento higiénico detectan olfativamente a la larva enferma antes de que el hongo forme esporas negras, desoperculan la celdilla y expulsan la larva fuera de la colmena cortando el ciclo de contagio.",
+        "Si una colonia recae en primavera tras haber mejorado su ventilación y alimentación, no pierdas más tiempo: orfanízala e introduce una reina fecundada nueva procedente de una línea seleccionada higiénica. En 35 a 45 días, cuando nazca la nueva generación de obreras, el síntoma desaparecerá."
+      ]
+    },
+    {
+      "id": "prevencion-anual-colmenar",
+      "heading": "Hábitos preventivos para que no vuelva a aparecer",
+      "level": 2,
+      "paragraphs": [
+        "Evita instalar colmenas en hondonadas sombrías junto a ríos donde la niebla matinal no levanta hasta mediodía; busca orientaciones sureste con sol de mañana y buena circulación de aire. Mantén una inclinación delantera de un centímetro en las cajas para que el agua de lluvia o condensación escurra siempre hacia la piquera.",
+        "Por último, renueva al menos el 30 % de los cuadros de la cámara de cría cada año con láminas de cera limpia y controla la varroa puntualmente: una colonia libre de ácaros y bien nutrida en polen rara vez sufre ascosferosis severa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede consumir la miel de una colmena que tuvo cría yesificada?",
+      "answer": "Sí, la ascosferosis afecta exclusivamente a las larvas de abeja y no es tóxica ni patógena para el ser humano. No obstante, asegúrate de cosechar únicamente miel madura de alzas melarias limpias, nunca de cuadros con cría."
+    },
+    {
+      "question": "¿Es contagiosa la cría yesificada entre colmenas del mismo colmenar?",
+      "answer": "Sí, las esporas se transmiten por deriva de abejas, pillaje, intercambio de cuadros entre cajas y herramientas sin desinfectar. Evita mover cuadros de una colmena con síntomas a otra sana."
+    },
+    {
+      "question": "¿Cuánto tarda en desaparecer la enfermedad tras cambiar la reina?",
+      "answer": "Una vez aceptada la nueva reina higiénica, tarda unas 3 semanas en empezar a nacer su descendencia y entre 5 y 6 semanas en renovarse la población de nodrizas y limpiadoras, momento en que la cría vuelve a verse compacta y limpia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "loque-americana-vs-loque-europea-sintomas",
+    "nosemosis-abejas-sintomas-prevencion-manejo"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 22,
+  "slug": "calendario-apicola-estacional-mes-a-mes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "negocio-kits-rentabilidad",
+  "title": "Calendario Apícola Estacional: Tareas Clave Mes a Mes",
+  "metaDescription": "Guía anual de manejo para España (hemisferio norte) con tabla de equivalencia exacta de 6 meses para Argentina, Chile, Perú y Sudamérica.",
+  "primaryKeyword": "calendario apicola mes a mes hemisferio norte sur",
+  "secondaryKeywords": [
+    "calendario apicola mes a mes hemisferio norte sur guia",
+    "calendario apicola mes a mes hemisferio norte sur paso a paso",
+    "calendario apicola mes a mes hemisferio norte sur consejos",
+    "apicultura calendario apicola mes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver calendario apicola mes a mes hemisferio norte sur con datos reales.",
+  "amazonBrandsModels": [
+    "Véto-pharma Varroa EasyCheck",
+    "Mann Lake Top Hive Feeder"
+  ],
+  "apiarySpecBadge": {
+    "category": "Planificación Anual del Apiario",
+    "compatibility": "Hemisferio Norte (España, México) y Sur (Argentina, Chile, Perú)",
+    "materialGrade": "Protocolo estacional de manejo y sanidad",
+    "idealScale": "Todo tipo de apiarios"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calendario apícola anual gira en torno a cuatro fases biológicas: arranque y expansión primaveral, prevención de enjambrazón y colocación de alzas, cosecha estival seguida de choque inmediato contra varroa, y preparación de reservas para la invernada. En el hemisferio sur (Argentina, Chile, Uruguay, Perú), basta desplazar exactamente 6 meses las tareas respecto a España o México.",
+  "comparisonTable": {
+    "caption": "Equivalencia exacta del calendario apícola entre Hemisferio Norte y Hemisferio Sur",
+    "headers": [
+      "Fase Biológica",
+      "Hemisferio Norte (España / México)",
+      "Hemisferio Sur (Argentina / Chile)",
+      "Tarea Crítica Principal"
+    ],
+    "rows": [
+      [
+        "Final de Invierno / Despertar",
+        "Febrero – Marzo",
+        "Agosto – Septiembre",
+        "Revisar reservas, reducir piquera, estímulo suave"
+      ],
+      [
+        "Plena Primavera / Enjambrazón",
+        "Abril – Mayo",
+        "Octubre – Noviembre",
+        "Control de realeras, divisiones y poner alzas"
+      ],
+      [
+        "Verano / Cosecha Principal",
+        "Junio – Agosto",
+        "Diciembre – Febrero",
+        "Cosechar alzas al 80 % operculado y vigilar calor"
+      ],
+      [
+        "Otoño / Sanidad e Invernada",
+        "Septiembre – Noviembre",
+        "Marzo – Mayo",
+        "Tratamiento antivarroa y alimentación 2:1"
+      ],
+      [
+        "Invierno / Reposo",
+        "Diciembre – Enero",
+        "Junio – Julio",
+        "No abrir el nido; oxálico si hay parada de puesta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Véto-pharma Varroa EasyCheck",
+      "badge": "Monitoreo Sanitario",
+      "bestFor": "Medir el porcentaje real de infestación por varroa antes y después de cosechar",
+      "priceRange": "20 – 30 € / USD",
+      "keySpecs": [
+        "Vaso de muestreo rápido para 200–300 abejas mediante lavado con alcohol o azúcar glas",
+        "Cesta interior filtrante que separa los ácaros al fondo transparente",
+        "Marcas de nivel integradas para cálculo directo de porcentaje"
+      ],
+      "pros": [
+        "Evita tratar a ciegas: sabes exactamente cuándo superar el umbral del 2–3 %",
+        "Reutilizable durante años en todo el colmenar"
+      ],
+      "cons": [
+        "El lavado con alcohol sacrifica la muestra de ~250 abejas (mínimo frente a 40.000)",
+        "Requiere algo de práctica para no capturar a la reina en la muestra"
+      ],
+      "analysis": "Anotar en tu calendario apícola tres muestreos anuales con el Varroa EasyCheck (primavera, tras la cosecha de verano y antes de cerrar el invierno) transforma la supervivencia de tus colmenas. Te permite actuar antes de que los virus colapsen las abejas de invierno.",
+      "queryES": "varroa easycheck medidor varroa apicultura",
+      "queryUS": "Veto-pharma Varroa EasyCheck"
+    },
+    {
+      "name": "Mann Lake Top Hive Feeder (Alimentador de Techo)",
+      "badge": "Clave en Otoño",
+      "bestFor": "Completar reservas invernales de forma rápida y sin pillaje",
+      "priceRange": "38 – 55 € / USD",
+      "keySpecs": [
+        "Depósito superior cerrado de gran capacidad (hasta 15 litros)",
+        "Canales antiahogo integrados",
+        "Se rellena sin abrir el nido de cría"
+      ],
+      "pros": [
+        "Permite preparar colmenas para el invierno en pocas visitas",
+        "Seguridad máxima frente al pillaje otoñal"
+      ],
+      "cons": [
+        "Requiere comprobar nivelación de la colmena",
+        "Uso específico para épocas sin alzas de miel"
+      ],
+      "analysis": "El éxito de la primavera siguiente se decide en otoño. Contar con un alimentador de techo fiable asegura que ninguna colmena entre al invierno con menos de 15–20 kg de reservas.",
+      "queryES": "alimentador techo colmena langstroth antiahogo",
+      "queryUS": "Mann Lake top hive feeder 10 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "invierno-y-salida-del-reposo",
+      "heading": "Invierno y Salida del Reposo (Dic–Feb Norte / Jun–Ago Sur)",
+      "level": 2,
+      "paragraphs": [
+        "Durante los meses más fríos del invierno, la regla número uno es no abrir la cámara de cría para no romper la burbuja térmica del racimo. Limítate a observar el vuelo en días soleados y comprobar el peso de la colmena levantando ligeramente la parte trasera con una mano.",
+        "Hacia el final del invierno (febrero en España, agosto en el Cono Sur), la reina retoma la puesta y el consumo de alimento se dispara. Es el momento crítico de mortalidad por hambre: si notas la colmena muy ligera al tacto, coloca una torta de candi o pasta proteica directamente sobre los cabezales."
+      ],
+      "callout": {
+        "label": "Alerta de Final de Invierno",
+        "text": "Más colmenas mueren de hambre entre febrero y marzo (agosto y septiembre en el sur) que en pleno enero, porque la cría nueva consume reservas a gran velocidad."
+      }
+    },
+    {
+      "id": "primavera-expansion-y-enjambrazon",
+      "heading": "Primavera: Expansión, Enjambrazón y Alzas (Mar–May Norte / Sep–Nov Sur)",
+      "level": 2,
+      "paragraphs": [
+        "Con las primeras floraciones intensas de almendro, romero o frutales, la población crece de forma exponencial. Realiza inspecciones cada 7 a 10 días para verificar que la reina tiene espacio libre donde poner huevos y que el nido no se bloquea con néctar.",
+        "Cuando las abejas cubran 7 u 8 cuadros de la cámara de cría, coloca el primer alza melaria (con excluidor de reinas si deseas miel limpia de cría). Si detectas realeras en la parte inferior de los panales, actúa rápido haciendo una división en portanúcleos para no perder la mitad de tu población en un enjambre."
+      ],
+      "bullets": [
+        "Retira progresivamente el reductor de piquera conforme suben las temperaturas y aumenta el tráfico.",
+        "Renueva al menos 2 o 3 cuadros de cera vieja negra por láminas nuevas cada primavera."
+      ]
+    },
+    {
+      "id": "verano-cosecha-y-estres-termico",
+      "heading": "Verano: Cosecha, Sombra y Agua Limpia (Jun–Ago Norte / Dic–Feb Sur)",
+      "level": 2,
+      "paragraphs": [
+        "El verano concentra la cosecha principal en la mayoría de regiones. Cosecha los cuadros cuando al menos el 80 % de las celdillas estén operculadas con cera blanca, señal de que las abejas han deshidratado la miel por debajo del 18 % de humedad.",
+        "Tras retirar las alzas, no dejes las colmenas desatendidas bajo olas de calor: asegura bebederos cercanos con flotadores de corcho para que no se ahoguen, proporciona algo de sombra parcial en horas punta y vigila la entrada ante posibles ataques de avispa asiática (Vespa velutina) o pillaje por sequía."
+      ]
+    },
+    {
+      "id": "otono-sanidad-antivarroa-e-invernada",
+      "heading": "Otoño: Tratamiento Antivarroa y Cierre Invernal (Sep–Nov Norte / Mar–May Sur)",
+      "level": 2,
+      "paragraphs": [
+        "Inmediatamente después de la última cosecha llega el momento más importante del año para la supervivencia: controlar Varroa destructor. Las abejas que nacen en otoño serán las 'abejas de invierno' encargadas de vivir 4 a 6 meses; si nacen parasitadas por varroa, la colmena colapsará antes de la primavera.",
+        "Realiza un muestreo con EasyCheck, aplica el tratamiento autorizado acorde a la temperatura de tu zona (timol, fórmico o tiras registradas), reduce el tamaño de las piqueras contra el pillaje y completa las reservas con jarabe 2:1 si la colmena no alcanza los 15–20 kg de alimento."
+      ]
+    },
+    {
+      "id": "adaptacion-al-microclima-local",
+      "heading": "Cómo Ajustar el Calendario a tu Altitud y Flora Local",
+      "level": 2,
+      "paragraphs": [
+        "Ningún calendario nacional sustituye a la observación de las plantas de tu entorno. Un colmenar situado en la costa mediterránea arranca la cría un mes antes que otro a 1.100 metros de altitud en la meseta o en la cordillera andina.",
+        "Anota cada año la fecha en que florecen tres especies indicadoras de tu parcela (por ejemplo, almendro, romero y zarzamora). En dos temporadas tendrás un calendario fenológico exacto para saber cuándo poner las alzas sin llegar tarde."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas Básicas para Cumplir el Calendario sin Sobresaltos",
+    "paragraphs": [
+      "Para seguir este ciclo anual con precisión no necesitas un arsenal complejo: un medidor de varroa para tus tres controles clave, un par de portanúcleos de 5 cuadros para frenar la enjambrazón de primavera y un alimentador de techo o cuadro para rescatar colonias en otoño.",
+      "Llevar un registro sencillo en libreta o en la propia tapa interior de cada colmena te permitirá anticiparte a las necesidades de cada familia sin improvisar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué frecuencia debo abrir y revisar mis colmenas?",
+      "answer": "En plena primavera (temporada de enjambrazón) conviene revisar cada 7 a 10 días. En verano bastan revisiones cada 15 a 20 días, en otoño tras tratamientos y en invierno no se debe abrir el nido salvo emergencia extrema."
+    },
+    {
+      "question": "¿Cuándo se colocan las alzas melarias en la colmena?",
+      "answer": "Cuando la colonia cubre de abejas al menos 7 u 8 de los 10 cuadros de la cámara de cría, empieza a blanquear la cera superior de los cabezales y hay entrada activa de néctar en el campo."
+    },
+    {
+      "question": "¿Es obligatorio tratar contra varroa si no veo ácaros sobre las abejas?",
+      "answer": "Sí es imprescindible monitorear con lavado de alcohol o caída en fondo sanitario. Cuando ya ves varroas caminando sobre el dorso de las abejas a simple vista, la infestación suele ser crítica y muy avanzada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-apicultura-completos",
+    "mejores-libros-manuales-apicultura-espanol",
+    "cuantos-kilos-miel-produce-colmena-al-ano",
+    "es-rentable-la-apicultura-ganancias-por-colmena"
+  ]
+}

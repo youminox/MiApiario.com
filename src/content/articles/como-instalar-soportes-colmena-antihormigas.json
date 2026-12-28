@@ -1,0 +1,195 @@
+{
+  "id": 141,
+  "slug": "como-instalar-soportes-colmena-antihormigas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cómo Proteger tus Colmenas de Hormigas, Humedad y Termitas",
+  "metaDescription": "Altura óptima del caballete, copas de aceite mineral y mantenimiento del suelo alrededor del colmenar para evitar robos y pudrición.",
+  "primaryKeyword": "como proteger colmenas de hormigas soportes",
+  "secondaryKeywords": [
+    "como proteger colmenas de hormigas soportes guia",
+    "como proteger colmenas de hormigas soportes paso a paso",
+    "como proteger colmenas de hormigas soportes consejos",
+    "apicultura como proteger colmenas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como proteger colmenas de hormigas soportes con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake Hive Stand",
+    "BeeCastle Bottom Board"
+  ],
+  "apiarySpecBadge": {
+    "category": "Instalación y Protección del Colmenar",
+    "compatibility": "Colmenas Langstroth, Dadant y Layens",
+    "materialGrade": "Acero galvanizado / Copas de aceite mineral",
+    "idealScale": "Apiarios estantes y zonas húmedas o cálidas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1269,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Elevar la colmena entre 35 y 50 centímetros sobre un soporte metálico con patas inmersas en copas de aceite mineral o grasa alimentaria bloquea el acceso de hormigas y termitas y frena la pudrición de la madera por humedad ascendente. Además, desbrozar la hierba bajo la piquera elimina los puentes vegetales que anulan cualquier barrera antihormigas.",
+  "products": [
+    {
+      "name": "Mann Lake Soporte Metálico de Colmena con Patas Ajustables",
+      "badge": "Base Estable y Elevada",
+      "bestFor": "Elevar la cámara de cría sobre terreno irregular o húmedo",
+      "priceRange": "48 – 72 € / USD",
+      "keySpecs": [
+        "Estructura de acero con recubrimiento anticorrosión",
+        "Elevación ergonómica para proteger la zona lumbar",
+        "Compatible con fondos estándar de 8 y 10 cuadros"
+      ],
+      "pros": [
+        "Inmune a termitas y hongos xilófagos a diferencia de palés de madera",
+        "Permite adaptar patas con copas antihormigas fácilmente",
+        "Mejora la ventilación bajo el fondo sanitario"
+      ],
+      "cons": [
+        "Requiere apoyos planos en suelo muy blando para no hundirse con el peso de las alzas"
+      ],
+      "analysis": "Colocar las colmenas directamente sobre bloques de hormigón bajos o palés de madera suele acabar en suelos podridos y nidos de hormigas bajo el techo. Un soporte metálico elevado como el de Mann Lake mantiene la piquera lejos del rocío matinal, dificulta el ataque de sapos o erizos por la noche y sitúa la cámara de cría a una altura cómoda para trabajar sin forzar la espalda.",
+      "queryES": "soporte metalico colmena apicultura patas",
+      "queryUS": "Mann Lake metal hive stand beekeeping"
+    },
+    {
+      "name": "BeeCastle Fondo Sanitario con Malla Antivarroa y Bandeja de Control",
+      "badge": "Ventilación y Drenaje",
+      "bestFor": "Evitar condensación invernal y facilitar el monitoreo de ácaros",
+      "priceRange": "36 – 52 € / USD",
+      "keySpecs": [
+        "Madera de cedro/pino tratada con malla galvanizada #8",
+        "Bandeja inferior extraíble para conteo de varroa",
+        "Piquera integrada con reductor reversible"
+      ],
+      "pros": [
+        "Elimina el estancamiento de agua en el suelo de la colmena",
+        "Reduce la humedad interior durante lluvias prolongadas",
+        "Compatible con soportes estándar de 10 cuadros"
+      ],
+      "cons": [
+        "En zonas muy ventosas requiere insertar la bandeja en invierno"
+      ],
+      "analysis": "Un buen soporte exterior trabaja en equipo con un fondo sanitario ventilado. El fondo BeeCastle con malla metálica evita que la lluvia rebotada o la condensación interna pudran los cabezales inferiores, a la vez que permite deslizar la bandeja blanca para comprobar si hay hormigas exploradoras o caída natural de varroa.",
+      "queryES": "fondo sanitario colmena langstroth malla",
+      "queryUS": "BeeCastle screened bottom board 10 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-atacan-hormigas-y-termitas",
+      "heading": "Por qué las hormigas y la humedad arruinan colmenas aparentemente sanas",
+      "level": 2,
+      "paragraphs": [
+        "Una colonia fuerte suele defender su piquera de unas pocas hormigas aisladas, pero cuando una especie agresiva —como la hormiga argentina o las carpinteras— descubre el calor constante del nido y los restos de miel, puede formar columnas nocturnas incesantes. El estrés continuo obliga a las abejas a abandonar la cría periférica e incluso provoca la deserción completa de núcleos pequeños.",
+        "Al mismo tiempo, apoyar las cajas cerca del suelo expone la madera al salpicado de la lluvia y a la humedad capilar. En menos de dos años, la base se reblandece, atrae termitas subterráneas y pierde el ajuste hermético con la cámara de cría."
+      ],
+      "bullets": [
+        "Pudrición temprana del fondo y esquinas inferiores de la cámara de cría.",
+        "Robo nocturno de jarabe en alimentadores internos o de piquera.",
+        "Invasión del espacio bajo la entretapa, donde las hormigas montan su propio hormiguero aprovechando el calor."
+      ]
+    },
+    {
+      "id": "altura-optima-y-diseno-del-caballete",
+      "heading": "Altura óptima del soporte y materiales que no se pudren",
+      "level": 2,
+      "paragraphs": [
+        "La altura ideal del soporte sitúa la piquera entre 35 y 50 centímetros sobre el terreno. Por debajo de 25 cm, las salpicaduras de barro alcanzan la madera, las hierbas tapan la entrada en primavera y los anfibios devoran pecoreadoras al anochecer. Por encima de 60 cm, levantar la segunda o tercera alza melaria en verano se vuelve peligroso para la espalda.",
+        "Sustituye los palés de madera sin tratar por caballetes de acero galvanizado, hierro pintado o vigas de hormigón sobre pilares. Si construyes un banco corrido para varias colmenas, limita cada tramo a dos o tres cajas como máximo: así evitarás que las vibraciones de revisar una colmena pongan en alerta a toda la fila."
+      ],
+      "table": {
+        "headers": [
+          "Sistema de Barrera",
+          "Eficacia Antihormigas",
+          "Mantenimiento Necesario",
+          "Seguridad para Abejas"
+        ],
+        "rows": [
+          [
+            "Copas con aceite mineral o vegetal",
+            "Muy alta (99 % si no hay hierba)",
+            "Rellenar cada 4-6 semanas y limpiar hojas",
+            "Total (si tienen tapa superior)"
+          ],
+          [
+            "Grasa mecánica o vaselina en patas",
+            "Media-Alta al inicio",
+            "Renovar cada 2-3 semanas (el polvo la sella)",
+            "Alta (aplicar solo en metal)"
+          ],
+          [
+            "Tierra de diatomeas alrededor",
+            "Media (solo en clima seco)",
+            "Reaplicar tras cada lluvia o rocío",
+            "Precaución: daña a las abejas si llega a piquera"
+          ],
+          [
+            "Insecticidas químicos en aerosol",
+            "Alta a corto plazo",
+            "Prohibido cerca de piqueras",
+            "Peligro grave de intoxicación del apiario"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-instalar-copas-aceite-paso-a-paso",
+      "heading": "Cómo instalar copas de aceite antihormigas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El método más limpio, duradero y libre de venenos consiste en equipar cada pata del soporte con un pequeño recipiente o copa invertida llena de aceite mineral (como aceite de parafina o incluso aceite de cocina usado mezclado con un poco de grasa). El diseño ideal lleva un cono o cazoleta soldada a mitad de la pata, con un capuchón superior que evita que caiga lluvia o abejas dentro.",
+        "También puedes improvisar este sistema colocando cada pata del caballete dentro de una lata metálica baja o recipiente plástico resistente fijado sobre una baldosa de cemento nivelada, vertiendo dos centímetros de aceite en el fondo."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca llenes las copas antihormigas con agua sola: se evapora en tres días de verano, cría mosquitos y permite que algunas hormigas crucen flotando sobre polvo acumulado. Usa aceite mineral o parafina líquida y coloca un embudo protector encima para que no se ahoguen abejas pecoreadoras."
+      }
+    },
+    {
+      "id": "mantenimiento-del-suelo-sin-puentes",
+      "heading": "El error que anula cualquier soporte: los puentes vegetales",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve instalar el mejor caballete metálico con copas de aceite si en mayo una rama de zarza, una espiga alta o una hierba trepadora roza la parte trasera de la colmena. Para una hormiga exploradora, un solo tallo de hierba es una autopista directa que sortea todas tus barreras.",
+        "Antes de colocar los soportes, extiende una malla antihierbas geotextil cubierta con grava gruesa o corteza de pino en un perímetro de al menos 60 centímetros alrededor de las patas. Esto mantiene el suelo seco, refleja menos barro y reduce drásticamente el uso de desbrozadora junto a colmenas activas."
+      ]
+    },
+    {
+      "id": "proteccion-adicional-frente-a-termitas",
+      "heading": "Blindaje extra contra termitas y humedad en climas cálidos",
+      "level": 2,
+      "paragraphs": [
+        "En regiones húmedas o bosques con presencia conocida de termitas subterráneas, evita el contacto directo de cualquier madera con el suelo, incluidos listones auxiliares de apoyo. Si usas fondos de madera sobre caballetes metálicos, aplica aceite de linaza cocido o pintura al agua transpirable en la cara inferior externa.",
+        "Revisa visualmente las patas y las esquinas del fondo en cada inspección de primavera: si observas túneles de barro adheridos al metal, rómpelos de inmediato y comprueba el nivel de aceite en las copas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar canela o posos de café en lugar de copas de aceite?",
+      "answer": "La canela y el café actúan como repelentes temporales mientras mantienen su aroma intenso, pero pierden eficacia en pocos días con el rocío o el viento. Funcionan como ayuda puntual dentro de la entretapa, pero no sustituyen a una barrera física permanente en las patas del soporte."
+    },
+    {
+      "question": "¿Cuál es la mejor orientación y pendiente para nivelar el soporte?",
+      "answer": "Nivela el soporte completamente en sentido transversal (de izquierda a derecha) para que los panales cuelguen verticales dentro del cuadro, y dale una ligera inclinación de 1 a 2 centímetros hacia adelante (hacia la piquera) para que el agua de lluvia o condensación escurra hacia fuera."
+    },
+    {
+      "question": "¿Cómo evitar que la grava o el soporte se hundan cuando la colmena pesa 80 kg?",
+      "answer": "Coloca una loseta o baldosa de hormigón de 30x30 cm bajo cada pata del caballete. Repartir el peso sobre una superficie amplia evita que la pata se clave en tierra húmeda tras lluvias intensas y mantiene el nivel constante durante toda la temporada."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "como-usar-excluidor-de-reina-sin-frenar-miel",
+    "diferencia-camara-de-cria-y-alza-melaria"
+  ]
+}

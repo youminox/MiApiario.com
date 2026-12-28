@@ -1,0 +1,278 @@
+{
+  "id": 94,
+  "slug": "mejores-colmenas-poliestireno-alta-densidad",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Mejores Colmenas de Poliestireno para Climas Fríos",
+  "metaDescription": "Comparamos las mejores colmenas de poliestireno expandido de alta densidad por aislamiento térmico, ahorro de reservas y resistencia.",
+  "primaryKeyword": "mejores colmenas poliestireno alta densidad",
+  "secondaryKeywords": [
+    "mejores colmenas poliestireno alta densidad amazon",
+    "mejores colmenas poliestireno alta densidad opiniones",
+    "mejores colmenas poliestireno alta densidad precio",
+    "lyson poliestireno apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar mejores colmenas poliestireno alta densidad con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lyson Poliestireno",
+    "Nicot Plástico Técnico",
+    "BeeCastle Madera Encerada"
+  ],
+  "apiarySpecBadge": {
+    "category": "Colmenas Isotérmicas / Alta Densidad",
+    "compatibility": "Estándar Langstroth 10 cuadros y Dadant Blatt",
+    "materialGrade": "Poliestireno expandido (EPS) >= 100 kg/m³ o plástico técnico PP",
+    "idealScale": "Colmenares en montaña, invierno húmedo o climas continentales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1730,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores colmenas de poliestireno de alta densidad (>= 100 kg/m³), encabezadas por la gama Lyson Optima Langstroth, ofrecen hasta cinco veces mayor aislamiento térmico que una caja de pino de 22 mm, reduciendo el consumo invernal de miel entre un 25 y un 35 % y acelerando la expansión primaveral de la cría. Frente a alternativas de plástico técnico como Nicot o madera encerada BeeCastle, destacan por su ligereza y estabilidad térmica.",
+  "comparisonTable": {
+    "caption": "Comparativa de colmenas isotérmicas de poliestireno frente a plástico técnico y madera encerada",
+    "headers": [
+      "Modelo",
+      "Material y Densidad",
+      "Formato",
+      "Peso cámara vacía",
+      "Resistencia a palanca",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Lyson Langstroth Poliestireno",
+        "EPS alta densidad (~100 kg/m³)",
+        "Langstroth 10 cuadros",
+        "~1,8 kg",
+        "Alta (cantos reforzados plásticos)",
+        "Climas fríos y arranque temprano"
+      ],
+      [
+        "Lyson Núcleo 6 Cuadros EPS",
+        "EPS alta densidad (~100 kg/m³)",
+        "Núcleo 6 cuadros",
+        "~1,1 kg",
+        "Media-Alta (encajes rígidos)",
+        "Invernada de enjambres pequeños"
+      ],
+      [
+        "Nicot Colmena Plástico Técnico",
+        "Polipropileno (PP) alimentario doble pared",
+        "Langstroth / Dadant",
+        "~4,5 kg",
+        "Muy Alta (indestructible)",
+        "Desinfección con sosa/agua caliente"
+      ],
+      [
+        "BeeCastle Madera Encerada",
+        "Abeto chino bañado en cera de abeja",
+        "Langstroth 10 cuadros",
+        "~6,2 kg",
+        "Máxima (madera maciza)",
+        "Climas templados y trashumancia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lyson Colmena Langstroth de Poliestireno Alta Densidad",
+      "badge": "Referencia en Aislamiento Térmico",
+      "bestFor": "Zonas de inviernos largos, heladas frecuentes o primaveras frías",
+      "priceRange": "115 – 155 € / USD",
+      "keySpecs": [
+        "Poliestireno expandido moldeado a >= 100 kg/m³ con paredes de 35 mm",
+        "Rebordes plásticos duros en las zonas de apoyo de los cuadros",
+        "Fondo sanitario higiénico con malla ventilada y bandeja extraíble"
+      ],
+      "pros": [
+        "Reduce drásticamente el consumo de reservas invernales y la mortalidad",
+        "Peso pluma que evita lesiones de espalda al mover cámaras y alzas",
+        "Refuerzos plásticos en los apoyos donde se apoya la palanca"
+      ],
+      "cons": [
+        "Exige pintura acrílica al agua en el exterior para proteger el EPS de los rayos UV",
+        "No admite soplete para desinfección térmica (requiere lejía diluida o sosa fría)"
+      ],
+      "analysis": "La colmena Lyson de poliestireno de alta densidad resuelve el principal defecto de las antiguas cajas de corcho blanco: las abejas ya no las roen con facilidad ni la palanca hunde los bordes al separar las alzas propoleadas. Gracias a su densidad industrial superior a 100 kg/m³ y a los perfiles plásticos integrados en los rebajes de carga, soporta campañas completas de manejo intensivo. Su valor térmico equivalente supera al de un muro de madera de 12 centímetros, lo que permite a la reina mantener un nido de cría más amplio en febrero sin que las obreras mueran por enfriamiento periférico.",
+      "queryES": "Lyson colmena Langstroth poliestireno alta densidad",
+      "queryUS": "Lyson polystyrene beehive Langstroth 10 frame"
+    },
+    {
+      "name": "Nicot Colmena Modular de Plástico Técnico (Polipropileno)",
+      "badge": "Máxima Higiene y Durabilidad",
+      "bestFor": "Apicultores que priorizan limpieza a presión y cero mantenimiento de pintura",
+      "priceRange": "130 – 175 € / USD",
+      "keySpecs": [
+        "Polipropileno alimentario reciclable con cámara de aire aislante",
+        "Inmune a polilla de la cera, humedad, podredumbre y pájaros carpinteros",
+        "Encajes de precisión con cierres laterales para transporte"
+      ],
+      "pros": [
+        "Se lava con hidrolimpiadora o agua a 80 °C sin deformarse",
+        "Las abejas y los ratones no pueden roer las paredes",
+        "No necesita pintarse jamás ni absorbe agua de lluvia"
+      ],
+      "cons": [
+        "Aislamiento térmico inferior al poliestireno expandido macizo",
+        "Superficie interior lisa que requiere ventilación de fondo siempre abierta"
+      ],
+      "analysis": "Fabricada en Francia, la colmena Nicot ocupa un punto intermedio brillante entre la madera tradicional y el EPS. Aunque su conductividad térmica no iguala a la de un bloque de poliestireno de 35 mm, sus paredes huecas con cámara de aire ofrecen mejor retención de calor que el pino delgado y una resistencia mecánica casi eterna. Es la favorita en explotaciones que han sufrido ataques de pájaros carpinteros o que exigen desinfección sanitaria rápida tras brotes de loque o nosemosis.",
+      "queryES": "colmena Nicot plastico completo apicultura",
+      "queryUS": "Nicot plastic beehive Langstroth"
+    },
+    {
+      "name": "Lyson Núcleo Portanúcleos 6 Cuadros Poliestireno",
+      "badge": "Ideal para Enjambres Pequeños",
+      "bestFor": "Sacar adelante divisiones tardías e invernar núcleos de reserva",
+      "priceRange": "55 – 80 € / USD",
+      "keySpecs": [
+        "Capacidad para 6 cuadros Langstroth con alimentador superior integrado opcional",
+        "Fondo ventilado con trampilla regulable de piquera",
+        "Paredes de 30 mm de EPS de alta densidad"
+      ],
+      "pros": [
+        "Permite invernar núcleos de apenas 3-4 cuadros de abejas con éxito",
+        "Acelera el desarrollo de reinas fecundadas en primavera"
+      ],
+      "cons": [
+        "En climas muy ventosos conviene colocar una piedra sobre el techo"
+      ],
+      "analysis": "Si hay un formato donde el poliestireno marca una diferencia abismal respecto a la madera es en los núcleos de 5 o 6 cuadros. Una colonia pequeña carece de masa térmica para calentar una caja de madera fina durante una helada tardía de abril; en cambio, dentro de un núcleo Lyson de EPS, el propio calor metabólico de cuatro mil abejas rebota en las paredes aislantes y mantiene la cría viable.",
+      "queryES": "nucleo 6 cuadros poliestireno Lyson apicultura",
+      "queryUS": "Lyson 6 frame polystyrene nuc box"
+    },
+    {
+      "name": "BeeCastle Colmena Langstroth 10 Cuadros Madera Encerada",
+      "badge": "Alternativa Tradicional Sin Pintura",
+      "bestFor": "Climas templados o apicultores que prefieren madera natural lista para usar",
+      "priceRange": "140 – 185 € / USD",
+      "keySpecs": [
+        "Madera de abeto inmersa en cera de abeja caliente a 100 %",
+        "Uniones ensambladas en cola de milano con tornillería incluida",
+        "Incluye cámara, alza melaria y cuadros con láminas enceradas"
+      ],
+      "pros": [
+        "Resiste la lluvia sin barnices sintéticos ni disolventes",
+        "Soporta raspado agresivo con palanca y flameado con soplete"
+      ],
+      "cons": [
+        "Mayor peso por caja y menor valor aislante (R-value) en alta montaña"
+      ],
+      "analysis": "Para quienes no terminan de confiar en materiales sintéticos dentro del nido de cría o trabajan en regiones mediterráneas de inviernos suaves, la BeeCastle encerada ofrece la robustez mecánica de la madera con la comodidad de llegar impermeabilizada de fábrica. Aunque consume más miel en enero que una Lyson de poliestireno, soporta golpes de transporte y apilamientos altos sin ceder.",
+      "queryES": "BeeCastle colmena Langstroth 10 cuadros madera encerada",
+      "queryUS": "BeeCastle 10 frame cedar beeswax dipped beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-aislamiento-en-la-colmena",
+      "heading": "Por qué la densidad (100 kg/m³) y el valor R cambian la invernada",
+      "level": 2,
+      "paragraphs": [
+        "El poliestireno expandido de embalaje doméstico pesa apenas 15 a 20 kg/m³: si metes abejas ahí dentro, lo perforarán en dos semanas para ampliar su espacio y las hormigas abrirán galerías en las esquinas. En cambio, el EPS apícola de alta densidad se inyecta en moldes metálicos a presiones que superan los 100 kg/m³, logrando una superficie dura al tacto similar a la madera blanda, imposible de desmenuzar con la uña.",
+        "Desde el punto de vista térmico, la madera de pino estándar de 22 mm ofrece un valor aislante cercano a R-1,5, mientras que una pared de EPS de alta densidad de 35 mm alcanza aproximadamente R-6,5. Ese salto térmico significa que la bola invernal necesita quemar mucha menos miel para generar sus 35 °C internos, llegando a marzo con reservas intactas y un desgaste físico menor de las abejas nodrizas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Pinta siempre las colmenas de poliestireno por el exterior con pintura acrílica al agua libre de disolventes (dos manos). El sol directo degrada el poliestireno sin pintar dejándolo pulverulento al cabo de dos veranos."
+      }
+    },
+    {
+      "id": "mitos-sobre-condensacion-y-humedad",
+      "heading": "Condensación invernal: el mito de las paredes impermeables",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que las colmenas de poliestireno acumulan más humedad interna que las de madera porque el EPS no transpira. La física térmica demuestra lo contrario: la condensación ocurre cuando el aire cálido y húmedo que exhala el racimo toca una superficie fría por debajo del punto de rocío. Como las paredes interiores del poliestireno se mantienen mucho más templadas que las de madera, el vapor no condensa en los laterales.",
+        "El único requisito indispensable es utilizar un fondo sanitario con malla abierta todo el año (salvo durante tratamientos de sublimación) y asegurar una ligera inclinación hacia delante de 1 cm para que cualquier gota accidental escurra hacia la piquera sin encharcar el suelo."
+      ],
+      "table": {
+        "headers": [
+          "Factor comparativo",
+          "Poliestireno EPS (>=100 kg/m³)",
+          "Madera de pino (22 mm)"
+        ],
+        "rows": [
+          [
+            "Consumo invernal estimado",
+            "25 – 35 % menor",
+            "Referencia estándar"
+          ],
+          [
+            "Peso cámara de cría vacía",
+            "1,8 kg",
+            "5,8 – 6,5 kg"
+          ],
+          [
+            "Desinfección con soplete",
+            "Prohibida (se funde)",
+            "Permitida"
+          ],
+          [
+            "Ataque de pájaros carpinteros",
+            "Vulnerable sin malla perimetral",
+            "Moderadamente resistente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-palanca-y-proteccion-aves",
+      "heading": "Cómo manejar la palanca y protegerlas de pícidos y ratones",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir un alza muy propoleada en una colmena de poliestireno, evita clavar la punta afilada de la palanca haciendo torsión contra el labio desnudo de EPS. Inserta la hoja plana en los rebajes plásticos de esquina que traen modelos como Lyson o desliza la palanca horizontalmente por la junta hasta romper el sello de propóleo sin morder el material aislante.",
+        "Si tu colmenar está en zona de bosque con presencia de pájaro carpintero (pito real o pico picapinos), estos pueden perforar las paredes de poliestireno en invierno buscando larvas o calor. Colocar una malla plástica o tela metálica fina rodeando las cajas durante los meses fríos elimina por completo ese problema."
+      ],
+      "bullets": [
+        "Usa pinturas acrílicas exteriores en tonos claros (ocre, verde salvia, azul cielo) para evitar sobrecalentamiento en verano.",
+        "Coloca cinchas de amarre o piedras sobre el techo: al pesar tan poco, un vendaval puede volar la tapa.",
+        "Instala peines metálicos anti-ratones en piquera desde octubre."
+      ]
+    },
+    {
+      "id": "rendimiento-en-verano-y-olas-de-calor",
+      "heading": "¿Qué ocurre con el poliestireno en veranos de 40 °C?",
+      "level": 2,
+      "paragraphs": [
+        "Un temor habitual entre apicultores de zonas cálidas es que el poliestireno «cocine» a las abejas en julio. En realidad, el aislamiento funciona en ambos sentidos: frena la entrada de calor radiante del sol exterior hacia el nido de cría, manteniendo la cámara más fresca que una caja de madera oscura siempre que el fondo sanitario esté abierto y el exterior pintado en color claro.",
+        "Eso sí, durante floraciones muy fuertes en climas cálidos hay que vigilar el espacio disponible y añadir alzas a tiempo, ya que la colonia mantiene menos abejas refrigerando y crece más rápido que en madera tradicional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primera colmena de poliestireno sin equivocarte",
+    "paragraphs": [
+      "Verifica siempre dos especificaciones antes de comprar: que la densidad declarada sea de al menos 100 kg/m³ y que el cuerpo incorpore rebajes plásticos duros en los apoyos de los cuadros. Las cajas baratas sin refuerzo plástico se deshacen en la tercera campaña por el roce de la palanca y los cabezales.",
+      "Si vives en una zona de montaña o con primaveras inestables, empieza probando con dos núcleos de 6 cuadros o una colmena completa Langstroth de Lyson junto a tus cajas de madera actuales: comprobarás la diferencia de población ya en el primer mes de abril."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las abejas roen las colmenas de poliestireno de alta densidad?",
+      "answer": "En densidades de 100 kg/m³ o superiores apenas pueden morderlas. Solo suelen roer ligeramente alrededor de piqueras mal ajustadas o si la colonia sufre una falta extrema de espacio."
+    },
+    {
+      "question": "¿Cómo se desinfecta una colmena de poliestireno si no puedo usar soplete?",
+      "answer": "Se raspan los restos de cera y propóleo con espátula plana, se lava con agua a presión templada (máximo 60 °C) y se sumerge o pulveriza con solución de hipoclorito sódico (lejía al 0,5 %) o sosa cáustica fría al 3 %, aclarando muy bien."
+    },
+    {
+      "question": "¿Son compatibles las alzas de madera con cámaras de poliestireno?",
+      "answer": "Sí, en modelos estándar Langstroth o Dadant las medidas internas coinciden, aunque el grosor exterior de pared es mayor en el poliestireno (35 mm frente a 22 mm), por lo que sobresaldrá un pequeño escalón exterior que conviene sellar si hay lluvia."
+    }
+  ],
+  "relatedSlugs": [
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "beecastle-nucleo-5-cuadros-madera-encerada"
+  ]
+}

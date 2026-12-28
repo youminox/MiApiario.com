@@ -1,0 +1,196 @@
+{
+  "id": 80,
+  "slug": "cuando-renovar-panales-cera-vieja-colmena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cuándo y Cómo Renovar los Panales de Cera Vieja en el Nido",
+  "metaDescription": "Por qué renovar el 30 % de los cuadros de cría cada año reduce residuos acaricidas, enfermedades y tamaño decreciente de las obreras.",
+  "primaryKeyword": "cuando renovar cuadros cera vieja colmena",
+  "secondaryKeywords": [
+    "cuando renovar cuadros cera vieja colmena guia",
+    "cuando renovar cuadros cera vieja colmena paso a paso",
+    "cuando renovar cuadros cera vieja colmena consejos",
+    "apicultura cuando renovar cuadros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cuando renovar cuadros cera vieja colmena con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake Rite-Cell",
+    "BeeCastle Cuadros Langstroth"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad y Manejo del Nido de Cría",
+    "compatibility": "Cuadros Langstroth, Dadant y Layens",
+    "materialGrade": "Cera estampada pura o base encerada renovada cada 3 años",
+    "idealScale": "Planificación anual del 30 % de cuadros por colmena"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes renovar aproximadamente el 30 % de los cuadros de la cámara de cría cada año (3 de cada 10 cuadros en Langstroth), de modo que ningún panal del nido supere los 3 años de uso. La cera negra vieja acumula exuvias que encogen el tamaño de las obreras, retiene esporas de loque o ascosferosis y absorbe residuos liposolubles de tratamientos acaricidas.",
+  "products": [
+    {
+      "name": "BeeCastle Cuadros de Madera Langstroth para Cámara de Cría",
+      "badge": "Repuesto estándar",
+      "bestFor": "Sustituir cuadros negros, torcidos o con exceso de celdillas de zángano",
+      "priceRange": "35 – 55 € / USD (pack 10 uds)",
+      "keySpecs": [
+        "Madera de pino sin nudos con encajes de precisión",
+        "Medidas Langstroth estándar (48 cm cabezal)",
+        "Fácil limpieza o sustitución completa"
+      ],
+      "pros": [
+        "Permite tener siempre cuadros nuevos listos en primavera",
+        "Evita raspar marcos viejos muy propolizados o debilitados",
+        "Precio ajustado por cuadro en paquetes de 10 unidades"
+      ],
+      "cons": [
+        "Requiere montaje previo con clavos y cola",
+        "Si eliges la versión sin lámina, necesitarás alambre y cera pura"
+      ],
+      "analysis": "Renovar tres cuadros cada primavera por colmena resulta mucho más ágil cuando ya tienes listos en el almacén marcos nuevos como los BeeCastle. Así no tienes que esperar a fundir y raspar los cuadros viejos en pleno pico de trabajo primaveral: sacas los panales negros de los extremos, metes los nuevos con cera fresca y recuperas la madera vieja con calma en invierno.",
+      "queryES": "BeeCastle cuadros madera colmena Langstroth",
+      "queryUS": "BeeCastle Langstroth wood beehive frames"
+    },
+    {
+      "name": "Mann Lake Rite-Cell Láminas Base Enceradas",
+      "badge": "Estirado rápido en alzas",
+      "bestFor": "Renovar rápidamente cuadros dañados o con panales deformados",
+      "priceRange": "30 – 48 € / USD (pack 10 uds)",
+      "keySpecs": [
+        "Núcleo rígido recubierto de cera de abeja natural",
+        "Tamaño uniforme de celdilla de obrera",
+        "Se puede raspar y re-encerar tras varios años"
+      ],
+      "pros": [
+        "Evita que las abejas reconstruyan panales llenos de zángano",
+        "No se rompe al manipular cuadros pesados de reservas",
+        "Inmune al ataque de polilla de la cera sobre la lámina base"
+      ],
+      "cons": [
+        "Requiere flujo de néctar o jarabe 1:1 para que la estiren bien en el nido",
+        "No permite fundirse en cerificador solar tradicional sin dañar el plástico"
+      ],
+      "analysis": "Las láminas Mann Lake Rite-Cell permiten sustituir panales defectuosos sin tener que alambrar desde cero. Cuando toca renovar un cuadro viejo en un marco compatible con ranura, basta con limpiar la madera, encajar una lámina nueva y aprovechar el impulso constructor de la primavera.",
+      "queryES": "Mann Lake Rite-Cell laminas cera",
+      "queryUS": "Mann Lake Rite-Cell foundation sheets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cera-negra-perjudica-colonia",
+      "heading": "Tres razones sanitarias y biológicas para jubilar la cera negra",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que una larva pupa dentro de una celdilla, deja pegada una fina camisa sedosa (exuvia) en las paredes antes de nacer como abeja adulta. Tras decenas de ciclos de cría, esas capas superpuestas y el propóleo oscurecen el panal hasta volverlo casi negro y reducen sensiblemente el diámetro útil de la celdilla. El resultado biológico es directo: las obreras nacidas en panales muy viejos salen más pequeñas y con menor capacidad de carga de néctar y polen.",
+        "Además, la cera de abeja es altamente lipofílica, lo que significa que actúa como una esponja química para cualquier sustancia soluble en grasa. Los restos de acaricidas sintéticos (como fluvalinato o amitraz), pesticidas agrícolas traídos del campo con el polen y esporas resistentes de enfermedades como la cría yesificada o la loque americana se acumulan año tras año en esa cera envejecida."
+      ],
+      "bullets": [
+        "Un panal joven presenta un color amarillo pálido o ámbar traslúcido a contraluz.",
+        "Un panal en edad de retiro es opaco, casi negro, pesado y con bordes irregulares o exceso de cría de zángano.",
+        "Marcar el año en el cabezal con rotulador indeleble o chincheta de color te permite saber de un vistazo qué cuadros cumplen 3 años."
+      ]
+    },
+    {
+      "id": "regla-30-por-ciento-rotacion-anual",
+      "heading": "La regla del 30 %: cómo rotar 3 cuadros al año sin frenar la colmena",
+      "level": 2,
+      "paragraphs": [
+        "Nunca retires todos los cuadros viejos del nido de golpe porque dejarías a la colonia sin reservas ni superficie de puesta. El método más equilibrado es la rotación progresiva del 30 % anual: en una cámara Langstroth de 10 cuadros sustituyes 3 cuadros cada primavera; en una Dadant de 10 cuadros grandes, entre 2 y 3 cuadros.",
+        "El momento óptimo es durante la expansión primaveral, cuando las abejas empiezan a blanquear los cabezales con cera fresca (señal inequívoca de que están produciendo escamas de cera) y entra abundante néctar y polen. Retira los cuadros más oscuros situados en los extremos del nido —asegurándote de que no tengan cría— y ve desplazando progresivamente los cuadros viejos restantes hacia los laterales en cada revisión."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si un cuadro muy negro todavía tiene un parche de cría operculada en el centro, no lo tires: muévelo a la posición 1 o 10 (el extremo exterior de la cámara) o súbelo por encima del excluidor de reina durante 21 días. En cuanto nazcan las últimas abejas, podrás retirarlo vacío."
+      }
+    },
+    {
+      "id": "criterios-visuales-edad-panal",
+      "heading": "Guía rápida para decidir si un panal se queda o se funde",
+      "level": 2,
+      "paragraphs": [
+        "A veces un panal de solo dos años sufre daños mecánicos o tiene demasiadas celdillas de zángano y conviene retirarlo antes de tiempo. Utiliza esta tabla de referencia durante tus revisiones de inicio de temporada para clasificar cada cuadro."
+      ],
+      "table": {
+        "headers": [
+          "Estado del panal",
+          "Translucidez al sol",
+          "Edad orientativa",
+          "Decisión recomendada"
+        ],
+        "rows": [
+          [
+            "Amarillo claro / crema",
+            "Muy traslúcido",
+            "1 año",
+            "Mantener en el centro del nido de cría"
+          ],
+          [
+            "Ámbar / marrón medio",
+            "Traslúcido en el centro",
+            "2 años",
+            "Mantener; empezar a mover hacia posición 3 u 8"
+          ],
+          [
+            "Marrón muy oscuro / negro",
+            "Totalmente opaco",
+            "3+ años",
+            "Desplazar al extremo y retirar tras nacer cría"
+          ],
+          [
+            "Deformado o >30 % zángano",
+            "Irregular",
+            "Cualquier edad",
+            "Retirar y fundir en cerificador solar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-laminas-nuevas",
+      "heading": "Dónde colocar los cuadros con lámina nueva dentro del nido",
+      "level": 2,
+      "paragraphs": [
+        "Una vez retirados dos o tres cuadros viejos de los extremos, ¿dónde se meten los cuadros nuevos con lámina estampada? Si los pones pegados a las paredes exteriores (posiciones 1 y 10), las abejas tardarán mucho en estirarlos y a menudo los llenarán directamente de miel o los construirán de forma desigual.",
+        "El lugar perfecto es la posición 2 y la posición 9, es decir, justo entre el último cuadro de cría y el cuadro exterior de reservas de polen y miel. En colonias muy fuertes en plena floración, puedes incluso intercalar un cuadro estampado entre dos cuadros de cría operculada (nunca más de uno seguido y nunca si hay riesgo de heladas nocturnas) para acelerar el estirado y frenar la enjambrazón."
+      ]
+    },
+    {
+      "id": "que-hacer-con-cera-vieja-recuperada",
+      "heading": "Aprovechamiento seguro de la cera vieja y desinfección del marco",
+      "level": 2,
+      "paragraphs": [
+        "Los panales retirados no deben abandonarse nunca en el colmenar ni guardarse en cajas abiertas donde la polilla de la cera (Galleria mellonella) los convertirá en un foco de larvas en pocas semanas. Fúndelos cuanto antes en un cerificador solar o en una caldera de vapor.",
+        "Recuerda que la cera oscura procedente de cámaras de cría viejas nunca debe mezclarse con la cera blanca de opérculos destinada a velas cosméticas o láminas de primera calidad; úsala para encerar cajas exteriores, hacer bloques de cera industrial o canjearla en tu cooperativa apícola. Antes de reutilizar los listones de madera, ráspalos con espátula y pásales brevemente un soplete de gas para esterilizarlos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo renovar panales viejos en pleno invierno?",
+      "answer": "No. En invierno la colonia está agrupada en racimo térmico y no produce cera ni puede estirar láminas nuevas. Retira los cuadros viejos vacíos al final de la invernada o al inicio de la primavera y mete láminas nuevas cuando empiece el flujo de néctar."
+    },
+    {
+      "question": "¿Los cuadros de las alzas melarias también se renuevan cada 3 años?",
+      "answer": "No con tanta frecuencia. Como en las alzas melarias no se ha criado (si usas excluidor de reina), los panales no acumulan exuvias ni se oscurecen igual. Pueden durar 6 o 10 años en perfecto estado si no se rompen."
+    },
+    {
+      "question": "¿Qué hago si un cuadro viejo tiene mucha miel operculada pero está negrísimo?",
+      "answer": "Desopercula ligeramente la miel con el tenedor o raspa el opérculo con la espátula y colócalo tras un alimentador o en el extremo exterior en primavera para que las abejas vacíen la miel hacia el nido; luego ya podrás retirarlo seco."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "cuando-poner-primera-alza-melaria-regla-70",
+    "como-alambrar-y-estampar-cuadros-cera"
+  ]
+}

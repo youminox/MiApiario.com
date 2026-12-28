@@ -1,0 +1,196 @@
+{
+  "id": 55,
+  "slug": "tratamiento-varroa-timol-acido-formico-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Timol y Ácido Fórmico contra Varroa: Rangos de Temperatura",
+  "metaDescription": "Ventanas térmicas seguras (15–28 °C) para evitar evaporación excesiva, pérdida de reinas o abandono de cría en verano y otoño.",
+  "primaryKeyword": "timol y acido formico varroa temperatura optima",
+  "secondaryKeywords": [
+    "timol y acido formico varroa temperatura optima guia",
+    "timol y acido formico varroa temperatura optima paso a paso",
+    "timol y acido formico varroa temperatura optima consejos",
+    "apicultura timol y acido"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver timol y acido formico varroa temperatura optima con datos reales.",
+  "amazonBrandsModels": [
+    "Véto-pharma Varroa EasyCheck",
+    "BroodMinder-TH"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Orgánica",
+    "compatibility": "Tratamientos por evaporación",
+    "materialGrade": "Guía de ventanas térmicas",
+    "idealScale": "Colmenares en verano y otoño"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1394,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el timol como el ácido fórmico actúan por evaporación dentro de la colmena, por lo que su eficacia y seguridad dependen de la temperatura exterior: el rango seguro para el timol se sitúa entre 15 °C y 30 °C (óptimo 20–25 °C), mientras que el ácido fórmico requiere entre 10 °C y 28–29 °C durante los primeros 3 días. Superar los 30 °C provoca evaporación violenta, pérdida de reinas y abandono de la colmena.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "BroodMinder-TH Sensor Interno de Temperatura y Humedad",
+      "badge": "Control Térmico",
+      "bestFor": "Verificar microclima real sobre los cuadros durante tratamientos",
+      "priceRange": "65 – 85 € / USD",
+      "keySpecs": [
+        "Registro continuo de temperatura y humedad relativa cada hora",
+        "Diseño extraplano para colocar sobre los cabezales de cría",
+        "Lectura inalámbrica por Bluetooth desde el móvil"
+      ],
+      "pros": [
+        "Confirma si la colmena mantiene 34–35 °C de cría tras aplicar fórmico",
+        "Alerta de golpes de calor internos antes de abrir la caja",
+        "Historial útil para ajustar fechas exactas de tratamiento cada año"
+      ],
+      "cons": [
+        "Mide dentro de la colmena testigo, conviene contrastar con previsión exterior",
+        "Requiere pila tipo botón CR2032 reemplazable"
+      ],
+      "analysis": "La diferencia entre un tratamiento orgánico exitoso y una colmena huérfana suele ser una ola de calor inesperada los dos primeros días. El sensor BroodMinder-TH colocado en la cámara te permite monitorizar la estabilidad térmica del nido y comprobar cómo responde la colonia durante la ventana de evaporación.",
+      "queryES": "BroodMinder TH sensor temperatura humedad colmena",
+      "queryUS": "BroodMinder TH beehive temperature humidity sensor"
+    },
+    {
+      "name": "Véto-pharma Varroa EasyCheck Medidor 3 en 1",
+      "badge": "Validación Post-Tratamiento",
+      "bestFor": "Medir si la evaporación alcanzó la eficacia esperada",
+      "priceRange": "22 – 32 € / USD",
+      "keySpecs": [
+        "Sistema de lavado rápido para ~300 abejas",
+        "Cesta filtrante amarilla para conteo preciso de ácaros",
+        "Uso compatible con alcohol o azúcar glas"
+      ],
+      "pros": [
+        "Detecta si el frío frenó la evaporación del timol",
+        "Permite decidir en 5 minutos si hace falta segunda dosis",
+        "Indispensable en climas cambiantes de montaña"
+      ],
+      "cons": [
+        "No sustituye al análisis de temperatura previo al tratamiento",
+        "Requiere muestra representativa de cuadros con cría abierta"
+      ],
+      "analysis": "Cuando aplicas timol en septiembre y llega una semana fría de 12 °C, el gel apenas se evapora y la eficacia cae por debajo del 50 %. Pasar el Varroa EasyCheck al terminar el ciclo confirma de inmediato si la carga parasitaria bajó de verdad o si debes intervenir antes del invierno.",
+      "queryES": "Veto pharma Varroa EasyCheck medidor",
+      "queryUS": "Veto pharma Varroa EasyCheck mite tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-temperatura-lo-es-todo",
+      "heading": "Por qué los tratamientos evaporativos fallan o dañan fuera de su ventana térmica",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las tiras de contacto que liberan el principio activo cuando las abejas rozan el plástico, el timol y el ácido fórmico dependen de la presión de vapor: pasan de estado sólido o líquido a gas dentro de la cámara de cría en función de la temperatura ambiente. Si hace demasiado frío, el producto no se volatiliza y la Varroa sigue multiplicándose; si hace demasiado calor, la nube de gas satura el aire interno más rápido de lo que las obreras pueden ventilar.",
+        "Cuando la concentración de vapor se dispara en una tarde de 33 °C, las obreras abandonan la cría, se apiñan en la piquera formando barbas enormes, consumen reservas con estrés y en el caso del ácido fórmico pueden matar a la reina o provocar el abandono completo de la colmena (absconding)."
+      ],
+      "table": {
+        "headers": [
+          "Principio activo",
+          "Rango mínimo eficaz",
+          "Rango óptimo",
+          "Límite máximo seguro",
+          "Riesgo por exceso de calor"
+        ],
+        "rows": [
+          [
+            "Timol (gel o tabletas)",
+            "15 °C de máxima diaria",
+            "20 °C – 25 °C",
+            "30 °C",
+            "Pillaje, abandono de cría y estrés"
+          ],
+          [
+            "Ácido fórmico (tiras/dispensador)",
+            "10 °C de máxima diaria",
+            "15 °C – 25 °C",
+            "28 °C – 29 °C (primeros 3 días)",
+            "Muerte de reina, cría abierta y abejas jóvenes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "manejo-seguro-del-acido-formico",
+      "heading": "Ácido fórmico: el único que penetra el opérculo y sus reglas estrictas",
+      "level": 2,
+      "paragraphs": [
+        "El gran valor del ácido fórmico es que es el único acaricida orgánico capaz de atravesar los opérculos de cera y matar a las hembras de Varroa que se reproducen dentro de las celdas de cría. Esto lo hace especialmente útil en verano o principios de otoño cuando todavía hay varios cuadros de cría operculada.",
+        "Sin embargo, su margen de seguridad es estrecho. Consulta siempre la previsión meteorológica de los primeros 3 días tras la aplicación: las máximas diurnas no deben superar los 28–29 °C. Abre completamente la piquera para facilitar la ventilación, retira las tablas de fondo sanitario si usas suelo de malla en días templados (o sigue estrictamente el prospecto del producto autorizado en tu país) y evita tratar colonias débiles de menos de 5 cuadros cubiertos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Aplica el ácido fórmico a primera hora de la mañana o al atardecer cuando baje la temperatura del día, nunca a las tres de la tarde bajo el sol directo de agosto."
+      }
+    },
+    {
+      "id": "manejo-seguro-del-timol",
+      "heading": "Timol en gel o soportes: cómo evitar el frío otoñal y el pillaje",
+      "level": 2,
+      "paragraphs": [
+        "El timol es más benigno con las reinas y la cría que el ácido fórmico, pero exige constancia térmica durante 4 a 6 semanas (habitualmente en dos aplicaciones separadas por 14 días). No actúa bajo el opérculo, por lo que necesita permanecer activo el tiempo suficiente para alcanzar a los ácaros que van emergiendo con las nuevas abejas.",
+        "Si las temperaturas máximas caen por debajo de 15 °C en octubre, la evaporación del gel se frena en seco y las obreras tienden a propolizar las bandejas o sacar el gel en trozos por la piquera. Por el contrario, si superan los 30 °C, el fuerte aroma mentolado puede desorientar a las guardianas y favorecer el pillaje en colmenas vecinas; reduce piqueras y coloca un alza o entretapa con espacio suficiente sobre la bandeja para que circule el aire."
+      ]
+    },
+    {
+      "id": "preparar-la-colmena-antes-de-aplicar",
+      "heading": "Preparación previa de la colmena para maximizar eficacia",
+      "level": 2,
+      "paragraphs": [
+        "Antes de colocar cualquier producto evaporativo, retira las alzas melarias destinadas a consumo humano porque tanto el timol (aroma persistente) como el fórmico (acidez) alteran el sabor de la miel si se aplican con mielada en curso. Asegúrate también de que la colonia tenga reservas suficientes de alimento y población equilibrada.",
+        "El espacio libre sobre los cabezales de la cámara importa mucho: si la entretapa aplasta la bandeja de timol o la tira de fórmico, la superficie de evaporación se reduce y el gas no circula de manera uniforme entre todos los panales."
+      ],
+      "bullets": [
+        "Usa un aro separador o gira la entretapa para dejar 1,5–2 cm de cámara de aire sobre los cabezales cuando el fabricante lo indique.",
+        "Coloca el dispensador centrado sobre los cuadros con cría, nunca en una esquina vacía.",
+        "Evita alimentar con jarabe el mismo día que introduces timol, porque el olor intenso puede provocar rechazo o pillaje."
+      ]
+    },
+    {
+      "id": "que-hacer-si-cambia-el-tiempo-de-golpe",
+      "heading": "Qué hacer si llega una ola de calor o un frente frío tras tratar",
+      "level": 2,
+      "paragraphs": [
+        "Si tras aplicar ácido fórmico la temperatura sube inesperadamente por encima de 31 °C durante las primeras 48 horas, abre la ventilación de la piquera al máximo, proporciona sombra temporal sobre la tapa metálica y vigila si las abejas desalojan el nido de forma persistente; en casos extremos con productos de tiras, retirar el tratamiento salva a la reina.",
+        "Si ocurre lo contrario con el timol —llega un otoño frío por debajo de 14 °C—, no asumas que la colmena quedó limpia: realiza un conteo con el Varroa EasyCheck y planifica un tratamiento invernal con ácido oxálico cuando cese la puesta de cría."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas para acertar con la ventana térmica",
+    "paragraphs": [
+      "Llevar un registro real de temperaturas en tu asentamiento con sensores internos tipo BroodMinder-TH y validar el resultado con un medidor EasyCheck transforma los tratamientos orgánicos en un protocolo predecible.",
+      "Elige siempre formulaciones veterinarias autorizadas en tu país para garantizar concentraciones estables y seguridad alimentaria en tus futuras cosechas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar timol o ácido fórmico con las alzas de miel puestas?",
+      "answer": "Como norma general, el timol nunca debe aplicarse con alzas de miel para consumo humano porque impregna un fuerte olor y sabor en miel y cera. Algunos formatos autorizados de ácido fórmico permiten su uso puntual según legislación local, pero lo más limpio y seguro es tratar tras retirar la cosecha."
+    },
+    {
+      "question": "¿Por qué a veces muere la reina tras aplicar ácido fórmico?",
+      "answer": "Ocurre casi siempre por superar los 29–30 °C en los primeros 3 días de evaporación o por colocar el tratamiento en colmenas con poca ventilación o reinas muy viejas. Respetar la ventana térmica y abrir piqueras reduce mucho ese riesgo."
+    },
+    {
+      "question": "¿Es normal ver algunas abejas muertas delante de la piquera al usar fórmico?",
+      "answer": "Una pequeña mortalidad de obreras viejas o cría abierta justo bajo la tira durante las primeras 24 horas puede ocurrir de forma puntual, pero no debe haber montones de abejas ni abandono masivo de la caja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "rotacion-tratamientos-varroa-evitar-resistencias",
+    "varroa-destructor-ciclo-sintomas-control"
+  ]
+}

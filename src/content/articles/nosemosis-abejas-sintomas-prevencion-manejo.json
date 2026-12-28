@@ -1,0 +1,190 @@
+{
+  "id": 146,
+  "slug": "nosemosis-abejas-sintomas-prevencion-manejo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Nosemosis en Abejas (Nosema ceranae y apis): Síntomas y Manejo",
+  "metaDescription": "Cómo reducir el estrés nutricional, evitar humedades invernales y renovar cera vieja para frenar el debilitamiento silencioso.",
+  "primaryKeyword": "nosemosis en abejas sintomas prevencion",
+  "secondaryKeywords": [
+    "nosemosis en abejas sintomas prevencion guia",
+    "nosemosis en abejas sintomas prevencion paso a paso",
+    "nosemosis en abejas sintomas prevencion consejos",
+    "apicultura nosemosis en abejas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver nosemosis en abejas sintomas prevencion con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Screened Bottom Board",
+    "Mann Lake Top Hive Feeder"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola y Prevención",
+    "compatibility": "Todas las razas de Apis mellifera",
+    "materialGrade": "Ventilación inferior + renovación anual de cera",
+    "idealScale": "Control invernal y primaveral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1200,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La nosemosis es una infección intestinal causada por hongos microsporidios (Nosema apis y Nosema ceranae) que destruye las células digestivas de las abejas, impidiendo que absorban nutrientes. Mientras N. apis provoca diarrea visible en piquera tras inviernos húmedos, N. ceranae debilita la colonia silenciosamente hasta despoblarla. Su manejo se basa en renovar cera vieja, garantizar polen variado, controlar la humedad y mantener baja la carga de varroa.",
+  "products": [
+    {
+      "name": "BeeCastle Fondo Sanitario con Malla Ventilada (Screened Bottom Board)",
+      "badge": "Control de Humedad",
+      "bestFor": "Evitar la condensación interna invernal que dispara las esporas de Nosema",
+      "priceRange": "36 – 52 € / USD",
+      "keySpecs": [
+        "Malla galvanizada de ventilación continua bajo la cámara de cría",
+        "Bandeja inferior extraíble para regular flujo de aire en olas de frío",
+        "Madera tratada resistente a la humedad del terreno"
+      ],
+      "pros": [
+        "Disminuye drásticamente la humedad relativa dentro del racimo",
+        "Mantiene el suelo seco sin goteras internas de condensación",
+        "Permite vigilar restos y ácaros sin abrir la colmena"
+      ],
+      "cons": [
+        "Exige proteger la colmena de corrientes de aire directas por debajo en zonas ventosas"
+      ],
+      "analysis": "El exceso de humedad dentro de la colmena durante el invierno multiplica el estrés metabólico de las abejas y favorece la ingestión de esporas fecales. Sustituir los fondos macizos antiguos por un fondo sanitario ventilado como el BeeCastle reduce la condensación sobre el racimo y mantiene la cámara de cría seca, una de las medidas preventivas más eficaces contra la nosemosis.",
+      "queryES": "fondo sanitario malla colmena langstroth",
+      "queryUS": "BeeCastle screened bottom board 10 frame"
+    },
+    {
+      "name": "Mann Lake Alimentador Superior de Colmena (Top Hive Feeder)",
+      "badge": "Nutrición Sin Pillaje",
+      "bestFor": "Suministrar jarabe estimulante limpio o suplementos vitamínicos sin enfriar el nido",
+      "priceRange": "32 – 48 € / USD",
+      "keySpecs": [
+        "Capacidad amplia sobre toda la cámara de cría",
+        "Flotadores o rejilla antiahogamiento integrados",
+        "Mantiene el calor interno al alimentar en otoño y primavera"
+      ],
+      "pros": [
+        "Evita el pillaje y las pérdidas de calor al alimentar en épocas frías",
+        "Fácil de limpiar y desinfectar entre campañas",
+        "Permite administrar alimentación energética limpia sin fermentaciones"
+      ],
+      "cons": [
+        "Aumenta ligeramente la altura de la colmena mientras está instalado"
+      ],
+      "analysis": "La malnutrición proteica y energética es el detonante principal para que Nosema ceranae pase de infección latente a colapso de la colonia. Un alimentador superior tipo Mann Lake permite entregar jarabe limpio —libre de mieladas fermentadas o cristalizadas— justo encima del racimo, reduciendo el desgaste digestivo de las abejas nodrizas.",
+      "queryES": "alimentador superior colmena langstroth apicultura",
+      "queryUS": "Mann Lake top hive feeder 10 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-nosema-apis-vs-ceranae",
+      "heading": "Nosema apis frente a Nosema ceranae: dos caras de la misma enfermedad",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas los apicultores identificaron la nosemosis por las manchas marrones de diarrea en la piquera y los cabezales de los cuadros al salir del invierno. Ese cuadro clásico corresponde a Nosema apis, un parásito estacional muy ligado a inviernos largos donde las abejas no pueden realizar vuelos de limpieza.",
+        "En la actualidad predomina Nosema ceranae, un microsporidio mucho más silencioso y activo incluso en verano. Rara vez produce diarrea visible: las pecoreadoras infectadas envejecen prematuramente, mueren lejos de la colmena y la población se reduce semana a semana hasta dejar panales con miel y poca cría."
+      ],
+      "table": {
+        "headers": [
+          "Característica",
+          "Nosema apis",
+          "Nosema ceranae"
+        ],
+        "rows": [
+          [
+            "Época de mayor incidencia",
+            "Final de invierno e inicio de primavera",
+            "Todo el año (picos en primavera y otoño)"
+          ],
+          [
+            "Diarrea en piquera y cuadros",
+            "Frecuente y visible (olor agrio)",
+            "Muy rara o inexistente"
+          ],
+          [
+            "Síntoma principal en colonia",
+            "Abejas temblorosas incapaces de volar",
+            "Despoblamiento silencioso y pérdida de fuerza"
+          ],
+          [
+            "Confirmación definitiva",
+            "Microscopio (esporas ovaladas)",
+            "Microscopio + PCR en laboratorio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sintomas-en-campo-y-diagnostico",
+      "heading": "Cómo sospechar de nosemosis en tus inspecciones de campo",
+      "level": 2,
+      "paragraphs": [
+        "Sin un microscopio de al menos 400 aumentos no es posible confirmar al 100 % la presencia de esporas de Nosema, ya que los síntomas pueden confundirse con intoxicaciones por pesticidas o virosis asociadas a varroa. Aun así, hay pistas claras que deben ponerte en alerta.",
+        "Observa si las abejas se arrastran por la hierba frente a la piquera con las alas dislocadas ('alas en K'), el abdomen hinchado o si la colonia consume reservas con normalidad pero la población adulta no crece al ritmo de la puesta de la reina."
+      ],
+      "bullets": [
+        "Intestino medio (ventrículo) de color blanco lechoso y blando en lugar de marrón rosado firme al extraerlo con pinzas.",
+        "Abejas moribundas sobre la tabla de vuelo incapaces de alzar el vuelo en mañanas soleadas.",
+        "Desequilibrio entre mucha cría operculada y escasez de nodrizas para cubrirla."
+      ]
+    },
+    {
+      "id": "factores-que-disparan-el-contagio",
+      "heading": "Los cuatro aceleradores del problema: cera vieja, humedad, varroa y mala dieta",
+      "level": 2,
+      "paragraphs": [
+        "Las esporas de Nosema sobreviven durante meses o años adheridas a la cera oscura de los cuadros viejos y en las heces secas. Cuando las abejas limpiadoras limpian celdas antiguas para la puesta de primavera, ingieren miles de esporas que reinician el ciclo.",
+        "El estrés nutricional —especialmente monocultivos pobres en polen variado o alimentación invernal con miel de mielada muy mineralizada o jarabes mal invertidos— irrita el intestino y dispara la multiplicación del parásito."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "En la Unión Europea y muchos países, el antiguo antibiótico fumagilina está prohibido por residuos en miel y baja eficacia frente a N. ceranae. La herramienta sanitaria más potente hoy es renovar al menos el 30 % de los cuadros de la cámara de cría cada año con cera estampada limpia."
+      }
+    },
+    {
+      "id": "protocolo-manejo-y-prevencion",
+      "heading": "Plan de manejo práctico para frenar la nosemosis sin químicos prohibidos",
+      "level": 2,
+      "paragraphs": [
+        "Mantener colonias sanas frente a nosemosis exige disciplina en cuatro frentes simultáneos. En primer lugar, ubica el apiario en lugares soleados, orientados al sudeste o sur (en hemisferio norte) y elevados del suelo para que las abejas aprovechen cualquier rayo de sol invernal para hacer vuelos de limpieza.",
+        "En segundo lugar, controla rigurosamente la varroa: los virus transmitidos por el ácaro deprimen el sistema inmune de la abeja y multiplican la mortalidad por Nosema. Por último, desinfecta el material de colmenas muertas flameando el interior de las cajas con soplete o usando vapores de ácido acético en almacenamiento de cuadros."
+      ]
+    },
+    {
+      "id": "suplementos-y-alimentacion-correcta",
+      "heading": "Alimentación inteligente en otoño para llegar fuerte a primavera",
+      "level": 2,
+      "paragraphs": [
+        "Evita alimentar en invierno con mieles oscuras de encina, castaño o mielatos con alto contenido en cenizas si tu zona tiene inviernos fríos donde las abejas pasan semanas encerradas: generan demasiados residuos fecales. Un buen jarabe de sacarosa limpia invertido o candi de calidad en el momento oportuno reduce la carga intestinal.",
+        "Muchos apicultores complementan el jarabe otoñal con extractos vegetales comerciales autorizados (timol en dosis mínimas o preparados fitoterápicos específicos para salud intestinal apícola) que mejoran la vitalidad del intestino medio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La nosemosis afecta a la calidad o seguridad de la miel para consumo humano?",
+      "answer": "No. Nosema apis y Nosema ceranae son parásitos exclusivos de insectos y no infectan ni causan enfermedad alguna en humanos. Sin embargo, si una colmena tiene diarrea severa y mancha los cuadros de alza, esa miel no debe cosecharse por razones higiénicas."
+    },
+    {
+      "question": "¿Puedo reutilizar los cuadros con polen y miel de una colmena muerta por nosemosis?",
+      "answer": "No es recomendable dárselos directamente a una colonia sana porque la cera y las manchas fecales están cargadas de esporas viables. Lo más seguro es fundir la cera vieja y desinfectar los marcos de madera hirviéndolos en agua con sosa cáustica o flameando las cajas."
+    },
+    {
+      "question": "¿Ayuda el timol o el ácido acético contra las esporas de Nosema?",
+      "answer": "El ácido acético al 80 % aplicado en cámara cerrada sobre pilas de cuadros almacenados destruye eficazmente las esporas de Nosema y los huevos de polilla en la cera antes de volver a usarlos en primavera. Siempre debe manejarse con protección respiratoria y ocular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "pequeno-escarabajo-colmena-aethina-tumida",
+    "loque-americana-vs-loque-europea-sintomas"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": 15,
+  "slug": "mejores-sublimadores-acido-oxalico-varroa",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Mejores Sublimadores de Ácido Oxálico contra Varroa",
+  "metaDescription": "Ranking de vaporizadores de ácido oxálico 12V e inalámbricos con batería para tratamientos orgánicos rápidos y precisos sin cría.",
+  "primaryKeyword": "mejores sublimadores acido oxalico varroa",
+  "secondaryKeywords": [
+    "mejores sublimadores acido oxalico varroa amazon",
+    "mejores sublimadores acido oxalico varroa opiniones",
+    "mejores sublimadores acido oxalico varroa precio",
+    "andermatt varrox 12v apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) para posicionar mejores sublimadores acido oxalico varroa con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Andermatt Varrox 12V",
+    "Varrox Eddy",
+    "InstantVap 18V",
+    "Sublimador 12V PID Inox"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sublimadores de ácido oxálico",
+    "compatibility": "Colmenas Langstroth, Dadant y Layens (vía piquera)",
+    "materialGrade": "Acero inoxidable / aluminio térmico 12V o 18V",
+    "idealScale": "Desde 2 colmenas hasta uso profesional"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1548,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-sublimadores-acido-oxalico-varroa.webp",
+  "imageAlt": "Sublimador de ácido oxálico de 12V en acero inoxidable junto a mascarilla respiratoria con filtros para gases ácidos y gafas selladas",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El sublimador de ácido oxálico más fiable y duradero para apiarios pequeños y medianos es el Andermatt Varrox 12V original, gracias a su resistencia estable que no quema el ácido en ácido fórmico. Si buscas rapidez sin cables ni baterías de coche pesadas destacan el Varrox Eddy y el InstantVap 18V, mientras que los sublimadores 12V PID Inox son la opción económica más práctica para 2 a 10 colmenas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores sublimadores de ácido oxálico en Amazon",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Tiempo por colmena",
+      "Control térmico",
+      "Escala recomendada"
+    ],
+    "rows": [
+      [
+        "Andermatt Varrox 12V",
+        "Batería 12V (coche / AGM)",
+        "2,5 – 3 minutos",
+        "Resistencia calibrada 150W",
+        "2 a 25 colmenas"
+      ],
+      [
+        "Varrox Eddy",
+        "Batería integrada 18V",
+        "2 minutos",
+        "Regulación electrónica",
+        "5 a 40 colmenas sin cables"
+      ],
+      [
+        "InstantVap 18V",
+        "Baterías taladro 18V (Makita/Bosch)",
+        "20 – 30 segundos",
+        "Controlador PID digital",
+        "20 a 150+ colmenas"
+      ],
+      [
+        "Sublimador 12V PID Inox",
+        "Batería 12V",
+        "2,5 – 3 minutos",
+        "Variable según lote",
+        "1 a 10 colmenas (económico)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Andermatt Varrox 12V",
+      "badge": "Referencia Original",
+      "bestFor": "Apiarios de 2 a 25 colmenas que priorizan seguridad térmica y longevidad",
+      "priceRange": "135 – 175 € / USD",
+      "keySpecs": [
+        "Cazoleta de acero inoxidable de perfil plano (cabe por piqueras de 8 mm)",
+        "Potencia calibrada de 150W a 12V para sublimar 2 g de ácido oxálico sin descomponerlo",
+        "Cable largo de 3 metros con pinzas robustas de batería"
+      ],
+      "pros": [
+        "Temperatura estable que sublima cristales puros de oxálico sin quemarlos",
+        "Construcción suiza prácticamente indestructible si no se golpea en caliente",
+        "Válido para casi cualquier piquera estándar sin taladrar la colmena"
+      ],
+      "cons": [
+        "Requiere cargar una batería de 12V y esperar enfriamiento breve entre colmenas",
+        "Lento si tienes más de 30 colonias en el mismo asentamiento"
+      ],
+      "analysis": "El Andermatt Varrox 12V es el vaporizador que puso la sublimación al alcance de todos los colmenares y sigue siendo la referencia frente a copias baratas. Su secreto no está en la potencia bruta, sino en el equilibrio térmico de su resistencia: alcanza justo la temperatura necesaria para pasar el ácido oxálico dihidratado de sólido a gas (~157–180 °C) sin superar los 200 °C donde el ácido se degrada en monóxido de carbono y ácido fórmico ineficaz. Aunque tarda unos 2,5 minutos por colmena, en apiarios de 5 a 20 cajas permite trabajar con total precisión.",
+      "queryES": "Andermatt Varrox 12V sublimador acido oxalico",
+      "queryUS": "Varrox 12V Oxalic Acid Vaporizer"
+    },
+    {
+      "name": "Varrox Eddy",
+      "badge": "Mejor Portátil Integrado",
+      "bestFor": "Apicultores en terrenos difíciles donde llevar una batería de coche es incómodo",
+      "priceRange": "320 – 390 € / USD",
+      "keySpecs": [
+        "Sublimador inalámbrico con batería recargable de litio integrada",
+        "Autonomía aproximada de 12 a 15 colmenas por carga",
+        "Indicador LED de ciclo de calentamiento y temperatura segura"
+      ],
+      "pros": [
+        "Cero cables enredados ni pinzas pesadas de coche por el monte",
+        "Misma calidad de sublimación controlada que el Varrox clásico"
+      ],
+      "cons": [
+        "Precio elevado respecto al modelo con cable de 12V",
+        "Si tratas más de 15 colmenas necesitas una segunda batería o pausa de carga"
+      ],
+      "analysis": "El Varrox Eddy elimina el mayor inconveniente del Varrox 12V tradicional: cargar con una batería de plomo de 15 kilos por laderas o entre colmenas separadas. Su diseño ergonómico de una sola pieza facilita dosificar, insertar en la piquera y pulsar el botón de ciclo automático mientras revisas la colmena anterior. Es una maravilla para colmenares de montaña de tamaño medio.",
+      "queryES": "Varrox Eddy sublimador acido oxalico bateria",
+      "queryUS": "Varrox Eddy Cordless Oxalic Acid Vaporizer"
+    },
+    {
+      "name": "InstantVap 18V",
+      "badge": "Más Rápido Profesional",
+      "bestFor": "Explotaciones de 20 a 150 colmenas que necesitan sublimar en 25 segundos",
+      "priceRange": "340 – 430 € / USD",
+      "keySpecs": [
+        "Compatible con baterías estándar de 18V/20V (Makita, DeWalt, Bosch, Milwaukee)",
+        "Controlador PID digital con lectura de temperatura en tiempo real",
+        "Émbolo dosificador rápido sin esperar a que enfríe la cámara"
+      ],
+      "pros": [
+        "Sublima una dosis de 2 g en apenas 20–30 segundos por colmena",
+        "No hay que enfriar el aparato entre colmena y colmena",
+        "Aprovecha las baterías de tus herramientas de bricolaje"
+      ],
+      "cons": [
+        "Requiere taladrar un orificio de 7–8 mm en la trasera o lateral de la colmena (o usar adaptador de piquera)",
+        "Inversión alta para un apiario de 3 o 4 colmenas"
+      ],
+      "analysis": "El InstantVap 18V ha revolucionado la sublimación en colmenares medianos y profesionales. Al mantener un bloque térmico precalentado a 230 °C mediante controlador PID e inyectar la dosis por la parte superior mediante un émbolo aislado, convierte el ácido oxálico en vapor denso en menos de medio minuto y pasas directamente a la siguiente colmena sin enfriar en cubo de agua. Si ya tienes baterías de 18V de taladro y más de 15 colmenas, se amortiza en ahorro de tiempo desde la primera campaña.",
+      "queryES": "InstantVap 18V sublimador acido oxalico",
+      "queryUS": "InstantVap 18V Cordless Oxalic Acid Vaporizer"
+    },
+    {
+      "name": "Sublimador 12V PID Inox",
+      "badge": "Opción Económica",
+      "bestFor": "Apiarios de 1 a 8 colmenas que buscan probar la sublimación con bajo presupuesto",
+      "priceRange": "45 – 75 € / USD",
+      "keySpecs": [
+        "Cazoleta de acero inoxidable con resistencia de 12V y cable con pinzas",
+        "Diseño plano estándar para entrada por piquera",
+        "Algunas versiones incluyen caja de control o temporizador"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Varrox original",
+        "Funciona bien para tratamientos puntuales de invierno en pocas colmenas"
+      ],
+      "cons": [
+        "Sin control estricto, algunas unidades sobrecalientan si se dejan más de 3 minutos",
+        "Soldaduras del cable y mango más sencillas"
+      ],
+      "analysis": "Los sublimadores genéricos de 12V en acero inoxidable son la puerta de entrada económica para quienes tienen tres o cuatro colmenas. Aunque cumplen en tratamientos invernales sin cría, conviene cronometrar con reloj cada ciclo (2 minutos a 2,5 minutos máximo) y no dejar la pinza conectada mientras vas a buscar el frasco de ácido, ya que un exceso de temperatura quema el producto y reduce su eficacia acaricida.",
+      "queryES": "sublimador acido oxalico 12v acero inoxidable apicultura",
+      "queryUS": "12V Oxalic Acid Vaporizer Stainless Steel Beekeeping"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-funciona-la-sublimacion-y-por-que-elegirla",
+      "heading": "Cuándo es realmente eficaz la sublimación de ácido oxálico",
+      "level": 2,
+      "paragraphs": [
+        "El ácido oxálico sublimado actúa por contacto directo sobre los ácaros Varroa destructor que se encuentran en fase forética (sobre las abejas adultas), pero no penetra en el opérculo de la cría operculada. Por ese motivo, su eficacia supera el 90–95 % cuando se aplica en ausencia de cría: en pleno invierno, en enjambres recién capturados o tras un enjaulado temporal de la reina.",
+        "Frente al método por goteo con jarabe, la sublimación es mucho más suave para las abejas en inviernos fríos (no moja el racimo ni provoca enfriamiento) y permite repetir aplicaciones en bloque si hay algo de cría."
+      ],
+      "bullets": [
+        "Dosis orientativa habitual: 1 a 2 gramos por cámara de cría Langstroth ocupada.",
+        "Sellado de piquera: cierra con espuma húmeda o trapo durante el ciclo y 10 minutos después.",
+        "Legalidad: utiliza siempre ácido oxálico registrado/autorizado en tu país según normativa veterinaria."
+      ]
+    },
+    {
+      "id": "proteccion-obligatoria-mascarilla-y-gafas",
+      "heading": "Seguridad personal: mascarilla y gafas que debes usar siempre",
+      "level": 2,
+      "paragraphs": [
+        "Respirar vapores de ácido oxálico sublimado provoca quemaduras químicas graves en vías respiratorias, garganta y ojos. Bajo ningún concepto utilices un sublimador sin equipo de protección respiratoria homologado, aunque creas que el viento sopla a tu favor.",
+        "Necesitas una mascarilla de media cara o cara completa con filtros combinados ABE1P3 (gases ácidos y partículas finas), además de gafas de seguridad herméticas sin ventilación abierta lateral y guantes resistentes a químicos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Colócate siempre a barlovento (con el viento dándote en la espalda hacia la colmena) antes de conectar las pinzas a la batería, y revisa que los filtros de tu mascarilla estén bien roscados y dentro de su fecha de uso."
+      }
+    },
+    {
+      "id": "cazoleta-12v-vs-pistola-18v",
+      "heading": "Cazoleta 12V por piquera frente a sublimador rápido 18V",
+      "level": 2,
+      "paragraphs": [
+        "Los sublimadores de cazoleta plana como el Andermatt Varrox 12V se introducen por la piquera sin modificar la colmena, lo que resulta comodísimo si tienes pocas unidades. Su única limitación es el ritmo: unos 3 minutos de espera por caja más el enfriamiento parcial en cubo de agua.",
+        "Los modelos rápidos con controlador PID como el InstantVap 18V mantienen la cámara caliente de forma continua y dosifican desde arriba en 25 segundos. Si tienes más de 20 colmenas, pasar de 90 minutos de tratamiento a apenas 15 minutos marca una diferencia enorme."
+      ],
+      "table": {
+        "headers": [
+          "Nº de colmenas",
+          "Tiempo total (Varrox 12V)",
+          "Tiempo total (InstantVap 18V)"
+        ],
+        "rows": [
+          [
+            "5 colmenas",
+            "15 – 20 minutos",
+            "5 minutos"
+          ],
+          [
+            "20 colmenas",
+            "65 – 75 minutos",
+            "12 – 15 minutos"
+          ],
+          [
+            "50 colmenas",
+            "2,5 – 3 horas",
+            "30 – 35 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-limpieza-de-la-cazoleta",
+      "heading": "Cuidado de la cazoleta y verificación de batería",
+      "level": 2,
+      "paragraphs": [
+        "Una batería de coche medio descargada alarga demasiado el tiempo de sublimación y deja cristales sin evaporar en la cazoleta. Utiliza siempre una batería AGM o de coche plenamente cargada (mínimo 12,5 V en reposo) o baterías de litio de al menos 4 Ah en los modelos inalámbricos de 18V.",
+        "Al terminar la jornada, deja enfriar el sublimador por completo y limpia cualquier resto mineral en la cazoleta con agua limpia y un paño."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sublimador de ácido oxálico comprar según tu colmenar",
+    "paragraphs": [
+      "Para apiarios de 2 a 20 colmenas, el Andermatt Varrox 12V es la inversión más segura: sublima a la temperatura correcta sin quemar el ácido y dura prácticamente toda la vida con un cuidado mínimo.",
+      "Si trabajas en terrenos donde no entra el coche y prefieres olvidar cables, elige el Varrox Eddy. Y si gestionas más de 20 colonias donde el tiempo en campo manda, el InstantVap 18V con baterías de taladro es el rey indiscutible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede sublimar ácido oxálico con las alzas de miel puestas?",
+      "answer": "No se recomienda aplicar tratamientos acaricidas con las alzas melarias de cosecha colocadas. Aplica la sublimación tras retirar las alzas al final del verano, en otoño o en el paro de cría invernal."
+    },
+    {
+      "question": "¿Qué dosis de ácido oxálico se usa por colmena?",
+      "answer": "La dosis habitual es de 1 gramo para un núcleo de 5 cuadros y de 2 gramos para una colmena Langstroth estándar de 10 cuadros en una cámara (consulta siempre la etiqueta del producto veterinario autorizado en tu país)."
+    },
+    {
+      "question": "¿Una mascarilla normal FFP2 sirve para sublimar ácido oxálico?",
+      "answer": "No, una FFP2 solo filtra partículas y deja pasar los vapores ácidos. Es imprescindible usar mascarilla hermética con filtros combinados ABE1P3 específicos para gases ácidos y polvo fino."
+    }
+  ],
+  "relatedSlugs": [
+    "acido-oxalico-apicultura-goteo-vs-sublimacion",
+    "como-medir-infestacion-varroa-lavado-alcohol",
+    "mejores-alimentadores-colmenas-abejas",
+    "receta-jarabe-azucar-abejas-1-1-y-2-1"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 244,
+  "slug": "sindrome-despoblamiento-colmenas-causas-reales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Síndrome de Despoblamiento de Colmenas: Causas y Prevención",
+  "metaDescription": "Interacción real entre Varroa, virus asociados, nutrición pobre en monocultivos y clima extremo, con plan preventivo anual.",
+  "primaryKeyword": "sindrome despoblamiento colmenas causas reales",
+  "secondaryKeywords": [
+    "sindrome despoblamiento colmenas causas reales guia",
+    "sindrome despoblamiento colmenas causas reales paso a paso",
+    "sindrome despoblamiento colmenas causas reales consejos",
+    "apicultura sindrome despoblamiento colmenas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver sindrome despoblamiento colmenas causas reales con datos reales.",
+  "amazonBrandsModels": [
+    "Véto-pharma Varroa EasyCheck",
+    "BroodMinder-TH"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola y Prevención",
+    "compatibility": "Todo tipo de colmenas y climas",
+    "materialGrade": "Diagnóstico de campo y sensores de cría",
+    "idealScale": "Prevención anual en cualquier apiario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1324,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El síndrome de despoblamiento de colmenas (CCD) rara vez obedece a una sola causa aislada; es el colapso sinérgico provocado por la combinación de ácaro Varroa destructor y los virus que transmite (como el de las alas deformes), malnutrición por falta de polen diverso, exposición crónica a pesticidas y olas de calor o frío extremo que rompen la termorregulación invernal.",
+  "products": [
+    {
+      "name": "Véto-pharma Varroa EasyCheck",
+      "badge": "Diagnóstico fiable de carga",
+      "bestFor": "Medir % de infestación real sin adivinar",
+      "priceRange": "24 – 34 € / USD",
+      "keySpecs": [
+        "Vaso de muestreo estandarizado para ~300 abejas (1/2 taza)",
+        "Cesta interior filtrante amarilla de alta visibilidad",
+        "Compatible con lavado en alcohol, agua jabonosa o azúcar glas"
+      ],
+      "pros": [
+        "Permite saber en 2 minutos si superas el umbral crítico del 2-3 %",
+        "Reutilizable indefinidamente con una limpieza rápida",
+        "Elimina la falsa seguridad de contar solo ácaros en el suelo sanitario"
+      ],
+      "cons": [
+        "El lavado con alcohol sacrifica la muestra de 300 abejas",
+        "Exige asegurarse de no meter a la reina en el vaso"
+      ],
+      "analysis": "La mayoría de colmenares que sufren despoblamiento otoñal parecían fuertes en julio porque sus dueños confiaban en el aspecto exterior de la piquera. El Véto-pharma Varroa EasyCheck cuantifica el porcentaje real de varroas foréticas sobre abejas nodrizas en menos de tres minutos. Detectar un 3 % de infestación en agosto te da margen para actuar antes de que nazcan las abejas de invierno inmunodeprimidas que determinarán la supervivencia hasta marzo.",
+      "queryES": "Veto-pharma Varroa EasyCheck medidor varroa",
+      "queryUS": "Veto-pharma Varroa EasyCheck mite tester"
+    },
+    {
+      "name": "BroodMinder-TH",
+      "badge": "Alerta temprana invernal",
+      "bestFor": "Detectar pérdida de cría o muerte sin abrir la caja",
+      "priceRange": "65 – 85 € / USD",
+      "keySpecs": [
+        "Sensor inalámbrico Bluetooth de temperatura y humedad interna",
+        "Autonomía de batería superior a 1 año con registro horario",
+        "App móvil gratuita con historial gráfico de la colonia"
+      ],
+      "pros": [
+        "Avisa si la temperatura del nido cae de los 34 °C habituales",
+        "Evita enfriar el racimo abriendo colmenas en pleno enero",
+        "Detecta enjambrazón y mortalidad silenciosa antes del pillaje"
+      ],
+      "cons": [
+        "Lectura por Bluetooth a corta distancia salvo que añadas hub celular",
+        "Inversión por unidad si gestionas muchas colmenas"
+      ],
+      "analysis": "Cuando una colonia se despuebla silenciosamente en otoño o invierno, el apicultor suele descubrir la caja vacía semanas después, cuando las pilladoras ya han vaciado la miel. Colocar un BroodMinder-TH sobre los cabezales del nido de cría registra cada hora si la colonia mantiene sus 34 °C constantes de termorregulación. Una caída progresiva hacia la temperatura exterior delata pérdida de población a tiempo para rescatar cuadros o investigar la causa.",
+      "queryES": "BroodMinder TH sensor temperatura colmena",
+      "queryUS": "BroodMinder-TH beehive temperature humidity sensor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-del-despoblamiento",
+      "heading": "Cómo identificar un despoblamiento real frente a un invierno normal",
+      "level": 2,
+      "paragraphs": [
+        "Un colapso por síndrome de despoblamiento presenta una firma muy concreta al levantar la entretapa: encuentras la caja prácticamente vacía de obreras adultas, pero con abundantes reservas de miel y polen intactas, algo de cría operculada abandonada y, en ocasiones, la reina sola rodeada de un puñado de nodrizas jóvenes.",
+        "Lo más llamativo es la ausencia de cadáveres de abejas en la piquera o en el fondo sanitario. Las obreras enfermas o desorientadas abandonan la colmena en un reflejo de sacrificio altruista para no contagiar al resto o mueren en el campo incapaces de regresar, dejando atrás un nido huérfano de adultas."
+      ],
+      "callout": {
+        "label": "Señal de Alarma",
+        "text": "Si observas abundante cría salteada (celdas vacías mezcladas con opérculos hundidos) y reservas intactas sin abejas muertas en el suelo, estás ante un fallo sanitario grave, no ante un simple robo o hambre."
+      }
+    },
+    {
+      "id": "varroa-y-virus-motor-principal",
+      "heading": "El motor principal: Varroa destructor y su carga viral",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se atribuyó el despoblamiento a causas misteriosas, pero los estudios epidemiológicos coinciden en señalar a Varroa destructor como el detonante primario en la inmensa mayoría de bajas invernales. Al alimentarse del cuerpo graso de las pupas y obreras adultas, el ácaro destruye las reservas proteicas y debilita el sistema inmunitario de la abeja.",
+        "Además, actúa como jeringuilla biológica inoculando virus como el Virus de las Alas Deformes (DWV) y el Virus de la Parálisis Aguda. Las abejas nacidas bajo alta presión de varroa viven la mitad de días y pierden su capacidad de orientación espacial, desapareciendo en el campo antes de completar el relevo generacional de otoño."
+      ],
+      "table": {
+        "headers": [
+          "Factor desencadenante",
+          "Impacto fisiológico en la abeja",
+          "Medida preventiva directa"
+        ],
+        "rows": [
+          [
+            "Varroa + Virus (DWV)",
+            "Destruye cuerpo graso e inmunidad",
+            "Muestreo mensual y tratamiento tras cosecha"
+          ],
+          [
+            "Nosema ceranae",
+            "Daño intestinal y menor longevidad",
+            "Renovar 30 % de cera vieja al año"
+          ],
+          [
+            "Monocultivos / sequía",
+            "Déficit de aminoácidos esenciales",
+            "Suplemento proteico en baches de polen"
+          ],
+          [
+            "Neonicotinoides / fungicidas",
+            "Desorientación y fallo de memoria",
+            "Ubicación lejos de cultivos tratados en floración"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nutricion-pobre-y-fitosanitarios",
+      "heading": "Nutrición pobre en monocultivos y sinergia con pesticidas",
+      "level": 2,
+      "paragraphs": [
+        "Una colonia bien alimentada tolera cargas parasitarias moderadas; una colonia hambrienta de polen diverso colapsa rápido. Los campos extensivos de un solo cultivo ofrecen una ventana breve de néctar abundante seguida de desiertos florales donde las abejas solo acceden a un tipo de polen carente de varios aminoácidos esenciales.",
+        "A esto se suma el efecto subletal de insecticidas sistémicos y ciertos fungicidas que se acumulan en la cera vieja de los cuadros de cría durante años. Aunque no maten a la abeja al instante, deterioran su navegación y reducen la capacidad de las nodrizas para producir jalea real de calidad."
+      ],
+      "bullets": [
+        "Renueva al menos 3 cuadros viejos oscuros de cada cámara de cría cada primavera.",
+        "Evita instalar colmenares junto a fincas agrícolas con tratamientos frecuentes en floración.",
+        "Asegura acceso a agua limpia y flora silvestre variada en un radio de 2 km."
+      ]
+    },
+    {
+      "id": "clima-extremo-y-abejas-de-invierno",
+      "heading": "El papel del clima extremo y la generación de invierno",
+      "level": 2,
+      "paragraphs": [
+        "Las olas de calor prolongadas y las sequías estivales cortan la entrada de polen fresco justo entre agosto y septiembre, el momento exacto en que la reina debe poner los huevos que formarán la generación de abejas de invierno. A diferencia de las obreras de verano que viven 35 días, estas abejas longevas deben aguantar de 4 a 6 meses gracias a un cuerpo graso hipertrofiado.",
+        "Si un otoño anormalmente cálido mantiene a la reina poniendo cría hasta noviembre mientras faltan reservas de polen, la colonia consume sus proteínas criando larvas débiles y entra en enero con abejas envejecidas incapaces de mantener los 34 °C del racimo."
+      ]
+    },
+    {
+      "id": "plan-preventivo-anual-cuatro-estaciones",
+      "heading": "Plan preventivo anual en cuatro hitos para evitar bajas",
+      "level": 2,
+      "paragraphs": [
+        "Prevenir el despoblamiento no consiste en aplicar recetas milagrosas sino en respetar cuatro citas fijas en el calendario. En primavera, inspecciona el patrón de cría, renueva cera oscura y controla enjambrazón; en verano, realiza conteos de varroa con EasyCheck tras retirar las alzas de miel y aplica un tratamiento autorizado antes de que nazcan las abejas invernales.",
+        "En otoño, verifica reservas mínimas de 15 kg de miel y polen (suplementando con jarabe 2:1 o torta proteica si hubo sequía) y reduce las piqueras contra el pillaje. Finalmente, en invierno con ausencia de cría operculada, aprovecha para un repaso de limpieza sanitaria con ácido oxálico sublimado o goteado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué vigilar primero si perdiste colmenas el año pasado",
+    "paragraphs": [
+      "Antes de comprar nuevos enjambres, limpia y flamea las cajas vacías y funde toda la cera negra antigua para eliminar esporas de Nosema y residuos químicos acumulados.",
+      "Incorpora un medidor de varroa por lavado en cada revisión de verano y otoño: mantener la infestación por debajo del 2 % antes de septiembre es la medida con mayor impacto real en la supervivencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar los cuadros con miel de una colmena despoblada?",
+      "answer": "Solo si estás seguro de que no hubo loque americana ni europea (sin olor agrio ni larvas gomosas marrones). Si el colapso fue por varroa, puedes aprovechar los cuadros de miel para otros núcleos tras congelarlos 48 horas para eliminar polilla de la cera."
+    },
+    {
+      "question": "¿Por qué no aparecen abejas muertas dentro de la colmena cuando hay despoblamiento?",
+      "answer": "Porque las obreras afectadas por virus o estrés fisiológico severo tienen alterado su reloj biológico y abandonan la colmena en sus últimos vuelos sin fuerzas para regresar, muriendo dispersas en el campo."
+    },
+    {
+      "question": "¿Sirven las tiras caseras de cartón para frenar el despoblamiento por varroa?",
+      "answer": "No son fiables ni legales y suelen dosificar de forma irregular, generando resistencias en el ácaro o toxicidad en la cría. Utiliza siempre tratamientos veterinarios registrados o métodos orgánicos precisos como el ácido oxálico en parada de cría."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "inspeccion-termica-colmenas-invierno-sin-abrir",
+    "metodo-corte-de-cria-enjaulado-reina-varroa"
+  ]
+}

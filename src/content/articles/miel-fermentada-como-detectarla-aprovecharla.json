@@ -1,0 +1,193 @@
+{
+  "id": 137,
+  "slug": "miel-fermentada-como-detectarla-aprovecharla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "envasado-filtrado-cera",
+  "title": "Miel Fermentada: Cómo Detectarla y Qué Hacer con un Lote",
+  "metaDescription": "Causas de la fermentación por levaduras, señales de olor alcohólico y espuma activa, y cómo reconvertirla legalmente en hidromiel.",
+  "primaryKeyword": "miel fermentada como saber y que hacer",
+  "secondaryKeywords": [
+    "miel fermentada como saber y que hacer guia",
+    "miel fermentada como saber y que hacer paso a paso",
+    "miel fermentada como saber y que hacer consejos",
+    "apicultura miel fermentada como"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver miel fermentada como saber y que hacer con datos reales.",
+  "amazonBrandsModels": [
+    "VEVOR ATC Refractometer",
+    "Kit Hidromiel Damajuana 5L"
+  ],
+  "apiarySpecBadge": {
+    "category": "Control de Calidad y Humedad",
+    "compatibility": "Mieles monoflorales, multiflorales y opérculos",
+    "materialGrade": "Límite crítico: 18,0 % – 20,0 % humedad",
+    "idealScale": "Envasado doméstico y salas de extracción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1281,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La miel fermenta cuando su porcentaje de agua supera el 18,5-20 % y la temperatura ambiente permite que las levaduras osmófilas naturales transformen los azúcares en alcohol y gas carbónico. Se detecta por burbujeo activo, espuma ácida bajo la tapa y olor avinagrado. Nunca debe darse a las abejas ni venderse como miel de mesa, pero es materia prima excelente para elaborar hidromiel o vinagre de miel.",
+  "products": [
+    {
+      "name": "VEVOR Refractómetro Óptico ATC para Miel (58-90 % Brix / 12-27 % Humedad)",
+      "badge": "Prevención Esencial",
+      "bestFor": "Medir la humedad exacta antes de cosechar o mezclar lotes",
+      "priceRange": "18 – 26 € / USD",
+      "keySpecs": [
+        "Escala específica de humedad del 12 % al 27 %",
+        "Compensación Automática de Temperatura (ATC)",
+        "Incluye pipeta, destornillador de calibración y bloque de referencia"
+      ],
+      "pros": [
+        "Detecta lotes en riesgo en menos de diez segundos",
+        "Evita envasar miel inmadura aunque el panal parezca operculado",
+        "No requiere pilas ni mantenimiento complejo"
+      ],
+      "cons": [
+        "Necesita calibración ocasional con aceite de dioptrías incluido",
+        "La lectura exige luz natural o blanca directa"
+      ],
+      "analysis": "Medir la humedad con un refractómetro ATC antes de centrifugar es la única forma fiable de prevenir la fermentación en almacén. Incluso cuadros operculados al 80 % pueden superar el 19 % de agua en otoños húmedos o con mieles higroscópicas como el brezo. Una gota sobre el prisma permite separar los lotes húmedos para consumo inmediato o deshumidificación antes de que contaminen todo el madurador.",
+      "queryES": "refractometro miel atc humedad",
+      "queryUS": "VEVOR honey refractometer ATC moisture"
+    },
+    {
+      "name": "Kit de Fermentación para Hidromiel con Damajuana de Cristal 5L y Airlock",
+      "badge": "Aprovechamiento del Lote",
+      "bestFor": "Transformar miel fermentada en hidromiel artesanal en casa",
+      "priceRange": "29 – 45 € / USD",
+      "keySpecs": [
+        "Garrafa de vidrio de 5 litros con tapón perforado",
+        "Válvula airlock de borboteo para salida segura de CO2",
+        "Densímetro y sifón de trasvase según pack"
+      ],
+      "pros": [
+        "Convierte un lote perdido en una bebida artesanal de alto valor",
+        "Permite controlar la fermentación de forma limpia y sin moscas del vinagre",
+        "Reutilizable para futuras cosechas o experimentos"
+      ],
+      "cons": [
+        "Requiere añadir levadura enológica específica y nutrientes",
+        "El envejecimiento óptimo lleva de tres a seis meses"
+      ],
+      "analysis": "Cuando un cubo o lote de tarros empieza a fermentar por exceso de agua, intentar frenar el proceso rara vez devuelve el perfil aromático original. Aprovechar esa miel en una damajuana de 5 litros equipada con válvula airlock te permite dirigir la fermentación con levaduras seleccionadas (como Lalvin EC-1118 o D47) y obtener un hidromiel seco o semiseco limpio, sin olores defectuosos.",
+      "queryES": "kit hidromiel damajuana 5 litros airlock",
+      "queryUS": "mead making kit 1 gallon glass carboy airlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fermenta-la-miel",
+      "heading": "Por qué fermenta la miel: humedad, levaduras y cristalización",
+      "level": 2,
+      "paragraphs": [
+        "Toda miel cruda contiene de forma natural esporas de levaduras osmófilas del género Zygosaccharomyces, capaces de sobrevivir en concentraciones altísimas de azúcar. Mientras la humedad se mantenga por debajo del 17,5 %, la presión osmótica impide que estas levaduras se activen.",
+        "El problema surge cuando se cosechan panales sin opercular por completo, se deja el madurador abierto en días lluviosos —la miel es muy higroscópica— o cuando una miel rica en glucosa cristaliza rápido. Al formarse cristales sólidos de glucosa, el agua restante se concentra en la fase líquida superior, creando una capa con más del 21 % de humedad donde arranca la fermentación."
+      ],
+      "table": {
+        "headers": [
+          "Nivel de Humedad",
+          "Riesgo de Fermentación",
+          "Acción Recomendada en Bodega"
+        ],
+        "rows": [
+          [
+            "Menor de 17,0 %",
+            "Nulo (segura durante años)",
+            "Envasado estándar y almacenamiento prolongado"
+          ],
+          [
+            "17,1 % – 18,0 %",
+            "Muy bajo (salvo cristalización gruesa)",
+            "Envasar en tarros herméticos y guardar en lugar fresco (< 18 °C)"
+          ],
+          [
+            "18,1 % – 19,5 %",
+            "Moderado a alto en verano",
+            "Mezclar con miel muy seca (< 16,5 %) o consumir rápido"
+          ],
+          [
+            "Mayor de 20,0 %",
+            "Inminente a partir de 15-20 °C",
+            "No envasar para venta; deshumidificar o destinar a hidromiel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-para-detectarla-a-tiempo",
+      "heading": "Señales físicas y sensoriales para detectar miel fermentada",
+      "level": 2,
+      "paragraphs": [
+        "La fermentación incipiente no siempre se nota a simple vista, pero deja pistas claras si revisas tus tarros o bidones periódicamente. El primer síntoma visual suele ser la aparición de una corona de espuma blanca o burbujas finas que ascienden lentamente hacia la superficie.",
+        "Al abrir el envase, puedes escuchar un ligero siseo por la presión acumulada de dióxido de carbono —en tarros de cristal con tapa metálica, el botón de vacío central se abomba hacia arriba—. En nariz aparece un aroma afrutado alcohólico o ácido, y en boca deja un picor efervescente en la punta de la lengua."
+      ],
+      "bullets": [
+        "Tapa abombada o rezume pegajoso por la rosca del tarro.",
+        "Burbujas atrapadas dentro de una masa semilíquida o cristalizada.",
+        "Olor a sidra, levadura de pan o vinagre suave al destapar.",
+        "Separación en dos fases: cristales en el fondo y líquido oscuro muy fluido arriba."
+      ]
+    },
+    {
+      "id": "es-peligrosa-para-personas-o-abejas",
+      "heading": "Seguridad alimentaria: ¿se puede comer o dar a las abejas?",
+      "level": 2,
+      "paragraphs": [
+        "Para el consumo humano, la miel ligeramente fermentada no es tóxica, aunque ha perdido su calidad comercial y no cumple la normativa de producto estándar para venta como miel de mesa. En cocina o repostería puede usarse si el defecto es muy leve, ya que el horneado evapora el alcohol y detiene las levaduras.",
+        "En cambio, está terminantemente desaconsejado alimentar a las colmenas con miel fermentada. El alcohol y los subproductos ácidos de la fermentación provocan diarrea severa en las abejas obreras, debilitan el intestino y agravan cuadros de nosemosis durante la invernada."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Jamás devuelvas miel fermentada a los alimentadores ni dejes los cubos abiertos en el colmenar para que las abejas los limpien. Además de intoxicar a la colonia, el pillaje cruzado puede diseminar esporas de loque americana entre tus colmenas."
+      }
+    },
+    {
+      "id": "como-salvar-lote-o-hacer-hidromiel",
+      "heading": "Cómo aprovechar un lote fermentado: pasteurización suave o hidromiel",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas el inicio de fermentación en un tarro recién abierto y el sabor aún es agradable, puedes detener la actividad calentando al baño María hasta alcanzar 62-65 °C durante 20 minutos, retirando la espuma superficial y consumiéndola en pocas semanas. Este proceso sacrifica parte de las enzimas de la miel cruda, por lo que no debe venderse como tal.",
+        "La salida más noble y rentable para un bidón o varios kilos alterados es transformarlos en hidromiel. Diluye la miel en agua mineral en proporción aproximada de 1 kilo por cada 3 litros de agua, calienta suavemente a 70 °C durante 15 minutos para eliminar las levaduras salvajes impredecibles, enfría e inocula una levadura vinícola limpia."
+      ]
+    },
+    {
+      "id": "prevencion-en-sala-de-extraccion",
+      "heading": "Protocolo preventivo para no perder ni una cosecha más",
+      "level": 2,
+      "paragraphs": [
+        "La prevención empieza en el apiario: espera a que al menos dos tercios o tres cuartas partes de las celdas del cuadro estén operculadas antes de bajar alzas, y evita cosechar tras días de lluvia intensa si las abejas han entrado néctar fresco sin ventilar.",
+        "En la sala de extracción, trabaja con deshumidificador ambiental si la humedad relativa supera el 60 %, mantén siempre tapados los maduradores y almacena los tarros terminados por debajo de los 18 °C para frenar tanto la cristalización irregular como la actividad microbiana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La espuma blanca encima del tarro siempre significa que la miel fermentó?",
+      "answer": "No necesariamente. Tras el envasado, muchas mieles liberan microburbujas de aire atrapadas durante el filtrado formando una fina capa blanca cremosa en la superficie. Si la miel huele dulce y floral y no hay burbujeo activo ni presión en la tapa, es aire natural y es completamente segura."
+    },
+    {
+      "question": "¿Puedo hacer vinagre de miel con un lote muy avinagrado?",
+      "answer": "Sí. Si la fermentación alcohólica ya derivó hacia notas acéticas por acción de bacterias Acetobacter, basta con diluir la miel con agua hasta unos 10-12 grados Brix, dejar el recipiente cubierto con una gasa transpirable en un lugar cálido y esperar de 6 a 10 semanas para obtener vinagre artesanal."
+    },
+    {
+      "question": "¿Por qué fermenta más rápido la miel cristalizada que la líquida?",
+      "answer": "Al cristalizar la glucosa en forma de monohidrato, libera parte del agua que retenía y aumenta la humedad disponible en la fase líquida restante. Ese microambiente húmedo permite que las levaduras dormidas se multipliquen aunque la humedad media inicial rondara el 18 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad",
+    "como-hacer-miel-crema-batida-cristalizacion",
+    "como-esterilizar-tarros-cristal-envasar-miel"
+  ]
+}

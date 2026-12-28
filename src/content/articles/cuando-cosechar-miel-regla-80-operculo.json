@@ -1,0 +1,197 @@
+{
+  "id": 38,
+  "slug": "cuando-cosechar-miel-regla-80-operculo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Cuándo Cosechar la Miel: Regla del 80 % de Opérculo",
+  "metaDescription": "Aprende a combinar la inspección visual del opérculo, la prueba de sacudida y la lectura con refractómetro para cosechar miel madura.",
+  "primaryKeyword": "cuando cosechar miel regla 80 operculo",
+  "secondaryKeywords": [
+    "cuando cosechar miel regla 80 operculo guia",
+    "cuando cosechar miel regla 80 operculo paso a paso",
+    "cuando cosechar miel regla 80 operculo consejos",
+    "apicultura cuando cosechar miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cuando cosechar miel regla 80 operculo con datos reales.",
+  "amazonBrandsModels": [
+    "VEVOR ATC Refractometer",
+    "VEVOR 4/8 Electric"
+  ],
+  "apiarySpecBadge": {
+    "category": "Cosecha y Maduración",
+    "compatibility": "Todo tipo de colmenas y alzas melarias",
+    "materialGrade": "Refractómetro ATC de escala 58-90 % Brix / 12-27 % agua",
+    "idealScale": "Apiarios de cualquier tamaño"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El momento óptimo para cosechar la miel llega cuando al menos el 80 % de las celdillas del cuadro están selladas con opérculo de cera blanca, señal de que las abejas han reducido su humedad por debajo del 18-19 %. En zonas muy secas o si hay celdas abiertas, confirma siempre con la prueba de sacudida (sin goteo) y verifica con un refractómetro que el agua sea inferior al 18,5 %.",
+  "products": [
+    {
+      "name": "VEVOR ATC Refractometer",
+      "badge": "Imprescindible en Cosecha",
+      "bestFor": "Medir la humedad exacta de las celdas abiertas antes de cortar alzas",
+      "priceRange": "18 – 26 € / USD",
+      "keySpecs": [
+        "Escala triple: % agua (12-27 %), Brix (58-90 %) y grados Baumé",
+        "Compensación Automática de Temperatura (ATC)",
+        "Incluye pipeta, destornillador de calibración y estuche rígido"
+      ],
+      "pros": [
+        "Evita cosechar miel verde que fermentará en los tarros meses después",
+        "No necesita pilas y ofrece lectura inmediata a la luz del día",
+        "Inversión mínima frente al valor de una cosecha entera"
+      ],
+      "cons": [
+        "Requiere calibración ocasional con aceite de dioptría o bloque patrón",
+        "La lectura en campo bajo sol intenso exige inclinar bien el prisma"
+      ],
+      "analysis": "Confiar solo en la vista puede fallar en floraciones tardías o climas húmedos. El refractómetro óptico VEVOR ATC te permite tomar dos gotas de la zona sin opercular de un cuadro en el mismo colmenar y comprobar en cinco segundos si el agua está por debajo del umbral seguro del 18,5 %. Si marca 20 % o más, basta con cerrar el alza y esperar una semana más.",
+      "queryES": "refractometro miel atc porcentaje humedad",
+      "queryUS": "VEVOR Honey Refractometer ATC moisture"
+    },
+    {
+      "name": "VEVOR 4/8 Electric",
+      "badge": "Extracción Eficiente",
+      "bestFor": "Extraer alzas maduras con rapidez una vez verificada la humedad",
+      "priceRange": "240 – 310 € / USD",
+      "keySpecs": [
+        "Capacidad para 4 cuadros Langstroth profundos u 8 medios",
+        "Motor con control de velocidad progresivo",
+        "Acero inoxidable alimentario con grifo inferior"
+      ],
+      "pros": [
+        "Permite vaciar un alza completa en tandas rápidas sin fatiga",
+        "Control de giro suave que cuida los cuadros bien operculados",
+        "Fácil limpieza tras terminar la jornada de cata"
+      ],
+      "cons": [
+        "Necesita toma de corriente en la sala de extracción",
+        "Volumen pensado para apiarios pequeños o medianos"
+      ],
+      "analysis": "Una vez que la regla del 80 % y el refractómetro confirman que la cosecha está en su punto, contar con un extractor eléctrico fiable como el VEVOR 4/8 Electric te permite procesar las alzas ese mismo día antes de que la miel pierda temperatura de colmena y se vuelva más difícil de centrifugar y colar.",
+      "queryES": "extractor miel electrico acero inoxidable 4 cuadros",
+      "queryUS": "VEVOR 4/8 Frame Electric Honey Extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-operculo-maduracion-miel",
+      "heading": "Qué es el opérculo y por qué no debes cosechar antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Las abejas no recolectan miel del campo, sino néctar floral con un contenido de agua altísimo que oscila entre el 50 % y el 80 %. Dentro de la colmena, las obreras añaden enzimas (como la invertasa y la glucosa oxidasa) y abanican constantemente las celdillas abiertas con sus alas para evaporar el exceso de humedad hasta situarla por debajo del 18-19 %.",
+        "Solo cuando consideran que la miel ha alcanzado esa concentración estable y no puede estropearse, sellan cada celda con una fina tapa de cera nueva llamada opérculo. Si cosechas cuadros sin opercular llenos de néctar verde con un 21 % o 22 % de agua, las levaduras naturales presentes en la miel fermentarán dentro del tarro semanas después, produciendo espuma, olor agrio y pérdida total del lote."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca coseches los cuadros del nido de cría aunque tengan coronas de miel operculada. La miel para consumo debe salir exclusivamente de las alzas melarias situadas encima del excluidor de reina, dejando las reservas inferiores para la supervivencia de la colonia."
+      }
+    },
+    {
+      "id": "regla-80-por-ciento-como-aplicarla",
+      "heading": "La regla del 80 % de opérculo explicada en el colmenar",
+      "level": 2,
+      "paragraphs": [
+        "Esperar a que el 100 % de todos los cuadros del alza estén sellados de esquina a esquina es poco práctico, ya que siempre quedan algunas celdas periféricas abiertas que las abejas usan para consumo diario. El estándar profesional es la regla del 80 %: un cuadro está listo para extraer cuando al menos cuatro quintas partes de su superficie están operculadas en ambas caras.",
+        "Ten en cuenta que el 20 % restante sin sellar también debe estar maduro o muy cerca de estarlo. En regiones muy secas de verano (como el centro peninsular o zonas áridas), la miel en celdas abiertas suele bajar del 17 % incluso antes de que las abejas terminen de poner la cera; en zonas costeras o de montaña húmeda, ese 20 % abierto puede tener todavía un 21 % de agua y arruinar toda la mezcla."
+      ],
+      "table": {
+        "headers": [
+          "Lectura de humedad",
+          "Estado de la miel",
+          "Riesgo de fermentación",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "< 17,5 %",
+            "Muy madura y densa",
+            "Nulo (conservación indefinida)",
+            "Cosechar de inmediato"
+          ],
+          [
+            "17,5 - 18,5 %",
+            "Madurez óptima estándar",
+            "Muy bajo",
+            "Cosechar sin problemas"
+          ],
+          [
+            "18,6 - 19,9 %",
+            "Límite legal (20 % máx. UE)",
+            "Moderado en climas cálidos",
+            "Esperar unos días o mezclar con miel muy seca"
+          ],
+          [
+            ">= 20,0 %",
+            "Miel verde / inmadura",
+            "Muy alto",
+            "No cosechar: devolver cuadro a la colmena"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-sacudida-y-refractometro",
+      "heading": "Cómo combinar la prueba de sacudida y el refractómetro",
+      "level": 2,
+      "paragraphs": [
+        "Si abres el alza y dudas porque ves cuadros al 60 % o 70 % de opérculo al final de la floración, realiza primero la prueba de la sacudida. Sujeta el cuadro horizontalmente sobre la colmena abierta y dale una sacudida seca hacia abajo. Si caen gotas líquidas de las celdas abiertas sobre tus guantes, es néctar fresco sin madurar: cierra el alza y vuelve en siete o diez días.",
+        "Si no cae ni una gota, toma una muestra de las celdas abiertas con una cucharilla limpia y léela en el refractómetro. Muchas veces descubrirás que las abejas ya han deshidratado el néctar al 17,5 %, pero no han tenido tiempo o cera suficiente para terminar de sellar la tapa superior."
+      ],
+      "bullets": [
+        "Mide siempre la miel de la zona SIN opercular: es la que marca el riesgo real de humedad.",
+        "En días de lluvia o niebla intensa, pospón la cosecha 48 horas aunque el alza esté al 90 %.",
+        "Recuerda que la miel fría y la miel caliente pueden variar ligeramente si tu refractómetro no tiene compensación ATC."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-momento-corte",
+      "heading": "Cuándo cortar las alzas para no provocar pillaje ni enfriar el nido",
+      "level": 2,
+      "paragraphs": [
+        "Tan importante como el porcentaje de opérculo es elegir el día y la hora de la recogida. Cuando termina una floración fuerte en verano, las pecoreadoras buscan cualquier rastro de néctar con desesperación. Si dejas cuadros desoperculados o alzas destapadas al aire libre durante la retirada, puedes desencadenar un pillaje feroz en cuestión de diez minutos.",
+        "La técnica más limpia es colocar escapes Porter o tableros rombo bajo las alzas 24-48 horas antes, o retirar las alzas por la mañana temprano usando un cepillo suave y tapando inmediatamente cada alza retirada con una tapa hermética o lona húmeda antes de cargarla en el vehículo."
+      ]
+    },
+    {
+      "id": "dejando-reservas-invierno-abejas",
+      "heading": "Cuánta miel dejar siempre en la colmena tras la cosecha",
+      "level": 2,
+      "paragraphs": [
+        "Cosechar hasta la última gota de la colmena es un error grave que se paga en invierno o con suplementos de jarabe caros. Antes de retirar las alzas de verano, evalúa cuántos kilos de miel quedan en la cámara de cría inferior. Según la duración y dureza del invierno en tu zona, una colonia estándar necesita entre 12 y 20 kilos de reservas reales (unos 4 a 6 cuadros llenos en los laterales del nido) para pasar el frío sin hambre.",
+        "Si la cámara de cría está seca porque la reina ocupó todo el espacio con puesta hasta agosto, deja un alza media entera sobre la colmena o reduce el corte para garantizar que no tengan que depender de alimentación de emergencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cosechar miel si solo está operculado el 50 % del cuadro pero ya no hay flores?",
+      "answer": "Sí, siempre que hayas comprobado con la prueba de sacudida y con el refractómetro que las celdas abiertas tienen menos del 18,5 % de humedad. A veces al final del verano las abejas dejan de producir cera para opercular aunque la miel ya esté perfectamente madura."
+    },
+    {
+      "question": "¿Qué pasa si cosecho miel con 21 % de humedad?",
+      "answer": "Una miel por encima del 20 % de agua incumple la normativa de comercialización y fermentará casi con seguridad en pocos meses si la temperatura de almacenamiento supera los 15-18 °C, generando gas y sabor avinagrado."
+    },
+    {
+      "question": "¿Cuántas cosechas de miel al año se pueden hacer?",
+      "answer": "Depende de la flora de tu zona y de si practicas trashumancia. En un apiario estante suele haber una cosecha principal de verano (o dos si hay floración temprana de primavera como romero/azahar y otra estival), mientras que en trashumancia pueden hacerse tres o cuatro cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "como-desopercular-panales-miel-limpiamente",
+    "como-usar-extractor-miel-sin-romper-panales"
+  ]
+}

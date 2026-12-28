@@ -1,0 +1,209 @@
+{
+  "id": 134,
+  "slug": "venta-directa-miel-vs-venta-a-granel-margen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "negocio-kits-rentabilidad",
+  "title": "Venta Directa en Tarro vs Venta a Granel: Dónde Está el Beneficio",
+  "metaDescription": "Comparativa de flujo de caja, tiempo comercial, packaging y rentabilidad neta para decidir tu estrategia de comercialización.",
+  "primaryKeyword": "venta directa miel vs venta a granel rentabilidad",
+  "secondaryKeywords": [
+    "venta directa miel vs venta a granel rentabilidad guia",
+    "venta directa miel vs venta a granel rentabilidad paso a paso",
+    "venta directa miel vs venta a granel rentabilidad consejos",
+    "apicultura venta directa miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver venta directa miel vs venta a granel rentabilidad con datos reales.",
+  "amazonBrandsModels": [
+    "Tarros Hexagonales 500g",
+    "Cajas Kraft 3 Tarros Miel"
+  ],
+  "apiarySpecBadge": {
+    "category": "Comercialización y Márgenes",
+    "compatibility": "Apiarios de 5 a 200+ colmenas",
+    "materialGrade": "Tarro vidrio TW / Bidón uso alimentario",
+    "idealScale": "Productores artesanales y semi-profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1412,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La venta directa en tarro o frasco multiplica por tres el ingreso bruto por kilogramo frente al granel en bidón de 300 kg, pero exige asumir costes de envasado, etiquetado legal, almacenamiento y horas comerciales. Para apiarios de menos de 40 colmenas, el tarro directo ofrece el mayor retorno neto; a partir de 80 colmenas, un modelo mixto protege la liquidez sin saturar tu capacidad de reparto.",
+  "products": [
+    {
+      "name": "Lote 24 Tarros Hexagonales de Cristal 500g (370 ml) con Tapa Twist-Off",
+      "badge": "Envase Alta Rotación",
+      "bestFor": "Venta directa de miel monofloral y presentación en mercados",
+      "priceRange": "24 – 34 € / USD",
+      "keySpecs": [
+        "Capacidad 370 ml (equivale a ~500 g de miel madura)",
+        "Boca Twist-Off TO-63 con cierre hermético pasteurizable",
+        "Vidrio grueso transparente reciclable con caras planas para etiqueta"
+      ],
+      "pros": [
+        "Percibido como producto gourmet frente al tarro cilíndrico estándar",
+        "Cierre hermético que evita la absorción de humedad ambiental",
+        "Formato de 500 g ideal para rotación rápida en ferias"
+      ],
+      "cons": [
+        "Peso superior al plástico PET en envíos por paquetería",
+        "Requiere etiquetas estrechas adaptadas a la cara hexagonal"
+      ],
+      "analysis": "El formato hexagonal de 500 gramos se ha consolidado como el estándar más rentable para el apicultor que vende en cercanía, tiendas gourmet y mercados semanales. Su geometría facetada refracta la luz sobre la miel cruda, realzando tonos ámbar o claros sin necesidad de diseños de etiqueta costosos. La tapa metálica Twist-Off con recubrimiento interior libre de BPA garantiza estanqueidad frente a la humedad, evitando que la capa superficial fermente durante meses de almacenamiento. Aunque el coste unitario por envase ronda entre 0,75 y 1,10 € según volumen de compra, permite fijar precios finales un 20 % superiores al frasco cilíndrico común.",
+      "queryES": "tarros cristal miel 500g hexagonales tapa",
+      "queryUS": "hexagonal glass honey jars 12 oz 16 oz lids"
+    },
+    {
+      "name": "Cajas Kraft Automontables para 3 Tarros de Miel con Ventana",
+      "badge": "Ticket Medio Alto",
+      "bestFor": "Packs degustación de tres floraciones y regalos corporativos",
+      "priceRange": "18 – 26 € / USD (pack 15-20 uds)",
+      "keySpecs": [
+        "Cartón microcanal kraft de alta resistencia",
+        "Capacidad para 3 frascos de 250 g o 500 g según modelo",
+        "Separadores internos integrados y asa de transporte"
+      ],
+      "pros": [
+        "Eleva el ticket medio de 10 € a más de 25 € por cliente",
+        "Protege el vidrio durante el transporte en mano",
+        "Estética artesanal sin necesidad de impresión a todo color"
+      ],
+      "cons": [
+        "Añade entre 0,90 y 1,30 € al coste del pack",
+        "Ocupa espacio de almacén si se guarda ya montada"
+      ],
+      "analysis": "Agrupar tres mieles distintas —por ejemplo romero, azahar y bosque— en una caja de cartón kraft con ventana transforma una compra puntual de un tarro en un lote de regalo con margen superior. El cliente percibe variedad y valor añadido, mientras tú das salida simultánea a cosechas con menor rotación. Las cajas automontables con separadores interiores evitan el choque entre frascos y permiten añadir un sello de goma personalizado o una etiqueta de precinto con tu registro apícola.",
+      "queryES": "cajas carton regalo 3 tarros miel kraft",
+      "queryUS": "kraft gift box 3 honey jars window"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-real-de-costes",
+      "heading": "Estructura real de costes: lo que el precio por kilo no cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Comparar 3,20 €/kg en bidón frente a 12,00 €/kg en tarro de medio kilo induce a error si no se descuentan los gastos ocultos de la venta minorista. Al vender a granel a un envasador, tu trabajo termina tras decantar la miel en bidones de 300 kilogramos; cobras al contado o a treinta días y liberas espacio en la sala de extracción de inmediato.",
+        "En la venta directa asumes el coste del envase de vidrio, la tapa Twist-Off, la etiqueta con lote y fecha de consumo preferente, el precinto de garantía, la merma de envasado (alrededor del 2 % que queda adherido a maduradores y boquillas) y, sobre todo, el tiempo de comercialización en mercadillos, reparto local o gestión de tienda online."
+      ],
+      "bullets": [
+        "Coste directo de packaging (tarro 500 g + tapa + etiqueta + precinto): 0,95 € – 1,35 € por unidad.",
+        "Merma técnica de trasvase y filtrado fino: entre 1,5 % y 3 % del volumen cosechado.",
+        "Tiempo de mano de obra en envasado manual: 25 a 35 tarros por hora incluyendo etiquetado.",
+        "Coste de oportunidad comercial: desplazamiento, cuota de feria o comisiones de pasarela de pago."
+      ]
+    },
+    {
+      "id": "comparativa-financiera-por-canal",
+      "heading": "Comparativa financiera: flujo de caja y margen neto por 1.000 kg",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar dónde se genera el beneficio real, conviene proyectar una cosecha media de 1.000 kilogramos de miel multifloral. Esta cifra representa el rendimiento habitual de un apiario de entre 35 y 50 colmenas bien manejadas en una temporada normal.",
+        "Mientras el granel ofrece liquidez instantánea con un margen modesto —a menudo rozando el umbral de rentabilidad si hubo trashumancia o alimentación suplementaria—, la venta directa exige paciencia financiera porque el stock se convierte en dinero a lo largo de ocho a doce meses."
+      ],
+      "table": {
+        "headers": [
+          "Concepto (Base 1.000 kg)",
+          "Venta a Granel (Bidón)",
+          "Venta Directa (Tarro 500 g)",
+          "Canal Mixto (60 % Granel / 40 % Directa)"
+        ],
+        "rows": [
+          [
+            "Precio bruto por kg",
+            "3,20 – 4,00 €",
+            "11,00 – 14,00 €",
+            "6,30 – 8,00 € (ponderado)"
+          ],
+          [
+            "Ingresos brutos totales",
+            "3.200 – 4.000 €",
+            "11.000 – 14.000 €",
+            "6.300 – 8.000 €"
+          ],
+          [
+            "Coste envases y etiquetas",
+            "60 € (alquiler/limpieza bidón)",
+            "2.100 – 2.500 €",
+            "880 – 1.050 €"
+          ],
+          [
+            "Tiempo comercial estimado",
+            "4 horas (carga y entrega)",
+            "140 – 200 horas anuales",
+            "60 – 85 horas anuales"
+          ],
+          [
+            "Liquidez / Cobro",
+            "Inmediato (0-30 días)",
+            "Escalonado (6-12 meses)",
+            "Equilibrado todo el año"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-conviene-el-granel",
+      "heading": "Cuándo tiene sentido vender a granel sin sacrificar el apiario",
+      "level": 2,
+      "paragraphs": [
+        "Demonizar la venta a granel es un error frecuente entre quienes empiezan. Si superas las 80 o 100 colmenas y trabajas sin empleados comerciales, intentar colocar tres toneladas de miel tarro a tarro puede colapsar tu calendario justo cuando debes revisar cámaras de cría, controlar varroa o preparar núcleos.",
+        "El granel resulta estratégico cuando necesitas liquidez inmediata en septiembre para pagar tratamientos sanitarios, cera estampada o cuotas de transporte. Además, te permite desprenderte de mieles multiflorales estándar y reservar tus floraciones más escasas —como tomillo, brezo o castaño— para el envasado propio."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si decides vender a granel, exige siempre un análisis polínico y de humedad previo en laboratorio independiente. Demostrar una humedad inferior al 17,5 % y un HMF bajo te da margen para negociar entre 0,30 y 0,60 € más por kilo frente al precio base de lonja."
+      }
+    },
+    {
+      "id": "estrategias-venta-directa-rentable",
+      "heading": "Cómo escalar la venta directa sin quedar atrapado en ferias",
+      "level": 2,
+      "paragraphs": [
+        "La clave para que el tarro sea verdaderamente rentable reside en reducir las horas invertidas por cada euro facturado. Atender un puesto un domingo entero para vender 18 frascos apenas cubre el gasóleo y tu jornada laboral. En cambio, acuerdos con tres carnicerías, herbolarios o panaderías de barrio generan reposiciones recurrentes cada quince días.",
+        "Otro multiplicador eficaz es la venta en formatos familiares de 1 kilogramo o cubos alimentarios de 2,5 kg para clientes fieles que consumen miel a diario. Disminuyes el gasto en vidrio por kilo vendido y aseguras volumen antes del invierno."
+      ],
+      "bullets": [
+        "Crea listas de difusión por WhatsApp con aviso de cosecha recién decantada para clientes recurrentes.",
+        "Ofrece el formato de 1 kg con descuento del 12 % respecto a dos tarros de 500 g para acelerar la rotación.",
+        "Diferencia miel cruda sin calentar mediante etiqueta clara que explique la cristalización natural."
+      ]
+    },
+    {
+      "id": "el-punto-de-equilibrio-mixto",
+      "heading": "El modelo híbrido: la fórmula que usan los apiarios rentables",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de explotaciones medianas que sobreviven a años de precios bajos aplican la regla del 70/30 o 60/40. Destinan las mejores alzas melarias —aquellas con floración limpia y opérculo completo— a su propia marca en tarro hexagonal, mientras venden los excedentes de primavera o mieles oscuras menos conocidas en bidones.",
+        "Esta división protege tu flujo de caja durante la campaña, evita tener miles de euros inmovilizados en cristal en el almacén y mantiene viva una cartera de clientes locales que, con el tiempo, puede absorber una proporción mayor de tu producción total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas colmenas necesito para que compense vender a granel?",
+      "answer": "Por debajo de 40 colmenas, la venta a granel rara vez cubre los costes de reposición de material y tratamientos. A partir de 60 u 80 colmenas, el volumen supera la capacidad habitual de venta en cercanía y el granel pasa a ser una herramienta útil para equilibrar tesorería."
+    },
+    {
+      "question": "¿Qué formato de tarro deja mayor margen neto al apicultor?",
+      "answer": "El tarro de 500 gramos ofrece el equilibrio más sólido entre precio percibido y rotación, mientras que el de 250 gramos en packs regalo logra el mayor margen por kilo. El formato de 1 kilogramo reduce el coste de envase por gramo, ideal para clientes habituales."
+    },
+    {
+      "question": "¿Puedo vender miel en tarro sin registro sanitario?",
+      "answer": "Depende de la normativa de tu país o comunidad autónoma. En España, la venta directa al consumidor final desde explotación primaria exige inscripción en el REGA y cumplir los requisitos de higiene en sala de envasado, además de etiquetado obligatorio con origen, lote y peso neto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-apicultura-completos",
+    "mejores-libros-manuales-apicultura-espanol",
+    "es-rentable-la-apicultura-ganancias-por-colmena",
+    "requisitos-legales-vender-miel-etiquetado-origen"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 23,
+  "slug": "como-armar-colmena-langstroth-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cómo Armar una Colmena Langstroth Paso a Paso sin Errores",
+  "metaDescription": "Guía práctica para ensamblar, encolar, proteger la madera y colocar cuadros con espacio abeja exacto en una colmena Langstroth.",
+  "primaryKeyword": "como armar una colmena langstroth paso a paso",
+  "secondaryKeywords": [
+    "como armar una colmena langstroth paso a paso guia",
+    "como armar una colmena langstroth paso a paso paso a paso",
+    "como armar una colmena langstroth paso a paso consejos",
+    "apicultura como armar una"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como armar una colmena langstroth paso a paso con datos reales.",
+  "amazonBrandsModels": [
+    "Hoover Hives HH10-2D1M",
+    "BeeCastle 10-Frame"
+  ],
+  "apiarySpecBadge": {
+    "category": "Montaje y Carpintería Apícola",
+    "compatibility": "Colmena Langstroth estándar 10 cuadros",
+    "materialGrade": "Madera de pino/abeto/cedro + cola D3 + acero galvanizado",
+    "idealScale": "Principiantes y montaje de apiarios nuevos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para armar una colmena Langstroth sin errores debes ensamblar primero los cuerpos comprobando la escuadra diagonal antes de fijar con cola blanca impermeable (D3/D4) y tornillos o clavos estriados, orientar siempre las asas hacia el exterior, respetar el espacio abeja de 6 a 9 mm en los apoyos de los cuadros y proteger únicamente el exterior de la madera con aceite de linaza, cera o pintura al agua sin disolventes.",
+  "comparisonTable": {
+    "caption": "Componentes de una colmena Langstroth estándar de 10 cuadros y su orden de montaje",
+    "headers": [
+      "Pieza (de abajo a arriba)",
+      "Función Principal",
+      "Detalle Crítico de Montaje"
+    ],
+    "rows": [
+      [
+        "Fondo / Piso (Sanitario o Sólido)",
+        "Base, ventilación y piquera",
+        "Lado con borde elevado hacia arriba; ligera inclinación frontal"
+      ],
+      [
+        "Cámara de Cría (Deep 24,4 cm)",
+        "Alojar 10 cuadros de cría y reina",
+        "Rebaje interior para apoyo de cuadros arriba y asas hacia fuera"
+      ],
+      [
+        "Alza Melaria (Medium/Shallow)",
+        "Almacenar miel limpia de cosecha",
+        "Comprobar escuadra exacta para que apile sin huecos"
+      ],
+      [
+        "Entretapa (Inner Cover)",
+        "Aislamiento térmico y paso de aire",
+        "Muesca de ventilación hacia arriba o abajo según clima"
+      ],
+      [
+        "Techo Telescópico Metálico",
+        "Protección frente a lluvia y sol",
+        "Chapa galvanizada bien remachada sin filos cortantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hoover Hives HH10-2D1M Colmena Langstroth 10 Cuadros Encerada",
+      "badge": "Lista para Montar sin Pintar",
+      "bestFor": "Quienes buscan madera de abeto pre-tratada en cera de abeja y encaje preciso",
+      "priceRange": "190 – 260 € / USD",
+      "keySpecs": [
+        "Madera sumergida en cera de abeja 100 % natural (no requiere pintura)",
+        "Uniones en cola de milano pre-taladradas para montaje rápido con tornillos",
+        "Incluye doble cámara de cría, un alza media, cuadros, fondo y techo metálico"
+      ],
+      "pros": [
+        "Ahorra días de lijado, imprimación y secado de pintura",
+        "Ensamblaje muy preciso que mantiene el espacio abeja correcto"
+      ],
+      "cons": [
+        "Precio superior al de kits de madera cruda sin tratar",
+        "Peso algo mayor en el conjunto completo"
+      ],
+      "analysis": "Si quieres evitar los errores clásicos de carpintería y el olor de pinturas al montar tu primera colmena, el kit Hoover Hives pre-encerado llega con los dedos de encaje perfectamente mecanizados y protegido de fábrica contra la humedad.",
+      "queryES": "hoover hives colmena langstroth 10 cuadros",
+      "queryUS": "Hoover Hives HH10-2D1M 10 frame beehive"
+    },
+    {
+      "name": "BeeCastle Colmena Langstroth 10 Cuadros Completa",
+      "badge": "Opción Completa en Amazon",
+      "bestFor": "Primer apiario con buena relación calidad-precio y montaje sencillo",
+      "priceRange": "140 – 210 € / USD",
+      "keySpecs": [
+        "Madera de cedro recubierta de cera de abeja",
+        "Incluye cuadros con láminas de base plástica alimentaria",
+        "Techo metálico galvanizado y reductor de piquera"
+      ],
+      "pros": [
+        "Kit completo con todos los herrajes necesarios en la caja",
+        "Montaje intuitivo en menos de una hora con destornillador"
+      ],
+      "cons": [
+        "Conviene repasar los tornillos en las esquinas sin apretar en exceso para no rajar el cedro",
+        "Las láminas plásticas rinden mejor si se les da un repaso extra de cera natural"
+      ],
+      "analysis": "El kit BeeCastle es una puerta de entrada muy práctica para empezar en Langstroth: incluye tornillería, cuadros y protección exterior en cera, reduciendo el tiempo entre recibir la caja y salir al colmenar.",
+      "queryES": "beecastle colmena langstroth 10 cuadros",
+      "queryUS": "BeeCastle 10 frame Langstroth beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "herramientas-antes-de-empezar",
+      "heading": "Paso 1: Preparar la Mesa, Escuadra, Cola y Tornillos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar las tablas de la caja, despeja una superficie plana y ten a mano cola blanca de carpintero resistente al agua (clasificación D3 o D4), un metro metálico, un martillo o atornillador eléctrico con broca fina de avellanado y un paño húmedo para limpiar los sobrantes de cola.",
+        "Aunque muchos kits incluyen clavos lisos, sustituirlos por tornillos tirafondos galvanizados o de acero inoxidable de 4x40 mm con un taladro previo evita que la madera se raje y multiplica la vida útil de la colmena cuando tengas que hacer palanca entre alzas propolizadas."
+      ]
+    },
+    {
+      "id": "ensamblaje-cuerpos-y-escuadra",
+      "heading": "Paso 2: Ensamblar la Cámara de Cría y Comprobar la Escuadra",
+      "level": 2,
+      "paragraphs": [
+        "Presenta primero las cuatro tablas en seco para identificar qué cara va arriba y cuál fuera. Las dos tablas frontales/traseras llevan el rebaje interior donde apoyarán los cuadros (ese rebaje siempre va arriba y hacia dentro), mientras que las asas fresadas en las cuatro caras miran siempre hacia el exterior.",
+        "Aplica una línea fina de cola D3 en los dientes (cola de milano), encaja las cuatro piezas y, antes de atornillar del todo, mide ambas diagonales de esquina a esquina con el metro. Si las dos diagonales miden exactamente lo mismo (al milímetro), la caja está perfectamente a escuadra."
+      ],
+      "callout": {
+        "label": "Error Muy Común",
+        "text": "Montar una tabla boca abajo deja el rebaje de apoyo de los cuadros en el fondo en lugar de arriba, impidiendo colocar los marcos."
+      }
+    },
+    {
+      "id": "armado-de-cuadros-y-laminas",
+      "heading": "Paso 3: Armado de Cuadros, Alambrado y Láminas de Cera",
+      "level": 2,
+      "paragraphs": [
+        "Los cuadros Hoffman llevan un ensanchamiento en el tercio superior del lateral para mantener automáticamente el espacio abeja entre panales. Al ensamblarlos, encola las uniones y clava o atornilla desde arriba y lateralmente para que el cabezal nunca se desprenda al levantar un cuadro pesado de miel.",
+        "Si utilizas láminas de cera estampada tradicional, tensa bien el alambre inoxidable (que suene como cuerda de guitarra) e incrusta la lámina con un transformador eléctrico o espuela caliente. Si usas base plástica, encájala firme en la ranura superior e inferior del cuadro."
+      ],
+      "bullets": [
+        "Coloca la barra de cuña del cabezal bien apretada para que la lámina no se descuelgue con el calor de la colmena.",
+        "Comprueba que los 10 cuadros entren en la caja dejando un ligero margen lateral equilibrado."
+      ]
+    },
+    {
+      "id": "proteccion-exterior-de-la-madera",
+      "heading": "Paso 4: Proteger el Exterior sin Intoxicar el Interior",
+      "level": 2,
+      "paragraphs": [
+        "Si tu colmena viene en madera cruda sin encerar, debes proteger las caras exteriores frente a la lluvia y el sol. Aplica dos manos de aceite de linaza cocido, lasur al agua o pintura acrílica exterior de color claro (blanco, crema o verde pastel) para reflejar el calor estival.",
+        "Bajo ningún concepto pintes ni barnices el interior de la colmena, la entretapa ni los cuadros: las abejas recubren el interior con propóleo natural y los vapores de disolventes o biocidas son altamente tóxicos para la cría."
+      ]
+    },
+    {
+      "id": "ubicacion-y-nivelacion-en-campo",
+      "heading": "Paso 5: Colocación sobre Soportes y Nivelación en el Colmenar",
+      "level": 2,
+      "paragraphs": [
+        "Nunca apoyes el fondo de madera directamente sobre la tierra húmeda o la hierba, pues se pudrirá en una temporada y facilitará la entrada de hormigas y humedad. Eleva la colmena entre 25 y 40 cm sobre bloques de hormigón, caballetes metálicos o traviesas tratadas.",
+        "Nivela la colmena perfectamente de lado a lado (para que las abejas construyan los panales rectos dentro de los cuadros por gravedad) y dale una ligerísima inclinación de 1 cm hacia adelante para que el agua de lluvia o condensación escurra fuera por la piquera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Comprobar Antes de Meter tu Primer Enjambre o Núcleo",
+    "paragraphs": [
+      "Deja airear la colmena montada al sol durante al menos una semana si la has pintado con pintura al agua, hasta que desaparezca por completo cualquier olor residual. Verifica que los 10 cuadros deslizan suaves sobre las guías metálicas o rebajes.",
+      "Ten a mano el reductor de piquera para estrechar la entrada cuando instales un núcleo pequeño de 5 cuadros, evitando así que las avispas o colmenas vecinas saqueen a la nueva colonia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida exacta del espacio abeja en una Langstroth?",
+      "answer": "El espacio abeja oscila entre 6 y 9 milímetros (aprox. 8 mm de media). Si queda menos de 5 mm, las abejas lo sellan con propóleo; si supera los 10 mm, construyen panales falsos (cera de puente) entre cuadros y tapas."
+    },
+    {
+      "question": "¿Cuántos cuadros lleva una colmena Langstroth estándar?",
+      "answer": "El estándar universal es de 10 cuadros por cuerpo (cámara de cría y alzas), aunque también existen modelos estrechos de 8 cuadros pensados para reducir el peso al levantar las alzas."
+    },
+    {
+      "question": "¿Debo pintar el techo metálico galvanizado?",
+      "answer": "No es obligatorio porque la chapa galvanizada ya resiste la intemperie, aunque pintarla de blanco mate ayuda a reflejar mejor la radiación solar en zonas muy calurosas."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "que-es-el-espacio-abeja-medidas-colmena"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 93,
+  "slug": "como-combatir-avispa-asiatica-vespa-velutina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Cómo Proteger tu Colmenar de la Avispa Asiática (Vespa velutina)",
+  "metaDescription": "Trampeo selectivo primaveral de reinas fundadoras, atrayentes caseros, reductores de piquera y uso responsable de arpas eléctricas.",
+  "primaryKeyword": "como proteger colmenas avispa asiatica vespa velutina",
+  "secondaryKeywords": [
+    "como proteger colmenas avispa asiatica vespa velutina guia",
+    "como proteger colmenas avispa asiatica vespa velutina paso a paso",
+    "como proteger colmenas avispa asiatica vespa velutina consejos",
+    "apicultura como proteger colmenas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como proteger colmenas avispa asiatica vespa velutina con datos reales.",
+  "amazonBrandsModels": [
+    "Tap Trap Selectiva",
+    "Protector Piquera Velutina"
+  ],
+  "apiarySpecBadge": {
+    "category": "Defensa del Colmenar / Especies Invasoras",
+    "compatibility": "Colmenas Langstroth, Dadant y Layens en zonas afectadas",
+    "materialGrade": "Plástico UV resistente, acero inoxidable y mallas selectivas",
+    "idealScale": "Estrategia anual primavera-otoño para todo tipo de apiarios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La defensa eficaz frente a Vespa velutina combina tres fases: trampeo selectivo de reinas fundadoras entre marzo y mayo (evitando capturar avispón europeo nativo), instalación de reductores o bozales de piquera con paso calibrado de 5,5 mm durante el verano, y arpas eléctricas de bajo consumo en otoño cuando la presión frente a las colmenas impide el vuelo de las pecoreadoras.",
+  "products": [
+    {
+      "name": "Tap Trap Tapón Trampa Selectiva para Botella (Pack)",
+      "badge": "Trampeo Primaveral Económico",
+      "bestFor": "Capturar reinas fundadoras en primavera con mínimo impacto en insectos nativos",
+      "priceRange": "12 – 18 € / USD",
+      "keySpecs": [
+        "Color amarillo atrayente resistente a radiación UV",
+        "Adaptable a botellas estándar de plástico con orificios laterales de escape",
+        "Reutilizable durante múltiples temporadas"
+      ],
+      "pros": [
+        "Coste muy bajo para cubrir todo el perímetro del colmenar",
+        "Permite perforar agujeros de 5 mm para que escapen abejas y dípteros pequeños"
+      ],
+      "cons": [
+        "Requiere renovar el atrayente cada 10 a 15 días en primavera"
+      ],
+      "analysis": "El trampeo indiscriminado con botellas abiertas sin salidas de escape destruye cientos de polinizadores beneficiosos por cada velutina atrapada. Usando tapas selectivas amarillas sobre botellas perforadas con broca de 5 mm y una rejilla de entrada de 8,5 mm, bloqueas el paso al avispón europeo (Vespa crabro, más grande) y permites escapar a las abejas melíferas y moscas pequeñas.",
+      "queryES": "Tap Trap trampa selectiva avispa asiatica apicultura",
+      "queryUS": "Tap Trap yellow wasp trap cap"
+    },
+    {
+      "name": "Protector / Bozal Metálico de Piquera Anti-Velutina",
+      "badge": "Escudo Físico en Piquera",
+      "bestFor": "Impedir que la avispa asiática entre en la cámara de cría y reducir el estrés",
+      "priceRange": "15 – 28 € / USD",
+      "keySpecs": [
+        "Malla de paso calibrado para abejas (aprox. 5,5 mm) o jaula frontal",
+        "Fabricado en acero inoxidable o chapa galvanizada",
+        "Fijación rápida con tornillos o grapas al tablero de vuelo"
+      ],
+      "pros": [
+        "Desorienta el vuelo estacionario de caza frente a la piquera",
+        "Permite a las abejas despegar desde varios ángulos hacia el campo"
+      ],
+      "cons": [
+        "En días de floración intensa puede ralentizar ligeramente la entrada de polen si el paso es muy estrecho"
+      ],
+      "analysis": "Cuando las velutinas cazan en vuelo estacionario a pocos centímetros de la piquera, las abejas paralizan su pecoreo por miedo y la colmena se queda sin reservas de invierno. Instalar un bozal protector aleja la línea de caza 10 centímetros del frontal, da refugio a las guardianas y permite que las abejas salgan por los laterales con mayor probabilidad de evasión.",
+      "queryES": "protector piquera avispa asiatica bozal colmena",
+      "queryUS": "beehive entrance guard hornet shield"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciclo-vespa-velutina-y-cuando-actuar",
+      "heading": "El ciclo biológico de Vespa velutina y sus puntos débiles",
+      "level": 2,
+      "paragraphs": [
+        "Para frenar a la avispa asiática hay que entender su calendario. A finales de invierno y principios de primavera, las reinas fundadoras fecundadas salen de su letargo bajo cortezas o taludes y buscan azúcares para construir un nido primario del tamaño de una pelota de tenis. Cada reina capturada en marzo o abril equivale a evitar un nido secundario capaz de albergar más de 2.000 avispas depredadoras en agosto.",
+        "A partir de julio, el trampeo con líquidos dulces pierde eficacia porque las obreras de velutina buscan proteínas para alimentar a sus larvas: es entonces cuando se plantan en vuelo estacionario frente a las piqueras para cazar abejas cargadas de néctar, decapitarlas y llevarse el tórax rico en músculo al nido."
+      ],
+      "table": {
+        "headers": [
+          "Época del año",
+          "Fase de Vespa velutina",
+          "Acción recomendada",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Marzo – Mayo",
+            "Reinas fundadoras buscando azúcar",
+            "Trampas selectivas con atrayente dulce",
+            "Capturar fundadoras antes de formar nidos"
+          ],
+          [
+            "Junio – Julio",
+            "Traslado a nidos secundarios en altura",
+            "Retirar trampas dulces; vigilar piqueras",
+            "Proteger avispas nativas e insectos útiles"
+          ],
+          [
+            "Agosto – Octubre",
+            "Máxima presión proteica en colmenares",
+            "Bozales de piquera + arpas eléctricas",
+            "Mantener el pecoreo y evitar parálisis de puesta"
+          ],
+          [
+            "Noviembre – Febrero",
+            "Muerte de nidos; futuras reinas hibernan",
+            "Localizar nidos visibles tras caída de hoja",
+            "Avisar a servicios municipales de retirada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampeo-selectivo-primaveral-receta",
+      "heading": "Cómo hacer un trampeo selectivo sin dañar al avispón europeo",
+      "level": 2,
+      "paragraphs": [
+        "El error ecológico más grave en la lucha contra la velutina es colocar trampas artesanales sin selectividad durante todo el verano. La Vespa crabro (avispón europeo autóctono) compite territorialmente con la invasora y cumple un papel regulador en el ecosistema; matarla masivamente deja el terreno libre a la velutina.",
+        "Utiliza trampas comerciales selectivas o botellas con entradas calibradas a 8,5 mm (para bloquear al avispón europeo) y perforaciones laterales de 5 mm para que escapen abejas y polinizadores pequeños. Como atrayente casero primaveral funciona muy bien la mezcla de 1 litro de cerveza negra o blanca con un vaso de vino blanco (el alcohol repele a las abejas melíferas) y dos cucharadas de azúcar o sirope de arándanos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Retira todas las trampas de líquido dulce a finales de mayo o principios de junio, en cuanto dejen de caer reinas fundadoras. Seguir trampeando en julio con azúcar mata más polinizadores nativos que avispas asiáticas."
+      }
+    },
+    {
+      "id": "bozales-reductores-y-arpas-electricas",
+      "heading": "Reductores de piquera y arpas eléctricas en otoño",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la presión frente a la colmena supera las cinco o seis velutinas por minuto, las abejas entran en estado de bloqueo: la reina reduce la puesta de abejas de invierno y la colonia colapsa en noviembre no por falta de comida, sino por falta de población joven. En esa fase crítica, los bozales de malla frontal y las arpas eléctricas son la defensa más efectiva.",
+        "Las arpas eléctricas consisten en marcos metálicos con hilos paralelos de acero inoxidable espaciados entre 18 y 22 mm, alimentados por un circuito de alta tensión y bajo amperaje con batería y panel solar. Por su envergadura, las abejas cruzan entre los hilos sin tocar dos polos a la vez, mientras que la avispa asiática, al volar en estacionario frente a la piquera, cierra el circuito con sus alas y cae neutralizada."
+      ],
+      "bullets": [
+        "Separación óptima entre hilos del arpa: 20 mm.",
+        "Colocación: entre colmenas o en diagonal frente al corredor de caza.",
+        "Limpieza diaria o semanal de los hilos para evitar cortocircuitos por restos."
+      ]
+    },
+    {
+      "id": "alimentacion-de-apoyo-y-union-de-colmenas",
+      "heading": "Manejo del colmenar bajo asedio: reservas y vigor poblacional",
+      "level": 2,
+      "paragraphs": [
+        "Las colmenas débiles o los núcleos tardíos son el blanco favorito de las velutinas porque apenas tienen guardianas para defender la entrada. Si detectas una colmena acorralada con poca población, fusiónala con otra más fuerte o reduce la piquera al mínimo (3 cm) para que puedan defenderla con eficacia.",
+        "Si el bloqueo impide el pecoreo durante semanas en septiembre u octubre, aporta alimentación proteica y energética en el interior de la colmena (pastillas de candi o tortas proteicas sobre los cabezales) para que las abejas no tengan que arriesgarse a salir solo por agua y azúcar, manteniendo viva la generación invernante."
+      ]
+    },
+    {
+      "id": "localizacion-de-nidos-y-protocolo-oficial",
+      "heading": "Qué hacer si localizas un nido primario o secundario",
+      "level": 2,
+      "paragraphs": [
+        "Nunca intentes destruir un nido secundario de gran tamaño en lo alto de un árbol sin equipo específico ni formación: las velutinas defienden su nido en enjambre y pueden proyectar veneno hacia los ojos a corta distancia. Si encuentras un nido en tu finca o cerca del colmenar, geolocalízalo y notifícalo al servicio de medio ambiente, bomberos o plataforma municipal de control.",
+        "En cambio, si detectas en abril o mayo un nido primario incipiente bajo el alero de un cobertizo o dentro de una colmena vacía —con una sola reina fundadora dentro—, puedes retirarlo al anochecer con traje completo puesto para asegurar la eliminación limpia de esa colonia fundadora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Plan de equipamiento anti-velutina según tu presupuesto",
+    "paragraphs": [
+      "Con una inversión mínima inferior a 40 euros puedes cubrir un colmenar de cinco colmenas: instala seis tapas selectivas en primavera y coloca protectores metálicos de piquera en todas las cajas antes de agosto.",
+      "Si tu zona sufre ataques severos cada otoño, incorpora al menos dos arpas eléctricas alimentadas con panel solar de 12 V colocadas entre los caballetes; su efecto disuasorio reduce drásticamente el número de abejas decapitadas en la puerta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no debo usar miel como atrayente en las trampas de velutina?",
+      "answer": "La miel atrae masivamente a tus propias abejas pecoreadoras y puede transmitir esporas de loque americana entre colmenares. Utiliza siempre cerveza, vino blanco y azúcar o atrayentes comerciales formulados sin miel."
+    },
+    {
+      "question": "¿Las arpas eléctricas matan también a las abejas?",
+      "answer": "Cuando los hilos están correctamente tensados y espaciados a 20 mm, más del 98 % de las abejas pasan entre ellos sin recibir descarga. Solo algún zángano o abeja que choca de forma transversal muy puntual puede verse afectada."
+    },
+    {
+      "question": "¿La avispa asiática puede entrar dentro de la colmena?",
+      "answer": "Una velutina raramente logra entrar en una colmena fuerte porque las abejas la rodean y la matan por hipertermia (bola térmica). Sin embargo, en colmenas débiles o núcleos con piquera abierta sí puede entrar a saquear cría y miel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "varroa-destructor-ciclo-sintomas-control",
+    "candi-fondant-torta-proteica-alimentacion-invierno"
+  ]
+}

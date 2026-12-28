@@ -1,0 +1,196 @@
+{
+  "id": 226,
+  "slug": "mantenimiento-motor-rodamientos-extractor-miel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Mantenimiento del Motor, Correa y Rodamientos de tu Extractor",
+  "metaDescription": "Lubricación alimentaria, ajuste de patas niveladoras y revisión eléctrica anual para que tu extractor dure más de 15 temporadas.",
+  "primaryKeyword": "mantenimiento motor rodamientos extractor miel",
+  "secondaryKeywords": [
+    "mantenimiento motor rodamientos extractor miel guia",
+    "mantenimiento motor rodamientos extractor miel paso a paso",
+    "mantenimiento motor rodamientos extractor miel consejos",
+    "apicultura mantenimiento motor rodamientos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver mantenimiento motor rodamientos extractor miel con datos reales.",
+  "amazonBrandsModels": [
+    "VIVO BEE-V004E",
+    "VEVOR 4/8 Electric"
+  ],
+  "apiarySpecBadge": {
+    "category": "Mantenimiento de Sala de Extracción",
+    "compatibility": "Extractores eléctricos y manuales de 2 a 24 cuadros",
+    "materialGrade": "Grasa grado alimentario NSF H1 / Acero 304",
+    "idealScale": "Revisión anual pre-cosecha y post-cosecha"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El mantenimiento preventivo del extractor de miel consiste en limpiar con agua tibia los restos de miel sin mojar el motor, lubricar el rodamiento inferior con grasa de grado alimentario NSF H1, comprobar la tensión de la correa o el estado de los engranajes y nivelar las patas antes de cada cosecha. Una revisión de 30 minutos al año evita vibraciones destructivas, quemaduras del variador electrónico y fugas por la válvula de guillotina.",
+  "comparisonTable": {
+    "caption": "Calendario anual de mantenimiento preventivo del extractor",
+    "headers": [
+      "Componente",
+      "Frecuencia",
+      "Acción recomendada",
+      "Producto o herramienta"
+    ],
+    "rows": [
+      [
+        "Rodamiento inferior",
+        "1 vez al año (pre-cosecha)",
+        "Limpiar y aplicar grasa segura",
+        "Grasa alimentaria NSF H1"
+      ],
+      [
+        "Motor y variador",
+        "Antes y después de campaña",
+        "Soplar polvo y revisar cables",
+        "Aire comprimido seco y paño"
+      ],
+      [
+        "Correa o engranajes",
+        "Cada temporada",
+        "Comprobar tensión y grietas",
+        "Llave Allen / repuesto de correa"
+      ],
+      [
+        "Patas y junta de válvula",
+        "Al iniciar cada tanda",
+        "Nivelar suelo y lubricar goma",
+        "Nivel de burbuja y vaselina alimentaria"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIVO BEE-V004E",
+      "badge": "Extractor eléctrico compacto",
+      "bestFor": "Apiarios de 5 a 25 colmenas con espacio reducido",
+      "priceRange": "260 – 330 € / USD",
+      "keySpecs": [
+        "Motor eléctrico superior de 120 W con control de velocidad variable",
+        "Tambor de acero inoxidable pulido con 3 patas estables",
+        "Capacidad para 4 cuadros grandes u 8 cuadros de media alza"
+      ],
+      "pros": [
+        "Transmisión directa sencilla con pocas piezas móviles expuestas",
+        "Tapa transparente de policarbonato fácil de desmontar para limpiar",
+        "Bajo nivel de ruido si los cuadros están bien equilibrados"
+      ],
+      "cons": [
+        "Requiere fijar o lastrar las patas si se cargan cuadros con pesos muy dispares",
+        "El motor superior exige cuidado al lavar el travesaño"
+      ],
+      "analysis": "El VIVO BEE-V004E es un ejemplo claro de extractor eléctrico doméstico-semi-profesional cuya vida útil depende casi por completo de la nivelación y de la limpieza seca del puente superior. Al llevar el motor montado sobre la barra transversal, nunca debe recibir manguerazos directos; basta retirar las tapas y limpiar el tambor con agua tibia mientras el eje superior permanece seco y cubierto.",
+      "queryES": "VIVO BEE-V004E extractor miel electrico",
+      "queryUS": "VIVO BEE-V004E electric honey extractor"
+    },
+    {
+      "name": "VEVOR 4/8 Electric",
+      "badge": "Extractor versátil de alta rotación",
+      "bestFor": "Cosechas medias que buscan motor potente y fácil repuesto",
+      "priceRange": "230 – 310 € / USD",
+      "keySpecs": [
+        "Motor de 140 W con velocidad regulable de hasta 1300 rpm",
+        "Rodamiento inferior sellado elevado del fondo de miel",
+        "Patas ajustables en altura para acoplar cubos de decantación"
+      ],
+      "pros": [
+        "Buena relación potencia-precio para cuadros Langstroth y Dadant",
+        "El rodamiento inferior no queda sumergido en miel si se vacía a tiempo",
+        "Fácil acceso a la tornillería del travesaño para inspección anual"
+      ],
+      "cons": [
+        "Conviene revisar el apriete de todos los tornillos antes del primer uso",
+        "La válvula de salida agradece una junta lubricada para cerrar sin goteo"
+      ],
+      "analysis": "En modelos populares como el VEVOR 4/8 eléctrico, el punto crítico que conviene vigilar cada verano es el apriete de la tornillería de las patas y del puente motor. Las microvibraciones de las primeras tandas de centrifugado pueden aflojar tuercas si no se revisan con llave fija al inicio de la campaña, por lo que una inspección previa ahorra holguras en el eje central.",
+      "queryES": "VEVOR extractor miel electrico 4 8 cuadros",
+      "queryUS": "VEVOR 4/8 frame electric honey extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-segura-sin-danar-motor",
+      "heading": "Cómo limpiar el extractor sin estropear el motor ni los rodamientos",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente que acorta la vida de un extractor eléctrico es lavarlo con manguera a presión como si fuera un bidón vacío. El agua pulverizada se filtra por las rejillas de ventilación del motor, oxida los bobinados y disuelve la grasa del rodamiento inferior. Antes de empezar a limpiar, desenchufa el equipo y desmonta la barra transversal con el motor si tu modelo lo permite.",
+        "Para el tambor y la cesta interior, utiliza agua tibia entre 35 °C y 40 °C: disuelve la miel adherida sin derretir la cera en placas pegajosas que luego taponan la válvula. Seca por completo el interior con un paño limpio y deja la tapa abierta un par de horas antes de guardarlo."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca uses agua hirviendo para limpiar el extractor: derrite los restos de cera, que al enfriarse forman una película impermeable muy difícil de eliminar en el fondo y en la llave de corte."
+      }
+    },
+    {
+      "id": "lubricacion-alimentaria-rodamientos",
+      "heading": "Lubricación del rodamiento inferior con grasa de grado alimentario",
+      "level": 2,
+      "paragraphs": [
+        "En la base del eje central gira una bola de acero o un rodamiento de bolas encargado de soportar todo el peso de la jaula cargada de cuadros. Si notas un chirrido metálico al girar la cesta con la mano o ves polvo oscuro cerca de la punta del eje, ese cojinete está trabajando en seco.",
+        "Utiliza exclusivamente grasa blanca o transparente certificada como grado alimentario NSF H1, nunca aceites de taller ni aerosoles convencionales que contaminarían la miel por olor o toxicidad. Aplica una capa fina tras retirar la grasa vieja con papel absorbente."
+      ],
+      "bullets": [
+        "Comprueba que la bola de apoyo inferior no presente muescas ni óxido.",
+        "Evita que el nivel de miel acumulada en el fondo supere la altura del casquillo.",
+        "Revisa el rodamiento superior del puente si tu extractor es de eje largo."
+      ]
+    },
+    {
+      "id": "nivelacion-equilibrado-evitar-vibraciones",
+      "heading": "Nivelación de patas y equilibrado de cuadros para proteger el eje",
+      "level": 2,
+      "paragraphs": [
+        "Un motor de 120 a 150 W no se quema por falta de potencia, sino por trabajar frenado y sometido a golpes laterales constantes cuando la cesta cabecea. Antes de poner en marcha la cosecha, coloca un nivel de burbuja sobre el borde superior del tambor y ajusta las patas o calza el suelo hasta que quede firme sin balanceo.",
+        "Al cargar la jaula, empareja los cuadros por peso aproximado enfrentándolos en posiciones opuestas. Arranca siempre al mínimo durante los primeros veinte segundos para que salga la mayor parte de la miel de la cara exterior antes de subir las revoluciones."
+      ]
+    },
+    {
+      "id": "revision-correa-escobillas-valvula",
+      "heading": "Revisión de correas, variador electrónico y válvula de guillotina",
+      "level": 2,
+      "paragraphs": [
+        "Si tu extractor transmite el giro mediante correa trapezoidal o dentada, retira la carcasa protectora una vez al año para comprobar si la goma está cuarteada o reseca. Al presionarla con el dedo en el centro del tramo, no debe ceder más de un centímetro. Una correa floja patina al arrancar cuadros pesados y genera calor innecesario.",
+        "Por último, desmonta la tuerca de la válvula de guillotina al finalizar la temporada, limpia la junta tórica de goma y úntala ligeramente con vaselina alimentaria para que no se cuartee durante el invierno y cierre de forma estanca el año siguiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Kit básico de repuestos para no parar en plena cosecha",
+    "paragraphs": [
+      "Quedarse con veinte alzas desoperculadas en la mesa y el extractor averiado en pleno julio es una situación fácil de prevenir. Guarda siempre en un cajón de la sala de extracción un tubo pequeño de grasa alimentaria NSF H1, un juego de fusibles del amperaje exacto que indica tu variador y una junta tórica de recambio para la válvula de salida.",
+      "Si tu extractor utiliza correa o escobillas de carbón en el motor, pide un repuesto antes de empezar la temporada. Son piezas de coste mínimo que se sustituyen en diez minutos y garantizan que tu equipo supere sin problemas quince o veinte campañas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite de oliva o aceite vegetal para lubricar el extractor?",
+      "answer": "No es recomendable. Los aceites vegetales se enrancian con el tiempo, se vuelven pegajosos y atraen polvo y hongos. Usa siempre grasa sintética de grado alimentario NSF H1, que es inodora, estable y segura ante un contacto accidental con la miel."
+    },
+    {
+      "question": "¿Por qué el extractor baila mucho cuando empieza a girar?",
+      "answer": "Casi siempre se debe a cuadros mal emparejados por peso, a un arranque demasiado brusco a alta velocidad o a una pata ligeramente más corta que las otras. Detén el giro, intercambia dos cuadros opuestos y verifica el apoyo en el suelo."
+    },
+    {
+      "question": "¿Cada cuánto hay que cambiar los rodamientos de un extractor?",
+      "answer": "En un apiario doméstico o semiprofesional, unos rodamientos sellados bien lubricados duran entre 8 y 15 años. Solo hay que sustituirlos si presentan holgura lateral, ruido de rozamiento en vacío o bloqueo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "cosecha-miel-monofloral-como-evitar-mezclas",
+    "errores-comunes-primera-cosecha-miel"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 230,
+  "slug": "metodo-corte-de-cria-enjaulado-reina-varroa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Corte de Cría y Enjaulado de Reina para Control Ecológico de Varroa",
+  "metaDescription": "Técnica biotécnica de 21–24 días sin cría operculada combinada con ácido oxálico para reducir la carga de ácaros al mínimo sin químicos.",
+  "primaryKeyword": "corte de cria enjaulado reina control varroa",
+  "secondaryKeywords": [
+    "corte de cria enjaulado reina control varroa guia",
+    "corte de cria enjaulado reina control varroa paso a paso",
+    "corte de cria enjaulado reina control varroa consejos",
+    "apicultura corte de cria"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver corte de cria enjaulado reina control varroa con datos reales.",
+  "amazonBrandsModels": [
+    "Nicot Kit",
+    "Andermatt Varrox 12V"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola Ecológica",
+    "compatibility": "Colmenas Langstroth, Dadant y Layens",
+    "materialGrade": "Jaula de confinamiento + Ácido oxálico",
+    "idealScale": "Control estival / post-cosecha sin residuos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1344,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El corte de cría mediante enjaulado temporal de la reina consiste en confinarla durante 21 a 24 días dentro de una jaula de malla o plástico para interrumpir su puesta por completo. Al cabo de tres semanas nace toda la cría operculada de obrera, obligando al 100 % de los ácaros Varroa destructor a quedar expuestos en fase forética sobre las abejas adultas, momento en que una sola aplicación de ácido oxálico logra eficacias superiores al 92-95 % sin dejar residuos en cera ni miel.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos de interrupción de puesta para control de varroa",
+    "headers": [
+      "Técnica",
+      "Duración confinamiento",
+      "Ventaja principal",
+      "Riesgo a vigilar"
+    ],
+    "rows": [
+      [
+        "Jaula de reina pequeña (tipo Scalvini/Nicot)",
+        "21–24 días",
+        "La reina no pone y consume mínimo espacio",
+        "Posible rechazo si la jaula es demasiado estrecha"
+      ],
+      [
+        "Jaula de 1 cuadro completo (excluidor)",
+        "21–24 días",
+        "La reina sigue poniendo en 1 panal trampa",
+        "Exige retirar y destruir ese cuadro con varroa"
+      ],
+      [
+        "Creación de núcleo sin cría abierta",
+        "Natural (sin enjaular)",
+        "Renueva colonia y corta ciclo de cría",
+        "Reduce temporalmente fuerza recolectora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nicot Kit",
+      "badge": "Jaula modular polivalente",
+      "bestFor": "Confinamiento seguro de reina y manejo de puesta controlada",
+      "priceRange": "35 – 55 € / USD",
+      "keySpecs": [
+        "Rejilla excluidora frontal precisa que permite paso libre de obreras nodrizas",
+        "Plástico alimentario liso fácil de desinfectar entre temporadas",
+        "Fijación estable integrada en el centro de un cuadro de cría"
+      ],
+      "pros": [
+        "Las nodrizas alimentan y acicalan a la reina continuamente a través de la rejilla",
+        "Sirve tanto para corte de cría estival como para cría de reinas en primavera",
+        "Menor tasa de reemplazo silencioso que las jaulas minúsculas de plástico"
+      ],
+      "cons": [
+        "Hay que retirar las cúpulas o limpiar el interior si solo se busca corte de cría",
+        "Requiere un panal central preparado para encastrar el cuerpo"
+      ],
+      "analysis": "Aunque es famoso por la cría de reinas, el sistema de confinamiento Nicot ofrece una cámara ventilada y segura para mantener a la reina aislada dentro del nido durante el verano sin cortar el contacto feromonal con sus obreras. Al permitir el paso de las nodrizas a través de su rejilla calibrada, reduce el estrés de la reina y evita que la colonia levante celdas de reemplazo.",
+      "queryES": "Nicot jaula reina apicultura",
+      "queryUS": "Nicot queen cage beekeeping"
+    },
+    {
+      "name": "Andermatt Varrox 12V",
+      "badge": "Sublimador de precisión",
+      "bestFor": "Aplicar ácido oxálico al día 22–24 tras liberar a la reina",
+      "priceRange": "120 – 160 € / USD",
+      "keySpecs": [
+        "Cazoleta calefactora de 12 V compatible con batería de coche o litio",
+        "Diseño plano que entra por la piquera sin abrir la entretapa",
+        "Calibrado para sublimar 2 g de ácido oxálico dihidrato en ~2,5 minutos"
+      ],
+      "pros": [
+        "Eficacia altísima cuando no queda ni una celda de cría operculada",
+        "No humedece a las abejas ni enfría la colmena",
+        "Apto para apicultura ecológica sin residuos en la cera"
+      ],
+      "cons": [
+        "Requiere mascarilla respiratoria con filtros ABEK1P3 y gafas de seguridad",
+        "Algo más lento que los sublimadores de gas o batería de alta potencia"
+      ],
+      "analysis": "El sublimador Andermatt Varrox 12V es el complemento natural del corte de cría en verano. El ácido oxálico no penetra a través del opérculo de cera, por lo que aplicarlo con cría operculada apenas elimina una fracción de los ácaros. Sin embargo, al sublimar justo el día en que se libera la reina tras 22 días de enjaulado, toda la población de varroa está expuesta sobre las obreras y cae de golpe.",
+      "queryES": "Varrox sublimador acido oxalico 12V",
+      "queryUS": "Varrox oxalic acid vaporizer 12V"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-corte-de-cria",
+      "heading": "La lógica biológica detrás del corte de cría de 21 a 24 días",
+      "level": 2,
+      "paragraphs": [
+        "Durante la primavera y el verano, entre el 70 % y el 85 % de los ácaros Varroa destructor de una colmena se esconden y reproducen dentro de las celdas de cría operculada, protegidos bajo la tapa de cera frente a cualquier tratamiento orgánico suave como el ácido oxálico. Por eso, aplicar oxálico en pleno julio con abundante cría logra eficacias muy pobres.",
+        "Al enjaular a la reina en una jaula adecuada durante 21 días (el ciclo exacto de desarrollo de una obrera desde huevo a nacimiento), toda la cría previa termina de nacer. Si había algo de cría de zángano (24 días), conviene desopercularla manualmente o esperar al día 24. En ese instante preciso, el 100 % de las varroas quedan expuestas sobre las abejas adultas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Antes de enjaular a la reina, retira o destruye cualquier celda de zángano operculada al final del ciclo si quieres aplicar el tratamiento en el día 21; de lo contrario, las últimas pupas de zángano actuarán como refugio para los ácaros."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-verano",
+      "heading": "Protocolo paso a paso: del enjaulado a la liberación",
+      "level": 2,
+      "paragraphs": [
+        "El mejor momento para ejecutar el corte de cría es inmediatamente después de retirar las alzas de la cosecha principal de verano, normalmente entre julio y agosto en el hemisferio norte. Localiza a la reina, introdúcela suavemente en la jaula de confinamiento sin dañar sus patas y cuelga la jaula entre dos cuadros centrales del nido de cría para que mantenga temperatura y contacto con las nodrizas.",
+        "Hacia el día 10 conviene hacer una revisión rápida para eliminar posibles realeras de emergencia que las abejas hayan levantado sobre larvas jóvenes. Al llegar al día 21 o 24, comprueba que no quede ninguna celda operculada, libera a la reina y aplica el tratamiento de ácido oxálico por goteo o sublimación."
+      ],
+      "bullets": [
+        "Día 0: Localizar a la reina y confinarla en el centro del nido.",
+        "Día 10: Revisar y suprimir posibles celdas reales de reemplazo.",
+        "Día 22-24: Liberar a la reina y aplicar ácido oxálico con la colonia libre de cría."
+      ]
+    },
+    {
+      "id": "goteo-vs-sublimacion-post-enjaulado",
+      "heading": "Cómo rematar el tratamiento: ácido oxálico por sublimación o goteo",
+      "level": 2,
+      "paragraphs": [
+        "Con la colmena completamente libre de cría operculada, dispones de una ventana de oro de 48 horas antes de que la reina vuelva a poner huevos que serán operculados nueve días después. Tanto la sublimación de ácido oxálico dihidrato (2 gramos por cámara) como el goteo de solución azucarada al 3,5 % alcanzan eficacias superiores al 92 %.",
+        "La sublimación suele ser mejor tolerada por las abejas en verano con temperaturas altas, ya que no añade humedad al interior ni obliga a las obreras a limpiar jarabe ácido. Eso sí, exige usar mascarilla homologada con filtros para gases ácidos y partículas."
+      ]
+    },
+    {
+      "id": "beneficios-colaterales-abeja-invernal",
+      "heading": "Por qué este descanso mejora la generación de abejas de invierno",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de limpiar la colmena de varroa, la pausa de puesta de tres semanas ofrece un respiro metabólico a las nodrizas y corta el ciclo de transmisión de virus como el de las alas deformes. Cuando la reina es liberada en agosto y empieza a poner con fuerza, las nuevas larvas crecen en un ambiente prácticamente libre de ácaros.",
+        "Esas abejas nacidas entre finales de agosto y septiembre conformarán la población longeva de invierno, mucho más sana y con cuerpos grasos intactos para superar el frío hasta la primavera siguiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué material necesitas para aplicar el corte de cría con éxito",
+    "paragraphs": [
+      "Para ejecutar esta técnica biotécnica en tu apiario solo necesitas dos elementos bien elegidos: una jaula de confinamiento amplia con paso de nodrizas (tipo Scalvini, Chinesa amplia o módulo Nicot) y un equipo fiable para aplicar el ácido oxálico en el momento de la liberación.",
+      "Evita las jaulas diminutas de envío de reinas (tipo Benton) para periodos largos de 21 días, ya que impiden la movilidad mínima de la reina y aumentan el riesgo de rechazo o reemplazo al liberarla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede morir la reina durante los 21 días de enjaulado?",
+      "answer": "Si la jaula está bien colocada en el centro térmico del nido y tiene ranuras de 4,2 mm para que las obreras entren a alimentarla y acicalarla, la mortalidad es muy baja (inferior al 3-5 %). El mayor riesgo ocurre en jaulas demasiado estrechas o colocadas en cuadros laterales fríos."
+    },
+    {
+      "question": "¿Pierde mucha miel la colmena por hacer corte de cría?",
+      "answer": "Si se realiza justo al terminar la cosecha de verano, no pierdes producción; al contrario, las pecoreadoras alargan su vida al no tener que alimentar cría durante tres semanas y suelen acumular mejores reservas para el otoño."
+    },
+    {
+      "question": "¿Sirve el corte de cría para evitar por completo los acaricidas sintéticos?",
+      "answer": "Sí. Combinando un corte de cría estival con ácido oxálico y una posible sublimación invernal de repaso, muchos apicultores ecológicos y profesionales mantienen la varroa por debajo del umbral de daño durante años sin usar piretroides ni amitraz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "como-interpretar-graficas-bascula-sensor-colmena",
+    "inspeccion-termica-colmenas-invierno-sin-abrir"
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 88,
+  "slug": "varrox-12v-sublimador-acido-oxalico",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Sublimador Varrox 12V (Andermatt): Análisis Técnico",
+  "metaDescription": "Evaluamos el evaporador de cazoleta Varrox 12V: tiempos por colmena, consumo de batería, durabilidad y seguridad operativa.",
+  "primaryKeyword": "varrox 12v sublimador acido oxalico",
+  "secondaryKeywords": [
+    "varrox 12v sublimador acido oxalico amazon",
+    "varrox 12v sublimador acido oxalico opiniones",
+    "varrox 12v sublimador acido oxalico precio",
+    "andermatt varrox 12v apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar varrox 12v sublimador acido oxalico con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Andermatt Varrox 12V",
+    "Varrox Eddy",
+    "InstantVap 18V"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola / Sublimación",
+    "compatibility": "Langstroth, Dadant, Layens y núcleos (piquera >= 5,5 mm)",
+    "materialGrade": "Cazoleta de acero inoxidable y cableado de alta sección",
+    "idealScale": "Apiarios de 1 a 30 colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "10 min de lectura",
+  "wordCount": 1983,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sublimador Andermatt Varrox 12V es el estándar de cazoleta abierta para tratamientos con ácido oxálico dihidrato en colmenares pequeños y medianos. Conectado a una batería de 12 V (150 W, 12,5 A), vaporiza 2 gramos de cristales en unos 2 minutos y 30 segundos por colmena sin elevar la temperatura de la cámara de cría ni dañar a la reina. Su punto débil es la espera de enfriamiento entre colmenas si trabajas más de 25 unidades seguidas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Andermatt Varrox 12V frente a sublimadores inalámbricos",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Potencia",
+      "Tiempo por colmena",
+      "Enfriamiento entre dosis",
+      "Escala recomendada"
+    ],
+    "rows": [
+      [
+        "Andermatt Varrox 12V",
+        "Batería coche / AGM 12V (pinzas)",
+        "150 W (12,5 A)",
+        "2 min 30 s",
+        "Sí (inmersión en agua 10-15 s)",
+        "1 a 25 colmenas"
+      ],
+      [
+        "Andermatt Varrox Eddy",
+        "Batería Li-Ion 18V integrada",
+        "180 W aprox.",
+        "2 min 15 s",
+        "Moderado (cazoleta protegida)",
+        "5 a 40 colmenas"
+      ],
+      [
+        "InstantVap 18V",
+        "Batería taladro 18V (Makita/DeWalt/etc.)",
+        "250 W (PID digital)",
+        "25 - 30 s",
+        "No requiere enfriamiento",
+        "30 a 200+ colmenas"
+      ],
+      [
+        "Sublimador genérico 12V cazoleta",
+        "Batería 12V (pinzas)",
+        "120 - 150 W",
+        "3 - 4 min",
+        "Sí (lento, sin sellado térmico)",
+        "1 a 10 colmenas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Andermatt BioVet Varrox 12V Sublimador Original",
+      "badge": "Estándar de Fiabilidad 12V",
+      "bestFor": "Apicultores con 2 a 25 colmenas que buscan precisión suiza sin electrónica compleja",
+      "priceRange": "155 – 195 € / USD",
+      "keySpecs": [
+        "Resistencia encapsulada de 150 W a 12 V CC",
+        "Cazoleta de acero inoxidable de perfil bajo (5,5 mm de altura)",
+        "Cable de 3 metros con pinzas de batería robustas y cucharilla dosificadora de 1 g / 2 g"
+      ],
+      "pros": [
+        "Calentamiento homogéneo que evita quemar el oxálico en ácido fórmico ineficaz",
+        "Sin placas electrónicas ni sensores que fallen por humedad o propóleo",
+        "Cabe por piqueras estrechas sin retirar cuadros ni abrir la entretapa"
+      ],
+      "cons": [
+        "Exige transportar una batería de 12 V (AGM o coche) por el colmenar",
+        "Debes enfriar la cazoleta en un cubo de agua antes de cargar la siguiente dosis"
+      ],
+      "analysis": "El Varrox 12V de fabricación suiza lleva más de una década siendo la referencia en sublimación por cazoleta por una razón física muy simple: su resistencia tubular está calibrada para alcanzar el punto de sublimación del ácido oxálico (157 °C a 189 °C) de forma progresiva y estable. Mientras las copias económicas de 12 V sufren picos térmicos que descomponen parte del cristal en monóxido de carbono y vapor de agua, el Varrox genera una niebla blanca densa que recubre uniformemente a las abejas y los marcos. Su perfil plano de apenas 5,5 mm permite introducirlo por la piquera tras retirar el reductor, sellando el hueco con una tira de gomaespuma húmeda. Para apiarios de hasta veinte colmenas, el ritmo de trabajo con dos cubos de agua y una batería portátil de 45 Ah resulta cómodo, predecible y casi indestructible frente a golpes o caídas.",
+      "queryES": "Andermatt Varrox 12V sublimador acido oxalico apicultura",
+      "queryUS": "Andermatt Varrox oxalic acid vaporizer 12V"
+    },
+    {
+      "name": "Andermatt Varrox Eddy Sublimador a Batería",
+      "badge": "Evolución sin Cables",
+      "bestFor": "Colmenares de montaña o acceso difícil donde cargar batería de coche es inviable",
+      "priceRange": "340 – 390 € / USD",
+      "keySpecs": [
+        "Batería intercambiable de litio 18V 2.5Ah incluida",
+        "Autonomía aproximada de 12 a 15 tratamientos por carga",
+        "Ciclo automatizado con indicador LED de calentamiento y fin de sublimación"
+      ],
+      "pros": [
+        "Elimina por completo cables, pinzas y baterías pesadas de plomo",
+        "Botón de inicio con temporizador interno para no cronometrar a mano",
+        "Misma calidad de cazoleta y temperatura controlada que el modelo clásico"
+      ],
+      "cons": [
+        "Precio notablemente superior al modelo con pinzas",
+        "Usa batería propietaria en lugar de plataformas universales de herramientas"
+      ],
+      "analysis": "Si tu colmenar está en una ladera embarrada o debes caminar cien metros desde el vehículo, arrastrar una batería de plomo de 12 kilos arruina la jornada. El Varrox Eddy resuelve ese problema integrando un paquete de litio ligero directamente en el mango. Mantiene la cazoleta de inserción por piquera y añade un circuito de corte automático cuando completa el ciclo térmico, evitando descargas profundas accidentales. Aunque sigue siendo un equipo de cazoleta que requiere precaución al recargar, duplica la comodidad operativa en terrenos irregulares.",
+      "queryES": "Andermatt Varrox Eddy sublimador bateria apicultura",
+      "queryUS": "Varrox Eddy cordless oxalic acid vaporizer"
+    },
+    {
+      "name": "InstantVap 18V Sublimador Rápido PID",
+      "badge": "Alta Producción",
+      "bestFor": "Apiarios de más de 30 colmenas que necesitan sublimar en 25 segundos sin enfriar",
+      "priceRange": "390 – 460 € / USD",
+      "keySpecs": [
+        "Controlador digital PID regulado a 230 °C reales en cámara",
+        "Compatible con baterías de 18V-20V (Makita, DeWalt, Milwaukee, Bosch)",
+        "Dosificador superior por émbolo sin abrir la cámara caliente"
+      ],
+      "pros": [
+        "Sublima 2 g de ácido oxálico en 20 a 30 segundos por colmena",
+        "Trabajo continuo sin pausas de enfriamiento en cubo de agua",
+        "Minimiza la exposición del apicultor al vapor al dosificar por gravedad"
+      ],
+      "cons": [
+        "Requiere perforar un orificio de 7 mm en el fondo o usar adaptador de piquera",
+        "Inversión inicial alta para un apicultor con menos de diez colmenas"
+      ],
+      "analysis": "Cuando superas las treinta colmenas, el ciclo de 2,5 minutos más enfriamiento del Varrox 12V se convierte en un cuello de botella de varias horas. El InstantVap 18V cambia de arquitectura: calienta un bloque macizo de latón con control PID y recibe el oxálico desde un émbolo superior que sella la cámara al instante. En 25 segundos la dosis está dentro de la colmena y puedes pasar directamente a la siguiente. Es el salto lógico cuando la apicultura pasa de afición de fin de semana a producción semi-profesional.",
+      "queryES": "InstantVap 18V sublimador acido oxalico apicultura",
+      "queryUS": "InstantVap 18V cordless oxalic acid vaporizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-electrica-consumo-real",
+      "heading": "Arquitectura eléctrica y consumo real en el colmenar",
+      "level": 2,
+      "paragraphs": [
+        "El Andermatt Varrox 12V trabaja con una resistencia de 150 vatios alimentada a 12 voltios en corriente continua, lo que supone una demanda aproximada de 12,5 amperios durante los 150 segundos que dura cada ciclo. En términos prácticos, cada colmena consume alrededor de 0,52 amperios-hora (Ah). Una batería de coche estándar de 60 Ah en buen estado permite realizar entre 40 y 50 tratamientos sin caer por debajo del umbral de voltaje óptimo, siempre que no la descargues más allá del 50 % si es de plomo-ácido convencional.",
+        "Uno de los errores más frecuentes al usar este equipo es acoplarle alargadores finos o baterías viejas con sulfatación en los bornes. Si la tensión en la cazoleta cae de 12,4 V a 10,8 V bajo carga, el tiempo de sublimación se alarga hasta cuatro minutos y el cristal no termina de evaporarse por completo, dejando un residuo costroso en el platillo. Mantener las pinzas limpias y trabajar con el motor del vehículo encendido (o con una batería LiFePO4 de 12V 20Ah) garantiza que la resistencia entregue toda su potencia desde el segundo cero."
+      ],
+      "bullets": [
+        "Consumo por ciclo de 2,5 minutos: ~0,52 Ah reales.",
+        "Longitud del cable de serie: 3 metros con sección gruesa para evitar caídas de tensión.",
+        "Temperatura objetivo en cazoleta: rango de sublimación limpia sin pirólisis excesiva."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si notas que al minuto 2:30 todavía queda polvo blanco en la cazoleta al retirarla, no aumentes la dosis: revisa el voltaje de tu batería bajo carga o raspa los restos carbonizados de oxálico con un cepillo de latón antes de la siguiente colmena."
+      }
+    },
+    {
+      "id": "protocolo-operativo-tiempos-y-dosificacion",
+      "heading": "Protocolo operativo paso a paso y tiempos por colmena",
+      "level": 2,
+      "paragraphs": [
+        "La eficacia del Varrox 12V contra Varroa destructor depende de la hermeticidad de la cámara y del momento biológico de la colonia. La sublimación actúa exclusivamente sobre la varroa forética (la que viaja adherida a las abejas adultas), por lo que su mayor rendimiento —por encima del 94 % de caída— se logra en ausencia total de cría operculada, típicamente en invierno o tras un enjaulado programado de la reina.",
+        "Para operar de forma segura, coloca 2 gramos de ácido oxálico dihidrato (grado apícola autorizado en tu país) en la cazoleta fría, introdúcela centrada por la piquera evitando tocar cera caída o madera seca, y sella la abertura con un trapo húmedo o esponja densa. Conecta la pinza a la batería y cronometra exactamente 2 minutos y 30 segundos. Desconecta la pinza, espera 30 segundos adicionales con la cazoleta dentro para que termine de disipar el calor residual y extráela con cuidado para sumergir únicamente la parte metálica en un cubo de agua limpia durante 10 segundos antes de secarla y recargar."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de colmena",
+          "Dosis recomendada",
+          "Tiempo de conexión",
+          "Reposo tras desconexión"
+        ],
+        "rows": [
+          [
+            "Núcleo de 5 cuadros",
+            "1 gramo",
+            "2 min 00 s",
+            "20 segundos"
+          ],
+          [
+            "Cámara simple Langstroth / Dadant",
+            "2 gramos",
+            "2 min 30 s",
+            "30 segundos"
+          ],
+          [
+            "Doble cámara / colmena muy poblada",
+            "2 a 2,5 gramos",
+            "2 min 45 s",
+            "30 segundos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-personal-epp-y-mantenimiento",
+      "heading": "Seguridad respiratoria, riesgo de incendio y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "El vapor de ácido oxálico es altamente irritante para las vías respiratorias, las mucosas y la córnea. Nunca realices una sublimación confiando en colocarte a favor del viento: una racha imprevisible puede envolver tu cara en segundos. Es obligatorio equipar una semimáscara certificada con filtros combinados ABEK1P3 (o al menos FFP3 específico para vapores ácidos y partículas finas) junto con gafas de montura integral selladas y guantes resistentes a químicos.",
+        "En cuanto a la integridad de la colmena, la cazoleta supera los 200 °C en su base inferior. Si el fondo de la colmena acumula virutas de cera, propóleo suelto o restos de madera astillada, existe riesgo real de quemadura o ignición si la cazoleta apoya directamente sobre ellos. En colmenas de poliestireno (EPS), resulta imprescindible colocar una lámina metálica fina o bandeja de acero inoxidable en el suelo de la piquera antes de introducir el Varrox, evitando que el calor funda el polímero."
+      ],
+      "bullets": [
+        "Máscara obligatoria: filtros ABEK1P3 o P3 + protección ocular estanca.",
+        "Nunca sumerjas el mango ni la unión del cable en el agua de enfriamiento.",
+        "Limpia el platillo al finalizar la jornada para evitar que la humedad corroa los residuos ácidos."
+      ]
+    },
+    {
+      "id": "varrox-12v-vs-goteo-y-otros-sublimadores",
+      "heading": "Por qué elegir el Varrox 12V frente al goteo o sublimadores de tubo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos apicultores dudan entre aplicar el ácido oxálico mediante goteo con jarabe o invertir en un sublimador como el Varrox 12V. La ventaja decisiva de la sublimación frente al goteo radica en la tolerancia de la colonia ante tratamientos repetidos. El goteo solo debe aplicarse una vez por generación de abejas invernantes porque la ingestión de jarabe ácido acorta la vida de las obreras si se repite en exceso. En cambio, la sublimación permite ejecutar series de tres o cuatro aplicaciones espaciadas cada 5 a 7 días cuando hay algo de cría operculada, sin afectar la vitalidad de la reina ni el consumo invernal.",
+        "Frente a los sublimadores improvisados con calentadores de bujía diésel o tubos de cobre acoplados a sopletes de butano, el Varrox 12V ofrece repetibilidad térmica. Un soplete de gas supera fácilmente los 300 °C, destruyendo la molécula del ácido oxálico antes de que alcance el racimo de abejas y generando un falso sentimiento de protección que acaba en colapsos de colmenas en otoño."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si el Andermatt Varrox 12V encaja en tu apiario",
+    "paragraphs": [
+      "El Varrox 12V es la compra más sensata si gestionas entre 2 y 25 colmenas ubicadas en un terreno accesible en vehículo o si dispones de una batería portátil LiFePO4 de 12 V y 15 a 20 Ah que pesa apenas 2,5 kilos. Su diseño sin electrónica sensible lo convierte en una herramienta para diez o quince temporadas con un mantenimiento mínimo.",
+      "Por el contrario, si tu colmenar supera las 35 colmenas o realizas trashumancia intensiva donde cada minuto cuenta, el tiempo de calentamiento y enfriamiento del sistema de cazoleta abierta te resultará lento; en ese escenario conviene dar el salto directo a un sublimador de inyección continua con control PID como el InstantVap 18V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el Varrox 12V en colmenas con suelo sanitario de malla metálica?",
+      "answer": "Sí, pero debes cerrar completamente la bandeja inferior (el tablero de diagnóstico) durante el tratamiento y dejarla sellada al menos 15 minutos después de retirar el sublimador para que la nube de cristales no escape por debajo de la colmena."
+    },
+    {
+      "question": "¿Qué tipo de batería necesito para alimentar el Varrox 12V?",
+      "answer": "Cualquier batería de 12 V capaz de entregar 15 amperios continuos sirve: la batería del coche (preferiblemente con el motor al ralentí si haces más de 15 colmenas), una batería AGM de 12 V 18-45 Ah o una batería LiFePO4 de 12 V 20 Ah."
+    },
+    {
+      "question": "¿Cuántos tratamientos soporta la resistencia original del Varrox?",
+      "answer": "Con un uso correcto —enfriando solo la cazoleta en agua y sin golpear la resistencia en caliente—, el elemento calefactor original de Andermatt supera con facilidad los 1.000 ciclos de sublimación sin perder potencia."
+    }
+  ],
+  "relatedSlugs": [
+    "acido-oxalico-apicultura-goteo-vs-sublimacion",
+    "como-medir-infestacion-varroa-lavado-alcohol",
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas"
+  ]
+}

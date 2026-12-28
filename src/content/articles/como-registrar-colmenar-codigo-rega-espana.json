@@ -1,0 +1,192 @@
+{
+  "id": 35,
+  "slug": "como-registrar-colmenar-codigo-rega-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "negocio-kits-rentabilidad",
+  "title": "Cómo Dar de Alta un Colmenar y Obtener Código REGA en España",
+  "metaDescription": "Requisitos de apicultura de autoconsumo vs profesional, libro de explotación, seguro de responsabilidad civil y declaración censal anual.",
+  "primaryKeyword": "como registrar colmenar codigo rega espana",
+  "secondaryKeywords": [
+    "como registrar colmenar codigo rega espana guia",
+    "como registrar colmenar codigo rega espana paso a paso",
+    "como registrar colmenar codigo rega espana consejos",
+    "apicultura como registrar colmenar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como registrar colmenar codigo rega espana con datos reales.",
+  "amazonBrandsModels": [
+    "Hoover Hives HH10-2D1M",
+    "Humble Bee 430"
+  ],
+  "apiarySpecBadge": {
+    "category": "Normativa y Gestión",
+    "compatibility": "Real Decreto 209/2002 y normativa autonómica en España",
+    "materialGrade": "Registro REGA, Libro de Explotación y Cartel Identificativo",
+    "idealScale": "Autoconsumo (1-15 colmenas) y Profesional"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para registrar un colmenar y obtener tu código REGA en España debes acudir a la Oficina Comarcal Agraria (OCA) o sede electrónica de tu comunidad autónoma antes de instalar las abejas, presentar las coordenadas exactas del asentamiento cumpliendo las distancias legales del Real Decreto 209/2002, contar con autorización del propietario del terreno y solicitar el Libro de Registro de Explotación Apícola.",
+  "products": [
+    {
+      "name": "Hoover Hives HH10-2D1M",
+      "badge": "Colmena Reglamentaria",
+      "bestFor": "Iniciar un primer colmenar legal con formato estándar identificable",
+      "priceRange": "185 – 230 € / USD",
+      "keySpecs": [
+        "Cámara Langstroth de 10 cuadros en madera tratada con cera",
+        "Superficie lisa ideal para grabar a fuego el código REGA",
+        "Incluye alza melaria, excluidor y base ventilada"
+      ],
+      "pros": [
+        "Madera limpia que facilita el marcado obligatorio del código de explotación",
+        "Listas para recibir núcleos comprados con guía sanitaria",
+        "Incluye componentes esenciales para arrancar el primer año"
+      ],
+      "cons": [
+        "Requiere montaje previo antes de instalar los enjambres",
+        "Debes añadir placa identificativa externa en el colmenar"
+      ],
+      "analysis": "La normativa española exige que cada colmena esté identificada de forma indeleble con el código de explotación REGA en un lugar visible. Una caja de madera maciza bañada en cera como la Hoover Hives HH10-2D1M permite estampar el código con marcador de fuego o pintura acrílica resistente nada más montarla, cumpliendo desde el primer día con las inspecciones de la OCA.",
+      "queryES": "colmena langstroth completa madera 10 cuadros",
+      "queryUS": "Hoover Hives HH10-2D1M 10 Frame Beehive"
+    },
+    {
+      "name": "Humble Bee 430",
+      "badge": "Equipo Seguro",
+      "bestFor": "Trabajar tu nuevo asentamiento con protección ventilada homologada",
+      "priceRange": "115 – 145 € / USD",
+      "keySpecs": [
+        "Malla tricapa ventilada de alta resistencia",
+        "Velo desmontable de alta visibilidad",
+        "Cremalleras reforzadas y bolsillos para herramientas"
+      ],
+      "pros": [
+        "Protección fiable desde la primera visita al colmenar",
+        "Permite trabajar cómodo en veranos calurosos",
+        "Amplia gama de tallas disponibles"
+      ],
+      "cons": [
+        "No incluye guantes ni ahumador",
+        "Requiere lavado en frío sin suavizante"
+      ],
+      "analysis": "Una vez tramitado el alta REGA y antes de recibir tus primeros núcleos con certificado sanitario, necesitarás un equipo de protección fiable como el traje Humble Bee 430 para realizar el trasvase e inspecciones periódicas sin sustos ni picaduras evitables.",
+      "queryES": "traje apicultor ventilado profesional humble bee",
+      "queryUS": "Humble Bee 430 Ventilated Beekeeping Suit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "es-obligatorio-rega-una-colmena",
+      "heading": "¿Es obligatorio el código REGA aunque tengas una sola colmena?",
+      "level": 2,
+      "paragraphs": [
+        "Sí. En España no existe exención por tener pocas colmenas: desde la primera colmena es obligatorio estar dado de alta en el Registro General de Explotaciones Ganaderas (REGA). La ley distingue entre explotaciones de autoconsumo (habitualmente hasta 15 colmenas, sin comercialización de miel o productos apícolas) y explotaciones profesionales o no autoconsumo, pero ambas requieren código REGA.",
+        "Tener el colmenar legalizado no es un mero trámite burocrático: sin código REGA ningún criador autorizado puede venderte núcleos con guía sanitaria, no puedes contratar un seguro de responsabilidad civil específico para abejas y te expones a sanciones administrativas graves además de la inmovilización o retirada del colmenar ante cualquier denuncia vecinal."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Antes de comprar las cajas o el primer enjambre, comprueba la parcela en el visor SIGPAC y consulta en tu Oficina Comarcal Agraria (OCA) si existe algún otro colmenar registrado cerca. Las distancias mínimas entre asentamientos varían según tu comunidad autónoma."
+      }
+    },
+    {
+      "id": "distancias-legales-ubicacion-colmenar",
+      "heading": "Distancias mínimas de seguridad según el Real Decreto 209/2002",
+      "level": 2,
+      "paragraphs": [
+        "La norma estatal base (Real Decreto 209/2002, de ordenación de las explotaciones apícolas) fija las distancias mínimas desde el colmenar hasta núcleos urbanos, viviendas, carreteras y caminos para evitar molestias por picaduras. Además, algunas comunidades autónomas añaden distancias mínimas entre colmenares vecinos según el número de colmenas.",
+        "Estas distancias pueden reducirse hasta un 50 % (o incluso un 75 % en ciertos supuestos autonómicos) si el asentamiento cuenta con una cerca o seto vegetal denso de al menos 2 metros de altura situado frente a las piqueras que obligue a las abejas a elevar el vuelo por encima de las personas y vehículos."
+      ],
+      "table": {
+        "headers": [
+          "Elemento próximo",
+          "Distancia mínima general (RD 209/2002)",
+          "Con seto o muro de >= 2 m (reducción)"
+        ],
+        "rows": [
+          [
+            "Cascos urbanos y establecimientos colectivos",
+            "400 metros",
+            "Hasta 100 - 200 m (según normativa autonómica)"
+          ],
+          [
+            "Viviendas rurales aisladas e instalaciones pecuarias",
+            "100 metros",
+            "Hasta 25 - 50 m"
+          ],
+          [
+            "Carreteras nacionales y autonómicas",
+            "200 metros",
+            "Hasta 50 - 100 m"
+          ],
+          [
+            "Carreteras comarcales y caminos vecinales",
+            "50 / 25 metros",
+            "Hasta 12,5 - 25 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "documentacion-paso-a-paso-oca",
+      "heading": "Documentación y pasos para tramitar el alta en la OCA",
+      "level": 2,
+      "paragraphs": [
+        "El trámite se realiza ante la Consejería de Agricultura o Ganadería de tu comunidad autónoma, ya sea de forma presencial en la OCA correspondiente a la ubicación del terreno o mediante certificado digital en la sede electrónica regional. El proceso suele tardar entre una y cuatro semanas hasta recibir la resolución con tu número REGA definitivo.",
+        "Junto con el formulario oficial de solicitud de alta de explotación apícola, deberás aportar tu DNI, la referencia catastral y coordenadas poligonales o geográficas (UTM/ETRS89) del terreno, y el título de propiedad o un contrato/autorización por escrito del dueño de la finca donde se indique que cede el uso para instalar colmenas."
+      ],
+      "bullets": [
+        "Solicita el Libro de Registro de Explotación Apícola (físico o electrónico) para anotar movimientos y tratamientos.",
+        "Coloca en un lugar bien visible del colmenar un cartel metálico o plástico con la advertencia «Abejas» y tu código REGA.",
+        "Marca cada colmena de forma indeleble (hierro candente, pintura o chapa) con el mismo código antes de instalarlas."
+      ]
+    },
+    {
+      "id": "seguro-responsabilidad-civil-asociaciones",
+      "heading": "Seguro de responsabilidad civil y asociaciones apícolas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Real Decreto estatal no impone en todos los casos un seguro obligatorio para autoconsumo, en la práctica resulta imprescindible y muchas comunidades autónomas o contratos de cesión de fincas lo exigen expresamente. Un incidente con abejas cerca de un senderista o de ganado vecino puede generar reclamaciones económicas muy serias.",
+        "La vía más económica y práctica para un principiante es asociarse a una agrupación apícola provincial o ADS (Agrupación de Defensa Sanitaria). Por una cuota anual reducida (habitualmente entre 30 y 70 € según el número de colmenas), suelen incluir el seguro de responsabilidad civil, asesoramiento veterinario para los tratamientos obligatorios contra la varroa y ayuda directa con el papeleo del REGA."
+      ]
+    },
+    {
+      "id": "obligaciones-anuales-censo-tratamientos",
+      "heading": "Obligaciones anuales tras recibir tu código REGA",
+      "level": 2,
+      "paragraphs": [
+        "Una vez dado de alta, el mantenimiento legal del colmenar es muy sencillo pero obligatorio cada año. Entre el 1 de enero y antes del 1 de marzo debes presentar la declaración censal anual comunicando cuántas colmenas vivas tienes en esa fecha (incluso si sigues teniendo las mismas o si has sufrido bajas invernales).",
+        "Asimismo, la normativa sanitaria obliga a aplicar al menos un tratamiento anual autorizado contra la varroosis (habitualmente en otoño o según el calendario de tu ADS) y anotar la fecha, el nombre comercial del medicamento, el lote y la receta veterinaria en el Libro de Explotación. Si algún día decides vender miel en tarros etiquetados, además del REGA necesitarás registro sanitario de sala de extracción y alta fiscal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener colmenas de autoconsumo en el jardín de mi casa en suelo urbano?",
+      "answer": "En la inmensa mayoría de municipios españoles no es legal instalar colmenas en suelo urbano por la distancia mínima de 400 metros a cascos urbanos y las ordenanzas municipales sobre animales. Siempre debe ubicarse en suelo rústico respetando las distancias a viviendas."
+    },
+    {
+      "question": "¿Cuánto cuesta dar de alta un colmenar en el REGA?",
+      "answer": "El trámite administrativo ante la comunidad autónoma es gratuito o conlleva una tasa mínima simbólica según la región (entre 0 y 25 €). El coste real asociado suele ser únicamente el cartel identificativo, el libro de registro y el seguro de responsabilidad civil."
+    },
+    {
+      "question": "¿Cuántas colmenas puedo tener en régimen de autoconsumo sin ser autónomo?",
+      "answer": "La legislación apícola fija el límite de autoconsumo en un máximo de 15 colmenas por titular. Con 15 o menos colmenas puedes producir miel para consumo propio y familiar sin darte de alta como profesional, pero no puedes vender esa miel legalmente al público."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-apicultura-completos",
+    "mejores-libros-manuales-apicultura-espanol",
+    "cuantos-kilos-miel-produce-colmena-al-ano",
+    "es-rentable-la-apicultura-ganancias-por-colmena"
+  ]
+}

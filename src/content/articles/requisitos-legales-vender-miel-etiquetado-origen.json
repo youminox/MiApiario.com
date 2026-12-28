@@ -1,0 +1,203 @@
+{
+  "id": 119,
+  "slug": "requisitos-legales-vender-miel-etiquetado-origen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "negocio-kits-rentabilidad",
+  "title": "Normativa de Etiquetado y Requisitos Legales para Vender Miel",
+  "metaDescription": "Nueva exigencia de porcentajes de país de origen en Europa, lote, peso neto, registro sanitario y cómo diseñar etiquetas conformes.",
+  "primaryKeyword": "requisitos legales etiquetado vender miel origen",
+  "secondaryKeywords": [
+    "requisitos legales etiquetado vender miel origen guia",
+    "requisitos legales etiquetado vender miel origen paso a paso",
+    "requisitos legales etiquetado vender miel origen consejos",
+    "apicultura requisitos legales etiquetado"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver requisitos legales etiquetado vender miel origen con datos reales.",
+  "amazonBrandsModels": [
+    "Brother QL-800",
+    "Tarros Hexagonales 500g"
+  ],
+  "apiarySpecBadge": {
+    "category": "Normativa y Comercialización",
+    "compatibility": "UE (Directiva Miel) / España / LATAM",
+    "materialGrade": "Etiquetado alimentario conforme",
+    "idealScale": "Venta directa, mercadillos y retail"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para vender miel legalmente necesitas cumplir con el etiquetado obligatorio: denominación de venta, lista de países de origen con porcentajes exactos si hay mezcla (bajo la nueva Directiva de la Miel en la UE), cantidad neta en gramos o kilogramos, fecha de consumo preferente, número de lote, nombre y dirección del operador, y número de registro sanitario (RGSEAA en España o equivalente local). Además, envasar en sala autorizada evita sanciones.",
+  "products": [
+    {
+      "name": "Brother QL-800 Impresora Térmica de Etiquetas",
+      "badge": "Más práctica para lotes",
+      "bestFor": "Imprimir lotes, fechas y origen variable sin tinta",
+      "priceRange": "85 – 120 € / USD",
+      "keySpecs": [
+        "Impresión térmica bicolor (negro y rojo) en rollos DK",
+        "Resolución de 300 x 600 ppp apta para códigos de barras",
+        "Velocidad de hasta 93 etiquetas por minuto"
+      ],
+      "pros": [
+        "Permite cambiar el número de lote y origen floral en segundos",
+        "Sin cartuchos de tinta que se sequen entre cosechas",
+        "Compatible con etiquetas continuas para precintos de garantía"
+      ],
+      "cons": [
+        "Los rollos térmicos directos se oscurecen si el tarro recibe sol directo",
+        "Requiere etiquetas de papel o film DK específicas"
+      ],
+      "analysis": "Para el apicultor que comercializa entre 100 y 2,000 tarros por temporada, encargar tiradas en imprenta para cada floración y lote resulta costoso e inflexible. La Brother QL-800 resuelve este cuello de botella permitiendo diseñar una plantilla base en P-touch Editor y actualizar únicamente el lote, el peso neto o el porcentaje de origen antes de cada envasado. Su corte automático facilita añadir bandas de garantía sobre la tapa.",
+      "queryES": "Brother QL-800 impresora etiquetas",
+      "queryUS": "Brother QL-800 label printer"
+    },
+    {
+      "name": "Pack de Tarros Hexagonales de Cristal 500 g con Tapa Twist-Off",
+      "badge": "Estándar de venta directa",
+      "bestFor": "Presentación comercial de miel cruda con cierre hermético",
+      "priceRange": "24 – 38 € / USD (pack 24 uds)",
+      "keySpecs": [
+        "Vidrio alimentario transparente de 380 ml (aprox. 500 g de miel)",
+        "Tapa metálica Twist-Off TO-63 libre de BPA",
+        "Caras planas ideales para adherir etiquetas frontales y precintos"
+      ],
+      "pros": [
+        "Las caras hexagonales facilitan pegar etiquetas rectas sin arrugas",
+        "Peso neto redondo (500 g) muy demandado en mercados locales",
+        "Cierre hermético que frena la absorción de humedad ambiental"
+      ],
+      "cons": [
+        "Mayor fragilidad en envíos postales si no se embalan con separadores",
+        "La boca TO-63 es ligeramente más estrecha que en tarros cilíndricos de 1 kg"
+      ],
+      "analysis": "La elección del envase condiciona directamente la legibilidad de la etiqueta legal. Los tarros hexagonales de 500 gramos ofrecen seis caras planas que evitan burbujas de aire al aplicar adhesivos impresos en casa, manteniendo un frente limpio para la marca y una cara posterior para los datos obligatorios, el código de barras y el registro sanitario.",
+      "queryES": "tarros cristal hexagonales miel 500g",
+      "queryUS": "hexagon glass honey jars 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elementos-obligatorios-etiqueta-miel",
+      "heading": "Los siete datos obligatorios en la etiqueta de cualquier tarro de miel",
+      "level": 2,
+      "paragraphs": [
+        "La normativa alimentaria exige que el consumidor reciba información clara, indeleble y legible en el mismo campo visual para los datos clave. En la Unión Europea se aplica el Reglamento (UE) 1169/2011 junto con la Directiva de la Miel revisada en 2024, mientras que en Latinoamérica rigen reglamentos técnicos equivalentes como la NOM-145-SCFI en México, el Código Alimentario Argentino o la Resolución 2674 en Colombia.",
+        "El tamaño de letra mínimo para la información obligatoria es de 1,2 mm de altura de la x (o 0,9 mm si la superficie mayor del envase es inferior a 80 cm²). Omitir el lote o expresar el peso en mililitros en lugar de gramos constituye una infracción frecuente en inspecciones de mercados municipales."
+      ],
+      "table": {
+        "headers": [
+          "Dato obligatorio",
+          "Formato correcto",
+          "Error habitual a evitar"
+        ],
+        "rows": [
+          [
+            "Denominación de venta",
+            "Miel / Miel de flores / Miel de bosque",
+            "Llamar 'miel pura orgánica' sin certificación"
+          ],
+          [
+            "País de origen",
+            "España (o lista en orden decreciente con %)",
+            "Poner solo 'Envasado en España' sin origen"
+          ],
+          [
+            "Cantidad neta",
+            "500 g o 1 kg (en masa, nunca volumen)",
+            "Indicar 370 ml en lugar de gramos"
+          ],
+          [
+            "Consumo preferente",
+            "Consumir preferentemente antes del fin de: MM/AAAA",
+            "Usar 'fecha de caducidad'"
+          ],
+          [
+            "Lote de trazabilidad",
+            "L-2027-08 (puede coincidir con fecha si lleva día)",
+            "Omitirlo en ventas de mercadillo"
+          ],
+          [
+            "Operador y registro",
+            "Nombre, dirección postal y RGSEAA",
+            "Poner solo un teléfono o perfil social"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nueva-normativa-pais-origen-porcentajes",
+      "heading": "El cambio clave en la Unión Europea: porcentajes exactos de origen",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, las grandes envasadoras podían utilizar fórmulas genéricas como 'Mezcla de mieles de la UE y no procedentes de la UE', lo que ocultaba la proporción real de miel importada. La modificación de la Directiva (UE) 2024/1438 elimina esa ambigüedad y obliga a indicar todos los países de origen en el campo visual principal, en orden decreciente de peso.",
+        "Además, cada país debe ir acompañado del porcentaje exacto que representa en la mezcla, con una tolerancia máxima del 5 % por cada origen individual. Para el apicultor local que envasa su propia cosecha monofloral o multifloral, esta norma supone una ventaja competitiva enorme: basta con indicar 'Origen: España (100 %)' de forma visible en el frontal."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Aunque vendas miel sin mezclar de un solo colmenar, especifica el país de origen en el frontal junto a la denominación de venta. Si añades el origen floral (por ejemplo, 'Miel de Romero'), asegúrate de contar con un análisis polínico que lo respalde en caso de inspección."
+      }
+    },
+    {
+      "id": "registro-sanitario-venta-directa",
+      "heading": "Registro sanitario, sala de extracción y venta directa de pequeñas cantidades",
+      "level": 2,
+      "paragraphs": [
+        "Etiquetar bien no sirve de nada si la miel se extrae en una cocina doméstica sin autorización. En España, toda explotación apícola debe estar dada de alta en el REGA (Registro General de Explotaciones Ganaderas) con su código de explotación asignado antes de mover colmenas o comercializar producto.",
+        "Para vender a tiendas, restaurantes o por internet es obligatorio contar con el Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA) o envasar en una sala de extracción comunitaria o cooperativa que ceda sus instalaciones y figure como envasador en la etiqueta. Algunas comunidades autónomas contemplan exenciones de venta directa al consumidor final de pequeñas cantidades (habitualmente hasta 2.500 kg anuales), pero incluso en ese régimen debes entregar producto trazable y correctamente etiquetado."
+      ],
+      "bullets": [
+        "Alta en el REGA y libro de registro apícola actualizado con tratamientos veterinarios.",
+        "Sala de extracción con paredes lavables, agua potable, acero inoxidable alimentario y control de plagas.",
+        "Boletín de análisis básico de humedad (< 20 % según norma, ideal < 18,5 %) e HMF (< 40 mg/kg).",
+        "Seguro de responsabilidad civil alimentaria si vendes en ferias, mercados o comercio electrónico."
+      ]
+    },
+    {
+      "id": "alegaciones-prohibidas-en-etiquetas",
+      "heading": "Declaraciones prohibidas y términos que atraen sanciones",
+      "level": 2,
+      "paragraphs": [
+        "Muchos productores bienintencionados incluyen reclamos comerciales que contravienen el Reglamento de Declaraciones Nutricionales y de Propiedades Saludables. La miel es un alimento único y, por definición legal, no puede llevar aditivos ni azúcares añadidos; por ello, escribir '100 % natural sin conservantes' se considera publicidad engañosa al atribuir como exclusivo algo que es obligatorio para toda miel.",
+        "Tampoco se permite atribuir propiedades medicinales o curativas en la etiqueta, como 'cura la tos', 'antibiótico natural' o 'alivia las alergias estacionales'. Del mismo modo, el término 'ecológico' o 'bio' está estrictamente reservado a explotaciones certificadas por un organismo de control autorizado que cumplan los radios de pecoreo libre de cultivos convencionales."
+      ]
+    },
+    {
+      "id": "trazabilidad-y-diseno-practico-etiqueta",
+      "heading": "Cómo estructurar la etiqueta para cumplir la ley sin saturar el diseño",
+      "level": 2,
+      "paragraphs": [
+        "La solución más limpia para un tarro de 500 g o 1 kg consiste en dividir la información en dos áreas: una etiqueta frontal de marca (con el nombre del apiario, denominación de venta, peso neto y origen) y una contraetiqueta o faldón lateral con el lote, consumo preferente, consejos de conservación ('conservar en lugar fresco y seco, la cristalización es un proceso natural') y datos del envasador.",
+        "Para garantizar que nadie abra el tarro en el lineal antes de la compra, añade un precinto de garantía vertical que una la tapa metálica con el hombro del cristal. Imprimir el lote y la fecha en esa misma banda o en la contraetiqueta térmica agiliza el trabajo en la sala de envasado y deja constancia clara de la trazabilidad ante cualquier alerta alimentaria."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La miel tiene fecha de caducidad obligatoria en la etiqueta?",
+      "answer": "No. Por su baja actividad de agua y pH ácido, la miel no caduca desde el punto de vista microbiológico si está bien envasada. Legalmente debe llevar fecha de duración mínima con la fórmula 'Consumir preferentemente antes del fin de:' seguida de mes y año (habitualmente dos años tras el envasado)."
+    },
+    {
+      "question": "¿Puedo poner 'Miel Cruda' en la etiqueta legalmente?",
+      "answer": "Sí, siempre que la miel no haya sido sometida a pasteurización ni a calentamiento por encima de 40-42 °C ni filtrada a presión que elimine el polen. Se considera una mención informativa veraz sobre el proceso, aunque no sustituye a la denominación legal de 'Miel'."
+    },
+    {
+      "question": "¿Es obligatorio incluir tabla nutricional en los tarros de miel?",
+      "answer": "En la Unión Europea, los alimentos compuestos por un solo ingrediente (como la miel sin añadidos) están exentos de incluir información nutricional obligatoria, salvo que el productor incluya alguna declaración nutricional o de propiedades saludables autorizada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-apicultura-completos",
+    "mejores-libros-manuales-apicultura-espanol",
+    "cuantos-kilos-miel-produce-colmena-al-ano",
+    "es-rentable-la-apicultura-ganancias-por-colmena"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 190,
+  "slug": "plantas-flores-meliferas-calendario-floracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "negocio-kits-rentabilidad",
+  "title": "Principales Floraciones Melíferas: Romero, Azahar, Lavanda y Más",
+  "metaDescription": "Potencial en kilos por hectárea, meses de néctar y polen, y cómo mapear un radio de 3 km alrededor de tu colmenar.",
+  "primaryKeyword": "plantas flores meliferas calendario floracion miel",
+  "secondaryKeywords": [
+    "plantas flores meliferas calendario floracion miel guia",
+    "plantas flores meliferas calendario floracion miel paso a paso",
+    "plantas flores meliferas calendario floracion miel consejos",
+    "apicultura plantas flores meliferas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver plantas flores meliferas calendario floracion miel con datos reales.",
+  "amazonBrandsModels": [
+    "Hoover Hives HH10-2D1M",
+    "BroodMinder-W"
+  ],
+  "apiarySpecBadge": {
+    "category": "Botánica Apícola",
+    "compatibility": "Radio de pecoreo 1,5 – 3 km",
+    "materialGrade": "Calendario Néctar y Polen",
+    "idealScale": "Planificación de asentamientos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1132,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La productividad de un colmenar depende de la sucesión continua de floraciones dentro de un radio de 2 a 3 km: polen temprano en febrero-marzo (almendro, sauce), mieladas principales de primavera (romero, azahar, colza, cantueso), picos de verano (lavanda, tomillo, castaño, girasol) y reservas de otoño (brezo, madroño, hiedra). Mapear el potencial melífero evita baches de hambre y permite cosechar mieles monoflorales.",
+  "products": [
+    {
+      "name": "BroodMinder-W Báscula de Colmena para Medir Flujos de Néctar",
+      "badge": "Control de Mieladas",
+      "bestFor": "Saber qué día exacto empieza y termina cada floración en tu comarca",
+      "priceRange": "180 – 240 € / USD",
+      "keySpecs": [
+        "Registro horario de ganancia o pérdida de peso en gramos/kilos",
+        "App móvil con gráficas históricas por temporada",
+        "Instalación rápida bajo colmenas estándar sin cableado"
+      ],
+      "pros": [
+        "Detecta cuándo entra néctar fuerte (+1 a +3 kg/día) para añadir alzas a tiempo",
+        "Muestra el bache estival exacto en que la colmena empieza a consumir reservas",
+        "Ayuda a decidir la fecha óptima de trashumancia o cosecha"
+      ],
+      "cons": [
+        "Requiere smartphone cerca para sincronizar salvo que compres el hub celular",
+        "Mide una colmena testigo que representa al grupo"
+      ],
+      "analysis": "Conocer el calendario teórico de floración en tu región es el punto de partida, pero la lluvia y las heladas mueven las fechas hasta tres semanas cada año. Colocar una báscula registradora BroodMinder-W bajo una colmena fuerte testigo te permite ver en tu teléfono el momento exacto en que se dispara la entrada de néctar de romero o lavanda y cuándo se corta el flujo para retirar alzas antes del pillaje.",
+      "queryES": "BroodMinder-W bascula colmena apicultura",
+      "queryUS": "BroodMinder-W beehive scale monitoring"
+    },
+    {
+      "name": "Hoover Hives HH10-2D1M Colmena Langstroth Completa Encerada",
+      "badge": "Expansión para Mieladas Fuertes",
+      "bestFor": "Aprovechar floraciones intensas de primavera-verano con doble cámara y alza",
+      "priceRange": "240 – 320 € / USD",
+      "keySpecs": [
+        "Madera de abeto impregnada por inmersión en cera de abejas 100 %",
+        "Incluye 2 cámaras profundas, 1 alza melaria media y excluidor",
+        "Uniones cola de milano para máxima durabilidad exterior"
+      ],
+      "pros": [
+        "Lista para instalar en el campo sin necesidad de pintar con químicos",
+        "Capacidad amplia para albergar colonias populosas en picos de floración",
+        "Buena protección térmica frente al sol de verano"
+      ],
+      "cons": [
+        "Requiere montaje inicial de las cajas y cuadros",
+        "Con dos cámaras llenas resulta pesada para mover montada"
+      ],
+      "analysis": "Una floración abundante de azahar, eucalipto o lavanda de apenas 20 días puede desperdiciarse si la colonia no tiene volumen suficiente para deshidratar el néctar fresco (que llega con un 60–75 % de agua). Contar con colmenas bien dimensionadas como la Hoover Hives HH10-2D1M permite añadir alzas melarias a tiempo y evitar el bloqueo del nido de cría.",
+      "queryES": "Hoover Hives colmena Langstroth 10 cuadros encerada",
+      "queryUS": "Hoover Hives HH10-2D1M Langstroth beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "radio-de-pecoreo-y-eficiencia",
+      "heading": "La regla de los 3 kilómetros y el coste energético del vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una pecoreadora puede volar hasta 5 o 6 kilómetros en caso de necesidad extrema, la apicultura rentable ocurre dentro de los primeros 1.500 metros alrededor del colmenar. A partir de los 2,5 kilómetros, la abeja consume en combustible (néctar) casi tanta energía durante el trayecto de ida y vuelta como la que logra transportar en su buche melario.",
+        "Por eso, al evaluar una finca nueva, traza un círculo de 1,5 km y otro de 3 km sobre un mapa satelital y comprueba no solo qué plantas florecen, sino si hay masa suficiente (hectáreas continuas de monte bajo, frutales o praderas) para alimentar a diez, veinte o cincuenta colmenas."
+      ]
+    },
+    {
+      "id": "calendario-principales-especies-meliferas",
+      "heading": "Calendario de las principales floraciones melíferas y su potencial",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume las especies más productivas en clima mediterráneo, continental y templado, diferenciando su aporte principal de néctar o polen y la ventana habitual de floración."
+      ],
+      "table": {
+        "headers": [
+          "Especie / Floración",
+          "Meses clave",
+          "Aporte principal",
+          "Potencial aprox. (kg/ha)",
+          "Tipo de miel"
+        ],
+        "rows": [
+          [
+            "Almendro / Sauce",
+            "Feb – Mar",
+            "Polen temprano + néctar ligero",
+            "20 – 40 kg/ha",
+            "Arranque de cría primaveral"
+          ],
+          [
+            "Romero (Rosmarinus)",
+            "Feb – Abr (y otoño)",
+            "Néctar alto + polen medio",
+            "80 – 150 kg/ha",
+            "Clara, fina, cristalización rápida"
+          ],
+          [
+            "Azahar (Cítricos)",
+            "Abr – May",
+            "Néctar muy abundante",
+            "100 – 200 kg/ha",
+            "Muy aromática, ámbar claro"
+          ],
+          [
+            "Tomillo / Cantueso",
+            "May – Jun",
+            "Néctar concentrado",
+            "60 – 120 kg/ha",
+            "Aromática intensa, ámbar"
+          ],
+          [
+            "Lavanda / Espliego",
+            "Jun – Jul",
+            "Néctar abundante",
+            "100 – 250 kg/ha",
+            "Dorada, aroma floral persistente"
+          ],
+          [
+            "Castaño",
+            "Jun – Jul",
+            "Polen abundante + néctar/mielato",
+            "80 – 180 kg/ha",
+            "Oscura, amaderada, rica en minerales"
+          ],
+          [
+            "Brezo (Calluna / Erica)",
+            "Ago – Oct",
+            "Néctar + polen de invernada",
+            "70 – 150 kg/ha",
+            "Oscura, espesa, muy antioxidante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "importancia-del-polen-antes-del-nectar",
+      "heading": "Sin polen previo no hay abejas para aprovechar el néctar",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al estudiar un paraje es fijarse únicamente en las plantas productoras de néctar. De nada sirve llevar colmenas a un campo espectacular de lavanda en junio si durante abril y mayo no hubo diversidad de polen silvestre (diente de león, jaras, leguminosas, crucíferas) para que las nodrizas críen miles de obreras jóvenes.",
+        "Las pecoreadoras que recogen una mielada viven apenas 35 a 45 días. Necesitas floraciones escalonadas de polen multifloral seis semanas antes de tu cosecha principal para que el colmenar llegue con 40.000 o 50.000 obreras por caja."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si tienes terreno propio alrededor de un colmenar estante, siembra franjas escalonadas de facelia (Phacelia tanacetifolia), borraja y trébol blanco para cubrir los baches de sequía entre finales de primavera y verano."
+      }
+    },
+    {
+      "id": "factores-climaticos-que-cortan-el-nectar",
+      "heading": "Por qué una floración abundante a veces no da ni un kilo de miel",
+      "level": 2,
+      "paragraphs": [
+        "Que el monte esté completamente cubierto de flores no garantiza una buena cosecha. La secreción de néctar en los nectarios florales depende de tres variables físicas: humedad previa en el suelo, temperatura nocturna/diurna y viento.",
+        "Vientos secos del norte o poniente secan el néctar en la corola en cuestión de horas, mientras que noches demasiado frías por debajo de 10 °C frenan la producción de azúcar en especies como el girasol o la lavanda."
+      ],
+      "bullets": [
+        "Asegura un punto de agua limpia a menos de 100 metros de las colmenas durante todo el año.",
+        "Observa el calendario de floración durante dos temporadas antes de ampliar el número de colmenas en un paraje.",
+        "Evita saturar una zona: en monte mediterráneo estándar no conviene superar 25–30 colmenas por asentamiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la flor más rentable para sembrar cerca de un colmenar pequeño?",
+      "answer": "La facelia (Phacelia tanacetifolia) y la borraja son excelentes porque germinan rápido, soportan suelos modestos, producen néctar y polen azulado muy rico durante 6 a 8 semanas y resultan muy atractivas para las abejas incluso con temperaturas altas."
+    },
+    {
+      "question": "¿Qué distancia máxima vuelan las abejas para buscar flores?",
+      "answer": "Pueden alcanzar hasta 5 km en terreno llano si no hay alimento más cerca, pero su radio rentable habitual está entre 500 metros y 2 kilómetros. Si tienen néctar abundante a menos de 800 metros, la producción por colmena se multiplica."
+    },
+    {
+      "question": "¿Cómo sé qué flores están visitando mis abejas en cada momento?",
+      "answer": "Observa el color de las pelotas de polen en sus patas traseras al entrar por la piquera (amarillo vivo en diente de león o colza, naranja en romero o amapola, azul-violeta en facelia, blanco-grisáceo en lavanda o zarzamora) y sigue la dirección de salida de los vuelos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-apicultura-completos",
+    "mejores-libros-manuales-apicultura-espanol",
+    "apiturismo-experiencias-colmenar-ingresos-extra",
+    "polinizacion-remunerada-cultivos-negocio-apicola"
+  ]
+}

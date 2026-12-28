@@ -1,0 +1,190 @@
+{
+  "id": 201,
+  "slug": "como-interpretar-graficas-bascula-sensor-colmena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Cómo Interpretar Gráficas de Báscula y Temperatura en tu Colmenar",
+  "metaDescription": "Aprende a leer inicios de flujo de néctar (+1,5 kg/día), caídas bruscas por enjambrazón y estabilidad de 34–35 °C del nido de cría.",
+  "primaryKeyword": "como interpretar graficas bascula sensor colmena",
+  "secondaryKeywords": [
+    "como interpretar graficas bascula sensor colmena guia",
+    "como interpretar graficas bascula sensor colmena paso a paso",
+    "como interpretar graficas bascula sensor colmena consejos",
+    "apicultura como interpretar graficas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como interpretar graficas bascula sensor colmena con datos reales.",
+  "amazonBrandsModels": [
+    "BroodMinder-W",
+    "BroodMinder-TH"
+  ],
+  "apiarySpecBadge": {
+    "category": "Apicultura de precisión y telemetría",
+    "compatibility": "Colmenas Langstroth, Dadant y núcleos de monitoreo",
+    "materialGrade": "Células de carga estancas y sensores digitales ±0,2 °C",
+    "idealScale": "1 colmena testigo por cada 10–30 colmenas en apiario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Interpretar correctamente las gráficas de peso y temperatura de una colmena permite detectar sin abrir la tapa el inicio exacto del flujo de néctar (ganancias netas de +0,8 a +3 kg diarios), una enjambrazón en curso (caída súbita de 1,5 a 2,5 kg a mediodía acompañada de un pico térmico breve), la presencia de cría activa (estabilidad estricta entre 34 °C y 35,5 °C) o el agotamiento de reservas invernales.",
+  "products": [
+    {
+      "name": "BroodMinder-W Báscula Bluetooth para Colmena",
+      "badge": "Estándar de telemetría",
+      "bestFor": "Registrar curvas diarias de ganancia de néctar y consumo invernal con precisión",
+      "priceRange": "180 – 230 € / USD",
+      "keySpecs": [
+        "Barra de pesaje bajo colmena con precisión de 100 g y lectura cada hora",
+        "Autonomía de pila de más de 1 año y carcasa resistente a intemperie",
+        "Sincronización por app móvil o envío remoto mediante hub celular/Wi-Fi"
+      ],
+      "pros": [
+        "Permite ver la curva exacta de entrada diurna de néctar y evaporación nocturna",
+        "Fácil instalación bajo la parte trasera o delantera de la base sin levantar toda la colmena"
+      ],
+      "cons": [
+        "La versión base requiere acercarse al colmenar con el móvil salvo que se añada el Hub GSM"
+      ],
+      "analysis": "Colocar una báscula BroodMinder-W bajo una colmena testigo de fuerza media transforma por completo la planificación de cosechas. En lugar de adivinar cuándo subir el siguiente alza, ves en la gráfica el instante preciso en que la pendiente diaria pasa de negativa a positiva.",
+      "queryES": "bascula colmena apicultura bluetooth",
+      "queryUS": "BroodMinder-W beehive scale"
+    },
+    {
+      "name": "BroodMinder-TH Sensor Interno de Temperatura y Humedad",
+      "badge": "Vigía del nido de cría",
+      "bestFor": "Confirmar arranque de puesta invernal, salud térmica del nido o muerte de reina",
+      "priceRange": "55 – 75 € / USD",
+      "keySpecs": [
+        "Sensor ultradelgado que se coloca sobre los cabezales del nido",
+        "Mide temperatura (34–35 °C en cría) y humedad relativa interna cada hora",
+        "Memoria interna de varios meses integrada en la app"
+      ],
+      "pros": [
+        "Confirma en enero-febrero si la reina ya comenzó a poner sin abrir la colmena al frío",
+        "Detecta fallos de termorregulación por pérdida de población o enfermedad"
+      ],
+      "cons": [
+        "Si se coloca en un extremo en lugar del centro del racimo, marca temperaturas más bajas"
+      ],
+      "analysis": "La temperatura sobre el centro de la cámara de cría es el mejor indicador biológico no invasivo de la colmena. El sensor BroodMinder-TH registra esa meseta térmica de 34,5 °C en gráficas limpias, avisándote semanas antes de la primera inspección primaveral.",
+      "queryES": "sensor temperatura humedad colmena bluetooth",
+      "queryUS": "BroodMinder-TH beehive temperature sensor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-curva-diaria-de-peso",
+      "heading": "Cómo leer el ciclo diario de peso: salida de pecoreadoras, entrada y evaporación",
+      "level": 2,
+      "paragraphs": [
+        "Una gráfica de báscula con lecturas cada hora nunca es una línea recta: tiene forma de diente de sierra diario. A primera hora de la mañana (entre las 8:00 y las 10:00), el peso suele caer entre 0,4 y 1,2 kg de golpe porque miles de pecoreadoras salen al campo al mismo tiempo. A partir del mediodía y hasta el atardecer, la curva sube con fuerza conforme regresan cargadas de néctar y polen.",
+        "Durante la noche, la gráfica vuelve a descender ligeramente (entre 0,3 y 0,8 kg según el flujo). Ese descenso nocturno no es consumo: es el agua evaporada por el aleteo de las abejas ventilando el néctar fresco para transformarlo en miel madura. La diferencia entre el peso mínimo de una mañana y el de la mañana siguiente te da la ganancia neta real del día."
+      ]
+    },
+    {
+      "id": "patrones-criticos-flujo-enjambrazon-pillaje",
+      "heading": "Cuatro patrones clave que debes reconocer en la gráfica de peso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas los datos de varios días seguidos, los eventos más importantes del apiario dejan una firma matemática inconfundible en la pantalla del teléfono o del ordenador."
+      ],
+      "table": {
+        "headers": [
+          "Evento en la colmena",
+          "Firma en la gráfica de peso",
+          "Firma en temperatura",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Inicio de mielada",
+            "Sube +0,8 a +3,5 kg netos/día varios días seguidos",
+            "Estable en 34,5 °C con ligera subida en alzas",
+            "Preparar y colocar alza melaria inmediata"
+          ],
+          [
+            "Enjambrazón",
+            "Caída brusca de 1,5 – 2,5 kg entre 11:00 y 15:00 que no se recupera",
+            "Pico corto de +1 a +2 °C antes de la salida",
+            "Revisar celdas reales o capturar enjambre cercano"
+          ],
+          [
+            "Fin de floración / Hambre",
+            "Descenso constante de -0,15 a -0,3 kg/día",
+            "Mayor oscilación si baja la población",
+            "Comprobar reservas o retirar alzas antes de pillaje"
+          ],
+          [
+            "Robo / Oso / Vuelco",
+            "Caída instantánea de 15 a 40 kg en minutos",
+            "Desplome rápido a temperatura ambiente",
+            "Acudir de urgencia al colmenar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "interpretacion-temperatura-y-humedad-nido",
+      "heading": "La regla de los 34–35 °C: qué dice el termómetro sobre la cría y la reina",
+      "level": 2,
+      "paragraphs": [
+        "Mientras una colonia está en reposo invernal sin cría, la temperatura medida sobre el centro de los cuadros oscila siguiendo vagamente el clima exterior, manteniéndose entre 15 °C y 28 °C en la periferia del racimo. En el momento exacto en que la reina comienza la puesta de final de invierno, las nodrizas regulan el centro del nido con precisión quirúrgica entre 34,0 °C y 35,5 °C sin importar si fuera hiela a -5 °C.",
+        "Si en plena primavera observas que la línea plana de 34,5 °C empieza a oscilar en forma de onda paralela al día y la noche (bajando a 26 °C de madrugada y subiendo a 33 °C a mediodía), es señal de que la colonia ha perdido a su reina o que la cría ha nacido por completo sin nueva puesta. Esa alerta temprana te permite revisar y corregir antes de que aparezcan obreras ponedoras."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Ten en cuenta la lluvia y el rocío al leer una báscula: una caja de madera de pino sin impermeabilizar puede ganar 400–600 gramos en una noche de tormenta simplemente por absorción de agua en la madera, que luego evaporará al salir el sol."
+      }
+    },
+    {
+      "id": "donde-colocar-sensores-para-no-falsear-datos",
+      "heading": "Errores de instalación que falsean las curvas",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula solo ofrece datos fiables si está apoyada sobre una base nivelada y rígida (losa de hormigón o soporte metálico firme). Si la colocas directamente sobre tierra blanda, el peso de las alzas llenas hundirá una pata y generará errores de lectura o lecturas cruzadas si usas media báscula trasera.",
+        "En cuanto al sensor de temperatura y humedad, colócalo siempre centrado sobre los cabezales de los cuadros 4-5-6 de la cámara de cría (bajo la entretapa o justo encima del nido) y no en los laterales extremos. Si añades un alza melaria encima durante el verano, recuerda que el sensor quedará en el piso inferior o deberás saber exactamente en qué altura está midiendo."
+      ],
+      "bullets": [
+        "Anota siempre en la app la fecha y el peso exacto cada vez que añades o quitas un alza, un alimentador o una piedra sobre la tapa.",
+        "Elige como colmena testigo una colonia sana de fuerza media: una colmena excepcionalmente fuerte o una muy débil distorsiona la media del colmenar."
+      ]
+    },
+    {
+      "id": "ahorro-de-visitas-y-rentabilidad",
+      "heading": "Cuántas visitas innecesarias ahorra una sola colmena testigo",
+      "level": 2,
+      "paragraphs": [
+        "En colmenares alejados a 30 o 60 kilómetros de casa, abrir colmenas 'para ver si ya están metiendo néctar' cuesta gasolina, tiempo y estrés innecesario para las abejas. Con una sola báscula conectada en una colmena representativa de cada paraje, sabes desde el móvil cuándo arranca la mielada de romero, cuándo se detiene por una semana de viento norte y cuándo se estabiliza el peso indicando que la floración ha terminado y toca cosechar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito poner una báscula debajo de cada colmena de mi apiario?",
+      "answer": "No. En la práctica profesional basta con instalar una báscula en una colmena testigo de vigor medio por cada paraje o grupo de 10 a 30 colmenas, ya que todas comparten la misma floración y condiciones climáticas."
+    },
+    {
+      "question": "¿Es normal que el peso baje durante dos o tres días seguidos en primavera?",
+      "answer": "Sí. Si llueve o hace viento fuerte que impide el vuelo de las pecoreadoras, la colonia sigue consumiendo reservas para alimentar la cría abierta y mantener el nido a 35 °C, perdiendo entre 200 y 500 gramos diarios hasta que vuelve el buen tiempo."
+    },
+    {
+      "question": "¿Por qué mi báscula marca una ganancia repentina de 1 kg en mitad de la noche?",
+      "answer": "Las abejas no recolectan de noche. Ese salto nocturno suele deberse a lluvia acumulada sobre la tapa, expansión térmica de la madera o un animal (como un erizo o gato) subido momentáneamente sobre el techo de la colmena."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "abeja-de-invierno-por-que-es-clave-en-otono",
+    "pesticidas-neonicotinoides-intoxicacion-colmenar"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": 266,
+  "slug": "colmena-madera-encerada-vs-poliestireno",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Colmena de Madera Encerada vs Poliestireno: Comparativa",
+  "metaDescription": "Comparamos peso, aislamiento térmico, durabilidad frente a polilla y reparabilidad entre madera de cedro/pino y poliestireno Lyson.",
+  "primaryKeyword": "colmena madera vs poliestireno ventajas",
+  "secondaryKeywords": [
+    "colmena madera vs poliestireno ventajas amazon",
+    "colmena madera vs poliestireno ventajas opiniones",
+    "colmena madera vs poliestireno ventajas precio",
+    "hoover hives wax-dipped apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar colmena madera vs poliestireno ventajas con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Hoover Hives Wax-Dipped",
+    "Lyson Polystyrene Hive",
+    "BeeCastle Cedar"
+  ],
+  "apiarySpecBadge": {
+    "category": "Materiales de Colmena",
+    "compatibility": "Langstroth / Dadant",
+    "materialGrade": "Madera Encerada vs EPS Alta Densidad",
+    "idealScale": "Hobby y Montaña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las colmenas de madera encerada (cedro o abeto sumergido en cera caliente) destacan por su durabilidad mecánica, facilidad para raspar y flamear con soplete y compatibilidad con apicultura ecológica. Las colmenas de poliestireno de alta densidad ofrecen un aislamiento térmico hasta 5 veces superior y menor peso en vacío, acelerando el arranque primaveral en zonas frías, aunque exigen más cuidado al hacer palanca y no toleran fuego directo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Colmena Madera Encerada vs Poliestireno",
+    "headers": [
+      "Característica",
+      "Madera Encerada (Cedro/Abeto)",
+      "Poliestireno Alta Densidad (EPS)",
+      "Impacto práctico"
+    ],
+    "rows": [
+      [
+        "Aislamiento térmico (Valor R)",
+        "R ~ 1,2 por pulgada",
+        "R ~ 4,0 a 5,0 por pulgada",
+        "EPS ahorra reservas en invierno y verano"
+      ],
+      [
+        "Peso cuerpo vacío (10 cuadros)",
+        "5,5 a 7 kg",
+        "2,2 a 3 kg",
+        "EPS reduce carga en espalda y traslados"
+      ],
+      [
+        "Resistencia a palanca y golpes",
+        "Muy alta (tolera uso duro)",
+        "Media (requiere marcos de plástico en bordes)",
+        "Madera soporta mejor trashumancia"
+      ],
+      [
+        "Desinfección con soplete",
+        "Sí (100 % esterilizable)",
+        "No (se derrite al fuego)",
+        "EPS se desinfecta con sosa o lejía"
+      ],
+      [
+        "Apta para certificación eco",
+        "Sí (100 % natural)",
+        "Restringida según certificadora",
+        "Madera es segura para sello ecológico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hoover Hives Colmena Langstroth 10 Cuadros Madera Encerada",
+      "badge": "Cero Pintura Exterior",
+      "bestFor": "Apicultores que buscan madera duradera protegida contra lluvia y humedad",
+      "priceRange": "170 – 225 € / USD",
+      "keySpecs": [
+        "Madera de abeto sumergida en cera de abeja 100 % a alta temperatura",
+        "Uniones de cola de milano preperforadas de alta rigidez",
+        "Incluye cuadros de madera con láminas Rite-Cell enceradas"
+      ],
+      "pros": [
+        "No requiere lijar ni pintar cada dos años en climas lluviosos",
+        "Resiste perfectamente golpes, palanca apícola y flameado suave",
+        "Estética clásica de madera dorada sin químicos sintéticos"
+      ],
+      "cons": [
+        "Más pesada que el poliestireno al mover cajas vacías",
+        "En verano bajo sol extremo conviene sombrear para que no sude cera"
+      ],
+      "analysis": "La inmersión en cera caliente sella los poros de la madera expulsando la humedad interna y bloqueando la entrada de agua de lluvia durante años. Hoover Hives aplica este tratamiento industrial en sus cajas de abeto, ofreciendo una colmena lista para montar y sacar al campo sin esperar a que sequen pinturas ni barnices.",
+      "queryES": "colmena langstroth madera encerada hoover hives",
+      "queryUS": "Hoover Hives wax dipped Langstroth beehive"
+    },
+    {
+      "name": "Lyson Colmena Poliestireno Alta Densidad Langstroth / Dadant",
+      "badge": "Campeona Térmica",
+      "bestFor": "Zonas de montaña, inviernos largos o veranos extremos con viento",
+      "priceRange": "145 – 195 € / USD",
+      "keySpecs": [
+        "Poliestireno expandido de alta densidad (100 kg/m³)",
+        "Refuerzos rígidos de plástico en zonas de apoyo de palanca",
+        "Fondo sanitario ventilado integrado con bandeja de Varroa"
+      ],
+      "pros": [
+        "Aislamiento térmico excepcional que reduce consumo de miel invernal",
+        "Peso en vacío casi la mitad que la madera maciza",
+        "Encajes machihembrados que eliminan corrientes de aire"
+      ],
+      "cons": [
+        "Debe pintarse por fuera con pintura acrílica al agua contra rayos UV",
+        "Pájaros carpinteros o polilla pueden dañar las paredes si no se vigila"
+      ],
+      "analysis": "Lyson ha eliminado el punto débil tradicional del poliestireno blando utilizando espuma de muy alta densidad e insertando perfiles plásticos duros justo donde apoya la palanca y descansan las orejas de los cuadros. En regiones con heladas tardías de primavera, las colonias en Lyson expanden la cría antes y sufren menos ascosferosis.",
+      "queryES": "colmena poliestireno lyson langstroth",
+      "queryUS": "Lyson polystyrene Langstroth beehive"
+    },
+    {
+      "name": "BeeCastle Colmena Langstroth Cedro Encerado con Ventana",
+      "badge": "Cedro Premium",
+      "bestFor": "Apiarios domésticos y educativos que valoran durabilidad y observación",
+      "priceRange": "165 – 215 € / USD",
+      "keySpecs": [
+        "Madera de cedro natural tratada con cera de abejas",
+        "Ventana lateral acrílica con contraventana aislante de madera",
+        "Compatible con 10 cuadros Langstroth estándar"
+      ],
+      "pros": [
+        "El cedro resiste la pudrición y hongos mucho mejor que el pino común",
+        "Permite vigilar reservas y población sin abrir la tapa",
+        "Acabado muy cuidado con asas fresadas cómodas"
+      ],
+      "cons": [
+        "Las abejas suelen propolizar la ventana acrílica con el tiempo",
+        "Precio ligeramente superior al pino sin tratar"
+      ],
+      "analysis": "El cedro tratado con cera combina ligereza moderada con una resistencia natural a la intemperie muy superior al pino estándar. BeeCastle añade una ventana lateral cubierta por una tapa de madera que permite comprobar si la colonia está subiendo al alza sin romper el sello térmico del nido.",
+      "queryES": "colmena langstroth cedro encerado beecastle",
+      "queryUS": "BeeCastle cedar wax dipped beehive 10 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comportamiento-termico-invierno-verano",
+      "heading": "Aislamiento térmico real: invierno frío y verano abrasador",
+      "level": 2,
+      "paragraphs": [
+        "El argumento principal a favor del poliestireno es la física térmica. Un cuerpo de poliestireno de 35 mm aísla entre 4 y 5 veces más que una tabla de madera de 20 mm. Esto beneficia a las abejas en dos extremos: en invierno reduce el consumo de miel necesario para mantener el núcleo del racimo a 34 °C, y en verano evita que el sol directo convierta la colmena en un horno obligando a las pecoreadoras a quedarse ventilando.",
+        "La madera compensa parte de esa menor capacidad aislante regulando mejor la humedad interna si está bien ventilada, y puede mejorarse fácilmente añadiendo una lámina de poliestireno extruido (XPS) bajo la tapa telescópica, que es por donde escapa más del 60 % del calor."
+      ],
+      "bullets": [
+        "En climas de alta montaña (> 800 m) o inviernos largos, el poliestireno acelera la puesta de febrero-marzo.",
+        "En climas templados o mediterráneos, la madera encerada funciona igual de bien y dura más años sin degradarse por UV."
+      ]
+    },
+    {
+      "id": "durabilidad-polilla-y-palanca",
+      "heading": "Resistencia mecánica, polilla de la cera y pájaros carpinteros",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas duro con la palanca apícola o transportas colmenas en remolque, la madera encerada es prácticamente indestructible. Si se astilla un borde, se lija o se clava un listón nuevo; si se rompe una tabla tras diez años, se sustituye.",
+        "El poliestireno de alta densidad (100 kg/m³) resiste sorprendentemente bien si tiene refuerzos plásticos en los bordes, pero las larvas de polilla mayor de la cera (Galleria mellonella) pueden excavar galerías en el poliestireno si una colonia muere y dejas los panales abandonados. Asimismo, en bosques con pájaros carpinteros (pito real o pico picapinos), las cajas de poliestireno sin malla protectora corren riesgo de ser picoteadas en invierno."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si compras colmenas de poliestireno sin pintar, dales dos manos de pintura acrílica exterior al agua antes de estrenarlas; el sol degrada el EPS desnudo volviéndolo polvoriento en dos temporadas."
+      }
+    },
+    {
+      "id": "desinfeccion-sanitaria",
+      "heading": "Cómo desinfectar cada material tras una enfermedad",
+      "level": 2,
+      "paragraphs": [
+        "Ante un brote de loque americana o ascosferosis severa, la madera permite raspar la cera y pasar un soplete de gas hasta tostar ligeramente las paredes interiores, garantizando una esterilización rápida en el mismo colmenar.",
+        "El poliestireno nunca puede tocar una llama. Para desinfectarlo hay que sumergirlo o lavarlo a fondo con solución de hipoclorito sódico (lejía) al 1–2 % o sosa cáustica diluida en agua templada y aclarar abundantemente, un proceso más lento pero eficaz."
+      ]
+    },
+    {
+      "id": "compatibilidad-entre-sistemas",
+      "heading": "¿Se pueden mezclar alzas de madera y cámaras de poliestireno?",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de fabricantes Langstroth, las medidas interiores (espacio para 10 cuadros) son idénticas, pero las paredes de poliestireno son más gruesas (35 mm frente a 20 mm), por lo que la caja es 3 cm más ancha por fuera. Además, muchas cajas de poliestireno llevan rebaje machihembrado en el borde superior que no encaja plano con una madera lisa. Lo ideal es mantener todo el apiario en el mismo sistema o verificar la compatibilidad exacta con el fabricante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Madera encerada o poliestireno: veredicto según tu colmenar",
+    "paragraphs": [
+      "Elige madera encerada (como Hoover Hives o BeeCastle) si planeas hacer trashumancia, buscas certificación ecológica, valoras reparar tus cajas durante 20 años o trabajas en zonas con presencia de pájaros carpinteros.",
+      "Elige poliestireno de alta densidad (como Lyson) si tienes apiario fijo en zona fría o ventosa, quieres cuidar la espalda con cajas ligeras o buscas el desarrollo primaveral más rápido posible para tus núcleos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las abejas muerden el poliestireno desde dentro?",
+      "answer": "En modelos modernos de alta densidad (100 kg/m³ o más) las abejas no suelen roer las paredes, salvo si la piquera es demasiado estrecha y intentan ensancharla. En poliestireno blando de baja densidad sí llegan a desgastarlo."
+    },
+    {
+      "question": "¿Cuánto dura una colmena de madera sumergida en cera sin pintar?",
+      "answer": "Bien colocada sobre caballetes separados de la humedad directa del suelo, una colmena de abeto o cedro encerada dura entre 12 y 18 años sin necesidad de repintar, adquiriendo un tono gris plateado natural."
+    },
+    {
+      "question": "¿Se puede poner un alza de madera encerada sobre una cámara de poliestireno Lyson?",
+      "answer": "Generalmente no encajan bien porque las cajas Lyson tienen un labio machihembrado perimetral y paredes más anchas. Conviene usar cuerpos y alzas de la misma línea."
+    }
+  ],
+  "relatedSlugs": [
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "colmena-langstroth-10-cuadros-vs-8-cuadros"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 228,
+  "slug": "por-que-muere-abeja-cuando-pica-feromona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-proteccion-guantes",
+  "title": "Qué Ocurre Cuando Pica una Abeja: Feromona de Alarma y Humo",
+  "metaDescription": "Cómo neutralizar inmediatamente con humo frío el olor a veneno en tu guante o traje para impedir que decenas de abejas piquen el mismo punto.",
+  "primaryKeyword": "por que muere abeja al picar feromona alarma",
+  "secondaryKeywords": [
+    "por que muere abeja al picar feromona alarma guia",
+    "por que muere abeja al picar feromona alarma paso a paso",
+    "por que muere abeja al picar feromona alarma consejos",
+    "apicultura por que muere"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver por que muere abeja al picar feromona alarma con datos reales.",
+  "amazonBrandsModels": [
+    "Dadant M00927",
+    "Humble Bee 112"
+  ],
+  "apiarySpecBadge": {
+    "category": "Biología y Seguridad en Colmenar",
+    "compatibility": "Manejo de Apis mellifera en cualquier colmena",
+    "materialGrade": "Protección de cuero/ventilada y humo frío",
+    "idealScale": "Todos los niveles de apicultura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La abeja melífera obrera muere tras picar la piel humana o el cuero de un guante porque su aguijón tiene púas microscópicas en forma de arpón que quedan ancladas en tejidos elásticos. Al intentar despegar, se desgarra el último segmento abdominal junto con el saco de veneno y la glándula de Koschevnikov, liberando acetato de isoamilo (feromona de alarma) con un olor dulce similar al plátano que atrae a otras guardianas hacia el mismo punto.",
+  "comparisonTable": {
+    "caption": "Diferencia biológica y práctica ante una picadura en piel, tela o cuero",
+    "headers": [
+      "Superficie picada",
+      "Qué ocurre con el aguijón",
+      "Riesgo de feromona en cadena",
+      "Acción inmediata"
+    ],
+    "rows": [
+      [
+        "Piel humana",
+        "Queda clavado y bombea veneno 30-60 s",
+        "Alto en el colmenar",
+        "Raspar con uña o espátula y ahumar"
+      ],
+      [
+        "Guante de cuero",
+        "Se queda anclado y conserva olor días",
+        "Muy alto si no se neutraliza",
+        "Retirar aguijón, ahumar y lavar"
+      ],
+      [
+        "Traje ventilado 3 capas",
+        "No alcanza la piel pero queda en malla",
+        "Medio-alto",
+        "Aplicar bocanada de humo frío"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dadant M00927",
+      "badge": "Ahumador de humo frío constante",
+      "bestFor": "Enmascarar feromonas de alarma al instante durante la revisión",
+      "priceRange": "55 – 75 € / USD",
+      "keySpecs": [
+        "Acero inoxidable grueso de 10 × 25 cm con escudo térmico completo",
+        "Fuelle de cuero resistente de respuesta rápida",
+        "Boquilla cónica precisa para dirigir humo denso y frío"
+      ],
+      "pros": [
+        "Mantiene la brasa encendida durante toda la jornada sin apagarse",
+        "Permite dar una bocanada rápida sobre el guante tras una picadura",
+        "Protege las manos de quemaduras gracias a su rejilla perimetral"
+      ],
+      "cons": [
+        "Precio superior a los ahumadores genéricos básicos",
+        "Pesa algo más al llevar acero de mayor calibre"
+      ],
+      "analysis": "Un ahumador fiable como el Dadant M00927 es la herramienta más eficaz para cortar una reacción en cadena en el colmenar. Cuando una guardiana deja el aguijón en el puño del guante, no hace falta cerrar la colmena a la carrera: basta con raspar el aguijón con la espátula y dirigir dos bocanadas suaves de humo blanco y frío sobre el guante para tapar el acetato de isoamilo.",
+      "queryES": "Dadant M00927 ahumador acero inoxidable",
+      "queryUS": "Dadant M00927 bee smoker"
+    },
+    {
+      "name": "Humble Bee 112",
+      "badge": "Guantes flexibles de piel de cabra",
+      "bestFor": "Trabajar con tacto reduciendo aplastamientos y picaduras",
+      "priceRange": "22 – 32 € / USD",
+      "keySpecs": [
+        "Palma y dedos en piel de cabra flexible de alta sensibilidad",
+        "Manguitos largos de lona de algodón con elástico firme",
+        "Costuras reforzadas para evitar puntos débiles"
+      ],
+      "pros": [
+        "Permiten sujetar cuadros sin aplastar abejas por falta de tacto",
+        "Más frescos y manejables que los guantes gruesos de vacuno",
+        "Se limpian con facilidad para eliminar restos de feromona"
+      ],
+      "cons": [
+        "El cuero absorbe olor a veneno si no se ahúma tras picaduras",
+        "En colonias muy defensivas un aguijón largo puede rozar si tensas el dedo"
+      ],
+      "analysis": "Muchas picaduras en el colmenar se producen de forma accidental al aplastar una abeja entre el cabezal del cuadro y el guante. Los guantes Humble Bee 112 de piel de cabra ofrecen mucha mayor sensibilidad táctil que el cuero rígido grueso, reduciendo los aplastamientos y evitando que la colonia pase a estado de alerta defensiva.",
+      "queryES": "Humble Bee 112 guantes apicultor piel cabra",
+      "queryUS": "Humble Bee 112 goatskin beekeeping gloves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-aguijon-arponado",
+      "heading": "Por qué se queda clavado el aguijón y se desprende del abdomen",
+      "level": 2,
+      "paragraphs": [
+        "El aguijón de la abeja obrera es un ovipositor modificado compuesto por un estilete central y dos lancetas laterales provistas de pequeñas púas orientadas hacia atrás, muy parecidas a un arpón. Cuando una abeja pica a otro insecto de exoesqueleto duro y rígido, las lancetas se deslizan y puede retirar el aguijón intacto para sobrevivir.",
+        "Sin embargo, al picar la piel elástica de un mamífero, un tejido grueso o unos guantes de cuero, las fibras rodean las púas e impiden que retrocedan. Al intentar levantar el vuelo, la abeja deja atrás el aparato picador completo, el saco de veneno y parte del último ganglio nervioso, falleciendo en cuestión de minutos u horas por el desgarro abdominal."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si te pica una abeja en la mano o la muñeca, nunca pellizques el saco de veneno con dos dedos para sacarlo: exprimirás toda la dosis restante dentro de la piel. Ráspalo lateralmente con la uña o la espátula."
+      }
+    },
+    {
+      "id": "feromona-alarma-acetato-isoamilo",
+      "heading": "El olor a plátano maduro: cómo actúa la feromona de alarma",
+      "level": 2,
+      "paragraphs": [
+        "Justo encima del saco de veneno se encuentra la glándula de Koschevnikov, que al quedar expuesta al aire libera acetato de isoamilo junto con otros compuestos volátiles. Para el olfato humano recuerda ligeramente al aroma de un plátano maduro, pero para las abejas guardianas de la piquera es una señal química de peligro máximo.",
+        "En pocos segundos, esa nube invisible marca el punto exacto donde picó la primera abeja y recluta a decenas de compañeras para atacar el mismo guante, la misma manga o el mismo tobillo. Por eso, cuando no se actúa tras la primera picadura, la revisión se vuelve tensa en cuestión de un minuto."
+      ],
+      "bullets": [
+        "El saco muscular sigue contrayéndose de forma autónoma durante 30 a 60 segundos.",
+        "El olor permanece impregnado en el cuero de los guantes durante días si no se lava.",
+        "Los movimientos rápidos y los golpes contra la caja multiplican la respuesta defensiva."
+      ]
+    },
+    {
+      "id": "como-neutralizar-con-humo-frio",
+      "heading": "Cómo neutralizar la feromona con humo frío al instante",
+      "level": 2,
+      "paragraphs": [
+        "El humo no adormece a las abejas ni las intoxica: actúa por dos vías simultáneas. Por un lado, bloquea temporalmente los receptores antenales impidiendo que detecten el acetato de isoamilo de sus compañeras; por otro, despierta el reflejo instintivo de llenar el buche con miel ante la sospecha de un incendio, volviéndolas mucho más dóciles.",
+        "En cuanto sientas o veas una picadura en tu guante o traje, raspa el aguijón con el borde de la espátula y aplica dos bocanadas cortas de humo blanco y fresco directamente sobre la zona picada. Ese gesto sencillo enmascara el rastro químico y corta el ataque en cadena antes de que empiece."
+      ]
+    },
+    {
+      "id": "higiene-traje-guantes-post-visita",
+      "heading": "Limpieza de guantes y traje después de una jornada defensiva",
+      "level": 2,
+      "paragraphs": [
+        "Muchos apicultores notan que una colmena normalmente tranquila se vuelve agresiva en cuanto acercan las manos en la siguiente visita. La causa suele ser unos guantes de cuero cargados de feromona seca de la semana anterior o un traje con varios aguijones clavados en la manga.",
+        "Al terminar la jornada, retira todos los aguijones visibles y lava los guantes o pásales un paño con agua y un poco de vinagre blanco o bicarbonato para desodorizar el cuero antes de que se seque al aire."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo clave para manejar colmenas sin escaladas defensivas",
+    "paragraphs": [
+      "La mejor prevención frente a las picaduras en cadena combina un buen ahumador que no se apague a mitad de revisión y una protección cómoda que no te haga torpe al sujetar los cuadros. Un ahumador de acero inoxidable con fuelle ágil y combustible natural seco (viruta sin tratar, pinocha o pellets de paja) produce humo fresco sin chispas.",
+      "Complementa tu equipo con guantes flexibles de piel de cabra o nitrilo grueso bien ajustados a la muñeca, y acostúmbrate a lavar el traje con regularidad para eliminar restos de veneno acumulado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La abeja reina también muere si pica?",
+      "answer": "No. El aguijón de la reina es liso, sin púas marcadas, y puede usarlo varias veces sin morir, aunque prácticamente solo lo emplea contra otras reinas rivales dentro de la colmena y casi nunca contra personas."
+    },
+    {
+      "question": "¿El humo caliente funciona mejor para tapar la feromona?",
+      "answer": "Al contrario: el humo caliente con chispas quema las alas y los pelos sensoriales de las abejas, poniéndolas mucho más furiosas. El humo eficaz siempre debe ser blanco, denso y frío al tacto."
+    },
+    {
+      "question": "¿Cuánto tiempo dura el olor de feromona en unos guantes de cuero?",
+      "answer": "Si no se lavan ni se neutralizan, los restos de veneno y feromona en el cuero poroso pueden seguir provocando reacciones defensivas durante varios días o incluso semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "humble-bee-430-traje-apicultor-ventilado",
+    "mejores-guantes-apicultor-piel-cabra-cuero",
+    "cuanto-dura-un-traje-apicultor-mantenimiento",
+    "seguridad-visitas-ninos-apiturismo-colmenar"
+  ]
+}

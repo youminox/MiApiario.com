@@ -1,0 +1,194 @@
+{
+  "id": 165,
+  "slug": "como-recolectar-propoleo-y-hacer-tintura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "envasado-filtrado-cera",
+  "title": "Cómo Recolectar Propóleo Limpio con Mallas sin Raspar Madera",
+  "metaDescription": "Colocación de rejillas en otoño, extracción en frío tras congelar la malla y conservación del propóleo bruto de alta pureza.",
+  "primaryKeyword": "como cosechar propoleo mallas apicultura",
+  "secondaryKeywords": [
+    "como cosechar propoleo mallas apicultura guia",
+    "como cosechar propoleo mallas apicultura paso a paso",
+    "como cosechar propoleo mallas apicultura consejos",
+    "apicultura como cosechar propoleo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como cosechar propoleo mallas apicultura con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake Propolis Trap",
+    "Humble Bee 430"
+  ],
+  "apiarySpecBadge": {
+    "category": "Cosecha de Propóleo",
+    "compatibility": "Colmenas Langstroth y Dadant 10 cuadros",
+    "materialGrade": "Polipropileno alimentario flexible",
+    "idealScale": "Apiarios de 2 a 100 colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1563,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cosechar propóleo limpio sin astillas ni pintura, sustituye la entretapa en verano tardío u otoño por una malla plástica de ranuras estrechas (2 a 3 mm) y eleva ligeramente la tapa exterior 3 mm para dejar pasar corrientes de aire y luz. Una vez rellena, enrolla la malla, congélala 12 horas a -18 °C y flexiónala sobre un recipiente limpio: el propóleo cristalizado saltará en escamas puras en menos de dos minutos.",
+  "products": [
+    {
+      "name": "Mann Lake Propolis Trap (Malla Recolectora Langstroth 10 Cuadros)",
+      "badge": "Estándar profesional",
+      "bestFor": "Cosecha limpia de propóleo bruto sin contaminantes de madera",
+      "priceRange": "18 – 28 € / USD (pack 2 unidades)",
+      "keySpecs": [
+        "Polímero alimentario flexible resistente a congelación extrema (-20 °C)",
+        "Ranuras calibradas de 2,5 mm que imitan grietas naturales",
+        "Medidas estándar 50,5 x 41 cm recortables para colmenas de 8 cuadros"
+      ],
+      "pros": [
+        "No se quiebra al torsionar la lámina recién salida del congelador",
+        "Permite obtener propóleo con más del 85% de resinas puras y mínima cera",
+        "Reutilizable durante más de diez campañas apícolas"
+      ],
+      "cons": [
+        "Si se deja puesta en pleno invierno sin entretapa, enfría en exceso el nido de cría"
+      ],
+      "analysis": "La rejilla recolectora de Mann Lake sustituye el raspado tradicional de cabezales y alzas con palanca, una práctica que mezcla pintura, astillas de pino y restos de cera vieja con el propóleo. Sus micro-ranuras cónicas obligan a las obreras a sellar cada abertura con resina fresca de álamo, abedul o coníferas. Al mantener su elasticidad incluso bajo cero, basta con doblar suavemente la lámina congelada sobre una bandeja de acero inoxidable para que todo el material se desprenda limpio y listo para macerar en alcohol etílico alimentario o almacenar al vacío.",
+      "queryES": "malla recolectora propoleo apicultura Langstroth",
+      "queryUS": "Mann Lake Propolis Trap 10 frame"
+    },
+    {
+      "name": "Humble Bee 430 Traje Ventilado",
+      "badge": "Protección recomendada",
+      "bestFor": "Manipulación de colmenas en otoño cuando las abejas defienden sus reservas",
+      "priceRange": "125 – 155 € / USD",
+      "keySpecs": [
+        "Triple capa ventilada resistente a manchas de resina",
+        "Velo desmontable de alta visibilidad",
+        "Cremalleras de latón reforzadas"
+      ],
+      "pros": [
+        "Evita que el propóleo pegajoso manche tu ropa diaria durante la cosecha otoñal",
+        "Protección total en época de pillaje y alta defensividad"
+      ],
+      "cons": [
+        "Las manchas de propóleo en el tejido requieren alcohol isopropílico para disolverse antes del lavado"
+      ],
+      "analysis": "Retirar mallas de propóleo suele coincidir con el final del verano o el principio del otoño, justo cuando las colonias reducen su pecoreo y protegen con mayor agresividad la entrada y la parte superior del nido. Contar con un mono de cuerpo entero como el Humble Bee 430 te permite levantar la tapa y desprender la rejilla propolizada con calma, evitando picaduras y protegiendo tu vestimenta de resinas casi imposibles de quitar con detergente común.",
+      "queryES": "Humble Bee 430 traje apicultor ventilado",
+      "queryUS": "Humble Bee 430 ventilated beekeeping suit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dejar-de-raspar-madera",
+      "heading": "Por qué las mallas superan al raspado tradicional con espátula",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas, muchos apicultores han obtenido propóleo raspando con la palanca los rebajes de las alzas y los cabezales de los cuadros. El problema técnico de ese método es la contaminación cruzada: al arrastrar la chapa metálica sobre la madera, se desprenden astillas microscópicas, restos de pintura exterior, cera oscura de cría antigua e incluso residuos de tratamientos acaricidas previos. Ese material impuro pierde valor comercial y resulta inadecuado para elaborar tinturas de uso humano.",
+        "Las mallas plásticas alimentarias resuelven este cuello de botella biológico. Al colocar una lámina perforada sobre los cuadros superiores, la colonia interpreta las ranuras estrechas como fisuras peligrosas por donde entra frío, humedad y luz. En respuesta, las obreras recolectoras de resinas depositan propóleo recién elaborado exclusivamente para sellar la rejilla, generando una cosecha homogénea, libre de astillas y con una proporción mínima de cera blanca."
+      ],
+      "bullets": [
+        "Pureza superior: el propóleo de malla supera habitualmente el 80-85% de resinas y bálsamos frente al 50-60% del propóleo raspado.",
+        "Menor estrés para la madera: evitas dañar los asientos de los cuadros y alargas la vida útil de tus alzas.",
+        "Recolección rápida: una malla llena rinde entre 100 y 250 gramos por colmena en apenas 3 o 4 semanas."
+      ]
+    },
+    {
+      "id": "momento-colocacion-malla",
+      "heading": "Cuándo colocar la rejilla y cómo activar el instinto de propolización",
+      "level": 2,
+      "paragraphs": [
+        "El momento óptimo para instalar las mallas coincide con el final del flujo principal de néctar, habitualmente entre finales de agosto y octubre en el hemisferio norte, o entre marzo y mayo en el hemisferio sur. En esta fase, la colonia reduce la crianza y concentra sus esfuerzos en preparar el nido para el invierno, incrementando de forma natural la recolección de resinas en yemas de álamos, sauces, eucaliptos y coníferas.",
+        "Para acelerar el llenado sin perjudicar la salud de las abejas, retira la entretapa sólida y apoya la malla directamente sobre los cabezales de los cuadros. Coloca dos pequeñas cuñas de madera de 2 o 3 milímetros en las esquinas de la tapa exterior (o gira ligeramente la entretapa si tiene rebaje de ventilación) para que entre un hilo tenue de luz y aire. Nunca dejes aberturas mayores a 4 mm, ya que provocarías pillaje o entrada de avispas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si observas que las abejas empiezan a construir puentes de cera blanca sobre la malla en lugar de rellenarla con resina marrón o verdosa, significa que aún hay un flujo fuerte de néctar. Espera dos semanas antes de volver a intentarlo."
+      }
+    },
+    {
+      "id": "extraccion-en-frio-congelador",
+      "heading": "Extracción en frío: el método del congelador paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "A temperatura ambiente (20-28 °C), el propóleo es una sustancia viscoelástica y pegajosa imposible de despegar sin romper la malla o dejar la mitad adherida a los dedos. En cambio, por debajo de 0 °C cambia por completo de estado físico y se vuelve tan quebradizo como el vidrio fino. Este comportamiento térmico permite extraer el 98% del producto en cuestión de segundos sin usar calor ni disolventes.",
+        "Al retirar la malla del colmenar en un día soleado, enróllala con cuidado en forma de cilindro e introdúcela en una bolsa de plástico limpia o un saco de papel kraft. Lleva las mallas al congelador doméstico o arcón a -18 °C durante un mínimo de 8 a 12 horas. Sácalas de una en una y flexiona la lámina en varias direcciones sobre un bol amplio de acero inoxidable o una mesa cubierta con papel vegetal: escucharás un chasquido seco y las escamas caerán limpias."
+      ],
+      "table": {
+        "headers": [
+          "Fase del proceso",
+          "Temperatura óptima",
+          "Tiempo / Parámetro",
+          "Resultado esperado"
+        ],
+        "rows": [
+          [
+            "Instalación en colmena",
+            "15 – 28 °C exteriores",
+            "20 a 45 días según flora",
+            "Sellado completo de ranuras de 2,5 mm"
+          ],
+          [
+            "Congelación previa",
+            "-18 °C o inferior",
+            "Mínimo 8 – 12 horas",
+            "Cristalización total de la resina"
+          ],
+          [
+            "Desprendimiento mecánico",
+            "Trabajar en frío (< 10 °C)",
+            "1 – 2 minutos por malla",
+            "Escamas limpias sin cera adherida"
+          ],
+          [
+            "Conservación en bruto",
+            "10 – 18 °C (lugar oscuro)",
+            "Envase hermético de vidrio",
+            "Mantiene actividad antimicrobiana 2+ años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-preparacion-tintura",
+      "heading": "Limpieza de impurezas y preparación básica de tintura madre",
+      "level": 2,
+      "paragraphs": [
+        "Tras desgranar las mallas, conviene realizar un cribado rápido antes de envasar o macerar. Aunque la malla evita las astillas, siempre puede caer alguna patita de abeja seca o pequeños gránulos de cera amarilla. Puedes volcar el propóleo bruto en un recipiente con agua fría: el propóleo puro tiene una densidad superior a 1,10 g/cm³ y se hunde de inmediato al fondo, mientras que las partículas de cera y restos ligeros flotan en la superficie para ser retirados con un colador fino.",
+        "Una vez seco al aire a la sombra sobre papel absorbente, el propóleo está listo para elaborar tintura hidroalcohólica. La proporción clásica de farmacia apícola es del 20% al 30% en peso (por ejemplo, 200 gramos de propóleo triturado por cada 800 ml de alcohol etílico de uso alimentario de 70° a 96°). Agita el frasco de vidrio ámbar diariamente durante tres semanas en un armario oscuro, deja reposar 48 horas y filtra con filtro de papel para separar las ceras insolubles."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-cosecha",
+      "heading": "Tres errores frecuentes que arruinan la pureza o debilitan la colmena",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave consiste en dejar la malla colocada durante el invierno con la tapa elevada. Una corriente de aire frío constante sobre el racimo invernal obliga a las abejas a consumir miel en exceso y puede provocar condensación letal sobre la cría temprana. Retira siempre todas las mallas antes de que las temperaturas nocturnas bajen de 8 °C y devuelve la entretapa sólida aislante.",
+        "El segundo fallo habitual es recolectar propóleo en colmenas que están recibiendo tratamientos químicos contra Varroa (como tiras de amitraz, fluvalinato o timol). Las resinas lipofílicas absorben con facilidad residuos de acaricidas sintéticos y aceites esenciales. Cosecha propóleo únicamente en periodos libres de tratamiento y en colmenas sanas. Por último, nunca seques el propóleo lavado al sol directo ni cerca de radiadores: por encima de 45 °C los flavonoides volátiles se degradan y la masa vuelve a pegarse en un bloque compacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas veces al año se puede cosechar propóleo de una misma colmena?",
+      "answer": "En climas templados lo habitual es realizar una o dos cosechas al año, concentradas entre el final del verano y el otoño. Algunas estirpes como la abeja cárnica o caucásica rellenan hasta tres mallas por temporada si disponen de álamos o coníferas cerca."
+    },
+    {
+      "question": "¿Qué grado de alcohol es mejor para hacer tintura de propóleo?",
+      "answer": "Se recomienda alcohol etílico de uso alimentario (apto para consumo humano, nunca alcohol sanitario desnaturalizado) de entre 70° y 96°. Un alcohol de 70° extrae bien tanto compuestos resinosos como ácidos fenólicos hidrosolubles."
+    },
+    {
+      "question": "¿Cómo limpio la malla después de sacar el propóleo congelado?",
+      "answer": "No intentes lavarla con agua caliente y jabón, ya que la resina se derretirá y obstruirá las ranuras. Simplemente vuelve a guardarla limpia en seco para la campaña siguiente; las abejas reutilizarán cualquier resto microscópico sin problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad",
+    "miel-fermentada-como-detectarla-aprovecharla",
+    "como-recolectar-secar-polen-apicola"
+  ]
+}

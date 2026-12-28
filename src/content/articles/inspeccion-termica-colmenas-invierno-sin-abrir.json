@@ -1,0 +1,187 @@
+{
+  "id": 216,
+  "slug": "inspeccion-termica-colmenas-invierno-sin-abrir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Inspección Térmica en Invierno: Vigila el Bolo sin Abrir la Tapa",
+  "metaDescription": "Cómo usar una cámara infrarroja compacta al amanecer para confirmar supervivencia, tamaño del racimo y altura hacia las reservas.",
+  "primaryKeyword": "inspeccion termica colmenas invierno camara",
+  "secondaryKeywords": [
+    "inspeccion termica colmenas invierno camara guia",
+    "inspeccion termica colmenas invierno camara paso a paso",
+    "inspeccion termica colmenas invierno camara consejos",
+    "apicultura inspeccion termica colmenas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver inspeccion termica colmenas invierno camara con datos reales.",
+  "amazonBrandsModels": [
+    "TOPDON TC001",
+    "BroodMinder-TH"
+  ],
+  "apiarySpecBadge": {
+    "category": "Monitoreo Invernal",
+    "compatibility": "Colmenas de madera (Langstroth, Dadant, Layens)",
+    "materialGrade": "Termografía IR + sensores Bluetooth",
+    "idealScale": "Control invernal sin enfriamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La inspección térmica invernal con una cámara infrarroja compacta para móvil permite confirmar en segundos si la colonia sigue viva, qué tamaño tiene el bolo y a qué altura de la cámara se encuentra respecto a sus reservas de miel, todo ello sin romper el sello de propóleo ni enfriar el nido. Debe realizarse al amanecer o en días nublados, nunca bajo sol directo.",
+  "products": [
+    {
+      "name": "TOPDON TC001 Cámara Termográfica USB-C para Smartphone",
+      "badge": "Alta Resolución IR",
+      "bestFor": "Escanear colmenas al amanecer desde el móvil sin abrir las tapas",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "Resolución térmica real de 256 x 192 píxeles",
+        "Sensibilidad térmica de 40 mK (detecta diferencias de 0,1 °C)",
+        "Rango de medición de -20 °C a 550 °C sin batería propia"
+      ],
+      "pros": [
+        "Imagen nítida capaz de distinguir el contorno exacto del racimo a través de madera de 22 mm",
+        "Funciona conectada directamente al teléfono sin cargas previas",
+        "Permite guardar fotos térmicas comparativas mes a mes"
+      ],
+      "cons": [
+        "Requiere teléfono Android con USB-C OTG (para iPhone existe versión TC002)",
+        "En colmenas de poliestireno muy grueso la señal térmica es mucho más tenue"
+      ],
+      "analysis": "A diferencia de los termómetros láser de un solo punto, la TOPDON TC001 muestra el mapa completo de calor en la pared frontal y trasera de la colmena. Su alta resolución de 256 x 192 píxeles permite diferenciar en segundos una colonia fuerte centrada en la cámara baja de una colonia débil o de un racimo que ya ha subido pegado a la entretapa y necesita alimento de emergencia.",
+      "queryES": "TOPDON TC001 camara termografica movil",
+      "queryUS": "TOPDON TC001 Thermal Camera Android"
+    },
+    {
+      "name": "BroodMinder-TH Sensor Interno de Temperatura y Humedad",
+      "badge": "Registro Continuo",
+      "bestFor": "Detectar el inicio de cría invernal y caídas térmicas sin visitar el apiario a diario",
+      "priceRange": "45 – 60 € / USD",
+      "keySpecs": [
+        "Registro automático horario con memoria interna",
+        "Lectura por Bluetooth desde el móvil sin abrir la colmena",
+        "Batería de botón intercambiable con autonomía superior a 1 año"
+      ],
+      "pros": [
+        "Muestra si el nido mantiene los 34-35 °C estables de inicio de puesta",
+        "Muy fino: se coloca sobre los cabezales de la cámara de cría",
+        "Historial exportable para comparar colmenas en invierno"
+      ],
+      "cons": [
+        "Solo mide un punto interno por cada sensor instalado",
+        "Requiere acercarse a menos de 10 metros para descargar datos por Bluetooth"
+      ],
+      "analysis": "Combinar la termografía puntual con un sensor interno como BroodMinder-TH aporta certeza absoluta en enero y febrero. Cuando la gráfica pasa de oscilar con la temperatura exterior a clavarse en 34,5 °C constantes, sabes que la reina ha arrancado la puesta de primavera y el consumo de reservas se va a multiplicar.",
+      "queryES": "BroodMinder TH sensor temperatura colmena",
+      "queryUS": "BroodMinder-TH Internal Hive Monitor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-abrir-en-invierno",
+      "heading": "El coste biológico de abrir una colmena por debajo de 10 °C",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la temperatura exterior cae por debajo de los 10 °C, las abejas forman un bolo compacto cuyo centro se mantiene entre 20 °C y 35 °C según haya o no cría, mientras la capa exterior actúa como aislante vivo a unos 9-11 °C. Si levantas la tapa para «echar un vistazo rápido», el aire caliente escapa en segundos y la colonia tiene que quemar reservas extra de miel para recuperar la estabilidad térmica.",
+        "Además, al despegar la entretapa se rompe el sello de propóleo que frena corrientes de aire y humedad. La inspección térmica externa elimina por completo ese estrés mecánico y energético."
+      ]
+    },
+    {
+      "id": "mejor-momento-para-escanear",
+      "heading": "Cuándo hacer la lectura infrarroja para evitar falsos positivos",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro de la termografía apícola es escanear antes de que salga el sol o en un día completamente nublado tras varias horas sin radiación solar directa. Si la madera de la colmena ha recibido sol durante veinte minutos, la superficie pintada absorberá calor de forma desigual y enmascarará la tenue huella térmica del racimo interior.",
+        "El contraste ideal se da con temperaturas exteriores entre -2 °C y 8 °C. En ese rango, la diferencia entre la madera fría y la zona donde respira el racimo de abejas destaca con claridad en la paleta de colores de la cámara."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Escanea siempre las cuatro caras de la colmena si tienes acceso, prestando especial atención a la unión entre cuerpos (si tiene dos alzas) y al borde superior bajo la tapa."
+      }
+    },
+    {
+      "id": "interpretar-mancha-termica-colmena",
+      "heading": "Cómo interpretar el tamaño y la posición de la mancha de calor",
+      "level": 2,
+      "paragraphs": [
+        "Una colonia sana en pleno invierno muestra una mancha ovalada templada (generalmente 2 °C a 5 °C por encima del resto de la madera) situada en la mitad inferior o media de la cámara de cría. A medida que avanza enero y febrero, el bolo va ascendiendo lentamente conforme consume la miel almacenada sobre su cabeza.",
+        "Si observas la mancha térmica pegada al borde superior justo debajo de la entretapa y en un lateral, significa que el racimo ha llegado al techo de sus reservas verticales y corre riesgo de morir de hambre si llega una ola de frío. Ese es el único escenario en el que debes intervenir colocando una torta de alimento sólido (fondant) directamente sobre los cabezales."
+      ],
+      "table": {
+        "headers": [
+          "Patrón térmico observado",
+          "Interpretación probable",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Mancha ovalada en zona baja/media",
+            "Colonia viva con reservas por encima",
+            "No molestar; revisión en 3 semanas"
+          ],
+          [
+            "Mancha muy arriba bajo entretapa",
+            "Reservas verticales casi agotadas",
+            "Colocar fondant o candy sobre cabezales"
+          ],
+          [
+            "Colmena fría uniforme (= ambiente)",
+            "Colonia muerta o racimo muy reducido",
+            "Confirmar golpeando suave o esperar día templado"
+          ],
+          [
+            "Mancha amplia e intensa en febrero",
+            "Inicio fuerte de cría temprana",
+            "Vigilar consumo y humedad interior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limitaciones-materiales-aislantes",
+      "heading": "Limitaciones en colmenas de poliestireno o con aislante reflectante",
+      "level": 2,
+      "paragraphs": [
+        "La termografía infrarroja funciona muy bien en colmenas estándar de madera de pino o abeto de 20 a 25 mm de espesor porque la madera transmite suficiente calor residual hacia el exterior. Sin embargo, en colmenas de poliestireno expandido de alta densidad (EPS) o cajas forradas con láminas reflectantes aluminizadas, el aislamiento bloquea casi toda la firma térmica.",
+        "En esos casos, enfoca la cámara hacia la piquera abierta o hacia las juntas entre la entretapa y el cuerpo, donde siempre escapa una pequeña columna de aire templado que delata la presencia de la colonia."
+      ]
+    },
+    {
+      "id": "registro-fotografico-estacional",
+      "heading": "Uso de fotos térmicas para comparar la evolución del apiario",
+      "level": 2,
+      "paragraphs": [
+        "Guardar una fotografía térmica mensual de cada fila de colmenas desde noviembre hasta marzo crea un registro visual muy valioso. Te permite identificar qué genéticas invernan con bolos más compactos y eficientes y cuáles arrancan la cría demasiado pronto gastando miel en exceso.",
+        "En apenas diez minutos puedes revisar un colmenar completo de treinta colmenas al amanecer y marcharte sabiendo exactamente cuáles necesitan apoyo alimenticio urgente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una pistola láser infrarroja barata en lugar de una cámara térmica?",
+      "answer": "Es mucho menos práctica porque solo mide un punto de unos pocos centímetros y tendrías que ir barriendo toda la caja para intentar localizar el racimo. Una cámara térmica muestra la silueta completa de un vistazo."
+    },
+    {
+      "question": "¿Qué temperatura debe marcar la pared exterior de una colmena viva?",
+      "answer": "No importa el número absoluto tanto como el contraste relativo respecto a una caja vacía o respecto a las esquinas de la misma colmena. Normalmente la zona del bolo marca entre 1,5 °C y 4 °C más que la madera fría."
+    },
+    {
+      "question": "¿La cámara térmica atraviesa la madera y ve a las abejas?",
+      "answer": "No, las cámaras infrarrojas no ven a través de objetos sólidos; miden el calor superficial de la madera calentada desde el interior por el metabolismo del racimo de abejas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "pesticidas-neonicotinoides-intoxicacion-colmenar",
+    "como-interpretar-graficas-bascula-sensor-colmena"
+  ]
+}

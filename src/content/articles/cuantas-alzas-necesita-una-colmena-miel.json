@@ -1,0 +1,178 @@
+{
+  "id": 66,
+  "slug": "cuantas-alzas-necesita-una-colmena-miel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cuántas Alzas Melarias Necesita una Colmena por Temporada",
+  "metaDescription": "Cómo calcular el número de medias alzas y alzas enteras según el vigor de la reina y la intensidad de la floración local.",
+  "primaryKeyword": "cuantas alzas necesita una colmena de miel",
+  "secondaryKeywords": [
+    "cuantas alzas necesita una colmena de miel guia",
+    "cuantas alzas necesita una colmena de miel paso a paso",
+    "cuantas alzas necesita una colmena de miel consejos",
+    "apicultura cuantas alzas necesita"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cuantas alzas necesita una colmena de miel con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Medium Super",
+    "Hoover Hives Super"
+  ],
+  "apiarySpecBadge": {
+    "category": "Planificación de Cosecha",
+    "compatibility": "Colmenas Langstroth y Dadant de 8 y 10 cuadros",
+    "materialGrade": "Cálculo por volumen de néctar verde y maduración",
+    "idealScale": "Apiarios desde 1 colmena hasta explotaciones profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1014,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una colmena productiva necesita entre 2 y 3 medias alzas (o 1 a 2 alzas enteras) disponibles por temporada, aunque no siempre todas se cosechen llenas. Las abejas requieren mucho más espacio del volumen final de miel madura porque el néctar recién recolectado contiene hasta un 70 % de agua y necesita celdas extendidas para evaporar la humedad antes de ser operculado.",
+  "products": [
+    {
+      "name": "BeeCastle Medium Super",
+      "badge": "Alza Mediana Estándar",
+      "bestFor": "Ampliar capacidad melaria con cajas ligeras tratadas en cera",
+      "priceRange": "45 – 65 € / USD",
+      "keySpecs": [
+        "Caja mediana Langstroth de 10 cuadros sumergida en cera de abeja",
+        "Incluye 10 cuadros medianos con láminas enceradas",
+        "Compatible con cámaras estándar de 10 cuadros"
+      ],
+      "pros": [
+        "Lista para apilar sin pintar ni esperar curado",
+        "Peso manejable en cosecha frente a alzas profundas"
+      ],
+      "cons": [
+        "Requiere un par de días de aireación antes de colocarla"
+      ],
+      "analysis": "Tener al menos una media alza de repuesto como la BeeCastle Medium Super preparada en el almacén evita quedarse sin espacio durante un pico repentino de floración primaveral.",
+      "queryES": "alza melaria mediana langstroth 10 cuadros",
+      "queryUS": "BeeCastle Medium Honey Super 10 Frame"
+    },
+    {
+      "name": "Hoover Hives Super",
+      "badge": "Alternativa Encerada",
+      "bestFor": "Colmenares de 8 o 10 cuadros que buscan uniformidad en cera",
+      "priceRange": "50 – 75 € / USD",
+      "keySpecs": [
+        "Alza mediana en madera de abeto encerada",
+        "Uniones en cola de milano de ajuste preciso",
+        "Disponible en formatos de 8 y 10 cuadros"
+      ],
+      "pros": [
+        "Excelente sellado frente a la lluvia en las juntas entre pisos",
+        "Cuadros robustos fáciles de desopercular"
+      ],
+      "cons": [
+        "Precio ligeramente superior a cajas sin tratar"
+      ],
+      "analysis": "Las alzas Hoover Hives destacan por su estabilidad dimensional al apilar varias alturas, evitando rendijas por donde puedan entrar abejas pilladoras en verano.",
+      "queryES": "Hoover Hives alza melaria langstroth",
+      "queryUS": "Hoover Hives Medium Super 10 Frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-error-de-calcular-por-kilos-finales",
+      "heading": "Por qué las abejas necesitan el doble de espacio del que cosechas",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al equipar una colmena nueva es pensar: 'si espero cosechar unos 15 kilos de miel, me basta con una sola alza mediana'. Ese cálculo ignora cómo trabajan las abejas la maduración del néctar. Cuando las pecoreadoras traen néctar de romero, azahar o trébol, este contiene entre un 60 % y un 75 % de agua.",
+        "Para deshidratarlo hasta el 17-18 % definitivo, las abejas extienden gotas finas de néctar en muchísimas celdas sin llenarlas hasta el borde, maximizando la superficie de evaporación. Como resultado, una colmena fuerte necesita prácticamente el doble de celdas vacías para procesar el néctar del que ocupará la miel operculada final."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si solo tienes una alza y está al 70 % llena de néctar sin opercular, la colonia se bloqueará: las abejas empezarán a meter néctar en la cámara de cría, restringirán la puesta de la reina y se disparará el riesgo de enjambrazón."
+      }
+    },
+    {
+      "id": "medias-alzas-vs-alzas-enteras",
+      "heading": "Medias alzas (159 mm) vs alzas enteras (232 mm): capacidad y peso",
+      "level": 2,
+      "paragraphs": [
+        "En colmenas Langstroth de 10 cuadros puedes optar por usar alzas medianas (159 mm) o cámaras profundas completas como alzas melarias. Las alzas medianas almacenan entre 14 y 18 kg de miel madura y pesan alrededor de 20 kg completas, siendo el formato favorito en apicultura doméstica y semiprofesional.",
+        "Las alzas enteras almacenan hasta 25-28 kg de miel, pero pesan más de 33 kg al levantarlas llenas, lo que obliga a trabajar entre dos personas o a extraer cuadro a cuadro en el campo. Por eso, la mayoría de apicultores prefiere tener 2 o 3 medias alzas por colmena."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de alza (10 cuadros)",
+          "Miel madura aprox.",
+          "Peso total caja llena",
+          "Alzas necesarias por colmena"
+        ],
+        "rows": [
+          [
+            "Media alza / Baja (137–159 mm)",
+            "13 – 18 kg",
+            "18 – 22 kg",
+            "2 a 3 unidades por colmena"
+          ],
+          [
+            "Alza entera Langstroth (232 mm)",
+            "23 – 28 kg",
+            "30 – 35 kg",
+            "1 a 2 unidades por colmena"
+          ],
+          [
+            "Media alza 8 cuadros",
+            "11 – 14 kg",
+            "14 – 17 kg",
+            "3 unidades por colmena"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-segun-edad-de-la-colonia-y-cera",
+      "heading": "Diferencia entre primer año con lámina y segundo año con panal estirado",
+      "level": 2,
+      "paragraphs": [
+        "La necesidad de alzas cambia mucho entre el primer año de una colmena y los siguientes. Durante su primera primavera, un núcleo instalado sobre láminas de cera o plástico tiene que gastar mucha energía y tiempo en construir las celdas desde cero. Lo habitual ese primer año es que ocupe y llene como máximo 1 alza mediana (o ninguna si la floración fue seca).",
+        "En cambio, a partir del segundo año, la colmena ya pasa el invierno con población fuerte y recibe en primavera cuadros con cera ya estirada del año anterior. Sin tener que construir celdas nuevas, una buena colonia puede llenar 2 o incluso 3 medias alzas en una floración intensa de cuatro semanas."
+      ],
+      "bullets": [
+        "Año 1 (desde núcleo): prevé 1 media alza por colmena.",
+        "Año 2 en adelante (colonia establecida): ten listas 2 a 3 medias alzas por colmena.",
+        "Zonas de doble cosecha (primavera + verano/otoño): si no extraes entre floraciones, necesitarás 3 a 4 medias alzas."
+      ]
+    },
+    {
+      "id": "donde-colocar-la-segunda-y-tercera-alza",
+      "heading": "Cómo añadir la segunda alza: arriba o abajo (under-supering)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la primera alza melaria alcanza el 70-80 % de ocupación con miel y néctar, llega el momento de colocar la segunda. Si la nueva alza tiene panales ya estirados, puedes colocarla encima de la primera sin problema. Sin embargo, si la segunda alza lleva láminas nuevas sin estirar, colocarla debajo de la primera (justo encima del excluidor de reinas) acelera su construcción.",
+        "Este método, conocido como 'under-supering', obliga a las abejas a atravesar los cuadros vacíos para subir a madurar la primera alza, estimulando a las cereras a estirar las láminas nuevas de inmediato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas alzas debo comprar si empiezo con dos colmenas este año?",
+      "answer": "Para dos colmenas iniciadas desde núcleo, lo más práctico es empezar con 2 medias alzas en total (una por colmena) y tener 2 adicionales listas para la segunda primavera."
+    },
+    {
+      "question": "¿Qué pasa si pongo demasiadas alzas vacías de golpe en primavera?",
+      "answer": "Si añades dos o tres alzas vacías a la vez antes de tiempo, creas un volumen excesivo que la colonia no puede calentar ni defender. Esto frena la cría por frío nocturno y facilita la entrada de la polilla de la cera en los cuadros vacíos."
+    },
+    {
+      "question": "¿Puedo cosechar la primera alza antes de añadir una tercera?",
+      "answer": "Sí. Si dispones de extractor propio, puedes retirar y centrifugar el alza que ya tenga más del 80 % operculado y devolver los cuadros húmedos el mismo día, ahorrándote comprar una tercera caja."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "distancia-legal-colmenas-casas-caminos",
+    "como-proteger-pintar-colmenas-madera-sin-toxicos"
+  ]
+}

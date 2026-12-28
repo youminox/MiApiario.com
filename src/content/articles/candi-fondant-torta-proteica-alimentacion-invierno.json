@@ -1,0 +1,191 @@
+{
+  "id": 81,
+  "slug": "candi-fondant-torta-proteica-alimentacion-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Alimentación Sólida (Candi y Torta Proteica) en Invierno y Primavera",
+  "metaDescription": "Cuándo recurrir a pastas sólidas de emergencia cuando hace demasiado frío para jarabe líquido y cómo estimular el polen temprano.",
+  "primaryKeyword": "candi fondant torta proteica abejas invierno",
+  "secondaryKeywords": [
+    "candi fondant torta proteica abejas invierno guia",
+    "candi fondant torta proteica abejas invierno paso a paso",
+    "candi fondant torta proteica abejas invierno consejos",
+    "apicultura candi fondant torta"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver candi fondant torta proteica abejas invierno con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake Top Hive Feeder",
+    "TOPDON TC001"
+  ],
+  "apiarySpecBadge": {
+    "category": "Nutrición Apícola Invernal y Primaveral",
+    "compatibility": "Colmenas Langstroth, Dadant, Layens y núcleos",
+    "materialGrade": "Pastas de sacarosa/glucosa (candi) y tortas proteicas 10-15 %",
+    "idealScale": "Rescate invernal (< 10 °C) y arranque de cría en primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por debajo de 10-12 °C las abejas no bajan a los alimentadores ni evaporan el exceso de agua del jarabe líquido, por lo que en invierno debes usar candi o fondant azucarado colocado directamente sobre los cabezales del racimo. Reserva la torta proteica para finales de invierno o inicio de primavera, cuando la reina arranca la puesta y falta polen natural.",
+  "products": [
+    {
+      "name": "Mann Lake Top Hive Feeder (Alimentador Superior de Techo)",
+      "badge": "Para transición primaveral",
+      "bestFor": "Cambiar de pasta sólida a jarabe estimulante 1:1 cuando suben las temperaturas",
+      "priceRange": "32 – 45 € / USD",
+      "keySpecs": [
+        "Cubre toda la superficie superior de colmenas Langstroth 10 cuadros",
+        "Escalera interior con flotadores antiahogamiento",
+        "Acceso directo al calor ascendente del nido"
+      ],
+      "pros": [
+        "Mantiene el alimento protegido del pillaje exterior",
+        "Permite suministrar varios litros de jarabe en una sola visita",
+        "Muy fácil de limpiar al terminar la campaña"
+      ],
+      "cons": [
+        "No debe usarse con jarabe en pleno invierno por debajo de 10 °C",
+        "Requiere nivelar bien la colmena para evitar derrames"
+      ],
+      "analysis": "Mientras que en enero y febrero el candi sólido en bolsa es el salvavidas de emergencia sobre los cabezales, en cuanto las máximas superan los 14 °C en primavera conviene pasar a alimentación líquida estimulante si no hay floración. Un alimentador superior como el Mann Lake Top Hive Feeder aprovecha el calor que sube del nido y evita abrir la cámara de cría en días frescos.",
+      "queryES": "alimentador superior colmena langstroth techo",
+      "queryUS": "Mann Lake top hive feeder 10 frame"
+    },
+    {
+      "name": "TOPDON TC001 Cámara Termográfica USB-C para Móvil",
+      "badge": "Control sin abrir colmena",
+      "bestFor": "Localizar la posición exacta del racimo invernal antes de poner el candi",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "Resolución térmica 256 x 192 píxeles",
+        "Conexión directa a Android / USB-C sin batería propia",
+        "Mide de -20 °C a 550 °C con alta sensibilidad"
+      ],
+      "pros": [
+        "Muestra si la colonia sigue viva y dónde está el racimo sin levantar la tapa",
+        "Permite colocar el candi justo encima del punto caliente sin enfriar el nido",
+        "Útil todo el año para detectar fugas de calor o cría temprana"
+      ],
+      "cons": [
+        "Inversión elevada si solo tienes una o dos colmenas",
+        "En colmenas de poliestireno grueso la firma térmica es más difusa"
+      ],
+      "analysis": "Uno de los mayores riesgos al alimentar en invierno es levantar la entretapa a ciegas, romper la propolización y dejar el candi en un extremo frío donde el racimo no puede llegar. Con una cámara térmica compacta como la TOPDON TC001 localizas desde fuera la mancha de calor de las abejas y tardas diez segundos en colocar la bolsa de pasta exactamente sobre ellas.",
+      "queryES": "TOPDON TC001 camara termografica",
+      "queryUS": "TOPDON TC001 thermal camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-jarabe-en-invierno",
+      "heading": "Por qué el jarabe líquido mata o enferma a la colmena en invierno",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parece lógico ofrecer jarabe de azúcar 2:1 en enero si notas la colmena ligera de peso. Sin embargo, por debajo de los 10 °C las abejas permanecen apretadas en su racimo térmico para mantener la temperatura central entre 20 y 35 °C; no rompen la bola para caminar hasta un alimentador lateral ni pueden procesar líquidos fríos sin sufrir enfriamiento.",
+        "Peor aún: el jarabe aporta mucha agua libre que las obreras necesitan ventilar y evaporar. En un invierno húmedo y frío, esa humedad extra condensa en la tapa interior y gotea agua helada sobre las abejas, disparando la incidencia de nosemosis (Nosema ceranae / apis) y provocando diarreas dentro de la colmena."
+      ],
+      "bullets": [
+        "Jarabe 2:1 (otoño templado): para completar reservas antes de que bajen las temperaturas de 12 °C.",
+        "Candi o fondant sólido (invierno): alimentación de rescate cuando hace demasiado frío para líquidos.",
+        "Jarabe 1:1 (primavera > 14 °C): estímulo de puesta para núcleos y colonias en expansión."
+      ]
+    },
+    {
+      "id": "como-colocar-candi-sobre-cabezales",
+      "heading": "Cómo colocar el candi o fondant exactamente sobre el racimo",
+      "level": 2,
+      "paragraphs": [
+        "El candi comercial (pasta blanda de sacarosa microcristalina y glucosa invertida) suele venir en bolsas planas de 1 kg o 2,5 kg. Para suministrarlo en un día soleado sin viento fuerte, abre la tapa lo mínimo imprescindible, realiza dos o tres cortes en cruz de unos 8-10 cm en la cara inferior del plástico y apoya la bolsa boca abajo directamente sobre los cabezales de los cuadros donde se encuentra el racimo.",
+        "Si la entretapa queda demasiado pegada a los cabezales y aplasta la bolsa, intercala un aro elevador de madera (shim) de 3-4 cm o dale la vuelta a la entretapa para ganar espacio. Asegúrate de que no queden huecos en el techo por donde escape el calor ascendente del nido."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si el candi que compraste está muy duro como un ladrillo, templa la bolsa dentro de casa a 22-24 °C la noche anterior. Nunca pongas pastillas de azúcar duras sin humedad en el techo si la colonia está muy débil: las abejas necesitan algo de humedad del racimo para disolverlo."
+      }
+    },
+    {
+      "id": "candi-energetico-vs-torta-proteica",
+      "heading": "Diferencias clave entre candi energético y torta proteica",
+      "level": 2,
+      "paragraphs": [
+        "Confundir carbohidratos con proteínas es un fallo frecuente que puede perjudicar la salud digestiva del colmenar. El candi puro aporta exclusivamente energía (azúcares simples) para mantener la calefacción muscular del racimo. En cambio, la torta proteica incorpora harina de soja desgrasada, levadura de cerveza o polen natural irradiado para aportar aminoácidos destinados a las glándulas hipofaríngeas de las nodrizas.",
+        "Nunca suministres tortas con alto contenido proteico en pleno invierno cuando la reina aún no pone y las abejas no pueden salir a hacer vuelos de limpieza: los residuos sólidos de proteína sobrecargan el intestino de las abejas invernantes."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de pasta",
+          "Composición principal",
+          "Época de aplicación",
+          "Objetivo fisiológico"
+        ],
+        "rows": [
+          [
+            "Candi / Fondant blanco",
+            "Sacarosa, glucosa, fructosa (85-90 %)",
+            "Invierno (noviembre – febrero)",
+            "Evitar muerte por inanición del racimo"
+          ],
+          [
+            "Candi vitaminado / con timol",
+            "Azúcares + vitaminas / extractos",
+            "Final de invierno / transición",
+            "Energía + apoyo frente a estrés invernal"
+          ],
+          [
+            "Torta proteica (10-15 % proteína)",
+            "Azúcar + levadura / polen / soja",
+            "Inicio de primavera (3-4 sem antes de flujo)",
+            "Alimentar larvas cuando falta polen natural"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-aplicar-torta-proteica-primavera",
+      "heading": "Cuándo dar torta proteica y cómo evitar al escarabajo de la colmena",
+      "level": 2,
+      "paragraphs": [
+        "El momento idóneo para colocar torta proteica es unas 4 a 6 semanas antes de la primera gran floración primaveral, justo cuando observas que la reina ha empezado a poner huevos en los cuadros centrales pero el tiempo inestable (lluvias o heladas tardías) impide que las pecoreadoras traigan polen suficiente del campo.",
+        "Coloca raciones moderadas (300-500 gramos por colmena) que las abejas puedan consumir en 7 a 10 días. En regiones cálidas donde existe presencia del pequeño escarabajo de la colmena (Aethina tumida), dejar tortas proteicas grandes durante semanas se convierte en un criadero perfecto para sus larvas; si ves que en diez días no la han consumido, retira el sobrante."
+      ]
+    },
+    {
+      "id": "senales-hambre-emergencia-invernal",
+      "heading": "Cómo saber si una colmena necesita alimento urgente sin abrirla",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas destapar las colmenas cada semana en enero para comprobar reservas. El método más sencillo y cero invasivo es sopesar la colmena levantándola ligeramente por la parte trasera con una sola mano (técnica de la balanza de mano): una cámara Langstroth con buenas reservas pesa claramente como una piedra de 25-30 kg; si la levantas sin esfuerzo, está en peligro crítico de inanición.",
+        "Si confirmas que pesa poco, actúa en las horas centrales del mediodía más templado de la semana y coloca dos kilos de candi directamente sobre el racimo. Muchas colonias que mueren en febrero no lo hacen por falta de abejas ni por frío extremo, sino por haberse quedado sin miel a apenas dos centímetros de un cuadro lleno al que no pudieron desplazarse por una ola de frío."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer candi casero con azúcar y agua en lugar de comprarlo?",
+      "answer": "Sí, pero requiere controlar la temperatura con termómetro (alrededor de 116-118 °C) para no caramelizar el azúcar. El azúcar quemado o caramelizado genera hidroximetilfurfural (HMF), una sustancia tóxica para las abejas en invierno."
+    },
+    {
+      "question": "¿Cuánto candi consume una colmena media en invierno?",
+      "answer": "Si entra al invierno con buenas reservas propias, no necesitará candi hasta enero o febrero. En caso de rescate, una colonia estándar consume entre 1 kg y 2,5 kg de candi al mes hasta que llega la primera floración."
+    },
+    {
+      "question": "¿La torta proteica se puede poner en otoño?",
+      "answer": "Sí, a finales de verano o principio de otoño cuando hay sequía y falta polen natural, ayuda a criar abejas de invierno bien nutridas con cuerpos grasos desarrollados. Luego suspéndela al llegar el frío invernal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "tratamiento-varroa-timol-acido-formico-temperatura",
+    "varroa-destructor-ciclo-sintomas-control"
+  ]
+}

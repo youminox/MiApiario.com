@@ -1,0 +1,184 @@
+{
+  "id": 188,
+  "slug": "pesticidas-neonicotinoides-intoxicacion-colmenar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Intoxicación de Colmenas por Pesticidas: Síntomas y Protocolo",
+  "metaDescription": "Cómo reconocer abejas temblorosas frente a la piquera, coordinación con agricultores vecinos y conservación de muestras para peritaje.",
+  "primaryKeyword": "intoxicacion abejas pesticidas sintomas protocolo",
+  "secondaryKeywords": [
+    "intoxicacion abejas pesticidas sintomas protocolo guia",
+    "intoxicacion abejas pesticidas sintomas protocolo paso a paso",
+    "intoxicacion abejas pesticidas sintomas protocolo consejos",
+    "apicultura intoxicacion abejas pesticidas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver intoxicacion abejas pesticidas sintomas protocolo con datos reales.",
+  "amazonBrandsModels": [
+    "BroodMinder-W",
+    "Humble Bee 430"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad y Toxicología",
+    "compatibility": "Colmenares cercanos a cultivos",
+    "materialGrade": "Protocolo Forense y Rescate",
+    "idealScale": "Prevención y actuación de urgencia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una intoxicación aguda por insecticidas (como piretroides, organofosforados o neonicotinoides) se reconoce por alfombras súbitas de abejas muertas o moribundas frente a la piquera con la lengua extendida, temblores musculares, desorientación y agresividad anómala. Ante la sospecha, el protocolo exige documentar con vídeo geolocalizado, recoger 100–200 abejas y polen en bolsas estériles congeladas a -20 °C y notificar de inmediato a sanidad animal.",
+  "products": [
+    {
+      "name": "BroodMinder-W Báscula Bluetooth de Monitoreo Continuo para Colmena",
+      "badge": "Detección Temprana de Pérdidas",
+      "bestFor": "Registrar caídas súbitas de peso por muerte de pecoreadoras o abandono",
+      "priceRange": "180 – 240 € / USD",
+      "keySpecs": [
+        "Registro automático horario de peso de la colmena en memoria interna",
+        "Sincronización por Bluetooth con smartphone sin abrir la tapa",
+        "Resistente a intemperie bajo el suelo o base de colmenas Langstroth/Dadant"
+      ],
+      "pros": [
+        "Permite identificar la hora y el día exacto en que cayó el flujo de pecoreadoras",
+        "Aporta datos objetivos de historial útiles en informes periciales",
+        "Batería de botón de larga duración (más de 1 año)"
+      ],
+      "cons": [
+        "Requiere visitar el colmenar o usar hub celular para leer datos a distancia",
+        "Mide peso total, por lo que debe combinarse con observación visual"
+      ],
+      "analysis": "Cuando ocurre un envenenamiento agudo en cultivos cercanos, muchas pecoreadoras mueren en el campo y no regresan a la colmena, provocando un desplome brusco en la ganancia diaria de peso o incluso una pérdida neta en plena floración. Contar con una báscula registradora como BroodMinder-W te da una gráfica fechada con precisión horaria para cruzarla con las fechas de aplicación fitosanitaria de la zona.",
+      "queryES": "BroodMinder-W bascula colmena bluetooth apicultura",
+      "queryUS": "BroodMinder-W beehive scale wireless monitoring"
+    },
+    {
+      "name": "Humble Bee 430 Traje de Apicultor Ventilado (Protección en Rescate)",
+      "badge": "Seguridad Ante Colonias Alteradas",
+      "bestFor": "Manejar colmenas intoxicadas extremadamente agresivas durante el rescate",
+      "priceRange": "110 – 155 € / USD",
+      "keySpecs": [
+        "Triple capa sintética ventilada resistente a picaduras múltiples",
+        "Velo desmontable de malla resistente con cremalleras selladas",
+        "Puños elásticos y refuerzos en zonas de contacto"
+      ],
+      "pros": [
+        "Protege eficazmente frente a colonias irritadas por neurotóxicos",
+        "Permite trabajar rápido retirando cuadros contaminados sin pánico",
+        "Lavable tras la intervención de emergencia"
+      ],
+      "cons": [
+        "Requiere guantes gruesos complementarios en caso de crisis aguda",
+        "Más voluminoso para guardar en el coche"
+      ],
+      "analysis": "Las abejas expuestas a dosis subletales de insecticidas neurotóxicos sufren alteraciones severas del sistema nervioso y se vuelven impredecibles y muy defensivas al abrir la caja. Si necesitas intervenir de urgencia para retirar panales con polen contaminado o trasladar las colmenas fuera del radio afectado, un traje de triple capa como el Humble Bee 430 te ofrece la tranquilidad necesaria para actuar sin prisas.",
+      "queryES": "Humble Bee 430 traje apicultor ventilado",
+      "queryUS": "Humble Bee 430 ventilated beekeeping suit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sintomas-agudos-y-subletales",
+      "heading": "Cómo distinguir un envenenamiento por pesticidas de una enfermedad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la varroosis o las virosis, que debilitan la colonia de forma progresiva a lo largo de semanas, una intoxicación por fitosanitarios aparece de golpe en cuestión de horas, afectando simultáneamente a varias colmenas del mismo colmenar —especialmente a las más fuertes, que envían más pecoreadoras al cultivo tratado.",
+        "Las abejas afectadas muestran síntomas neurotóxicos característicos: movimientos circulares erráticos en el suelo frente a la piquera, temblores en alas y patas, incapacidad para volar, agresividad extrema y muerte con la probóscide (lengua) completamente extendida."
+      ],
+      "table": {
+        "headers": [
+          "Indicador observado",
+          "Intoxicación aguda por pesticidas",
+          "Enfermedad infecciosa / Varroa"
+        ],
+        "rows": [
+          [
+            "Velocidad de aparición",
+            "Súbita (en horas o 1–2 días)",
+            "Progresiva (semanas o meses)"
+          ],
+          [
+            "Colmenas afectadas",
+            "Varias a la vez, sobre todo las más fuertes",
+            "Desigual según carga sanitaria de cada caja"
+          ],
+          [
+            "Aspecto de abejas muertas",
+            "Lengua extendida, abdomen encogido, temblores",
+            "Alas deformes, diarrea o muerte silenciosa"
+          ],
+          [
+            "Polen en panales",
+            "Posible polen fresco contaminado",
+            "Consumo normal o escasez por despoblamiento"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-recogida-muestras-peritaje",
+      "heading": "Protocolo paso a paso para recoger muestras con validez legal",
+      "level": 2,
+      "paragraphs": [
+        "Si sospechas de un tratamiento ilegal sobre floración abierta o en horas de vuelo, actuar rápido es decisivo porque muchos principios activos se degradan en 24 a 48 horas con el sol. Antes de limpiar la piquera, graba un vídeo continuo mostrando la fecha, la ubicación del colmenar, el número de colmenas afectadas y las abejas temblorosas en el suelo.",
+        "Para que un laboratorio oficial pueda analizar los residuos, debes recoger una muestra representativa siguiendo estrictas normas de conservación en frío."
+      ],
+      "bullets": [
+        "Recoge al menos 100 a 200 abejas recién muertas o moribundas (unos 20–30 gramos) con guantes limpios.",
+        "Toma también un trozo de panal con polen fresco recién almacenado (10x10 cm) y envuélvelo en papel de aluminio y bolsa hermética.",
+        "Congela las muestras de inmediato a -20 °C en recipientes etiquetados con fecha, hora y número de colmena.",
+        "Avisa el mismo día a los servicios veterinarios oficiales, Seprona o autoridad agraria local para levantar acta."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca manipules las abejas muertas con las manos desnudas ni las guardes en botes que hayan contenido otros productos químicos; cualquier contaminación cruzada invalidaría el análisis toxicológico."
+      }
+    },
+    {
+      "id": "primeros-auxilios-para-salvar-la-colonia",
+      "heading": "Cómo intentar salvar las colmenas supervivientes tras el episodio",
+      "level": 2,
+      "paragraphs": [
+        "Si la colonia ha perdido a gran parte de sus pecoreadoras adultas pero la reina y la cría operculada siguen vivas, todavía puedes rescatarla. Lo primero es alejar las colmenas del área tratada o reducir el espacio interior quitando alzas vacías para que las pocas obreras jóvenes puedan mantener caliente la cría.",
+        "Si sospechas que ha entrado polen tóxico en los cuadros exteriores, retira esos marcos de pan de abeja contaminado, proporciona jarabe de azúcar 1:1 limpio y una torta proteica comercial segura para sostener a las nodrizas mientras nacen nuevas abejas sanas."
+      ]
+    },
+    {
+      "id": "prevencion-y-dialogo-con-agricultores",
+      "heading": "Prevención práctica y coordinación con agricultores vecinos",
+      "level": 2,
+      "paragraphs": [
+        "La herramienta más eficaz contra las intoxicaciones no es el juzgado, sino la comunicación directa con los agricultores de un radio de 3 km alrededor de tu colmenar. Preséntate al inicio de la campaña, explícales los beneficios de la polinización en sus cultivos y pídeles que te avisen con 48 horas de antelación cuando necesiten aplicar tratamientos.",
+        "En la mayoría de legislaciones está prohibido aplicar insecticidas tóxicos para abejas durante la floración o en horas de pecoreo. Si un agricultor necesita tratar un campo cercano por fuerza mayor, acordar que lo haga al anochecer (cuando las abejas ya están dentro) o avisarte para cerrar piqueras con malla ventilada 24 horas evita el 90 % de las bajas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo sobreviven las muestras de abejas intoxicadas antes de analizarlas?",
+      "answer": "Si se congelan inmediatamente a -20 °C en bolsa hermética o papel de aluminio, los residuos de la mayoría de pesticidas se conservan estables durante semanas para cromatografía en laboratorio. Si se dejan al sol en el suelo, muchos compuestos se degradan en menos de 48 horas."
+    },
+    {
+      "question": "¿Conviene cerrar la piquera si avisan de una fumigación cerca del colmenar?",
+      "answer": "Solo debes cerrar piqueras durante la noche y por un máximo de 24 a 36 horas si la colmena tiene muy buena ventilación (rejilla sanitaria abierta o malla en piquera) y sombra. En días calurosos de más de 30 °C, cerrar una colmena hermética puede asfixiar a la colonia por exceso de calor."
+    },
+    {
+      "question": "¿La miel almacenada en la colmena tras una intoxicación es peligrosa?",
+      "answer": "Si hubo entrada de néctar contaminado en las alzas durante los días del tratamiento, esa miel no debe cosecharse para consumo humano sin un análisis previo de residuos. Conviene marcar esos cuadros y retirarlos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "cria-yesificada-ascosferosis-colmena-solucion",
+    "abeja-de-invierno-por-que-es-clave-en-otono"
+  ]
+}

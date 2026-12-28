@@ -1,0 +1,197 @@
+{
+  "id": 26,
+  "slug": "como-dividir-una-colmena-hacer-nucleos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Cómo Dividir una Colmena para Multiplicar tu Apiario sin Comprar",
+  "metaDescription": "Método de núcleo ciego, división con reina fecundada y división en abanico: cuándo hacerla para no perder la miel del año.",
+  "primaryKeyword": "como dividir una colmena paso a paso",
+  "secondaryKeywords": [
+    "como dividir una colmena paso a paso guia",
+    "como dividir una colmena paso a paso paso a paso",
+    "como dividir una colmena paso a paso consejos",
+    "apicultura como dividir una"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como dividir una colmena paso a paso con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle 5-Frame Nuc",
+    "Hoover Hives HH10-2D1M"
+  ],
+  "apiarySpecBadge": {
+    "category": "Manejo y Multiplicación",
+    "compatibility": "Colmenas Langstroth, Dadant y Layens",
+    "materialGrade": "Núcleos de 5 cuadros en madera o poliestireno",
+    "idealScale": "Apiarios de 2 a 50 colmenas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1551,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dividir una colmena con éxito debes partir de una colonia fuerte que ocupe al menos 8 cuadros de cría y reservas, esperar a que haya presencia de zánganos adultos en el apiario y trasladar entre 2 y 3 cuadros de cría operculada con abejas nodrizas, más 1 o 2 cuadros de miel y polen, a un portanúcleos de 5 cuadros. Puedes dejar que críen una reina propia o introducir una fecundada.",
+  "products": [
+    {
+      "name": "BeeCastle 5-Frame Nuc",
+      "badge": "Núcleo Recomendado",
+      "bestFor": "Divisiones primaverales estándar en formato Langstroth",
+      "priceRange": "45 – 65 € / USD",
+      "keySpecs": [
+        "Capacidad para 5 cuadros Langstroth profundos",
+        "Madera de cedro recubierta con cera de abejas",
+        "Piquera reductora integrada y techo metálico"
+      ],
+      "pros": [
+        "Aislamiento térmico natural que facilita el arranque del núcleo",
+        "No requiere pintura exterior gracias al baño de cera",
+        "Ensamblaje rápido mediante uniones machihembradas"
+      ],
+      "cons": [
+        "No incluye cuadros ni láminas de cera estampada",
+        "Peso algo superior frente a cajas de poliestireno"
+      ],
+      "analysis": "Un portanúcleos de 5 cuadros como el BeeCastle 5-Frame Nuc es la herramienta más práctica para consolidar una división recién hecha. Al reducir el volumen interior respecto a una cámara de cría completa de 10 cuadros, las abejas nodrizas mantienen con facilidad los 34 °C necesarios para incubar la cría operculada sin desgastarse. Su tratamiento exterior con cera de abejas protege la madera frente a la humedad primaveral y evita olores químicos que podrían incomodar a una colonia recién formada.",
+      "queryES": "nucleo apicultura 5 cuadros madera langstroth",
+      "queryUS": "BeeCastle 5-Frame Nuc Box cedar"
+    },
+    {
+      "name": "Hoover Hives HH10-2D1M",
+      "badge": "Colmena Completa",
+      "bestFor": "Trasvasar núcleos consolidados a cámara de producción",
+      "priceRange": "185 – 230 € / USD",
+      "keySpecs": [
+        "Cámara de cría de 10 cuadros y alza melaria",
+        "Madera de abeto bañada en cera de abejas",
+        "Cuadros con lámina de cera alimentaria incluida"
+      ],
+      "pros": [
+        "Lista para recibir el núcleo cuando llena los 5 cuadros",
+        "Incluye excluidor de reina y alimentador de piquera",
+        "Acabado duradero resistente a lluvia y sol directo"
+      ],
+      "cons": [
+        "Requiere montaje previo con cola y clavos",
+        "Volumen excesivo para divisiones débiles de primavera temprana"
+      ],
+      "analysis": "Cuando tu núcleo supera los 4 cuadros cubiertos de abeja y comienza a estirar cera nueva, necesita pasar a una colmena estándar como la Hoover Hives HH10-2D1M. Contar con una caja completa preparada te permite ejecutar el trasvase en menos de diez minutos antes de que el núcleo bloquee la puesta de la reina por falta de espacio. Además, el alza media incluida te deja listo el equipo para aprovechar la floración de verano.",
+      "queryES": "colmena langstroth completa 10 cuadros madera",
+      "queryUS": "Hoover Hives HH10-2D1M 10 Frame Beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-dividir-colmena-condiciones",
+      "heading": "Cuándo dividir una colmena sin arruinar la cosecha de miel",
+      "level": 2,
+      "paragraphs": [
+        "El momento exacto para hacer núcleos depende de dos factores biológicos: la fortaleza de la colonia madre y la presencia de zánganos maduros en vuelo. Si divides demasiado pronto, cuando las noches aún bajan de 10 °C y apenas hay zánganos, la nueva reina virgen tendrá problemas para fecundarse y el núcleo quedará zanganero. Por el contrario, si esperas a que la colmena ya haya levantado realeras de enjambrazón avanzadas, corres el riesgo de perder la mitad de la población antes de intervenir.",
+        "La regla práctica es dividir justo al inicio de la gran floración primaveral, cuando la cámara de cría tiene al menos 7 u 8 cuadros ocupados por cría en todas las edades y abejas cubriendo los diez marcos. Si tu prioridad es producir miel esa misma campaña, conviene extraer solo 2 cuadros de cría operculada de una colmena muy fuerte (o repartir la extracción entre dos colmenas donantes) para no frenar su pico pecoreador."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Antes de abrir la colmena para dividir, comprueba que ves zánganos caminando por los panales y entrando por la piquera. Sin machos sexualmente maduros (12 a 14 días tras nacer), cualquier núcleo ciego fracasará en el vuelo de fecundación."
+      }
+    },
+    {
+      "id": "tres-metodos-division-colmenas",
+      "heading": "Los tres métodos más eficaces para hacer núcleos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "No todas las divisiones se ejecutan igual. El método del núcleo ciego (sin reina) es el más sencillo para quien empieza: seleccionas 2 cuadros con cría operculada a punto de nacer, 1 cuadro con huevos del día o larvas de menos de tres días y 2 cuadros con miel y polen, asegurándote de dejar a la reina vieja en la colmena madre. Las abejas nodrizas del núcleo perciben la orfandad en pocas horas y crían nuevas celdas reales a partir de las larvas jóvenes.",
+        "El segundo método consiste en introducir una reina ya fecundada o una realera madura a punto de nacer. Ahorra hasta 25 días de espera sin puesta, evita el riesgo de pérdida en el vuelo nupcial y permite que el núcleo arranque con fuerza explosiva. El tercero es la división en abanico o por equilibrio de pecoreadoras: se coloca el núcleo en el lugar exacto de la colmena madre y se desplaza esta última unos metros, de modo que las abejas de campo regresen al núcleo nuevo para compensar la falta de nodrizas."
+      ],
+      "table": {
+        "headers": [
+          "Método de división",
+          "Tiempo hasta nueva puesta",
+          "Impacto en colmena madre",
+          "Nivel de éxito"
+        ],
+        "rows": [
+          [
+            "Núcleo ciego (cría propia)",
+            "24 a 28 días",
+            "Bajo si solo sacas 2-3 cuadros",
+            "75 - 80 %"
+          ],
+          [
+            "Con realera madura",
+            "12 a 15 días",
+            "Bajo a medio",
+            "85 - 90 %"
+          ],
+          [
+            "Con reina fecundada en jaula",
+            "3 a 5 días",
+            "Mínimo",
+            "92 - 96 %"
+          ],
+          [
+            "División en abanico (50/50)",
+            "Variable según reina",
+            "Alto (pierde cosecha del año)",
+            "85 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seleccion-cuadros-equilibrio-nodrizas",
+      "heading": "Qué cuadros elegir y cómo evitar que el núcleo se quede vacío",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al formar un núcleo en el mismo colmenar es trasladar abejas adultas pecoreadoras en lugar de nodrizas. En cuanto las pecoreadoras salen a orientarse al día siguiente, regresan automáticamente a la piquera de la colmena madre por memoria espacial, dejando la cría del núcleo desatendida y vulnerable al frío nocturno.",
+        "Para compensarlo, sacude suavemente las abejas de dos cuadros adicionales de cría abierta directamente dentro del portanúcleos antes de cerrarlo. Las abejas jóvenes recién nacidas aún no han realizado vuelos de orientación y permanecerán en el nuevo cajón calentando los panales. Si puedes trasladar el núcleo a otro apiario situado a más de 3 kilómetros de distancia, evitarás por completo este retorno y la población quedará intacta desde el primer minuto."
+      ],
+      "bullets": [
+        "Coloca los cuadros de cría en el centro del portanúcleos para conservar el calor en bloque.",
+        "Sitúa un cuadro de polen y miel en cada extremo como barrera térmica y despensa inmediata.",
+        "Reduce la piquera del núcleo a 2 o 3 centímetros para impedir el pillaje de colmenas vecinas."
+      ]
+    },
+    {
+      "id": "alimentacion-manejo-primeros-dias",
+      "heading": "Manejo y alimentación durante los primeros 21 días",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras dos semanas tras la división, un núcleo apenas tiene población pecoreadora suficiente para traer néctar y agua del campo. Si sobreviene una racha de lluvias o viento fuerte, puede consumir sus reservas en cuatro días y abandonar el proyecto de nueva reina. Aportar jarabe ligero (1 parte de azúcar por 1 de agua) en pequeñas dosis de 250 ml cada tres o cuatro días estimula la secreción de jalea real y evita el hambre.",
+        "Evita abrir el núcleo de forma obsesiva entre el día 7 y el día 20 si estás esperando que nazca y se fecunde una reina virgen. Un golpe en el cuadro o un exceso de humo durante ese periodo puede hacer que la reina joven salga volando o sea apelotonada por sus propias obreras nerviosas. Limítate a observar la piquera: si ves entrar abejas con pelotas de polen en las patas, es señal de que la colmena tiene futuro y demanda proteína."
+      ]
+    },
+    {
+      "id": "revision-fecundacion-trasvase-colmena",
+      "heading": "Cómo confirmar la fecundación y trasvasar a colmena definitiva",
+      "level": 2,
+      "paragraphs": [
+        "Alrededor del día 24 desde la formación de un núcleo ciego, realiza una revisión rápida al mediodía buscando huevos únicos depositados verticalmente en el fondo de las celdillas limpias. Si observas puesta compacta de obrera (un solo huevo centrado por celda) y larvas nacaradas en forma de C, la nueva reina está fecundada y trabajando con normalidad.",
+        "En cambio, si tras 30 días no hay huevos o aparecen varios huevos desordenados pegados a las paredes de la celda, el núcleo se ha vuelto zanganero. En ese caso no intentes rescatarlo con una reina cara: sacude todas las abejas a 20 metros del apiario un día soleado para que pidan entrada en otras colmenas sanas y aprovecha los panales de reserva. Cuando un núcleo exitoso cubra los 5 cuadros de cría y reservas, trasvásalo a una cámara de 10 cuadros añadiendo láminas de cera estampada a los lados del nido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué distancia debo llevar un núcleo para que no vuelvan las abejas?",
+      "answer": "La distancia segura es de al menos 3 kilómetros en línea recta respecto al colmenar de origen. Si no dispones de otro asentamiento, puedes dejar el núcleo en el mismo apiario cerrando la piquera con una malla de ventilación 48 horas (en sombra) o colocando ramas delante de la salida para forzar una nueva orientación."
+    },
+    {
+      "question": "¿Cuántas veces se puede dividir una misma colmena en un año?",
+      "answer": "En condiciones normales y con una buena floración primaveral, una colmena fuerte puede dar un núcleo de 3 cuadros de cría sin comprometer su supervivencia ni su cosecha principal. Sacar dos núcleos de la misma madre en una sola temporada suele dejarla demasiado débil frente a la varroa y al verano."
+    },
+    {
+      "question": "¿Es mejor dividir antes o después de la floración principal?",
+      "answer": "Si buscas multiplicar tu apiario aprovechando el impulso biológico de primavera, divide justo al inicio de la floración principal. Si tu prioridad absoluta es recolectar el máximo de miel posible, haz las divisiones inmediatamente después de la cosecha de verano introduciendo reinas ya fecundadas."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "como-encontrar-abeja-reina-rapido-colmena",
+    "como-evitar-enjambrazon-primavera-colmenas"
+  ]
+}

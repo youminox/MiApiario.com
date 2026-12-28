@@ -1,0 +1,197 @@
+{
+  "id": 102,
+  "slug": "celdas-reales-enjambrazon-reemplazo-emergencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Celdas Reales de Enjambrazón, Reemplazo y Emergencia",
+  "metaDescription": "Cómo distinguir por posición y cantidad en el cuadro qué está planeando la colonia y si debes destruirlas o aprovecharlas.",
+  "primaryKeyword": "diferencia celdas reales enjambrazon reemplazo emergencia",
+  "secondaryKeywords": [
+    "diferencia celdas reales enjambrazon reemplazo emergencia guia",
+    "diferencia celdas reales enjambrazon reemplazo emergencia paso a paso",
+    "diferencia celdas reales enjambrazon reemplazo emergencia consejos",
+    "apicultura diferencia celdas reales"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver diferencia celdas reales enjambrazon reemplazo emergencia con datos reales.",
+  "amazonBrandsModels": [
+    "Nicot Queen Rearing Kit",
+    "Mann Lake HD565"
+  ],
+  "apiarySpecBadge": {
+    "category": "Biología de la Colonia y Cría de Reinas",
+    "compatibility": "Aplicable a todas las colmenas (Langstroth, Dadant, Layens)",
+    "materialGrade": "Observación visual de panales y herramientas de manejo",
+    "idealScale": "Inspecciones primaverales y estivales en cualquier apiario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las celdas reales se distinguen claramente por su ubicación y cantidad: las de enjambrazón aparecen en grupos numerosos (6 a 20+) colgando del borde inferior del panal; las de reemplazo silencioso son solo 1 a 3 celdas grandes situadas en mitad de la cara del cuadro; y las de emergencia brotan en racimos sobre celdillas horizontales de obrera tras perder súbitamente a la reina.",
+  "products": [
+    {
+      "name": "Nicot Kit Completo de Cría de Reinas y Cúpulas",
+      "badge": "Aprovecha Genética Selecta",
+      "bestFor": "Criar reinas de alta calidad sin depender de celdas de emergencia improvisadas",
+      "priceRange": "48 – 72 € / USD",
+      "keySpecs": [
+        "Caja cupular francesa con 110 cúpulas plásticas reutilizables",
+        "Portacúpulas y rulos protectores para nacimiento seguro en núcleos",
+        "Compatible con cuadros estándar Langstroth y Dadant"
+      ],
+      "pros": [
+        "Evita la técnica delicada del traslarve con aguja china",
+        "Produce reinas grandes nacidas desde el huevo con máxima nutrición"
+      ],
+      "cons": [
+        "Exige encerrar a la reina madre durante 24 horas en el casete"
+      ],
+      "analysis": "Cuando comprendes la diferencia entre una celda real bien nutrida y una celda de emergencia pobre, entiendes por qué vale la pena controlar la genética de tu colmenar. El sistema Nicot permite obtener reinas del mismo calibre biológico que las de reemplazo o enjambrazón, pero exactamente en la fecha y de la colmena más mansa y productiva que elijas.",
+      "queryES": "Nicot kit cria de reinas apicultura",
+      "queryUS": "Nicot queen rearing system kit"
+    },
+    {
+      "name": "Mann Lake HD565 Palanca J / Gancho Profesional Acero Inoxidable",
+      "badge": "Precisión al Revisar Cuadros",
+      "bestFor": "Separar cuadros propoleados sin sacudir ni dañar celdas reales valiosas",
+      "priceRange": "14 – 22 € / USD",
+      "keySpecs": [
+        "Acero inoxidable templado con gancho en J para elevar cuadros sin golpes",
+        "Extremo afilado para raspar puentes de cera entre cabezales",
+        "Longitud ergonómica de 25 cm"
+      ],
+      "pros": [
+        "Permite levantar marcos suavemente sin aplastar realeras laterales",
+        "Muy visible en la hierba gracias a su acabado pintado o pulido"
+      ],
+      "cons": [
+        "Requiere algo de práctica si vienes de usar palanca americana recta"
+      ],
+      "analysis": "Si encuentras una realera de reemplazo preciosa en mitad de un cuadro, nunca debes sacudir el cuadro bruscamente ni golpearlo contra el alza al sacarlo. Una palanca tipo J como la Mann Lake HD565 te permite hacer palanca suave en el hombro del cabezal y extraer el marco en vertical sin rozar las celdas.",
+      "queryES": "palanca J apicultura acero inoxidable Mann Lake",
+      "queryUS": "Mann Lake J hook hive tool stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-tres-tipos-realeras",
+      "heading": "Cómo identificar los 3 tipos de celdas reales de un vistazo",
+      "level": 2,
+      "paragraphs": [
+        "Para el ojo inexperto, cualquier cacahuete de cera colgante en un cuadro de cría desata el pánico y la tentación de aplastarlo con la palanca. Sin embargo, destruir una celda real sin saber por qué la construyeron las abejas puede dejar tu colmena huérfana y condenarla a convertirse en zanganera.",
+        "Antes de tocar nada, observa tres pistas clave: en qué zona del cuadro están, cuántas hay en total y si ves huevos recientes (postura de 1 a 3 días) en las celdillas vecinas."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de celda real",
+          "Ubicación en el cuadro",
+          "Cantidad habitual",
+          "Presencia de reina / huevos",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Enjambrazón",
+            "Borde inferior y laterales",
+            "6 a 25+ celdas",
+            "Sí (o recién partida en enjambre)",
+            "Dividir colmena o hacer núcleo con realera"
+          ],
+          [
+            "Reemplazo (Supersedura)",
+            "Centro de la cara del panal",
+            "1 a 3 celdas muy grandes",
+            "Sí, pero postura irregular o escasa",
+            "Dejarlas intactas: están renovando reina vieja"
+          ],
+          [
+            "Emergencia",
+            "Sobre cría de obrera (centro)",
+            "4 a 15+ en racimos",
+            "No hay reina ni huevos (< 3 días)",
+            "Elegir 1-2 grandes abiertas y quitar las cerradas primero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "celdas-de-enjambrazon-primavera",
+      "heading": "Celdas de enjambrazón: señales de división inminente",
+      "level": 2,
+      "paragraphs": [
+        "Las celdas de enjambrazón aparecen típicamente en primavera cuando la población explota, falta espacio en la cámara de cría y la feromona mandibular de la reina ya no alcanza a todas las obreras. Se localizan colgando en el borde inferior de los cuadros o en huecos laterales del panal, en número abundante y con edades escalonadas.",
+        "Un error clásico es limitarse a raspar todas las celdas de enjambrazón cada semana y cerrar la colmena sin resolver el bloqueo de espacio. Si ya están en fiebre enjambradora, volverán a construirlas en días o la reina vieja partirá igual. La solución profesional es aprovechar esas realeras para hacer una división (un núcleo con la reina vieja y otro con dos buenas realeras) o aplicar el método Demaree."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si encuentras realeras operculadas de enjambrazón y no ves a la reina ni huevos frescos, probablemente el primer enjambre ya salió hace unos días. No destruyas todas las celdas o dejarás la colmena huérfana."
+      }
+    },
+    {
+      "id": "celdas-de-reemplazo-silencioso",
+      "heading": "Celdas de reemplazo (supersedura): ¡no las destruyas!",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una reina envejece, sufre una lesión en una pata o agota su espermateca produciendo cría salteada, las obreras deciden sustituirla de forma pacífica sin dividir la colonia. Construyen entre una y tres celdas reales de tamaño imponente justo en el centro del área de cría, partiendo de una cúpula construida expresamente para recibir un huevo.",
+        "Estas reinas de reemplazo suelen ser excelentes porque reciben jalea real abundante desde la eclosión del huevo. Incluso es frecuente que madre e hija convivan poniendo huevos juntas durante unas semanas hasta que la madre desaparece. Si aplastas estas celdas por error, privarás a la colmena de su único plan de rescate."
+      ]
+    },
+    {
+      "id": "celdas-de-emergencia-orfandad-subita",
+      "heading": "Celdas de emergencia: cuándo intervenir para evitar reinas débiles",
+      "level": 2,
+      "paragraphs": [
+        "Si aplastas accidentalmente a la reina durante una inspección o muere de golpe, la colonia detecta la caída brusca de feromona en cuestión de horas y transforma celdillas horizontales de obrera que ya contienen larvas jóvenes en celdas reales curvadas hacia abajo.",
+        "El problema biológico de la emergencia es la prisa: a veces las obreras seleccionan larvas de casi tres días que ya comieron polen y miel en lugar de jalea real pura. Esas celdas maduran antes (se operculan primero) pero dan lugar a reinas pequeñas, de abdomen corto y vida productiva breve. Si detectas realeras de emergencia a los 4-5 días de quedar huérfana, destruye las que ya están operculadas y deja únicamente las dos celdas grandes que todavía permanecen abiertas con larva joven nadando en jalea."
+      ],
+      "bullets": [
+        "Nunca sacudas un cuadro que contiene una celda real que deseas conservar: la pupa de reina es extremadamente frágil entre los días 9 y 13.",
+        "Cepilla las abejas suavemente con un cepillo apícola o sóplalas ligeramente para revisar la celda."
+      ]
+    },
+    {
+      "id": "calendario-desarrollo-reina-16-dias",
+      "heading": "El reloj biológico de 16 días: del huevo al primer vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Recordar los tiempos exactos de metamorfosis de la reina te permite calcular cuándo saldrá un enjambre o cuándo esperar huevos nuevos tras una sustitución: el huevo dura 3 días, la fase de larva abierta 5 días y al día 8 se opercula la celda real, naciendo la reina virgen exactamente al día 16 desde la puesta.",
+        "Tras nacer, la reina virgen madura unos 5 días dentro de la colmena, realiza sus vuelos de fecundación entre los días 6 y 12 de vida y comienza a poner huevos fecundados alrededor de dos semanas después de haber nacido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas básicas para gestionar realeras sin errores",
+    "paragraphs": [
+      "Una buena palanca tipo J y un cepillo de cerdas suaves evitan vibraciones bruscas que matan a las ninfas dentro de las celdas reales durante las inspecciones de primavera.",
+      "Si quieres dar un paso más y dejar de depender de la suerte de las celdas de emergencia, un kit Nicot te permite producir tus propias reinas seleccionadas en núcleos de 3 a 5 cuadros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre una cúpula real vacía y una celda real activa?",
+      "answer": "Las cúpulas vacías (o «copas de juego») son pequeñas cazuelas de cera secas sin huevo ni jalea real que las abejas fabrican por instinto en primavera. Solo hay alarma real cuando ves dentro un huevo blanco o una larva flotando en jalea real blanca."
+    },
+    {
+      "question": "¿Cuántas celdas reales debo dejar en un núcleo nuevo?",
+      "answer": "Lo ideal es dejar dos celdas reales cercanas entre sí (por si una falla o no nace) y destruir el resto para evitar que nazcan varias reinas vírgenes y la colonia lance enjambres secundarios debilitando el núcleo."
+    },
+    {
+      "question": "¿Puedo trasplantar una celda real de una colmena a otra?",
+      "answer": "Sí, recortando un triángulo amplio de cera alrededor de la celda (sin apretar ni perforar la realera) y encajándolo con cuidado en un hueco equivalente en un cuadro de cría de la colmena receptora huérfana."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "como-evitar-enjambrazon-primavera-colmenas",
+    "codigo-colores-marcar-abeja-reina-ano"
+  ]
+}

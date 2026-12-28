@@ -1,0 +1,202 @@
+{
+  "id": 132,
+  "slug": "loque-americana-vs-loque-europea-sintomas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Loque Americana vs Loque Europea: Síntomas y Prueba del Palillo",
+  "metaDescription": "Diferencias diagnósticas en la cría hundida y viscosa, notificación obligatoria sanitaria y protocolos de bioseguridad en herramientas.",
+  "primaryKeyword": "loque americana vs loque europea sintomas prueba palillo",
+  "secondaryKeywords": [
+    "loque americana vs loque europea sintomas prueba palillo guia",
+    "loque americana vs loque europea sintomas prueba palillo paso a paso",
+    "loque americana vs loque europea sintomas prueba palillo consejos",
+    "apicultura loque americana vs"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver loque americana vs loque europea sintomas prueba palillo con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake HD565",
+    "Humble Bee 430"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola Crítica",
+    "compatibility": "Diagnóstico de campo en cámara de cría",
+    "materialGrade": "Protocolo veterinario y bioseguridad",
+    "idealScale": "Todos los apiarios (vigilancia obligatoria)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La loque americana (Paenibacillus larvae) ataca principalmente a la cría operculada, produce opérculos hundidos y perforados, huele a cola de carpintero y da positivo en la prueba del palillo formando un filamento viscoso elástico de más de 2 cm. La loque europea (Melissococcus plutonius) mata larvas abiertas antes de opercular, dejándolas amarillentas y retorcidas en el fondo de la celda, con consistencia acuosa y sin filamento largo.",
+  "products": [
+    {
+      "name": "Mann Lake HD565 Palanca J-Hook de Acero Endurecido",
+      "badge": "Herramienta higienizable",
+      "bestFor": "Inspecciones sanitarias con limpieza y desinfección estricta",
+      "priceRange": "12 – 19 € / USD",
+      "keySpecs": [
+        "Acero endurecido de una sola pieza fácil de desinfectar",
+        "Gancho J para levantar cuadros de cría sin aplastar larvas",
+        "Bisel limpio para raspar madera"
+      ],
+      "pros": [
+        "Superficie lisa sin recovecos donde se oculten esporas",
+        "Resiste desinfección química con hipoclorito sódico (lejía diluida)",
+        "Eleva cuadros pesados con suavidad"
+      ],
+      "cons": [
+        "La pintura exterior se deteriora si se aplica soplete directo",
+        "Debe limpiarse antes de pasar a otra colmena tras tocar cría dudosa"
+      ],
+      "analysis": "La palanca es el principal vehículo mecánico que propaga esporas de loque americana entre colmenas sanas y enfermas. Disponer de una herramienta robusta de una sola pieza como la Mann Lake HD565 —y acompañarla de un bote de desinfección o una segunda palanca de repuesto— es esencial en cualquier protocolo de bioseguridad apícola.",
+      "queryES": "Mann Lake HD565 palanca apicultura",
+      "queryUS": "Mann Lake HD565 J-hook hive tool"
+    },
+    {
+      "name": "Humble Bee 430 Traje de Apicultor Ventilado",
+      "badge": "Protección y bioseguridad",
+      "bestFor": "Inspecciones de campo con posibilidad de lavado completo tras visita",
+      "priceRange": "115 – 145 € / USD",
+      "keySpecs": [
+        "Velo desmontable y tejido sintético lavable a 30-40 °C",
+        "Cremalleras selladas que facilitan quitarse la prenda sin contaminar ropa interior",
+        "Bolsillos profundos para llevar palillos estériles y bolsas de muestra"
+      ],
+      "pros": [
+        "Fácil lavado tras visitar un colmenar sospechoso",
+        "Cómodo para revisar cuadro a cuadro la cámara de cría sin prisas",
+        "Tejido resistente a enganches"
+      ],
+      "cons": [
+        "Los guantes de piel deben sustituirse por nitrilo desechable en colmenas sospechosas",
+        "No resiste lavado a temperaturas de esterilización de esporas (> 120 °C)"
+      ],
+      "analysis": "Al sospechar de loque en un colmenar, la ropa y sobre todo los guantes de cuero reutilizables pueden transportar esporas al siguiente apiario. Usar un traje desmontable fácil de lavar combinado con guantes desechables de nitrilo sobre la inspección sospechosa corta la cadena de contagio.",
+      "queryES": "Humble Bee 430 traje apicultor ventilado",
+      "queryUS": "Humble Bee 430 ventilated beekeeping suit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-clinicas-loque-americana-vs-europea",
+      "heading": "Tabla comparativa: Loque Americana frente a Loque Europea",
+      "level": 2,
+      "paragraphs": [
+        "Ambas enfermedades son infecciones bacterianas graves de la cría de abejas, pero su biología, pronóstico y obligaciones legales son muy distintas. La loque americana está causada por Paenibacillus larvae, una bacteria formadora de esporas capaces de sobrevivir latentes más de 40 años en la madera, la miel y la cera.",
+        "La loque europea la provoca Melissococcus plutonius, una bacteria no esporulada (mucho menos persistente en el entorno) asociada con frecuencia a estrés nutricional, frío primaveral o desequilibrio entre nodrizas y cría abierta."
+      ],
+      "table": {
+        "headers": [
+          "Criterio diagnóstico",
+          "Loque Americana (AFB)",
+          "Loque Europea (EFB)"
+        ],
+        "rows": [
+          [
+            "Edad de la cría afectada",
+            "Cría operculada (prepupa / pupa)",
+            "Cría abierta (larva de 3-5 días)"
+          ],
+          [
+            "Aspecto del opérculo",
+            "Hundido, grasiento, oscuro y perforado",
+            "Generalmente muere antes de opercular"
+          ],
+          [
+            "Prueba del palillo",
+            "Filamento marrón viscoso y elástico (> 2 cm)",
+            "Masa acuosa/pastosa que no hace hilo largo"
+          ],
+          [
+            "Olor característico",
+            "Fuerte a cola de carpintero / pescado podrido",
+            "Ácido, agrio o avinagrado (a veces leve)"
+          ],
+          [
+            "Escama seca en celda",
+            "Muy adherida a la pared inferior (imposible de sacar)",
+            "Fácil de desprender por las abejas"
+          ],
+          [
+            "Resistencia ambiental",
+            "Esporas viables 35-50 años",
+            "Sin esporas verdaderas; menor persistencia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacer-la-prueba-del-palillo-paso-a-paso",
+      "heading": "Cómo realizar la prueba del palillo paso a paso en el colmenar",
+      "level": 2,
+      "paragraphs": [
+        "Si durante una revisión observas cría en mosaico (celdas vacías salteadas entre cría operculada) y detectas opérculos hundidos, oscuros o con pequeños agujeros mordisqueados por las limpiadoras, debes realizar inmediatamente la prueba del palillo.",
+        "Introduce un palillo de madera limpio (o una ramita fina seca) dentro de la celda sospechosa, remueve suavemente la masa larvaria muerta del fondo durante dos segundos y retira el palillo despacio en línea recta. Si la masa forma un hilo gomoso de color café con leche que se estira de 2 a 4 centímetros antes de romperse, es un signo clásico de loque americana."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Quema o guarda inmediatamente en una bolsa hermética el palillo utilizado y lava tus guantes o cambia los de nitrilo antes de tocar la colmena vecina. Jamás devuelvas restos de cría dudosa al suelo del colmenar donde puedan atraer abejas pilladoras."
+      }
+    },
+    {
+      "id": "notificacion-obligatoria-y-prohibicion-antibioticos",
+      "heading": "Notificación sanitaria obligatoria y prohibición de antibióticos",
+      "level": 2,
+      "paragraphs": [
+        "En España y en toda la Unión Europea, la loque americana es una enfermedad de declaración obligatoria ante los servicios veterinarios oficiales de ganadería. El uso de antibióticos como la oxitetraciclina está estrictamente prohibido en la UE en apicultura porque solo enmascara los síntomas sin destruir las esporas y contamina la miel comercial.",
+        "Ante un positivo confirmado de loque americana, las autoridades ordenan habitualmente el sacrificio de la colonia y la incineración de los cuadros de cera contaminados (y a menudo de las cajas viejas si no son de material esterilizable), además de establecer un radio de vigilancia en los apiarios cercanos."
+      ]
+    },
+    {
+      "id": "manejo-y-recuperacion-en-loque-europea",
+      "heading": "Por qué la loque europea suele ser recuperable mediante manejo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la loque americana, una colonia con loque europea leve puede recuperarse sin destruir la colmena si se corrigen los factores de estrés. El protocolo clásico sin fármacos consiste en enjaular a la reina durante 10 días (o sustituirla por una reina joven de genética higiénica) para cortar la puesta y permitir que las obreras limpien las larvas muertas.",
+        "Acompañar esta pausa de cría con alimentación estimulante de jarabe de azúcar 1:1 y polen o sustituto proteico, junto con la renovación de los cuadros de cría más viejos, devuelve el vigor a la colonia en pocas semanas."
+      ],
+      "bullets": [
+        "Renueva al menos el 30 % de los cuadros de cámara cada año para reducir carga microbiana.",
+        "No intercambies cuadros de cría ni miel entre colmenares sin certeza sanitaria.",
+        "Evita alimentar con miel de origen desconocido o importada: es la vía clásica de contagio de esporas."
+      ]
+    },
+    {
+      "id": "protocolo-bioseguridad-herramientas-y-cajas",
+      "heading": "Desinfección de herramientas y material tras un brote",
+      "level": 2,
+      "paragraphs": [
+        "Las esporas de Paenibacillus larvae resisten la ebullición breve y la mayoría de desinfectantes comunes como el alcohol de 96°. Para desinfectar palancas metálicas, sumérgelas en sosa cáustica (hidróxido sódico) al 2 % o lejía doméstica al 0,5 % de hipoclorito tras raspar toda la cera y propóleo, o flamea el acero hasta el rojo con soplete.",
+        "Las cajas de madera vacías sin restos de cera pueden recuperarse en algunos protocolos oficiales mediante raspado total y flameado intenso con soplete hasta tostar ligeramente la superficie interior, o inmersión en parafina caliente a 150-160 °C durante 10 minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La loque americana o europea afecta a las personas que comen esa miel?",
+      "answer": "No. Ninguna de las dos bacterias es patógena para el ser humano. Sin embargo, la miel procedente de una colmena con loque americana contiene millones de esporas y nunca debe usarse para alimentar abejas ni dejarse expuesta al pillaje."
+    },
+    {
+      "question": "¿Puedo usar alcohol para matar esporas de loque americana en mi palanca?",
+      "answer": "No. El alcohol desinfecta bacterias activas como la loque europea, pero es ineficaz contra las esporas resistentes de la loque americana. Usa lejía diluida al 0,5-1 %, sosa cáustica o fuego directo tras limpiar la cera."
+    },
+    {
+      "question": "¿A quién debo avisar si encuentro síntomas claros de loque americana?",
+      "answer": "Debes contactar con el veterinario de tu asociación de apicultores o con la Oficina Comarcal Agraria / autoridad sanitaria ganadera de tu región para confirmar el diagnóstico en laboratorio oficial y contener la propagación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "polilla-de-la-cera-galleria-mellonella-control",
+    "pequeno-escarabajo-colmena-aethina-tumida"
+  ]
+}

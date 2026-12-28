@@ -1,0 +1,203 @@
+{
+  "id": 126,
+  "slug": "diferencia-camara-de-cria-y-alza-melaria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cámara de Cría vs Alza Melaria: Funciones y Medidas Exactas",
+  "metaDescription": "Todo sobre la arquitectura vertical de la colmena: medidas de cuadros profundos, medianos y de cosecha, y peso máximo ergonómico.",
+  "primaryKeyword": "diferencia camara de cria y alza melaria",
+  "secondaryKeywords": [
+    "diferencia camara de cria y alza melaria guia",
+    "diferencia camara de cria y alza melaria paso a paso",
+    "diferencia camara de cria y alza melaria consejos",
+    "apicultura diferencia camara de"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver diferencia camara de cria y alza melaria con datos reales.",
+  "amazonBrandsModels": [
+    "Hoover Hives HH10-2D1M",
+    "BeeCastle 8-Frame"
+  ],
+  "apiarySpecBadge": {
+    "category": "Arquitectura de Colmena",
+    "compatibility": "Sistemas Langstroth y Dadant Blatt",
+    "materialGrade": "Madera de pino / Cedro encerado",
+    "idealScale": "Iniciación y apiarios productivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cámara de cría es la caja inferior donde vive la reina, pone huevos y la colonia almacena polen y miel para su propia supervivencia; suele usar cuadros profundos (232 mm en Langstroth o 300 mm en Dadant). El alza melaria se coloca encima, separada opcionalmente por un excluidor de reina, y sirve exclusivamente para almacenar el excedente de miel cosechable usando cuadros medianos (159 mm) o bajos (137 mm) más ligeros.",
+  "products": [
+    {
+      "name": "Hoover Hives HH10-2D1M Colmena Langstroth Completa (2 Cámaras + 1 Alza)",
+      "badge": "Arquitectura estándar 10 cuadros",
+      "bestFor": "Regiones con inviernos largos que requieren doble cámara de cría",
+      "priceRange": "210 – 280 € / USD",
+      "keySpecs": [
+        "Madera de abeto sumergida en cera de abeja natural (sin pintar)",
+        "Incluye 2 cuerpos profundos de 10 cuadros y 1 alza mediana de cosecha",
+        "Cuadros con base plástica encerada incluidos"
+      ],
+      "pros": [
+        "Protección climática lista de fábrica gracias al baño de cera caliente",
+        "Configuración versátil para trabajar con 1 o 2 cámaras según floración",
+        "Ensambles cola de milano robustos"
+      ],
+      "cons": [
+        "Una caja profunda llena de miel supera los 32 kg al levantarla",
+        "Incluye una sola alza melaria (conviene comprar otra adicional)"
+      ],
+      "analysis": "El kit Hoover Hives HH10-2D1M ejemplifica perfectamente la arquitectura vertical Langstroth: ofrece dos cuerpos profundos de 242 mm de alto para el nido y reservas invernales, coronados por un alza mediana de 168 mm más manejable para la miel de cosecha. Su baño de cera evita tener que lijar y barnizar cada caja antes de la primavera.",
+      "queryES": "Hoover Hives colmena Langstroth completa",
+      "queryUS": "Hoover Hives HH10-2D1M Langstroth beehive"
+    },
+    {
+      "name": "BeeCastle Colmena Langstroth 8 Cuadros (Ergonómica)",
+      "badge": "Opción ligera de espalda",
+      "bestFor": "Apicultores que desean alzas melarias mucho más livianas",
+      "priceRange": "140 – 190 € / USD",
+      "keySpecs": [
+        "Ancho reducido para 8 cuadros (unos 35 cm exteriores)",
+        "Menor peso total tanto en cámara como en alzas de miel",
+        "Incluye cuadros y láminas enceradas"
+      ],
+      "pros": [
+        "Reduce un 20 % el peso de cada alzamiento respecto al formato de 10 cuadros",
+        "Las abejas suben más rápido verticalmente en floraciones cortas",
+        "Más fácil de sujetar con brazos cortos"
+      ],
+      "cons": [
+        "Requiere mayor altura de cajas (más alzas) en floraciones muy fuertes",
+        "Menor compatibilidad si intercambias material con colegas que usan 10 cuadros"
+      ],
+      "analysis": "Pasar de 10 a 8 cuadros cambia por completo la ergonomía del colmenar. Un alza mediana de 8 cuadros llena de miel pesa unos 16-18 kg frente a los 22-24 kg de una de 10 cuadros, una diferencia decisiva para cuidar la zona lumbar en jornadas de cosecha.",
+      "queryES": "BeeCastle colmena Langstroth 8 cuadros",
+      "queryUS": "BeeCastle 8 frame Langstroth beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcion-biologica-camara-de-cria",
+      "heading": "Qué ocurre dentro de la cámara de cría y por qué no se cosecha",
+      "level": 2,
+      "paragraphs": [
+        "La cámara de cría es el corazón biológico de la colmena y descansa directamente sobre el suelo sanitario o fondo. En su interior reside la reina y se organiza el nido en forma de esfera: en el centro los cuadros de huevos, larvas y cría operculada; alrededor un arco de polen (pan de abeja) para alimentar a las nodrizas; y en los marcos exteriores la miel de reserva propia de la colonia.",
+        "Por regla ética y técnica, la miel almacenada en la cámara de cría nunca se extrae para consumo humano. Ese alimento garantiza que las abejas superen los días de lluvia primaveral, el parón estival y el invierno sin depender de jarabes artificiales constantes. Además, en la cámara de cría es donde se aplican los tratamientos sanitarios contra varroa."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si ves que la cámara de cría está bloqueada con néctar fresco en los cuadros centrales durante la primavera, coloca inmediatamente un alza melaria encima antes de que la reina se quede sin espacio para poner y dispare la enjambrazón."
+      }
+    },
+    {
+      "id": "funcion-alza-melaria-cosecha",
+      "heading": "El alza melaria: la despensa superior destinada a la cosecha",
+      "level": 2,
+      "paragraphs": [
+        "El alza melaria es una caja sin fondo ni techo que se apila sobre la cámara de cría únicamente cuando la población ha crecido lo suficiente (al menos 7 u 8 cuadros cubiertos de abejas en Langstroth) y existe un flujo activo de néctar en el campo.",
+        "Por instinto natural, las abejas almacenan la miel por encima de la cría para tenerla accesible durante el ascenso del racimo invernal. Aprovechando este comportamiento, el apicultor coloca una o varias alzas superiores —a menudo separadas por un excluidor de reina— para obtener panales limpios, sin restos de mudas larvarias ni tratamientos acaricidas, listos para desopercular."
+      ]
+    },
+    {
+      "id": "medidas-exactas-langstroth-y-dadant",
+      "heading": "Medidas exactas de cajas y cuadros: Langstroth frente a Dadant",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas cajas comparten la misma huella rectangular (505 x 412 mm en Langstroth de 10 cuadros), la altura varía radicalmente según la función de la caja. En el sistema Langstroth estándar, la cámara profunda mide 242 mm de alto y aloja cuadros de 232 mm; las alzas medianas miden 168 mm (cuadros de 159 mm) y las bajas 146 mm (cuadros de 137 mm).",
+        "En el sistema Dadant Blatt, muy extendido en España y Francia, la diferencia entre cámara y alza es aún más marcada: la cámara de cría tiene una altura de 310 mm con cuadros de 300 mm pensados para que todo el nido quepa en una sola caja, mientras que el alza melaria Dadant mide apenas 170 mm."
+      ],
+      "table": {
+        "headers": [
+          "Sistema / Caja",
+          "Altura de caja",
+          "Altura de cuadro",
+          "Peso llena de miel (10 cuadros)"
+        ],
+        "rows": [
+          [
+            "Langstroth Cámara Profunda",
+            "242 mm",
+            "232 mm",
+            "32 – 36 kg"
+          ],
+          [
+            "Langstroth Alza Mediana",
+            "168 mm",
+            "159 mm",
+            "20 – 23 kg"
+          ],
+          [
+            "Langstroth Alza Baja",
+            "146 mm",
+            "137 mm",
+            "15 – 17 kg"
+          ],
+          [
+            "Dadant Cámara de Cría",
+            "310 mm",
+            "300 mm",
+            "No se cosecha (nido)"
+          ],
+          [
+            "Dadant Alza Melaria",
+            "170 mm",
+            "159 mm",
+            "20 – 24 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peso-ergonomico-y-manejo-en-apiario",
+      "heading": "El factor ergonomía: por qué no usar cajas profundas como alzas",
+      "level": 2,
+      "paragraphs": [
+        "Algunos apicultores estandarizan todo su colmenar usando cajas profundas tanto en cámara como en alzas para tener un único tamaño de cuadro. Aunque simplifica el inventario de madera, levantar una caja profunda llena de miel desde la altura del pecho supera fácilmente los 34 kilogramos.",
+        "Hacer ese esfuerzo repetido durante una tarde de cosecha castiga la espalda y aumenta el riesgo de dejar caer una caja llena. Usar alzas medianas (20-22 kg) o bajas (16 kg) permite trabajar con seguridad, cosechar mieles monoflorales por separado (por ejemplo, romero en primavera y brezo en otoño) y acelerar la operculación."
+      ],
+      "bullets": [
+        "No añadas un alza vacía si la cámara de cría no tiene al menos un 75 % de sus cuadros ocupados.",
+        "En primavera temprana, añade solo una alza por vez para no enfriar la colmena.",
+        "Retira las alzas vacías en otoño para que la colonia no tenga que calentar espacio inútil."
+      ]
+    },
+    {
+      "id": "una-o-dos-camaras-de-cria",
+      "heading": "¿Una o dos cámaras de cría Langstroth según tu clima?",
+      "level": 2,
+      "paragraphs": [
+        "En climas fríos de inviernos largos (como el norte de EE. UU., Canadá o zonas de alta montaña), la mayoría de apicultores trabaja con doble cámara de cría profunda para asegurar 25-30 kg de reservas invernales sobre el racimo.",
+        "En cambio, en climas mediterráneos o templados de gran parte de España y Latinoamérica, una sola cámara Langstroth de 10 cuadros suele bastar durante todo el año, colocando las alzas melarias directamente encima cuando arranca la floración principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner dos alzas medianas juntas como si fueran una cámara de cría?",
+      "answer": "Sí. De hecho, muchos apicultores manejan toda su colmena exclusivamente con cajas medianas (3 o 4 cajas apiladas): las dos inferiores actúan como cámara de cría y las superiores como alzas melarias, logrando un único formato de cuadro ligero."
+    },
+    {
+      "question": "¿Cuándo se coloca la primera alza melaria en primavera?",
+      "answer": "Cuando observes abejas cubriendo al menos 7 u 8 de los 10 cuadros de la cámara de cría, empiecen a blanquear los cabezales con cera nueva y haya floración abundante en el campo."
+    },
+    {
+      "question": "¿Es obligatorio usar excluidor de reina entre la cámara y el alza?",
+      "answer": "No es obligatorio, pero sí muy recomendable si usas alzas medianas para cosechar miel limpia sin cría. Si no lo usas, la reina puede subir a poner en los cuadros centrales del alza y retrasar la extracción."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "que-es-colmena-warre-top-bar-ventajas",
+    "como-usar-excluidor-de-reina-sin-frenar-miel"
+  ]
+}

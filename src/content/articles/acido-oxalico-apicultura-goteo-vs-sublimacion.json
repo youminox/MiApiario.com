@@ -1,0 +1,203 @@
+{
+  "id": 21,
+  "slug": "acido-oxalico-apicultura-goteo-vs-sublimacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Ácido Oxálico contra Varroa: Goteo vs Sublimación y Cuándo",
+  "metaDescription": "Diferencias de eficacia sin cría operculada (>95 %), dosis legales autorizadas, impacto sobre la colonia y seguridad del apicultor.",
+  "primaryKeyword": "acido oxalico abejas goteo vs sublimacion",
+  "secondaryKeywords": [
+    "acido oxalico abejas goteo vs sublimacion guia",
+    "acido oxalico abejas goteo vs sublimacion paso a paso",
+    "acido oxalico abejas goteo vs sublimacion consejos",
+    "apicultura acido oxalico abejas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver acido oxalico abejas goteo vs sublimacion con datos reales.",
+  "amazonBrandsModels": [
+    "Andermatt Varrox 12V",
+    "InstantVap 18V",
+    "3M 6200"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola y Control Varroa",
+    "compatibility": "Colmenas sin cría operculada o en parada invernal",
+    "materialGrade": "Ácido oxálico dihidrato veterinario autorizado",
+    "idealScale": "Todo tipo de apiarios"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el goteo como la sublimación de ácido oxálico superan el 95 % de eficacia contra Varroa destructor cuando NO hay cría operculada en la colmena, ya que el ácido no penetra el opérculo de cera. La sublimación resulta menos invasiva y permite repetir aplicaciones en otoño sin dañar a las abejas ni abrir el nido en días fríos, mientras que el goteo es más económico pero debe aplicarse una sola vez por generación invernal para evitar toxicidad en el intestino de las abejas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre ácido oxálico por goteo y por sublimación",
+    "headers": [
+      "Parámetro",
+      "Goteo (Solución Azucarada)",
+      "Sublimación (Vaporización)"
+    ],
+    "rows": [
+      [
+        "Eficacia sin cría operculada",
+        "92 % – 96 %",
+        "95 % – 98 %"
+      ],
+      [
+        "Eficacia con cría operculada",
+        "Baja (20 % – 35 %)",
+        "Baja por dosis (requiere ciclos)"
+      ],
+      [
+        "Necesidad de abrir colmena",
+        "Sí (destapar cabezales)",
+        "No (se aplica por piquera o agujero)"
+      ],
+      [
+        "Toxicidad / Límite de dosis",
+        "Máx. 1 aplicación por invierno",
+        "Admite repeticiones más toleradas"
+      ],
+      [
+        "Equipo de Protección (EPI)",
+        "Guantes nitrilo y gafas",
+        "Mascarilla 3M filtros ABE1P3 obligatoria"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sublimador Andermatt Varrox 12V (o InstantVap 18V)",
+      "badge": "Estándar Sublimación",
+      "bestFor": "Apicultores que desean aplicar ácido oxálico sin abrir las colmenas en invierno",
+      "priceRange": "120 – 380 € / USD",
+      "keySpecs": [
+        "Cazoleta térmica diseñada para vaporizar 1 a 2 gramos de ácido oxálico dihidrato",
+        "Alimentación por batería de 12 V (Varrox) o batería de herramienta 18 V (InstantVap)",
+        "Inserción directa por la piquera sin enfriar el racimo invernal"
+      ],
+      "pros": [
+        "Cero enfriamiento del nido de cría durante los meses fríos",
+        "Tolerancia muy alta por parte de las abejas y la reina"
+      ],
+      "cons": [
+        "Inversión inicial mayor que una jeringa dosificadora",
+        "Exige mascarilla respiratoria certificada para vapores ácidos"
+      ],
+      "analysis": "La sublimación mediante vaporizadores eléctricos como el Varrox 12V o los modelos rápidos a batería como InstantVap permite tratar decenas de colmenas en invierno sin levantar una sola entretapa. El cristal de ácido oxálico se sublima al superar los 157 °C y recristaliza en microcristales sobre las abejas y paredes de madera, eliminando la varroa forética por contacto sin que las abejas ingieran solución ácida.",
+      "queryES": "sublimador acido oxalico varrox apicultura",
+      "queryUS": "oxalic acid vaporizer 12V beekeeping Varrox"
+    },
+    {
+      "name": "Máscara Respiratoria 3M Serie 6200 con Filtros ABE1P3",
+      "badge": "Seguridad Obligatoria",
+      "bestFor": "Proteger vías respiratorias y pulmones durante la sublimación de ácido oxálico",
+      "priceRange": "30 – 48 € / USD",
+      "keySpecs": [
+        "Media máscara reutilizable de elastómero con doble cartucho",
+        "Filtros combinados para gases ácidos (E) y partículas finas (P3)",
+        "Compatible con gafas de seguridad estancas"
+      ],
+      "pros": [
+        "Protección real frente a los vapores corrosivos del ácido oxálico sublimado",
+        "Ajuste hermético cómodo durante toda la jornada en el colmenar"
+      ],
+      "cons": [
+        "Requiere sustituir los filtros tras el uso prolongado o humedad",
+        "Debe combinarse con protección ocular cerrada"
+      ],
+      "analysis": "Sublimar ácido oxálico sin una máscara con filtros específicos para vapores ácidos (E) y partículas (P3) es un riesgo grave para las mucosas y los pulmones. Una mascarilla quirúrgica o de polvo FFP1 no detiene el gas ácido caliente. La 3M 6200 con cartuchos adecuados es la inversión de seguridad más importante del equipo sanitario.",
+      "queryES": "mascara 3m 6200 filtros gases acidos p3",
+      "queryUS": "3M 6200 respirator acid gas P100 filters"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-atraviesa-operculo",
+      "heading": "La Limitación Crítica: El Ácido Oxálico No Penetra la Cría Operculada",
+      "level": 2,
+      "paragraphs": [
+        "El ácido oxálico actúa exclusivamente por contacto sobre los ácaros Varroa destructor que se encuentran en fase forética, es decir, adheridos al cuerpo de las abejas adultas. No atraviesa la capa de cera del opérculo bajo el cual se reproducen las hembras de varroa junto a las pupas.",
+        "Cuando una colmena tiene cría operculada abundante en primavera o verano, entre el 70 % y el 85 % de la población total de varroa está escondida dentro de las celdillas selladas. Aplicar un único tratamiento de ácido oxálico en ese momento solo elimina una pequeña fracción y genera una falsa sensación de seguridad."
+      ],
+      "callout": {
+        "label": "Momento de Oro",
+        "text": "La eficacia superior al 95 % se consigue únicamente en parada de puesta invernal, en enjambres recién capturados sin cría operculada o tras enjaular a la reina durante 21 días en verano."
+      }
+    },
+    {
+      "id": "como-funciona-el-goteo",
+      "heading": "Método por Goteo: Dosis, Temperatura y Riesgos de Repetición",
+      "level": 2,
+      "paragraphs": [
+        "El método por goteo consiste en aplicar una solución de ácido oxálico dihidrato disuelto en jarabe de azúcar tibio (habitualmente al 3,5 % p/v o según la formulación veterinaria autorizada en tu país, como Ecoxal o Apibioxal) directamente sobre las calles de abejas entre los cuadros.",
+        "Se dosifica con jeringa a razón de unos 5 ml por calle ocupada de abejas (máximo 40–50 ml en una colmena fuerte de 10 cuadros). Es rápido y muy barato, pero las abejas se acicalan entre sí e ingieren parte del jarabe ácido, lo que puede dañar el epitelio de su intestino medio si se repite el tratamiento más de una vez sobre la misma generación invernal."
+      ],
+      "bullets": [
+        "Aplica el goteo con la solución tibia (30–35 °C) para no enfriar el racimo.",
+        "No apliques goteo si la temperatura exterior es inferior a 3–5 °C y el racimo está totalmente bloqueado."
+      ]
+    },
+    {
+      "id": "como-funciona-la-sublimacion",
+      "heading": "Método por Sublimación: Ventajas Operativas y Repeticiones",
+      "level": 2,
+      "paragraphs": [
+        "En la sublimación se calienta ácido oxálico en polvo dentro de una cazoleta introducida por la piquera hasta que pasa de estado sólido a gas sin pasar por líquido. Al enfriarse dentro de la colmena, el vapor se condensa formando una finísima neblina de microcristales sobre abejas, cuadros y paredes.",
+        "Al no estar mezclado con azúcar, las abejas no lo ingieren de forma masiva. Esto permite trabajar sin abrir el techo de la colmena en pleno invierno y, en casos de emergencia con cría presente, realizar ciclos repetidos cada 4 o 5 días durante 21 días para ir atrapando a las varroas conforme nacen las obreras (siempre respetando la normativa veterinaria vigente en cada país)."
+      ]
+    },
+    {
+      "id": "normativa-y-productos-autorizados",
+      "heading": "Legalidad Veterinaria y Residuos en Miel y Cera",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el ácido oxálico es un compuesto orgánico presente de forma natural en pequeñas cantidades en plantas y en la propia miel, en apicultura profesional su uso como acaricida está regulado. En España y la Unión Europea deben emplearse medicamentos veterinarios registrados (como Apibioxal o Varromed) en lugar de ácido oxálico técnico de ferretería.",
+        "Nunca realices tratamientos con ácido oxálico mientras las alzas melarias destinadas a cosecha estén colocadas sobre la colmena. Una ventaja clave frente a acaricidas sintéticos como el amitraz o el fluvalinato es que el ácido oxálico es hidrosoluble y no se acumula en la cera de los panales."
+      ]
+    },
+    {
+      "id": "seguridad-del-apicultor",
+      "heading": "Protocolo de Seguridad Obligatorio para el Apicultor",
+      "level": 2,
+      "paragraphs": [
+        "El ácido oxálico es altamente corrosivo para los ojos, la piel húmeda y las vías respiratorias. En formato líquido por goteo bastan guantes de nitrilo gruesos, gafas protectoras y llevar siempre una botella de agua limpia y bicarbonato en el coche por si salpica la piel.",
+        "Durante la sublimación, la exigencia sube al máximo: coloca la máscara respiratoria con filtros ABE1P3 y gafas cerradas antes de encender el sublimador, colócate siempre a favor del viento (de espaldas a la dirección de la brisa) y sella la piquera con un trapo húmedo durante 10 minutos para evitar que el vapor escape hacia tu cara."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Método Elegir Según tu Número de Colmenas",
+    "paragraphs": [
+      "Si tienes entre 1 y 10 colmenas y tu zona tiene una parada invernal clara sin cría en diciembre o enero, el goteo con producto autorizado y jeringa graduada es la opción más económica y directa.",
+      "A partir de 10 o 15 colmenas, o en climas suaves donde la reina casi nunca deja de poner del todo, invertir en un buen sublimador eléctrico con batería y su mascarilla 3M 6200 amortiza el gasto por comodidad, rapidez y menor estrés térmico para las abejas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de ácido oxálico se usan por colmena al sublimar?",
+      "answer": "La dosis estándar de referencia es de 1 a 2 gramos de ácido oxálico dihidrato por cuerpo de cámara de cría Langstroth o Dadant (aprox. 2 g en colmenas fuertes de 10 cuadros y 1 g en núcleos de 5 cuadros), siguiendo siempre el prospecto del producto autorizado."
+    },
+    {
+      "question": "¿Se puede usar ácido oxálico con las alzas de miel puestas?",
+      "answer": "No se recomienda ni está permitido en tratamientos veterinarios oficiales mientras haya alzas destinadas al consumo humano, para evitar cualquier alteración en el sabor o el nivel de acidez de la miel cosechada."
+    },
+    {
+      "question": "¿Por qué no funciona bien el ácido oxálico en plena primavera?",
+      "answer": "Porque en primavera las colmenas tienen una gran superficie de cría operculada y la mayoría de los ácaros Varroa están reproduciéndose protegidos bajo los opérculos de cera donde el ácido no llega."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "tratamiento-varroa-timol-acido-formico-temperatura",
+    "varroa-destructor-ciclo-sintomas-control"
+  ]
+}

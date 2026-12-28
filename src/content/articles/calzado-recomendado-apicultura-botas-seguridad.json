@@ -1,0 +1,194 @@
+{
+  "id": 143,
+  "slug": "calzado-recomendado-apicultura-botas-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-proteccion-guantes",
+  "title": "Qué Botas y Calzado Usar en el Apiario para Evitar Picaduras",
+  "metaDescription": "Altura de caña, suela antideslizante en campo irregular y colores claros para evitar picaduras en los tobillos al cargar alzas.",
+  "primaryKeyword": "calzado recomendado apicultura botas",
+  "secondaryKeywords": [
+    "calzado recomendado apicultura botas guia",
+    "calzado recomendado apicultura botas paso a paso",
+    "calzado recomendado apicultura botas consejos",
+    "apicultura calzado recomendado apicultura"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver calzado recomendado apicultura botas con datos reales.",
+  "amazonBrandsModels": [
+    "Humble Bee 430",
+    "Oz Armour Suit"
+  ],
+  "apiarySpecBadge": {
+    "category": "Seguridad y Ergonomía en Campo",
+    "compatibility": "Todos los trajes integrales con elástico en tobillo",
+    "materialGrade": "Caña alta + suela taqueada antideslizante",
+    "idealScale": "Trabajo en campo irregular y carga de alzas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El calzado ideal para apicultura son botas de caña media o alta (mínimo 15-20 cm) en piel lisa o goma blanca/clara, sin malla textil transpirable y con suela de goma profunda antideslizante. Cubrir por completo el tobillo bajo la pernera del traje evita el 80 % de las picaduras bajas y previene torceduras cuando caminas por hierba húmeda cargando alzas de 20 kilos.",
+  "products": [
+    {
+      "name": "Humble Bee 430 Traje de Apicultor Ventilado (Con Cierre de Tobillo)",
+      "badge": "Sellado Completo",
+      "bestFor": "Combinar con botas de caña alta para un ajuste estanco en tobillos",
+      "priceRange": "115 – 145 € / USD",
+      "keySpecs": [
+        "Tejido ventilado tricapa ligero para verano",
+        "Cremalleras largas en pantorrilla para poner sobre botas sin descalzarse",
+        "Elásticos firmes y estribos bajo el pie para evitar que suba la pernera"
+      ],
+      "pros": [
+        "Las cremalleras en los bajos permiten calzarse botas gruesas con comodidad",
+        "Los estribos elásticos mantienen el pantalón sujeto sobre la caña",
+        "Excelente ventilación combinada con protección real"
+      ],
+      "cons": [
+        "Requiere revisar que el velcro sobre la cremallera del tobillo quede bien cerrado"
+      ],
+      "analysis": "Unas buenas botas solo cumplen la mitad del trabajo si el pantalón del traje se sube cada vez que te agachas a revisar una piquera. El traje ventilado Humble Bee 430 incorpora cremalleras laterales en las perneras y bandas elásticas para pasar por debajo de la suela, manteniendo la tela siempre por encima de la caña de tus botas.",
+      "queryES": "humble bee 430 traje apicultor ventilado",
+      "queryUS": "Humble Bee 430 ventilated beekeeping suit"
+    },
+    {
+      "name": "Oz Armour Traje Profesional de Apicultura Reforzado",
+      "badge": "Protección Extrema",
+      "bestFor": "Apiarios con colmenas defensivas y terreno de matorral",
+      "priceRange": "140 – 180 € / USD",
+      "keySpecs": [
+        "Doble protección en tobillos con cremallera YKK y solapa velcro",
+        "Tejido ventilado de alta resistencia frente a zarzas y espinos",
+        "Bolsillos reforzados para espátula y cepillo"
+      ],
+      "pros": [
+        "Cremalleras metálicas muy duraderas frente a barro y propóleo",
+        "Ajuste firme sobre botas de trabajo de puntera reforzada"
+      ],
+      "cons": [
+        "Algo más pesado que los trajes ultraligeros de verano"
+      ],
+      "analysis": "Cuando trabajas en monte bajo con piedras y maleza, los trajes finos se enganchan rápido en la zona de los tobillos. El Oz Armour refuerza precisamente los bajos de la pernera y el cierre sobre la bota, creando un conjunto muy seguro cuando caminas entre colmenas agitadas.",
+      "queryES": "oz armour traje apicultor profesional",
+      "queryUS": "Oz Armour ventilated beekeeping suit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-tobillos-son-punto-critico",
+      "heading": "Por qué las abejas atacan los tobillos y el calzado oscuro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres una colmena y algunas abejas guardianas caen al suelo, su instinto inmediato es trepar hacia arriba por cualquier superficie vertical que encuentren: tus botas. Si llevas zapatillas deportivas bajas o calcetines finos a la vista, se colarán bajo el pantalón en cuestión de segundos.",
+        "Además, las abejas perciben los colores muy oscuros y los tejidos peludos como una amenaza similar a la de un depredador natural (osos, tejones o mofetas). Unas botas de ante negro atraen muchos más aguijones que unas botas de piel lisa marrón claro, beige o goma blanca."
+      ],
+      "bullets": [
+        "Evita zapatillas de running con rejilla sintética: el aguijón atraviesa el tejido poroso con facilidad.",
+        "Nunca trabajes con calcetines tobilleros aunque haga 38 °C.",
+        "El calzado sin cordones o con lengüeta cerrada impide que una abeja quede atrapada entre el empeine y el ojal."
+      ]
+    },
+    {
+      "id": "caracteristicas-bota-apicola-perfecta",
+      "heading": "Cinco características técnicas que debe tener tu calzado de colmenar",
+      "level": 2,
+      "paragraphs": [
+        "En el apiario no solo te proteges de picaduras: cargas cajas de 20 a 30 kilos sobre hierba mojada, pendientes de tierra suelta o barro tras una tormenta. Una torcedura de tobillo con un alza melaria en brazos es mucho más peligrosa que un par de picaduras.",
+        "Busca calzado que combine sujeción lateral, suela profunda y superficie exterior fácil de limpiar:"
+      ],
+      "table": {
+        "headers": [
+          "Criterio Técnico",
+          "Recomendado",
+          "Evitar en el Colmenar"
+        ],
+        "rows": [
+          [
+            "Altura de caña",
+            "Media o alta (15-25 cm sobre el suelo)",
+            "Zapatillas bajas por debajo del tobillo"
+          ],
+          [
+            "Material superior",
+            "Cuero liso, piel engrasada o caucho/PVC",
+            "Malla textil transpirable o lona fina"
+          ],
+          [
+            "Color dominante",
+            "Blanco, beige, tostado o gris claro",
+            "Negro mate o marrón muy oscuro peludo"
+          ],
+          [
+            "Tipo de suela",
+            "Goma taqueada antideslizante (SRC)",
+            "Suela lisa desgastada o rígida sin agarre"
+          ],
+          [
+            "Cierre",
+            "Bota Chelsea elástica, Velcro o cordón cubierto",
+            "Cordones largos sueltos que enganchan ramas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "botas-de-trabajo-vs-botas-de-agua",
+      "heading": "Botas de trabajo de cuero frente a botas de agua (Wellington)",
+      "level": 2,
+      "paragraphs": [
+        "Las botas de goma tipo Wellington en color blanco (muy populares en salas de extracción y granjas alimentarias) ofrecen una barrera impenetrable contra el aguijón y se lavan en segundos con manguera. Sin embargo, en jornadas de verano con 35 °C cuecen el pie y ofrecen poca sujeción del arco plantar en laderas inclinadas.",
+        "Para uso mixto en campo irregular, unas botas de trabajo o trekking de caña alta en piel clara lisa (con o sin puntera de seguridad según muevas palés o bidones) resultan mucho más cómodas, sujetan el tobillo y transpiran mejor sin dejar entrar aguijones."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Pasa siempre las perneras del traje por ENCIMA de la caña de las botas y nunca por dentro. Si metes el pantalón dentro de la bota, cualquier abeja que resbale por tu pierna acabará cayendo directamente dentro del calcetín."
+      }
+    },
+    {
+      "id": "como-sellar-la-union-pantalon-bota",
+      "heading": "Cómo sellar el paso entre el traje y la bota en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con botas altas, si el elástico de tu pantalón está cedido, puede quedar un hueco al agacharte. Antes de abrir la primera colmena, asegúrate de pasar el estribo elástico del traje bajo el puente de la suela o utiliza polainas ligeras de lona clara.",
+        "Algunos apicultores veteranos llevan dos bandas anchas de velcro o gomas de bicicleta para sujetar la pernera justo sobre el tobillo de la bota cuando trabajan con colmenas muy defensivas o durante el pillaje de finales de verano."
+      ]
+    },
+    {
+      "id": "higiene-y-mantenimiento-en-apiario",
+      "heading": "Limpieza de feromonas y prevención sanitaria entre colmenares",
+      "level": 2,
+      "paragraphs": [
+        "Si recibes varias picaduras en las botas durante una revisión tensa, los aguijones dejan feromona de alarma (acetato de isoamilo) adherida al cuero o la goma. En la siguiente visita, aunque las abejas estén tranquilas, ese olor residual puede incitarlas a atacar tus pies.",
+        "Cepilla el barro seco tras cada jornada y pasa un paño húmedo con agua y un poco de vinagre blanco o jabón neutro por las punteras para eliminar olores. Si visitas apiarios distintos, desinfecta las suelas para no transportar esporas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven las botas de montaña Gore-Tex para ir al apiario?",
+      "answer": "Sí, siempre que sean de caña media-alta y no tengan grandes paneles de malla textil blanda en los laterales. Las de piel lisa o nobuk claro con buena suela Vibram son excelentes para colmenares en monte irregular."
+    },
+    {
+      "question": "¿Es necesaria la puntera de acero en apicultura?",
+      "answer": "Para un apiario pequeño de pocas colmenas no es imprescindible y añade peso innecesario. En cambio, si mueves bidones de 300 kg, palés con cuatro colmenas o cargas remolques de trashumancia, una puntera de composite ligera previene lesiones graves."
+    },
+    {
+      "question": "¿Qué hago si solo tengo botas negras para empezar?",
+      "answer": "No hace falta comprar botas nuevas el primer día. Úsalas con pantalones de traje largos que cubran bien el empeine y la caña, y evita movimientos bruscos cerca del suelo; simplemente ten en cuenta que las zonas oscuras visibles llamarán más la atención."
+    }
+  ],
+  "relatedSlugs": [
+    "humble-bee-430-traje-apicultor-ventilado",
+    "mejores-guantes-apicultor-piel-cabra-cuero",
+    "como-sellar-tobillos-munecas-traje-abejas",
+    "como-quitar-propoleo-cera-ropa-apicultura"
+  ]
+}

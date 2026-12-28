@@ -1,0 +1,205 @@
+{
+  "id": 42,
+  "slug": "es-rentable-la-apicultura-ganancias-por-colmena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "negocio-kits-rentabilidad",
+  "title": "¿Es Rentable la Apicultura? Margen Neto Real por Colmena",
+  "metaDescription": "Cálculo financiero realista comparando venta a granel vs venta directa en tarros de 500 g, costes anuales y punto de equilibrio.",
+  "primaryKeyword": "es rentable la apicultura cuanto gana una colmena",
+  "secondaryKeywords": [
+    "es rentable la apicultura cuanto gana una colmena guia",
+    "es rentable la apicultura cuanto gana una colmena paso a paso",
+    "es rentable la apicultura cuanto gana una colmena consejos",
+    "apicultura es rentable la"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver es rentable la apicultura cuanto gana una colmena con datos reales.",
+  "amazonBrandsModels": [
+    "Tarros Hexagonales 500g",
+    "VEVOR 4/8 Electric"
+  ],
+  "apiarySpecBadge": {
+    "category": "Rentabilidad y Negocio",
+    "compatibility": "Venta directa y granel",
+    "materialGrade": "Análisis financiero real",
+    "idealScale": "5 a 200+ colmenas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1393,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, la apicultura es rentable cuando se controla la mortalidad invernal y se vende la miel en formato directo: una colmena estante de 22 kg anuales deja entre 35 y 55 € / USD netos si vendes a granel en bidón, pero sube a 160–240 € / USD netos al envasar en tarros de 500 g con marca propia tras descontar tratamientos, cera, alimentación y envases.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Pack Tarros Hexagonales de Cristal 500 g con Tapa Twist-Off",
+      "badge": "Multiplicador de Margen",
+      "bestFor": "Envasado directo al consumidor con imagen artesanal",
+      "priceRange": "28 – 45 € / USD (lote 24-36 uds)",
+      "keySpecs": [
+        "Vidrio grueso transparente apto para baño maría y alimento",
+        "Capacidad estándar de 500 g de miel (aprox. 370 ml)",
+        "Tapas metálicas herméticas resistentes a pasteurizado o precinto"
+      ],
+      "pros": [
+        "Permite pasar de 3 €/kg a granel a 10–14 €/kg en venta directa",
+        "Formato hexagonal atractivo en ferias y tiendas gourmet",
+        "Vidrio reutilizable que transmite pureza frente al plástico"
+      ],
+      "cons": [
+        "Mayor peso y fragilidad en envíos por paquetería",
+        "Exige etiquetado legal completo y loteado por cosecha"
+      ],
+      "analysis": "La diferencia entre cubrir gastos y generar un sobresueldo real reside en el envase final. Vender miel cruda en tarros hexagonales de 500 g te posiciona en el tramo de producto local de calidad, triplicando el ingreso bruto por kilo frente al mercado mayorista sin necesitar cientos de colmenas.",
+      "queryES": "tarros cristal hexagonales 500g miel tapas",
+      "queryUS": "hexagonal glass honey jars 12 oz 16 oz lids"
+    },
+    {
+      "name": "VEVOR 4/8 Extractor de Miel Eléctrico Inoxidable",
+      "badge": "Amortización Rápida",
+      "bestFor": "Escalar de 5 a 30 colmenas sin contratar mano de obra",
+      "priceRange": "240 – 330 € / USD",
+      "keySpecs": [
+        "Motor eléctrico con variador de velocidad",
+        "Tambor de acero inoxidable 304 fácil de higienizar",
+        "Compatible con cuadros Langstroth y Dadant"
+      ],
+      "pros": [
+        "Se amortiza en la primera o segunda campaña con 10 colmenas",
+        "Reduce horas de trabajo en sala de extracción",
+        "Mantiene intacta la cera estirada de las alzas"
+      ],
+      "cons": [
+        "Inversión inicial superior a un extractor manual de 2-3 cuadros",
+        "Requiere espacio limpio y seco para almacenar entre campañas"
+      ],
+      "analysis": "En la contabilidad apícola tu tiempo también cuenta. Pasar de un extractor manual lento a un VEVOR 4/8 eléctrico recorta a la mitad las jornadas de cosecha cuando superas las ocho o diez colmenas, permitiéndote dedicar esas horas a la comercialización directa donde está el verdadero margen.",
+      "queryES": "VEVOR extractor miel electrico 4 8 cuadros inoxidable",
+      "queryUS": "VEVOR 4 8 frame electric honey extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "granel-frente-a-venta-directa",
+      "heading": "La gran brecha financiera: vender a granel frente a envasar en tarro",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al calcular si la apicultura es rentable consiste en multiplicar los kilos producidos por el precio que se ve en el supermercado, olvidando que el mercado mayorista en bidones de 300 kg paga precios muy ajustados. En años de importaciones baratas, el kilo a granel puede oscilar entre 2,50 y 4,20 € / USD, lo que apenas deja margen si tienes pocas colmenas y altos costes de desplazamiento.",
+        "Por el contrario, cuando el apicultor cuenta con registro sanitario o venta de proximidad y envasa miel cruda sin mezclas en tarros de 500 g o 1 kg, el precio de venta al público se sitúa con facilidad entre 10 y 15 € / USD por kilo en mieles monoflorales o de montaña. Con 22 kg por colmena, la facturación bruta salta de unos 75 € a más de 260 € por caja al año."
+      ],
+      "table": {
+        "headers": [
+          "Concepto anual (1 colmena / 22 kg)",
+          "Venta a granel (bidón)",
+          "Venta directa (tarros 500 g)"
+        ],
+        "rows": [
+          [
+            "Ingreso bruto estimado",
+            "77 € / USD (3,50 €/kg)",
+            "264 € / USD (12 €/kg)"
+          ],
+          [
+            "Sanidad, cera y alimentación",
+            "-32 € / USD",
+            "-32 € / USD"
+          ],
+          [
+            "Envases, tapas y etiquetas (44 uds)",
+            "0 € / USD",
+            "-26 € / USD"
+          ],
+          [
+            "Gasoil / amortización equipo",
+            "-12 € / USD",
+            "-18 € / USD"
+          ],
+          [
+            "Margen neto antes de impuestos",
+            "33 € / USD",
+            "188 € / USD"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "costes-anuales-por-colmena",
+      "heading": "Costes reales de mantenimiento anual que no puedes olvidar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez comprada la colmena, el enjambre y el equipo de extracción, mantener cada colonia viva y productiva exige un presupuesto recurrente. El bloque principal es la sanidad apícola: dos tratamientos anuales obligatorios o recomendados contra Varroa destructor (por ejemplo, tiras autorizadas o ácido oxálico más timol), que rondan entre 10 y 18 € / USD por colmena y año.",
+        "A ello se suman la renovación de 2 a 3 láminas de cera estampada por cámara para mantener panales limpios (unos 6 €), alimentación de apoyo con jarabe o pasta proteica en otoños secos o primaveras frías (6 a 10 €), reposición de reinas o bajas invernales y combustible para las visitas al colmenar. Ignorar estos 30–40 € anuales de gasto operativo infla artificialmente los números sobre el papel."
+      ]
+    },
+    {
+      "id": "inversion-inicial-y-punto-de-equilibrio",
+      "heading": "Inversión inicial y en qué año se recupera el capital",
+      "level": 2,
+      "paragraphs": [
+        "Arrancar un pequeño colmenar de 5 colmenas completas con núcleos, traje ventilado, ahumador, espátula, extractor inoxidable de 4 cuadros y madurador supone un desembolso aproximado de 1.400 a 1.900 € / USD. El primer año suele dedicarse a consolidar los núcleos y aprender el manejo sin apenas excedente comercializable.",
+        "A partir de la segunda campaña, si conservas las 5 colmenas sanas y vendes directamente unos 100 kg de miel al año, el margen neto ronda los 800–950 € anuales. Esto sitúa el punto de equilibrio real entre el final del segundo año y el tercero, momento a partir del cual puedes reinvertir parte del beneficio en multiplicar colmenas mediante divisiones propias sin volver a comprar núcleos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Aprende a producir tus propios núcleos en primavera dividiendo colmenas fuertes. Cada enjambre comprado cuesta entre 90 y 140 € / USD; multiplicarlos tú mismo reduce drásticamente el coste de crecimiento."
+      }
+    },
+    {
+      "id": "diversificacion-polen-propoleo-y-enjambres",
+      "heading": "Más allá de la miel: polen, cera, propóleo y venta de núcleos",
+      "level": 2,
+      "paragraphs": [
+        "Los apiarios más rentables no dependen de un único ingreso. En zonas con primavera rica en jara, brezo o frutales, instalar cazapolen en la piquera durante días alternos permite recolectar de 2 a 4 kg de polen por colmena sin perjudicar la cría, un producto con alta demanda en herbolarios y venta directa.",
+        "Asimismo, la venta de núcleos de 5 cuadros con reina joven fecundada en primavera genera liquidez inmediata antes incluso de la cosecha de miel, mientras que los opérculos de cera virgen fundida se cotizan muy bien para cosmética natural o velas artesanales."
+      ],
+      "bullets": [
+        "Polen fresco o seco: añade entre 30 y 60 € extra por colmena en floraciones primaverales abundantes.",
+        "Venta de núcleos propios: 1 o 2 núcleos por colmena fuerte pueden aportar 100–220 € adicionales.",
+        "Miel monofloral diferenciada: separar miel de romero, azahar o castaño eleva el precio por tarro frente a milflores genérica."
+      ]
+    },
+    {
+      "id": "riesgos-que-arruinan-la-rentabilidad",
+      "heading": "Los tres riesgos que convierten una campaña rentable en pérdidas",
+      "level": 2,
+      "paragraphs": [
+        "La apicultura es ganadería al aire libre y está expuesta a variables que ningún Excel controla al 100 %. El primer riesgo es la mortalidad invernal por Varroa mal controlada o falta de reservas: perder el 40 % de las colmenas en enero obliga a gastar toda la primavera recomponiendo población en lugar de producir miel.",
+        "El segundo factor es la climatología extrema —sequías prolongadas o heladas tardías que queman la floración en plena apertura— y el tercero, la presión de depredadores como la avispa asiática (Vespa velutina) en ciertas regiones, que bloquea el pecoreo desde finales de verano si no se instalan arpas eléctricas o trampas selectivas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo equiparte para proteger tu margen desde el primer año",
+    "paragraphs": [
+      "Evita gastar de más en accesorios prescindibles y concentra el presupuesto en lo que multiplica tu retorno: cajas estandarizadas compatibles entre sí, un extractor inoxidable duradero y envases de vidrio atractivos que diferencien tu miel del lineal industrial.",
+      "Lleva un registro simple de gastos e ingresos por campaña; saber exactamente cuánto te cuesta producir cada kilo de miel es la mejor herramienta para fijar precios justos y rentables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas colmenas se necesitan para vivir de la apicultura?",
+      "answer": "Como dedicación profesional exclusiva con venta mayorista suelen necesitarse entre 250 y 400 colmenas en trashumancia. Sin embargo, combinando venta directa de tarros, polen y núcleos en una comarca con buena flora, entre 80 y 120 colmenas pueden generar un salario digno."
+    },
+    {
+      "question": "¿Cuánto cuesta mantener una colmena al año?",
+      "answer": "El coste operativo recurrente por colmena ya instalada oscila entre 30 y 45 € / USD anuales, incluyendo tratamientos sanitarios contra Varroa, láminas de cera estampada para renovación, alimentación puntual de emergencia y parte proporcional de desplazamiento."
+    },
+    {
+      "question": "¿Es rentable empezar con solo 2 o 3 colmenas?",
+      "answer": "Con 2 o 3 colmenas obtendrás miel de autoconsumo y regalos, pero el retorno económico no amortizará rápido el extractor y el traje. Es la escala perfecta para aprender manejo sin estrés antes de crecer a 10–20 colmenas donde la economía de escala empieza a notarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-apicultura-completos",
+    "mejores-libros-manuales-apicultura-espanol",
+    "cuanto-cuesta-empezar-negocio-apicultura-colmenas",
+    "cuantos-kilos-miel-produce-colmena-al-ano"
+  ]
+}

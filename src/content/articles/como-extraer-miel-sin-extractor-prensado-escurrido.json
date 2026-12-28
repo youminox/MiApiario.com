@@ -1,0 +1,185 @@
+{
+  "id": 113,
+  "slug": "como-extraer-miel-sin-extractor-prensado-escurrido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Cómo Extraer Miel sin Extractor: Escurrido y Prensado",
+  "metaDescription": "Opciones viables para una primera cosecha de 1 o 2 colmenas (miel en panal, escurrido en frío) y por qué pierdes cera labrada.",
+  "primaryKeyword": "como extraer miel sin extractor prensado",
+  "secondaryKeywords": [
+    "como extraer miel sin extractor prensado guia",
+    "como extraer miel sin extractor prensado paso a paso",
+    "como extraer miel sin extractor prensado consejos",
+    "apicultura como extraer miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como extraer miel sin extractor prensado con datos reales.",
+  "amazonBrandsModels": [
+    "VIVO BEE-V104",
+    "VEVOR 2-Frame Manual"
+  ],
+  "apiarySpecBadge": {
+    "category": "Extracción Artesanal y Primeras Cosechas",
+    "compatibility": "Cuadros Langstroth, Warre y Top-Bar (sin alambre para corte)",
+    "materialGrade": "Acero inoxidable 304 alimentario y cubos HDPE sin BPA",
+    "idealScale": "1 a 3 colmenas o cosecha experimental de miel en panal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Es posible cosechar tus primeras 1 o 2 colmenas sin comprar un extractor centrífugo mediante tres métodos: corte directo de miel en panal, escurrido por gravedad sobre doble tamiz (método Crush & Strain) o prensado en frío. No obstante, triturar el panal destruye la cera labrada, obligando a las abejas a consumir entre 6 y 8 kg de miel adicional para reconstruir cada kilogramo de cera nueva en la siguiente campaña.",
+  "products": [
+    {
+      "name": "VIVO BEE-V104 Colador Doble Tamiz Inox",
+      "badge": "Esencial para Escurrido",
+      "bestFor": "Separar la miel líquida de la cera triturada por gravedad sobre un cubo de 20 L",
+      "priceRange": "22 – 32 € / USD",
+      "keySpecs": [
+        "Malla gruesa superior + malla fina inferior en acero inoxidable 304",
+        "Brazos extensibles compatibles con cubos alimentarios estándar",
+        "Diámetro de 24 cm que facilita el vaciado de panal cortado"
+      ],
+      "pros": [
+        "Permite escurrir cera triturada en frío conservando todo el polen y enzimas",
+        "Reutilizable luego cuando compres tu primer extractor centrífugo"
+      ],
+      "cons": [
+        "Requiere paciencia (12–24 horas de goteo) en estancias cálidas"
+      ],
+      "analysis": "Si vas a practicar el método de triturado y escurrido (Crush and Strain), un colador de doble tamiz de acero inoxidable como el VIVO BEE-V104 es la herramienta más práctica. La malla superior retiene los trozos grandes de cera mientras la inferior filtra las esquirlas finas, dejando caer miel limpia al cubo alimentario sin necesidad de calentar.",
+      "queryES": "VIVO BEE-V104 colador doble tamiz miel",
+      "queryUS": "VIVO BEE-V104 double honey strainer"
+    },
+    {
+      "name": "VEVOR 2-Frame Extractor Manual Inox",
+      "badge": "Salto a Centrífugo",
+      "bestFor": "Conservar los cuadros estirados intactos a partir de 2 o 3 colmenas",
+      "priceRange": "95 – 130 € / USD",
+      "keySpecs": [
+        "Tambor de acero inoxidable para 2 cuadros Langstroth o 4 medios cuadros",
+        "Manivela manual de engranajes metálicos",
+        "Grifo inferior plástico/inox para vaciado directo al tamiz"
+      ],
+      "pros": [
+        "Preserva los panales labrados, multiplicando la cosecha del año siguiente",
+        "Inversión modesta que se amortiza en la segunda campaña"
+      ],
+      "cons": [
+        "Ocupa más espacio de almacenamiento que un colador"
+      ],
+      "analysis": "Cuando superas los 15–20 kg de miel al año, el coste energético que supone para la colmena reconstruir panales triturados hace muy rentable pasar a un extractor manual sencillo de 2 cuadros como el VEVOR. Mantener la cera estirada intacta permite que las abejas llenen el alza mucho más rápido en la siguiente floración.",
+      "queryES": "VEVOR extractor miel manual 2 cuadros inoxidable",
+      "queryUS": "VEVOR 2 frame manual honey extractor stainless"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tres-metodos-sin-extractor",
+      "heading": "Los 3 métodos viables para cosechar miel sin centrífuga",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de instalar tu primera colmena o trabajas con modelos sin cuadros alambrados (como Top-Bar o Warré), no necesitas comprar un extractor eléctrico desde el primer día. Existen tres formas higiénicas de aprovechar la miel operculada en casa utilizando utensilios de grado alimentario.",
+        "La primera es la miel en panal (comb honey), que consiste en cortar bloques cuadrados de cera virgen operculada y servirlos tal cual; es un producto gourmet muy valorado. La segunda es el triturado y escurrido por gravedad (Crush and Strain), ideal para recuperar miel líquida pura en cubos. La tercera es el prensado mecánico en frío, utilizado sobre todo con mieles muy densas o tixotrópicas como la de brezo (Calluna), que no salen bien ni siquiera en extractores centrífugos."
+      ],
+      "table": {
+        "headers": [
+          "Método sin extractor",
+          "Rendimiento aproximado",
+          "Estado final del panal",
+          "Mejor uso"
+        ],
+        "rows": [
+          [
+            "Miel en panal (corte)",
+            "100 % aprovechable",
+            "Se consume junto con la cera",
+            "Cuadros sin alambre y cera blanca virgen"
+          ],
+          [
+            "Triturado y escurrido (Crush & Strain)",
+            "80 – 85 % en frío",
+            "Destruido (se funde cera después)",
+            "Primera cosecha de 1–2 colmenas"
+          ],
+          [
+            "Prensado mecánico en frío",
+            "90 – 95 %",
+            "Torta de cera prensada",
+            "Miel de brezo densa o colmenas Warré/Top-Bar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-crush-and-strain",
+      "heading": "Protocolo paso a paso del método Crush & Strain sin calentar la miel",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una miel limpia y cruda mediante escurrido, selecciona únicamente cuadros del alza melaria que estén operculados al menos en un 80 % y libres de cría o exceso de polen. Coloca un colador de doble tamiz sobre un cubo alimentario limpio con tapa y grifo, en una habitación cálida a unos 24–26 °C para que la miel fluya con soltura.",
+        "Recorta el panal del marco con un cuchillo bien afilado (o raspa la cera hasta el alambre si usas cuadros estándar alambrados) dejándolo caer en un barreño limpio. Aplasta suavemente la cera con un machacador de patatas inoxidable para abrir todas las celdillas y vuelca la masa sobre el tamiz superior. Tapa el conjunto con un paño limpio o film para evitar hormigas y deja escurrir entre 12 y 24 horas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca intentes acelerar el escurrido metiendo los panales en el horno o calentándolos en una olla. Superar los 40 °C funde impurezas, destruye las enzimas naturales de la miel y dispara el HMF."
+      }
+    },
+    {
+      "id": "el-coste-oculto-de-perder-cera",
+      "heading": "El coste biológico oculto: por qué pierdes producción al destruir el panal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el escurrido ahorra dinero en maquinaria el primer año, tiene una factura energética importante para tus abejas. Para secretar un solo kilogramo de cera nueva a través de sus glándulas cereras, las obreras jóvenes necesitan consumir entre 6 y 8 kg de miel (además de mantener el nido a 35 °C).",
+        "Cuando devuelves cuadros estirados intactos tras pasar por un extractor centrífugo, las abejas apenas tardan unos días en limpiarlos y empezar a llenarlos de néctar en la siguiente floración. En cambio, si destruyes el panal en cada cosecha, la colonia invertirá varias semanas de la primavera siguiente en reconstruir la cera antes de poder almacenar excedente para ti."
+      ],
+      "bullets": [
+        "Si cosechas cuadros alambrados con lámina plástica, raspa la cera con la palanca hasta la base sin cortar el plástico; así conservarás la guía para el año siguiente.",
+        "Los restos de cera húmeda que quedan en el tamiz tras 24 horas pueden devolverse en una bandeja al anochecer sobre la entretapa para que las abejas recuperen hasta la última gota de miel.",
+        "Una vez secos, funde esos opérculos limpios para hacer velas o láminas."
+      ]
+    },
+    {
+      "id": "alternativas-al-prensado-alquiler",
+      "heading": "Alternativas inteligentes antes de comprar extractor propio",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una o dos colmenas Langstroth con cuadros alambrados y no quieres destruir tu cera labrada ni gastar todavía en un extractor, pregunta en la asociación apícola de tu comarca. Muchas asociaciones prestan o alquilan extractores manuales de 3 o 4 cuadros por un precio simbólico durante el fin de semana de cosecha.",
+        "Otra opción habitual entre vecinos con pocas colmenas es compartir la compra de un extractor manual básico de acero inoxidable entre dos o tres apicultores, reduciendo el coste por persona a lo que cuesta un par de cubos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo seguir con escurrido y cuándo comprar un extractor",
+    "paragraphs": [
+      "El método de triturado y escurrido con doble tamiz es perfecto para tu primer año con 1 colmena o si practicas apicultura natural en colmenas Top-Bar sin alambres ni láminas. Solo necesitas un cuchillo, un cubo alimentario y un colador doble inox.",
+      "En cuanto tengas 2 o más colmenas Langstroth o Dadant en plena producción, adquirir un extractor manual de 2 a 4 cuadros te devolverá la inversión rápidamente en forma de panales conservados y mayor cosecha por colmena."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La miel extraída por prensado o escurrido tiene la misma calidad que la centrifugada?",
+      "answer": "Sí, e incluso conserva un perfil aromático excelente y mayor cantidad de polen natural si se filtra solo por malla gruesa-fina sin microfiltración ni calentamiento."
+    },
+    {
+      "question": "¿Puedo exprimir la cera con las manos o una tela quesera para sacar más miel?",
+      "answer": "Sí, envolver la cera triturada en una tela limpia de algodón o malla de nylon alimentaria y estrujarla suavemente acelera el escurrido, aunque suele dejar pasar algo más de partículas finas de cera que requerirán 48 horas de decantación."
+    },
+    {
+      "question": "¿Qué hago si mis cuadros tienen alambre metálico y quiero usar este método?",
+      "answer": "No cortes los alambres. Apoya el cuchillo plano contra la cara del cuadro y raspa toda la cera y la miel hasta llegar al alambre central, dejando el marco intacto para reutilizarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "como-montar-sala-extraccion-miel-casera-higienica",
+    "que-hacer-con-cuadros-humedos-despues-cosechar"
+  ]
+}

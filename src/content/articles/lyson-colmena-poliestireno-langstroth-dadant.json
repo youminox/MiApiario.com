@@ -1,0 +1,242 @@
+{
+  "id": 72,
+  "slug": "lyson-colmena-poliestireno-langstroth-dadant",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Colmena Lyson de Poliestireno: Aislamiento y Análisis",
+  "metaDescription": "Revisamos las colmenas Lyson de poliestireno de alta densidad en formato Langstroth y Dadant: aislamiento invernal, peso y limpieza.",
+  "primaryKeyword": "lyson colmena poliestireno alta densidad",
+  "secondaryKeywords": [
+    "lyson colmena poliestireno alta densidad amazon",
+    "lyson colmena poliestireno alta densidad opiniones",
+    "lyson colmena poliestireno alta densidad precio",
+    "lyson polystyrene langstroth apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar lyson colmena poliestireno alta densidad con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lyson Polystyrene Langstroth",
+    "Lyson Dadant Polystyrene",
+    "Hoover Hives HH10-2D1M"
+  ],
+  "apiarySpecBadge": {
+    "category": "Colmena Térmica de Poliestireno",
+    "compatibility": "Versiones Langstroth y Dadant Blatt de 10 cuadros",
+    "materialGrade": "Poliestireno expandido de alta densidad (~100 kg/m³)",
+    "idealScale": "Climas fríos, zonas de montaña y manejo ligero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1365,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las colmenas Lyson de poliestireno de alta densidad ofrecen un aislamiento térmico muy superior al de la madera tradicional, reduciendo el consumo invernal de miel hasta en un 30 % y acelerando la puesta primaveral. Disponibles en formatos Langstroth y Dadant de 10 cuadros, combinan paredes ligeras muy fáciles de levantar con refuerzos plásticos en los bordes para evitar que la palanca dañe el material.",
+  "comparisonTable": {
+    "caption": "Comparativa de las colmenas Lyson de poliestireno frente a la madera encerada",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Aislamiento térmico",
+      "Peso caja vacía",
+      "Resistencia a palanca",
+      "Mantenimiento"
+    ],
+    "rows": [
+      [
+        "Lyson Polystyrene Langstroth",
+        "Poliestireno alta densidad",
+        "Muy alto (pared 35–40 mm)",
+        "~1,8 kg (cuerpo)",
+        "Media-Alta (rebajes plásticos)",
+        "Pintura acrílica exterior UV"
+      ],
+      [
+        "Lyson Dadant Polystyrene",
+        "Poliestireno alta densidad",
+        "Muy alto",
+        "~2,2 kg (cámara)",
+        "Media-Alta (rebajes plásticos)",
+        "Pintura acrílica exterior UV"
+      ],
+      [
+        "Hoover Hives HH10-2D1M",
+        "Abeto encerado (19 mm)",
+        "Medio",
+        "~4,5 kg (cuerpo)",
+        "Muy alta (madera maciza)",
+        "Cero mantenimiento inicial"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lyson Polystyrene Langstroth",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Apicultores en climas fríos o ventosos que buscan máximo aislamiento y mínimo peso",
+      "priceRange": "155 – 210 € / USD",
+      "keySpecs": [
+        "Poliestireno expandido de alta densidad (~100 kg/m³) no roído fácilmente",
+        "Paredes gruesas con canales de agarre ergonómicos y fondo sanitario ventilado",
+        "Refuerzos rígidos en las zonas de apoyo de cuadros y contacto entre cajas"
+      ],
+      "pros": [
+        "Mantiene la temperatura del nido tanto en heladas de invierno como bajo sol fuerte",
+        "Pesa menos de la mitad en vacío que una caja de madera de pino",
+        "El fondo sanitario integrado facilita el conteo de varroa y la ventilación"
+      ],
+      "cons": [
+        "Exige usar la palanca apícola con cuidado para no mellar las esquinas blandas",
+        "No se puede flamear con soplete para desinfectar; requiere limpieza química"
+      ],
+      "analysis": "Lyson es uno de los fabricantes europeos más respetados en colmenas de poliestireno técnico, y su versión Langstroth demuestra por qué este material ha ganado tanto terreno frente a la madera. Con una densidad cercana a los 100 kg/m³, no tiene nada que ver con el corcho blanco de embalaje: es duro al tacto y resiste bien el manejo diario. Las cajas encajan mediante un machihembrado perimetral que elimina corrientes de aire lateral, y los bordes donde apoyan los cuadros están protegidos con tiras plásticas rígidas para que la espátula no hunda el poliestireno al despegar el propóleo. En zonas de montaña o inviernos largos, las colonias arrancan la cría semanas antes que en madera.",
+      "queryES": "Lyson colmena poliestireno langstroth 10 cuadros",
+      "queryUS": "Lyson Polystyrene Langstroth Beehive 10 Frame"
+    },
+    {
+      "name": "Lyson Dadant Polystyrene",
+      "badge": "Versión Dadant Blatt",
+      "bestFor": "Apicultores europeos que trabajan con cámara grande Dadant y medias alzas",
+      "priceRange": "165 – 225 € / USD",
+      "keySpecs": [
+        "Formato Dadant Blatt estándar de 10 cuadros",
+        "Cámara de cría profunda térmica con fondo higiénico de malla",
+        "Compatible con alzas Dadant de madera o poliestireno"
+      ],
+      "pros": [
+        "Nido de cría amplio con mínima pérdida de calor en invierno",
+        "Reduce drásticamente el peso de las pesadas cámaras Dadant tradicionales"
+      ],
+      "cons": [
+        "Los cuadros Dadant no son intercambiables con el sistema Langstroth",
+        "Disponibilidad más centrada en distribuidores europeos"
+      ],
+      "analysis": "Para quienes trabajan con el sistema Dadant en España, Francia o Sudamérica, una cámara de cría de madera llena resulta extremadamente pesada. La versión Lyson Dadant en poliestireno recorta más de 3 kg de peso muerto en cada caja y protege la gran superficie del cuadro Dadant frente a los cambios bruscos de temperatura primaverales.",
+      "queryES": "Lyson colmena poliestireno Dadant 10 cuadros",
+      "queryUS": "Lyson Dadant Polystyrene Beehive"
+    },
+    {
+      "name": "Hoover Hives HH10-2D1M",
+      "badge": "Alternativa en Madera",
+      "bestFor": "Quienes prefieren materiales tradicionales resistentes a golpes y soplete",
+      "priceRange": "195 – 250 € / USD",
+      "keySpecs": [
+        "Madera de abeto tratada por inmersión en cera de abeja",
+        "2 cámaras profundas + 1 alza mediana incluidas",
+        "Alta resistencia mecánica ante golpes y apalancamiento"
+      ],
+      "pros": [
+        "Soporta trato rudo en trashumancia y limpieza con soplete si fuera necesario",
+        "Estética clásica de madera natural sin necesidad de pintar"
+      ],
+      "cons": [
+        "Pesa más del doble en vacío y aísla menos que el poliestireno de 40 mm"
+      ],
+      "analysis": "Si realizas trashumancia frecuente con cinchas muy tensas o prefieres la durabilidad mecánica de la madera frente a golpes, Hoover Hives es la alternativa natural. En colmenares fijos de climas fríos o cálidos extremos, Lyson gana en eficiencia térmica.",
+      "queryES": "Hoover Hives colmena madera encerada 10 cuadros",
+      "queryUS": "Hoover Hives HH10-2D1M 10 Frame Beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "termodinamica-del-poliestireno-en-invierno-y-verano",
+      "heading": "Rendimiento térmico real: menos consumo invernal y menos estrés en verano",
+      "level": 2,
+      "paragraphs": [
+        "El poliestireno de alta densidad de Lyson tiene un valor de aislamiento térmico entre cinco y seis veces superior al de una tabla de pino de 19 mm. Durante el invierno, el calor generado por el racimo de abejas no se escapa por las paredes, lo que reduce el consumo de miel almacenada entre un 20 % y un 30 % y disminuye la mortalidad por aislamiento del racimo en olas de frío.",
+        "Curiosamente, ese mismo aislamiento funciona a la inversa en pleno julio: cuando el sol golpea las paredes exteriores pintadas de color claro, el interior permanece varios grados más fresco que en una colmena de madera fina, reduciendo el número de abejas dedicadas a ventilar la piquera en lugar de pecorear."
+      ],
+      "bullets": [
+        "Arranque de cría más temprano y homogéneo al final del invierno.",
+        "Menor condensación interior en las esquinas frías cuando el fondo sanitario está abierto.",
+        "Alivio real para la espalda gracias al bajo peso de las cajas vacías."
+      ]
+    },
+    {
+      "id": "proteccion-solar-uv-y-pintura-necesaria",
+      "heading": "Por qué debes pintar las colmenas Lyson contra los rayos UV",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el poliestireno de Lyson llega en un tono verde o azulado técnico, los rayos ultravioleta del sol degradan superficialmente cualquier poliestireno expandido con el paso de los años, volviéndolo polvoriento al tacto si se deja sin protección.",
+        "Para que la colmena dure más de quince años, basta con aplicar dos manos de pintura acrílica exterior al agua (sin disolventes) en todas las caras externas. Nunca uses pinturas con disolventes sintéticos o esmaltes al aguarrás, ya que disuelven químicamente el poliestireno en segundos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Antes de aplicar la pintura acrílica al agua sobre poliestireno nuevo, pasa un paño húmedo con un poco de agua y jabón neutro para retirar cualquier resto de desmoldante de fábrica, aclara y deja secar; así la pintura agarrará perfectamente sin pelarse."
+      }
+    },
+    {
+      "id": "manejo-con-palanca-y-desinfeccion",
+      "heading": "Cómo usar la palanca apícola y desinfectar sin usar soplete",
+      "level": 2,
+      "paragraphs": [
+        "El único punto que exige cambiar ligeramente tus hábitos frente a la madera es el manejo de la espátula. Aunque Lyson inserta perfiles plásticos en las juntas, apoyar una palanca estrecha directamente sobre el borde de poliestireno puede dejar una muesca.",
+        "Acostúmbrate a girar la caja ligeramente en horizontal para romper el sello de propóleo antes de levantarla, o inserta una palanca ancha justo en las esquinas reforzadas. Para desinfectar cajas vacías entre temporadas, sustituye el soplete de gas por un lavado con solución de sosa cáustica al 2 % o lejía diluida seguida de un aclarado abundante."
+      ],
+      "table": {
+        "headers": [
+          "Operación de manejo",
+          "En colmena de madera",
+          "En colmena Lyson poliestireno"
+        ],
+        "rows": [
+          [
+            "Despegue de alzas",
+            "Palanca directa en junta",
+            "Torsión lateral suave o palanca en esquina"
+          ],
+          [
+            "Desinfección sanitaria",
+            "Raspado + flameado con soplete",
+            "Raspado + baño alcalino / desinfectante líquido"
+          ],
+          [
+            "Pintura permitida",
+            "Acrílica al agua o aceite de linaza",
+            "Exclusivamente acrílica al agua (0 disolventes)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-frente-a-pajaros-carpinteros-y-roedores",
+      "heading": "Resistencia ante abejas, ratones y pájaros carpinteros",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a su alta densidad (~100 kg/m³), las propias abejas no roen las paredes interiores como ocurre con los corchos blandos de baja densidad. Sin embargo, en fincas forestales con presencia de pájaros carpinteros o pitos reales en invierno, conviene colocar una malla metálica fina rodeando las colmenas durante los meses de escasez, ya que estas aves pueden picotear el exterior buscando insectos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién es la colmena Lyson de poliestireno",
+    "paragraphs": [
+      "La colmena Lyson es una inversión excelente si tu apiario está en una zona con inviernos duros, vientos fríos o grandes oscilaciones térmicas entre el día y la noche, o si simplemente buscas reducir el peso que cargas en cada inspección.",
+      "Si trabajas en trashumancia intensiva cargando palés con cinchas muy apretadas o prefieres desinfectar con fuego, la madera maciza sigue siendo más resistente a golpes; pero para colmenares estantes, el rendimiento biológico de las abejas en Lyson sorprende desde el primer invierno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las abejas muerden o rompen el poliestireno desde dentro?",
+      "answer": "No. El poliestireno expandido técnico de Lyson tiene una densidad aproximada de 100 kg/m³, mucho más duro que el embalaje convencional. Solo si queda una grieta abierta o mal ensamblada podrían intentar ensancharla ligeramente."
+    },
+    {
+      "question": "¿Son compatibles las cajas Lyson Langstroth con cuadros de madera estándar?",
+      "answer": "Sí. Las dimensiones internas respetan el estándar Langstroth, por lo que puedes usar cualquier cuadro de madera con lámina de cera o plástico estándar de 482 mm de cabezal."
+    },
+    {
+      "question": "¿El fondo sanitario incluye bandeja para contar varroa?",
+      "answer": "Sí, la mayoría de conjuntos Lyson incluyen fondo con malla antivarroa de ventilación y bandeja deslizante inferior extraíble para monitorizar la caída de ácaros y cerrar el paso de aire en invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "mann-lake-10-frame-painted-beehive-kit"
+  ]
+}

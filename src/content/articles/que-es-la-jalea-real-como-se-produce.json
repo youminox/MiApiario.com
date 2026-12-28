@@ -1,0 +1,186 @@
+{
+  "id": 222,
+  "slug": "que-es-la-jalea-real-como-se-produce",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "envasado-filtrado-cera",
+  "title": "Cómo Se Produce la Jalea Real y Si Es Rentable en tu Apiario",
+  "metaDescription": "Inversión en tiempo, cadena de frío estricta, técnica de traslarve cada 72 horas y cuándo compensa frente a miel y polen.",
+  "primaryKeyword": "como se produce jalea real apicultura rentable",
+  "secondaryKeywords": [
+    "como se produce jalea real apicultura rentable guia",
+    "como se produce jalea real apicultura rentable paso a paso",
+    "como se produce jalea real apicultura rentable consejos",
+    "apicultura como se produce"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como se produce jalea real apicultura rentable con datos reales.",
+  "amazonBrandsModels": [
+    "Nicot Queen Rearing Kit",
+    "Aguja China Traslarve"
+  ],
+  "apiarySpecBadge": {
+    "category": "Producción Especializada",
+    "compatibility": "Colmenas Langstroth / Dadant huérfanas o semi-huérfanas",
+    "materialGrade": "Cúpulas alimentarias + cadena frío 0-4 °C",
+    "idealScale": "Apiarios especializados (alta mano de obra)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1159,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La jalea real es la secreción hipofaríngea y mandibular con la que las nodrizas alimentan a las larvas de reina. Para producirla de forma comercial se realiza traslarve de larvas de menos de 24 horas a cúpulas artificiales en colmenas iniciadoras/acabadoras y se cosecha exactamente a las 72 horas. Aunque alcanza precios altos al público, exige disciplina diaria, genética muy nodriza y cadena de frío estricta, por lo que suele ser menos rentable por hora que el polen o la miel directa en apiarios pequeños.",
+  "products": [
+    {
+      "name": "Kit de Cría de Reinas y Cúpulas Nicot (Sistema Original)",
+      "badge": "Estándar Técnico",
+      "bestFor": "Iniciar pruebas de traslarve y producción controlada sin dañar larvas",
+      "priceRange": "32 – 48 € / USD",
+      "keySpecs": [
+        "Caja cupular para evitar el traslarve manual directo con aguja",
+        "110 cúpulas plásticas reutilizables de grado alimentario",
+        "Bloques y portacúpulas compatibles con listones de cuadro estándar"
+      ],
+      "pros": [
+        "Permite obtener larvas de edad exacta en bloque sin punzarlas",
+        "Excelente tasa de aceptación en colonias bien nutridas",
+        "Fácil de higienizar entre ciclos de 72 horas"
+      ],
+      "cons": [
+        "Requiere encerrar a la reina 24 horas para asegurar la puesta",
+        "Para grandes volúmenes diarios sigue siendo más rápido el traslarve con aguja"
+      ],
+      "analysis": "El sistema Nicot es la herramienta más fiable para dar los primeros pasos en cría de reinas y cosecha de jalea real sin frustrarse por la fragilidad de las larvas recién eclosionadas. Al colocar la jaula sobre un cuadro, garantizas que todas las larvas tengan exactamente la misma edad.",
+      "queryES": "Nicot kit cria de reinas apicultura cupulas",
+      "queryUS": "Nicot Queen Rearing Kit Beekeeping"
+    },
+    {
+      "name": "Aguja China de Traslarve con Lengüeta Flexible (Pack 2 uds)",
+      "badge": "Herramienta Clásica",
+      "bestFor": "Trasferir larvas de menos de 24 horas a listones con cúpulas",
+      "priceRange": "8 – 14 € / USD",
+      "keySpecs": [
+        "Lengüeta ultrafina flexible de cuerno o polímero",
+        "Émbolo retráctil por resorte para depositar la larva sin tocarla",
+        "Mango antideslizante de fácil desinfección"
+      ],
+      "pros": [
+        "Desliza por debajo de la larva recogiendo su propia gota de jalea",
+        "Imprescindible si quieres ritmo rápido en listones de 30-45 cúpulas",
+        "Coste muy bajo con repuestos incluidos"
+      ],
+      "cons": [
+        "Exige buena iluminación (linterna frontal) y pulso firme",
+        "La lengüeta es delicada si se fuerza contra cera dura"
+      ],
+      "analysis": "En cuanto dominas la vista sobre el fondo de la celda, la aguja china con émbolo retráctil es la herramienta más rápida para hacer traslarves en serie. Recoge la larva flotando en su papilla y la deposita suavemente en el fondo de la cúpula artificial.",
+      "queryES": "aguja china traslarve apicultura reinas",
+      "queryUS": "Chinese Grafting Tool Queen Rearing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biologia-jalea-real-nodrizas",
+      "heading": "Qué es exactamente la jalea real y cuándo la producen las abejas",
+      "level": 2,
+      "paragraphs": [
+        "La jalea real no se recolecta de las flores: es un alimento proteico y lipídico sintetizado por las glándulas hipofaríngeas y mandibulares de las obreras jóvenes (nodrizas de entre 5 y 14 días de vida) a partir de la digestión de polen fresco y miel. Es el alimento exclusivo de la abeja reina durante toda su vida y de todas las larvas durante sus primeros tres días.",
+        "Para obtener una cantidad cosechable, el apicultor aprovecha el instinto de emergencia o de reemplazo de la colonia: cuando una colmena fuerte detecta ausencia de feromona real (o se separa mediante rejilla excluidora), las nodrizas inundan las celdas reales con jalea real en exceso."
+      ]
+    },
+    {
+      "id": "ciclo-productivo-72-horas",
+      "heading": "El ciclo estricto de 72 horas: traslarve, aspiración y filtrado",
+      "level": 2,
+      "paragraphs": [
+        "La producción funciona como una cadena de montaje sin festivos. El Día 0 se realiza el traslarve de larvas de unas 12 a 24 horas de edad hacia listones con 30 a 45 cúpulas plásticas y se introducen en una colmena iniciadora/acabadora repleta de abejas nodrizas y cuadros de polen.",
+        "Exactamente a las 68-72 horas (cuando la cúpula alcanza el máximo volumen de jalea antes de que la larva empiece a consumirla en masa y antes de que se opercule), se retiran los listones, se recorta el borde de cera si lo han alargado, se extrae la larva con pinzas y se aspira o recoge la jalea real con espátula o bomba de vacío."
+      ],
+      "table": {
+        "headers": [
+          "Indicador técnico",
+          "Cifra orientativa real",
+          "Observación práctica"
+        ],
+        "rows": [
+          [
+            "Edad ideal de larva al traslarve",
+            "12 – 24 horas",
+            "Forma de C muy pequeña y translúcida"
+          ],
+          [
+            "Tiempo hasta cosecha",
+            "68 – 72 horas",
+            "Pico máximo de volumen (250-350 mg/cúpula)"
+          ],
+          [
+            "Rendimiento por listón (30 cúpulas)",
+            "6 – 9 gramos",
+            "Con 75-85 % de aceptación real"
+          ],
+          [
+            "Temperatura de conservación",
+            "0 °C a 4 °C (o -18 °C)",
+            "En frasco opaco libre de luz y oxígeno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cadena-frio-y-bioseguridad",
+      "heading": "Cadena de frío y luz: por qué se degrada en horas fuera de nevera",
+      "level": 2,
+      "paragraphs": [
+        "La jalea real fresca contiene alrededor de un 65 % de agua, proteínas termolábiles y ácido 10-hidroxidecenoico (10-HDA). Si permanece varias horas a temperatura ambiente de verano (28-32 °C) o expuesta a la luz solar, se oxida, oscurece y pierde sus propiedades bioactivas.",
+        "Es obligatorio llevar nevera portátil con acumuladores de frío al propio colmenar, trabajar en una sala limpia y refrigerar de inmediato entre 0 y 4 °C en tarros de cristal ámbar o topacio."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "No utilices cucharas ni espátulas de hierro o aluminio común al recoger jalea real: su pH ácido (entre 3,5 y 4,5) reacciona con metales no nobles. Usa siempre espátulas de acero inoxidable 316, plástico alimentario o madera limpia."
+      }
+    },
+    {
+      "id": "analisis-rentabilidad-real",
+      "heading": "Análisis de rentabilidad: ¿compensa frente a miel o polen?",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, ver botes de 10 gramos vendidos a 10-15 € parece un negocio brillante. Sin embargo, una colmena productora bien manejada suele rendir entre 300 y 500 gramos de jalea real en toda la campaña de primavera-verano, requiriendo traslarves cada tres días, refuerzos continuos de cuadros de cría operculada de otras colmenas y alimentación proteica si falla el polen del campo.",
+        "Si compites en precio con jalea real importada congelada, los márgenes por hora trabajada son muy bajos. Solo resulta rentable si dispones de mano de obra dedicada, genética muy seleccionada y venta directa local de producto fresco certificado que el cliente valore por su frescura."
+      ]
+    },
+    {
+      "id": "cuando-probar-en-tu-apiario",
+      "heading": "Cuándo merece la pena dar el paso",
+      "level": 2,
+      "paragraphs": [
+        "Para un apicultor de fin de semana con diez o veinte colmenas, producir jalea real comercial es incompatible con otro empleo debido a la rigidez del reloj de 72 horas. En cambio, aprender la técnica de traslarve con un kit Nicot o aguja china es muy valioso para criar tus propias reinas seleccionadas y obtener pequeñas cantidades de jalea fresca para consumo familiar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta jalea real produce una sola cúpula?",
+      "answer": "Una celda real bien atendida a las 72 horas contiene entre 200 y 350 miligramos de jalea real. Se necesitan aproximadamente de 3 a 4 celdas reales completas para reunir un solo gramo."
+    },
+    {
+      "question": "¿Se puede producir jalea real y miel a la vez en la misma colmena?",
+      "answer": "No con alto rendimiento. Las colmenas dedicadas a jalea real concentran toda su energía en criar nodrizas y alimentar cúpulas, por lo que suelen requerir aportes de alimento y refuerzos de cría de otras colmenas."
+    },
+    {
+      "question": "¿Cuánto dura la jalea real fresca en el frigorífico?",
+      "answer": "En refrigeración constante entre 2 °C y 4 °C dentro de un envase hermético protegido de la luz conserva su calidad óptima entre 6 y 12 meses; congelada a -18 °C supera los 2 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad",
+    "como-conservar-miel-almacenamiento-temperatura",
+    "como-fabricar-laminas-cera-estampada-propias"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 172,
+  "slug": "como-frenar-pillaje-entre-colmenas-abejas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Pillaje entre Abejas: Cómo Detectarlo y Frenarlo en Minutos",
+  "metaDescription": "Síntomas de vuelo zigzagueante y cera triturada en piquera, reducción extrema de entrada, mallas antipillaje y errores al alimentar.",
+  "primaryKeyword": "como detectar y frenar pillaje entre abejas",
+  "secondaryKeywords": [
+    "como detectar y frenar pillaje entre abejas guia",
+    "como detectar y frenar pillaje entre abejas paso a paso",
+    "como detectar y frenar pillaje entre abejas consejos",
+    "apicultura como detectar y"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como detectar y frenar pillaje entre abejas con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake Entrance Reducer",
+    "BeeCastle Robbing Screen"
+  ],
+  "apiarySpecBadge": {
+    "category": "Defensa del Colmenar",
+    "compatibility": "Colmenas Langstroth y Núcleos 5-10 cuadros",
+    "materialGrade": "Malla metálica / Madera de pino-cedro",
+    "idealScale": "Prevención y rescate en épocas de escasez"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1447,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pillaje ocurre cuando abejas de colmenas fuertes saquean las reservas de miel de una colonia débil o un núcleo, pudiendo destruirla en pocas horas. Si ves abejas volando en zigzag buscando grietas en las esquinas, peleas en la tabla de vuelo y migajas de cera fresca en la piquera, actúa de inmediato: reduce la entrada a 1-2 cm con un listón reductor, instala una malla antipillaje (robbing screen) o cubre la colmena atacada con una sábana húmeda hasta el anochecer.",
+  "products": [
+    {
+      "name": "BeeCastle Robbing Screen (Malla Antipillaje Langstroth 10 Cuadros)",
+      "badge": "Solución más eficaz",
+      "bestFor": "Frenar ataques activos de pillaje sin asfixiar a la colonia atacada",
+      "priceRange": "18 – 26 € / USD",
+      "keySpecs": [
+        "Malla metálica galvanizada con salida superior desplazada",
+        "Marco de madera de cedro encerado para Langstroth 10 cuadros",
+        "Instalación rápida en la piquera frontal sin desmontar la caja"
+      ],
+      "pros": [
+        "Confunde a las pilladoras, que chocan contra la malla guiadas por el olor sin encontrar la entrada superior",
+        "Permite que las abejas residentes salgan y entren con normalidad sin sufrir falta de oxígeno",
+        "Sirve también como barrera frente a avispones en verano"
+      ],
+      "cons": [
+        "Hay que retirarla cuando vuelve el flujo fuerte de néctar para no frenar la entrada de polen"
+      ],
+      "analysis": "A diferencia de cerrar la piquera por completo —que puede asfixiar una colonia en un día caluroso—, la malla antipillaje (robbing screen) aprovecha una diferencia de comportamiento clave. Las ladronas extranjeras siguen el rastro directo del olor a miel que sale por la rejilla frontal y chocan una y otra vez contra el alambre intentando entrar en línea recta. Mientras tanto, las residentes conocen el acceso desplazado en la parte superior del marco y logran defender ese pequeño paso sin ser superadas en número.",
+      "queryES": "malla antipillaje colmena apicultura robbing screen",
+      "queryUS": "BeeCastle robbing screen 10 frame"
+    },
+    {
+      "name": "Mann Lake Entrance Reducer (Reductor de Piquera Madera 10 Cuadros)",
+      "badge": "Prevención básica obligatoria",
+      "bestFor": "Reducir la entrada a 2 cm en núcleos y colmenas débiles tras la cosecha",
+      "priceRange": "8 – 15 € / USD (pack múltiples unidades)",
+      "keySpecs": [
+        "Dos aberturas calibradas (1,9 cm estrecha y 7,5 cm media)",
+        "Madera maciza cortada a medida estándar Langstroth",
+        "Reversible según la fuerza de la colonia"
+      ],
+      "pros": [
+        "Una abertura de 2 cm puede ser defendida eficazmente por apenas diez guardianas",
+        "Económico y fácil de llevar siempre en la caja de herramientas"
+      ],
+      "cons": [
+        "En ataques masivos ya iniciados puede no bastar por sí solo sin una malla antipillaje"
+      ],
+      "analysis": "El 90% de los casos de pillaje se previenen dejando puesto el reductor de piquera en su muesca más pequeña en cuanto termina la floración principal. Una colmena mediana o un núcleo recién dividido nunca debería afrontar el final del verano con la piquera abierta de par en par, ya que sus guardianas no pueden vigilar 38 centímetros de frente contra cientos de exploradoras.",
+      "queryES": "reductor de piquera madera colmena Langstroth",
+      "queryUS": "Mann Lake bee hive entrance reducer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-distinguir-pillaje-de-vuelo-orientacion",
+      "heading": "Cómo distinguir un pillaje real de un vuelo de orientación vespertino",
+      "level": 2,
+      "paragraphs": [
+        "Muchos apicultores principiantes confunden el pillaje con el vuelo de orientación de las abejas jóvenes (que ocurre entre las 14:00 y las 17:00 horas en días soleados). En un vuelo de orientación, decenas de abejas jóvenes revolotean mirando hacia la fachada de la colmena con un movimiento rítmico y pacífico, sin pelearse en la tabla de vuelo ni intentar colarse por las rendijas laterales de la tapa.",
+        "En un pillaje activo, en cambio, el ambiente es frenético y agresivo. Las ladronas vuelan en zigzag nervioso buscando grietas entre el alza y la entretapa, se abalanzan sobre la piquera, forcejean agarradas de las patas con las guardianas en el suelo y salen pesadas con el abdomen dilatado, necesitando trepar por la pared frontal antes de poder despegar."
+      ],
+      "table": {
+        "headers": [
+          "Indicador observable",
+          "Vuelo de orientación normal",
+          "Pillaje activo (Emergencia)"
+        ],
+        "rows": [
+          [
+            "Patrón de vuelo",
+            "Suave, mirando siempre hacia la piquera",
+            "Zigzagueante, buscando grietas en tapa y uniones"
+          ],
+          [
+            "Comportamiento en entrada",
+            "Tranquilo, sin peleas ni mordiscos",
+            "Luchas cuerpo a cuerpo, abejas rodando al suelo"
+          ],
+          [
+            "Restos en tabla de vuelo",
+            "Limpia o con algo de polen caído",
+            "Migajas finas de cera blanca triturada y abejas muertas"
+          ],
+          [
+            "Duración",
+            "Dura 20 – 40 minutos y se calma",
+            "Aumenta hora tras hora hasta vaciar la colmena"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-frenar-pillaje-en-minutos",
+      "heading": "Protocolo de choque para frenar un pillaje en menos de 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas un ataque en curso, no pierdas tiempo abriendo la colmena: levantar la tapa liberará una nube de olor a miel que atraerá a todo el apiario en segundos. Tu primera maniobra es reducir drásticamente el acceso a la entrada de la colmena atacada dejando un paso de apenas 1 o 2 centímetros (suficiente para que pasen una o dos abejas a la vez) y tapar cualquier rendija superior entre cuerpos con cinta adhesiva ancha o barro húmedo.",
+        "Si no tienes a mano una malla antipillaje, moja una sábana vieja o un saco de arpillera con agua fría y cúbrelo sobre toda la colmena atacada dejando únicamente la base libre para ventilación. El tejido húmedo bloquea la línea directa de vuelo de las pilladoras y oculta el olor de la entrada, mientras las residentes logran orientarse por debajo. Retira la sábana al anochecer y coloca al día siguiente una malla antipillaje definitiva."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Un truco de campo inmediato cuando no llevas malla antipillaje es colocar un trozo de cristal inclinado o una tabla apoyada en diagonal justo delante de la piquera reducida, formando un túnel lateral de 2 cm. Las pilladoras chocarán contra el cristal; las residentes caminarán por el lateral."
+      }
+    },
+    {
+      "id": "errores-humanos-que-desencadenan-saqueo",
+      "heading": "Los cuatro errores de manejo que desatan el pillaje en el colmenar",
+      "level": 2,
+      "paragraphs": [
+        "En la naturaleza las abejas rara vez se saquean entre sí mientras haya flores abiertas; casi todos los brotes graves de pillaje en apiarios domésticos los provoca inadvertidamente el propio apicultor durante las épocas de escasez estival u otoñal.",
+        "El primer error es dejar cuadros con miel, restos de cera operculada o gotas de jarabe expuestos al aire libre en el colmenar 'para que las abejas los limpien'. Esa práctica convierte en ladronas a todas las pecoreadoras de las colmenas fuertes, que una vez terminado el cuadro expuesto seguirán buscando fuentes fáciles en las colmenas vecinas más débiles."
+      ],
+      "bullets": [
+        "Nunca uses alimentadores externos de piquera (tipo frasco Boardman) al final del verano: son un imán inmediato para pilladoras.",
+        "Evita revisiones largas de más de 10 minutos cuando no hay flujo de néctar; lleva un paño húmedo para cubrir los cuadros que saques temporalmente.",
+        "No derrames jarabe sobre la tapa o la hierba al rellenar alimentadores; si ocurre, lava el suelo con agua abundante al instante.",
+        "Alimenta siempre al atardecer, cuando queda menos de una hora de luz solar."
+      ]
+    },
+    {
+      "id": "que-hacer-tras-un-pillaje-recuperacion",
+      "heading": "Qué revisar al día siguiente tras controlar el ataque",
+      "level": 2,
+      "paragraphs": [
+        "Cuando haya caído la noche y el colmenar esté en calma, realiza una inspección rápida con linterna roja (o a primera hora de la mañana siguiente antes de que suba el calor) para evaluar los daños en la colonia víctima. Comprueba si la reina sigue viva, cuánta miel queda en los cuadros laterales y si hay cría fría abandonada.",
+        "Si la colonia perdió casi todas sus reservas pero conserva a la reina y al menos tres cuadros de población, introduce un cuadro de miel operculada tomado de una colmena fuerte o suministra alimento interno sólido (fondant) dentro de la cámara de cría, manteniendo la malla antipillaje instalada al menos diez días seguidos."
+      ]
+    },
+    {
+      "id": "prevencion-estructural-apiarios-urbanos",
+      "heading": "Prevención a largo plazo: igualar fuerzas y sellar cajas viejas",
+      "level": 2,
+      "paragraphs": [
+        "La mejor defensa contra el pillaje es no mantener colmenas extremadamente débiles junto a colmenas gigantes durante la época seca. Si tienes un núcleo huérfano o debilitado con apenas dos cuadros de abejas en septiembre, únelo mediante el método del papel periódico a una colonia sana en lugar de intentar salvarlo a base de jarabe líquido.",
+        "Revisa también cada otoño tus alzas y cámaras de cría antiguas: las esquinas astilladas o tablas alabeados que dejan rendijas de 3 o 4 milímetros son autopistas invisibles para las abejas ladronas. Sella cualquier fisura con masilla para madera o sustituye las cajas deterioradas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparecen migajas de cera en la tabla de vuelo durante un pillaje?",
+      "answer": "Las abejas pilladoras tienen prisa por llevarse la miel: en lugar de abrir los opérculos con cuidado, desgarran y trituran las tapas de cera de forma tosca, haciendo que caigan copos blancos al fondo y salgan hacia la piquera."
+    },
+    {
+      "question": "¿Puedo mover la colmena atacada a otro lugar del mismo colmenar para salvarla?",
+      "answer": "Moverla unos pocos metros dentro del mismo apiario no sirve porque las pilladoras buscarán por olor y las pecoreadoras residentes se perderán. Solo funciona si trasladas la colmena a más de 4 kilómetros de distancia o si instalas una malla antipillaje en su sitio."
+    },
+    {
+      "question": "¿El humo ayuda a frenar un pillaje ya iniciado?",
+      "answer": "Al contrario: el humo excesivo hace que las guardianas de la colmena atacada se desorienten y bajen la guardia, facilitando que las pilladoras entren sin resistencia. Usa agua pulverizada o malla antipillaje en lugar de humo."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "colmena-zanganera-obreras-ponedoras-solucion",
+    "como-unir-dos-colmenas-metodo-papel-periodico"
+  ]
+}

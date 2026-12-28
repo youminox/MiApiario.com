@@ -1,0 +1,228 @@
+{
+  "id": 78,
+  "slug": "varroa-easycheck-vaso-lavador-diagnostico",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Varroa EasyCheck (Véto-pharma): Análisis y Protocolo",
+  "metaDescription": "Revisión técnica del vaso lavador oficial Varroa EasyCheck: cómo mide con exactitud el porcentaje de infestación con alcohol o azúcar glas.",
+  "primaryKeyword": "varroa easycheck analisis opiniones",
+  "secondaryKeywords": [
+    "varroa easycheck analisis opiniones amazon",
+    "varroa easycheck analisis opiniones opiniones",
+    "varroa easycheck analisis opiniones precio",
+    "véto-pharma varroa easycheck apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar varroa easycheck analisis opiniones con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Véto-pharma Varroa EasyCheck",
+    "Bandeja Sanitaria Conteo Varroa"
+  ],
+  "apiarySpecBadge": {
+    "category": "Kit de Diagnóstico Sanitario de Varroa",
+    "compatibility": "Muestras de 200 o 300 abejas (alcohol 70°, CO2 o azúcar glas)",
+    "materialGrade": "Policarbonato transparente + cesta filtrante de alta precisión",
+    "idealScale": "Desde 2 colmenas hasta apiarios profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1519,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Varroa EasyCheck de Véto-pharma es la herramienta de referencia para medir el porcentaje real de infestación por Varroa destructor en menos de dos minutos. Su doble vaso transparente con marcas exactas de 200 y 300 abejas permite realizar lavados con alcohol (máxima precisión), azúcar glas o CO2 sin improvisar frascos caseros ni perder ácaros en el tamizado.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos y herramientas de diagnóstico de varroa en campo",
+    "headers": [
+      "Herramienta / Método",
+      "Precisión estimada",
+      "Mortalidad de muestra",
+      "Tiempo por colmena",
+      "Reutilizable",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Varroa EasyCheck (con alcohol 70°)",
+        "Muy alta (95-99 %)",
+        "Sí (200-300 obreras)",
+        "2 minutos",
+        "Sí (lavado rápido)",
+        "Umbral de tratamiento exacto"
+      ],
+      [
+        "Varroa EasyCheck (con azúcar glas)",
+        "Media-alta (70-85 %)",
+        "No (devuelve abejas)",
+        "3 – 4 minutos",
+        "Sí (secar bien)",
+        "Monitoreo sin sacrificar abejas"
+      ],
+      [
+        "Bandeja sanitaria fondo colmena",
+        "Baja-media (caída natural)",
+        "Ninguna",
+        "24 – 72 horas",
+        "Sí",
+        "Seguimiento pasivo sin abrir nido"
+      ],
+      [
+        "Frasco casero con malla",
+        "Variable",
+        "Según método",
+        "4 – 5 minutos",
+        "Limitada",
+        "Uso ocasional de emergencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Véto-pharma Varroa EasyCheck Kit Oficial de Diagnóstico",
+      "badge": "Estándar de Referencia",
+      "bestFor": "Medir con exactitud si una colmena supera el umbral del 2-3 % de varroa",
+      "priceRange": "22 – 32 € / USD",
+      "keySpecs": [
+        "Vaso exterior transparente de policarbonato irrompible",
+        "Cesta interior perforada blanca que retiene abejas y deja pasar ácaros",
+        "Líneas grabadas en relieve para 200 y 300 abejas"
+      ],
+      "pros": [
+        "Lectura directa de los ácaros sobre el fondo blanco y transparente",
+        "Tapa roscada estanca que no gotea al agitar con alcohol",
+        "Admite tres métodos: lavado con alcohol, azúcar glas o inyección de CO2"
+      ],
+      "cons": [
+        "El alcohol isopropílico o etílico no viene incluido en el kit",
+        "Si se usa azúcar glas con humedad ambiental, la malla puede apelmazarse"
+      ],
+      "analysis": "Desarrollado por Véto-pharma, el Varroa EasyCheck sustituye con ventaja a los botes caseros de mermelada con rejilla pegada. Su gran acierto de diseño es la geometría de la cesta interior: las ranuras laterales y la base blanca permiten que, al agitar suavemente durante 60 segundos, los ácaros desprendidos caigan al fondo del vaso exterior transparente mientras las abejas quedan separadas arriba. Contar las varroas mirando la base desde abajo lleva apenas diez segundos y elimina las dudas de si debes aplicar ya ácido oxálico, timol o ácido fórmico.",
+      "queryES": "Varroa EasyCheck Veto-pharma apicultura",
+      "queryUS": "Veto-pharma Varroa EasyCheck test kit"
+    },
+    {
+      "name": "Bandeja Sanitaria Conteo Varroa para Fondo de Colmena",
+      "badge": "Complemento pasivo",
+      "bestFor": "Vigilar la caída natural de ácaros en invierno o tras un tratamiento",
+      "priceRange": "15 – 28 € / USD",
+      "keySpecs": [
+        "Plancha blanca cuadriculada resistente al propóleo",
+        "Se inserta bajo el fondo sanitario de malla metálica",
+        "Lectura rápida mediante cuadrícula numerada"
+      ],
+      "pros": [
+        "No requiere abrir la colmena ni molestar al racimo",
+        "Útil para comprobar la eficacia real tras aplicar un acaricida",
+        "Cero bajas de abejas durante el muestreo"
+      ],
+      "cons": [
+        "No mide el porcentaje exacto de infestación sobre cría o abejas adultas",
+        "Las hormigas pueden llevarse los ácaros caídos si no se engrasa la bandeja"
+      ],
+      "analysis": "La bandeja sanitaria es el complemento perfecto del Varroa EasyCheck, pero no lo sustituye. Mientras la bandeja te indica cuántos ácaros caen por muerte natural o tras un goteo de oxálico, el EasyCheck mide la carga real de varroa forética sobre la población activa de obreras del nido de cría.",
+      "queryES": "bandeja conteo varroa colmena sanitaria",
+      "queryUS": "varroa mite sticky board hive bottom"
+    },
+    {
+      "name": "Vaso Lavador de Varroa Genérico con Tapa Amarilla",
+      "badge": "Alternativa económica",
+      "bestFor": "Apicultores con presupuesto ajustado para muestreos puntuales",
+      "priceRange": "14 – 22 € / USD",
+      "keySpecs": [
+        "Vaso de plástico transparente con cesta interior",
+        "Marcas aproximadas de 300 abejas",
+        "Tapa de rosca estándar"
+      ],
+      "pros": [
+        "Precio ligeramente más bajo en algunos lotes",
+        "Cumple la misma mecánica básica de separación"
+      ],
+      "cons": [
+        "La junta de la tapa suele perder algo de líquido al agitar fuerte",
+        "Plástico más blando que se raya y enturbia antes con el alcohol"
+      ],
+      "analysis": "Existen imitaciones económicas del vaso EasyCheck en Amazon, pero la diferencia de precio suele ser de apenas unos euros. En un instrumento de diagnóstico que dura muchos años, el policarbonato transparente y la estanqueidad de la tapa oficial de Véto-pharma justifican elegir el original.",
+      "queryES": "vaso lavador varroa apicultura",
+      "queryUS": "varroa alcohol wash cup bee"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-medir-en-lugar-de-adivinar",
+      "heading": "Por qué medir con EasyCheck en lugar de tratar a ciegas",
+      "level": 2,
+      "paragraphs": [
+        "Ver una varroa caminando sobre el tórax de una abeja a simple vista significa que la colonia ya sufre una infestación grave. La inmensa mayoría de los ácaros se esconden entre los esternitos abdominales de las nodrizas o dentro de las celdillas operculadas de cría. Confiar en la inspección visual provoca tratamientos tardíos cuando los virus transmitidos por el ácaro —como el de las alas deformes— ya han comprometido a las abejas de invierno.",
+        "El Varroa EasyCheck permite muestrear entre el 10 % y el 20 % de las colmenas de un apiario (o todas si tienes menos de diez) en primavera, verano y principio de otoño. Conocer el porcentaje exacto te evita gastar dinero en tratamientos innecesarios en colmenas limpias o, al revés, actuar tarde en colmenas disparadas."
+      ],
+      "bullets": [
+        "Toma siempre la muestra de un cuadro con cría abierta o larvas jóvenes (donde se concentran las nodrizas), nunca de un alza melaria.",
+        "Asegúrate primero de localizar y apartar a la reina antes de recoger las 200 o 300 abejas en el vaso.",
+        "Anota el porcentaje obtenido por colmena para detectar rápidamente líneas genéticas con mejor comportamiento higiénico."
+      ]
+    },
+    {
+      "id": "protocolo-alcohol-vs-azucar-glas",
+      "heading": "Protocolo paso a paso: lavado con alcohol vs azúcar glas",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener la máxima fiabilidad (superior al 95 %), el protocolo oficial utiliza alcohol etílico o líquido limpiaparabrisas con base alcohólica al 70 % (o agua con un chorrito de detergente lavavajillas si no dispones de alcohol). Llena el vaso exterior con alcohol hasta cubrir la línea marcada, recoge con la cesta interior unas 300 abejas (hasta la línea superior de la cesta) sacudiendo un cuadro de cría sobre una cubeta de plástico, cierra la tapa hermética y agita en círculos suaves durante 60 segundos.",
+        "Si prefieres no sacrificar las 300 obreras, puedes usar el método del azúcar glas con el mismo dispositivo: introduce las abejas en la cesta seca, añade dos cucharadas soperas de azúcar glas fino por la rejilla superior, haz rodar el vaso suavemente durante un minuto para rebozar a las obreras, déjalo reposar dos minutos y luego sacude hacia abajo sobre un papel blanco húmedo para contar las varroas que caen. Después devuelves las abejas vivas sobre los cabezales del nido."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Fórmula rápida de cálculo: si recogiste 300 abejas (marca superior de la cesta) y cuentas 9 varroas en el fondo del EasyCheck, divide 9 entre 3 = 3 % de infestación. Con 200 abejas (marca inferior), divide el número de ácaros entre 2. Por encima del 2 % en verano o del 3 % en otoño, toca intervenir."
+      }
+    },
+    {
+      "id": "lectura-limpieza-mantenimiento",
+      "heading": "Lectura sin errores y mantenimiento del policarbonato",
+      "level": 2,
+      "paragraphs": [
+        "Tras agitar durante un minuto en el lavado con alcohol, deja reposar el vaso verticalmente diez segundos sobre una superficie plana. Los ácaros desprendidos tienen un color marrón rojizo inconfundible y se posan en el fondo transparente. Basta con levantar el EasyCheck a contraluz por encima de la cabeza o apoyarlo sobre un folio blanco para contarlos uno a uno sin necesidad de vaciar el líquido.",
+        "Si vas a muestrear diez colmenas seguidas en el mismo colmenar, puedes colar el alcohol usado a través de un filtro de café o una tela fina hacia una botella de reserva para reutilizarlo en la siguiente colmena sin gastar medio litro por visita. Al terminar la jornada, aclara bien la cesta y el vaso con agua limpia para que no queden restos pegajosos ni de azúcar."
+      ]
+    },
+    {
+      "id": "cuando-usar-co2-como-tercera-via",
+      "heading": "Inyección de CO2: la tercera opción incluida en el EasyCheck",
+      "level": 2,
+      "paragraphs": [
+        "Pocos apicultores reparan en el pequeño orificio lateral con tapón de silicona de la tapa amarilla del Varroa EasyCheck. Ese puerto está diseñado para inyectar dióxido de carbono (CO2) mediante un inyector de cartuchos estándar de bicicleta o sifón, anestesiando temporalmente tanto a las abejas como a los ácaros durante 15-20 segundos.",
+        "Al agitar suavemente la cesta en seco tras aplicar el gas, las varroas dormidas caen al fondo sin necesidad de alcohol ni azúcar húmedo, y las abejas despiertan en dos minutos al volver a la colmena. Es una alternativa muy limpia para criadores de reinas que muestrean núcleos pequeños donde cada centenar de nodrizas cuenta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena el Varroa EasyCheck?",
+    "paragraphs": [
+      "El Varroa EasyCheck es una de las inversiones más rentables que puedes hacer en sanidad apícola: cuesta menos que un solo tratamiento comercial para dos colmenas y te da datos objetivos en dos minutos para proteger todo el colmenar.",
+      "Tanto si prefieres la precisión absoluta del lavado con alcohol como si optas por el azúcar glas o el CO2 para no perder abejas, contar con sus marcas calibradas y su cesta desmontable te garantiza mediciones repetibles temporada tras temporada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas abejas caben en las marcas del Varroa EasyCheck?",
+      "answer": "La cesta blanca interior tiene dos líneas grabadas: la marca inferior corresponde aproximadamente a 200 obreras y la marca superior a 300 obreras. Usar 300 abejas reduce el margen de error estadístico."
+    },
+    {
+      "question": "¿Puedo usar agua con jabón en lugar de alcohol en el EasyCheck?",
+      "answer": "Sí, aunque el alcohol al 70 % o el líquido limpiaparabrisas con alcohol desprenden los ácaros ligeramente mejor y hacen menos espuma al agitar, el agua con unas gotas de lavavajillas también funciona bien en campo."
+    },
+    {
+      "question": "¿Cuál es el umbral de varroa para tratar una colmena?",
+      "answer": "Como referencia general, superar el 2 % en primavera/verano (6 ácaros en 300 abejas) o el 3 % a final de verano/otoño indica necesidad de tratamiento inmediato tras retirar las alzas de miel."
+    }
+  ],
+  "relatedSlugs": [
+    "acido-oxalico-apicultura-goteo-vs-sublimacion",
+    "como-medir-infestacion-varroa-lavado-alcohol",
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas"
+  ]
+}

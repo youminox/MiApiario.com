@@ -1,0 +1,206 @@
+{
+  "id": 91,
+  "slug": "codigo-colores-marcar-abeja-reina-ano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Código Internacional de 5 Colores para Marcar Abejas Reinas",
+  "metaDescription": "Regla nemotécnica (Blanco, Amarillo, Rojo, Verde, Azul), edad máxima productiva de una reina y técnica segura con tubo de émbolo.",
+  "primaryKeyword": "codigo colores marcar abeja reina por ano",
+  "secondaryKeywords": [
+    "codigo colores marcar abeja reina por ano guia",
+    "codigo colores marcar abeja reina por ano paso a paso",
+    "codigo colores marcar abeja reina por ano consejos",
+    "apicultura codigo colores marcar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver codigo colores marcar abeja reina por ano con datos reales.",
+  "amazonBrandsModels": [
+    "Posca Queen Marker Set",
+    "Forest Beekeeping Queen Catcher"
+  ],
+  "apiarySpecBadge": {
+    "category": "Cría de Reinas y Manejo",
+    "compatibility": "Todas las razas de Apis mellifera y cualquier tipo de colmena",
+    "materialGrade": "Pintura acrílica al agua no tóxica (sin xileno) y plástico transparente",
+    "idealScale": "Desde 1 colmena hasta criaderos profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código internacional para marcar abejas reinas utiliza cinco colores que rotan según la última cifra del año: Blanco (terminados en 1 y 6), Amarillo (2 y 7), Rojo (3 y 8), Verde (4 y 9) y Azul (5 y 0). Marcar el tórax permite localizar a la reina en segundos, saber su edad exacta y detectar si la colonia realizó un reemplazo silencioso.",
+  "products": [
+    {
+      "name": "Uni Posca PC-5M Set de 5 Rotuladores para Marcar Reinas",
+      "badge": "Pintura Segura al Agua",
+      "bestFor": "Marcar reinas sin olores tóxicos ni solventes que provoquen rechazo en la colmena",
+      "priceRange": "15 – 22 € / USD",
+      "keySpecs": [
+        "Los 5 colores reglamentarios (Blanco, Amarillo, Rojo, Verde, Azul)",
+        "Tinta pigmentada base agua sin xileno ni alcoholes agresivos",
+        "Punta media redondeada de 1,8 – 2,5 mm de secado rápido"
+      ],
+      "pros": [
+        "No desprende olor químico fuerte tras secar 30 segundos",
+        "Alta opacidad que resiste el acicalamiento de las nodrizas"
+      ],
+      "cons": [
+        "Conviene descargar la punta en el dorso de la mano antes de tocar el tórax"
+      ],
+      "analysis": "Muchos rotuladores industriales contienen xileno o tolueno que aturden a la reina y hacen que las obreras la ataquen al devolverla al cuadro. Los Posca de base acuosa son el estándar de facto en criaderos europeos y americanos porque secan en menos de medio minuto, mantienen el brillo durante tres años y no irritan la cutícula ni las antenas.",
+      "queryES": "rotuladores Posca marcar abejas reinas 5 colores",
+      "queryUS": "Posca queen bee marking pens 5 colors"
+    },
+    {
+      "name": "Tubo Marcador de Reinas con Émbolo de Espuma Suave",
+      "badge": "Cero Aplastamientos",
+      "bestFor": "Apicultores principiantes que no desean sujetar a la reina con los dedos",
+      "priceRange": "8 – 14 € / USD",
+      "keySpecs": [
+        "Cilindro acrílico transparente con rejilla de marcado superior",
+        "Émbolo acolchado con espuma de baja densidad",
+        "Orificios calibrados para acceder al tórax sin dañar alas"
+      ],
+      "pros": [
+        "Inmoviliza a la reina con suavidad mientras aplicas el punto de pintura",
+        "Evita presionar accidentalmente el abdomen lleno de huevos"
+      ],
+      "cons": [
+        "Si empujas el émbolo demasiado rápido puedes atrapar una pata"
+      ],
+      "analysis": "Sujetar a una reina por el tórax entre los dedos requiere práctica y pulso firme. El tubo con émbolo de espuma resuelve ese miedo: capturas a la reina directamente sobre el panal, la deslizas suavemente hacia la rejilla superior y aplicas el punto acrílico a través del hueco con total control visual.",
+      "queryES": "tubo marcador abeja reina embolo apicultura",
+      "queryUS": "queen bee marking tube plunger catcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-codigo-colores-regla-nemotecnica",
+      "heading": "Los 5 colores oficiales y la regla nemotécnica para no olvidarlos",
+      "level": 2,
+      "paragraphs": [
+        "El estándar cromático internacional fue adoptado para que cualquier apicultor del mundo reconozca la edad de una reina de un simple vistazo. La secuencia se repite cada cinco años y sigue siempre el mismo orden: Blanco, Amarillo, Rojo, Verde y Azul.",
+        "Para memorizar el orden exacto sin consultar tablas en el colmenar, utiliza la regla clásica en español «B-A-R-V-A» (Blanco, Amarillo, Rojo, Verde, Azul), o la frase «Blanco Amanece, Rojo Verdea Azul», asignando el número 1 al primer color y contando hasta el 5 antes de reiniciar en el 6. Así, una reina nacida en 2026 lleva punto Blanco, en 2027 Amarillo, en 2028 Rojo, en 2029 Verde y en 2030 Azul."
+      ],
+      "table": {
+        "headers": [
+          "Color del punto",
+          "Último dígito del año",
+          "Años recientes y próximos",
+          "Estado productivo típico en 2027"
+        ],
+        "rows": [
+          [
+            "Blanco",
+            "1 y 6",
+            "2021, 2026, 2031",
+            "Reina joven (1 año) en pico de postura"
+          ],
+          [
+            "Amarillo",
+            "2 y 7",
+            "2022, 2027, 2032",
+            "Reina recién fecundada del año en curso"
+          ],
+          [
+            "Rojo",
+            "3 y 8",
+            "2023, 2028, 2033",
+            "Reina de 4 años: candidata urgente a reemplazo"
+          ],
+          [
+            "Verde",
+            "4 y 9",
+            "2024, 2029, 2034",
+            "Reina de 3 años: valorar cambio al final de campaña"
+          ],
+          [
+            "Azul",
+            "5 y 0",
+            "2025, 2030, 2035",
+            "Reina de 2 años: madura y aún productiva"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-marcar-reina-ventajas-reales",
+      "heading": "Por qué marcar a la reina ahorra tiempo y evita pérdidas de cosecha",
+      "level": 2,
+      "paragraphs": [
+        "Localizar una reina sin marcar entre 40.000 obreras en plena primavera puede llevar diez minutos con la colmena abierta, enfriando la cría y atrayendo pillaje. Con un punto brillante en el tórax, tu ojo la detecta en menos de treinta segundos, reduciendo el estrés de la revisión.",
+        "Además, el marcado funciona como sistema de auditoría biológica. Si en primavera abres una colmena donde tenías una reina Azul de 2025 y encuentras una reina sin marcar poniendo huevos, sabrás inmediatamente que la colonia sufrió una enjambrazón silenciosa o un reemplazo natural y que la genética actual corresponde a una hija nueva."
+      ],
+      "bullets": [
+        "Localización visual inmediata al dividir colmenas o hacer núcleos.",
+        "Control exacto de la edad para renovar reinas cada 2 o 3 temporadas.",
+        "Detección instantánea de enjambrazones o sustituciones no previstas."
+      ]
+    },
+    {
+      "id": "tecnica-paso-a-paso-sin-danar-reina",
+      "heading": "Técnica segura paso a paso con tubo de émbolo o con los dedos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar a la reina, prepara el rotulador agitándolo bien y probando el flujo en el dorso de tu guante o en la madera del cuadro. Nunca presiones la punta directamente sobre la abeja porque podría soltar una gota excesiva que cubra sus ojos compuestos, sus ocelos o la base de las alas, inutilizándola.",
+        "Si utilizas el tubo marcador, coloca la boca del cilindro sobre la reina mientras camina tranquila por el panal y espera a que suba hacia la luz. Sube el émbolo de espuma despacio hasta que su tórax quede apoyado suavemente contra la rejilla superior. Aplica un punto limpio y pequeño en el centro del escudo torácico, espera 30 a 45 segundos con ella dentro del tubo para que la pintura seque y devuélvela al mismo cuadro sin brusquedad."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Practica primero marcando diez zánganos antes de tocar a tu primera reina. Tienen el tórax ancho, no pican y te permiten coger el tacto exacto de la presión del émbolo y de la descarga del rotulador."
+      }
+    },
+    {
+      "id": "riesgos-del-marcado-y-cuando-no-hacerlo",
+      "heading": "Errores críticos al marcar y cuándo es mejor esperar",
+      "level": 2,
+      "paragraphs": [
+        "El riesgo principal al marcar una reina es el «embolado»: si la devuelves con pintura fresca y olor penetrante, o si la sujetaste con guantes impregnados de feromona de alarma o miel ajena, las obreras pueden rodearla formando una bola apretada hasta asfixiarla o sobrecalentarla. Trabaja con las manos limpias o con guantes de nitrilo nuevos sin perfume.",
+        "Nunca marques a una reina virgen recién nacida. Las reinas vírgenes son nerviosas, vuelan con facilidad en cuanto las destapas y deben realizar sus vuelos de fecundación; un punto brillante en el tórax las vuelve más visibles para aves depredadoras como el abejaruco. Espera siempre a confirmar que ya tiene cría operculada compacta de obrera."
+      ]
+    },
+    {
+      "id": "edad-productiva-y-discos-numerados",
+      "heading": "Discos numerados Opalith frente a rotuladores acrílicos",
+      "level": 2,
+      "paragraphs": [
+        "En criaderos profesionales que manejan líneas genéticas seleccionadas suelen usarse placas numeradas de Opalith adheridas con goma laca o pegamento cianoacrilato en gel en lugar de pintura. Estas chapitas siguen exactamente el mismo código de cinco colores, pero añaden un número del 01 al 99 para identificar cada madre en el libro de registro.",
+        "Para el apicultor de 2 a 50 colmenas, el rotulador acrílico al agua es más rápido, económico y suficiente para recordar el año de nacimiento y programar la renovación cuando la reina cumple su segunda o tercera temporada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué necesitas exactamente para empezar a marcar reinas",
+    "paragraphs": [
+      "Con un juego de 5 rotuladores acrílicos base agua de punta fina o media (como Uni Posca PC-5M o PC-3M) y un tubo marcador transparente con émbolo de espuma tienes equipo para cientos de reinas por menos de 30 euros.",
+      "Guarda los rotuladores en casa protegidos de las heladas del invierno y del calor extremo del maletero del coche, ya que los cambios bruscos de temperatura secan la tinta o hacen que escupan exceso de pintura al destaparlos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿De qué color se marcan las reinas en 2027 y 2028?",
+      "answer": "En 2027 todas las reinas nuevas se marcan de color Amarillo (años terminados en 2 y 7) y en 2028 se marcan de color Rojo (años terminados en 3 y 8)."
+    },
+    {
+      "question": "¿Cuánto vive y produce bien una abeja reina?",
+      "answer": "Aunque biológicamente puede vivir de 4 a 5 años, su pico de puesta y producción de feromona cohesiva se concentra en los primeros 2 años. Muchos apicultores renuevan las reinas al cumplir 2 o 3 temporadas."
+    },
+    {
+      "question": "¿Qué hago si le mancho un ala con pintura al marcarla?",
+      "answer": "Si la pintura aún está húmeda, retírala con extremo cuidado usando un palillo seco antes de que se endurezca. Una reina fecundada con un ala ligeramente manchada seguirá poniendo huevos, aunque conviene vigilar que no pegue el ala al tórax."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "como-encontrar-abeja-reina-rapido-colmena",
+    "como-evitar-enjambrazon-primavera-colmenas"
+  ]
+}

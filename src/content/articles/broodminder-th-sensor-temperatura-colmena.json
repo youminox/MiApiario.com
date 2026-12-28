@@ -1,0 +1,242 @@
+{
+  "id": 124,
+  "slug": "broodminder-th-sensor-temperatura-colmena",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "BroodMinder-TH Sensor de Colmena: Análisis y App",
+  "metaDescription": "Revisamos el sensor inalámbrico BroodMinder-TH de temperatura y humedad interna para vigilar cría y salud invernal desde el móvil.",
+  "primaryKeyword": "broodminder th sensor colmena bluetooth",
+  "secondaryKeywords": [
+    "broodminder th sensor colmena bluetooth amazon",
+    "broodminder th sensor colmena bluetooth opiniones",
+    "broodminder th sensor colmena bluetooth precio",
+    "broodminder-th apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar broodminder th sensor colmena bluetooth con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "BroodMinder-TH",
+    "BroodMinder-W Scale",
+    "Govee Hygrometer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Monitoreo y Telemetría",
+    "compatibility": "Langstroth, Dadant, Layens y Núcleos",
+    "materialGrade": "Polímero sellado resistente a propóleo",
+    "idealScale": "Colmenares de 1 a 50 colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BroodMinder-TH es el sensor Bluetooth de referencia para vigilar la salud del nido de cría sin abrir la colmena en invierno o días fríos. Colocado sobre los cabezales de la cámara de cría, registra temperatura y humedad cada hora durante un año completo con una pila de botón, permitiéndote detectar inicio de puesta, enjambrazón o pérdida de reina desde el móvil.",
+  "comparisonTable": {
+    "caption": "Comparativa del BroodMinder-TH frente a otras soluciones de monitoreo",
+    "headers": [
+      "Modelo",
+      "Variables medidas",
+      "Conectividad",
+      "Autonomía",
+      "Enfoque apícola"
+    ],
+    "rows": [
+      [
+        "BroodMinder-TH",
+        "Temperatura y Humedad relativa",
+        "Bluetooth Low Energy (BLE)",
+        "Hasta 12 meses (pila CR2032)",
+        "Diagnóstico de cría, orfandad e invierno"
+      ],
+      [
+        "BroodMinder-W Scale",
+        "Peso de colmena + Temperatura",
+        "Bluetooth (ampliable a WiFi/4G con Hub)",
+        "12+ meses",
+        "Control de flujo de néctar y reservas"
+      ],
+      [
+        "Govee H5075 Higrómetro Bluetooth",
+        "Temperatura y Humedad",
+        "Bluetooth (app genérica)",
+        "6–10 meses",
+        "Alternativa económica no diseñada para propóleo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroodMinder-TH Sensor Interno de Temperatura y Humedad",
+      "badge": "Análisis principal",
+      "bestFor": "Detectar si hay cría activa o mortalidad invernal sin abrir la tapa",
+      "priceRange": "55 – 75 € / USD",
+      "keySpecs": [
+        "Formato ultraplano de 3 mm de grosor para encajar bajo entretapa",
+        "Memoria interna capaz de almacenar más de 8 meses de lecturas horarias",
+        "App dedicada gratuita (BroodMinder) con gráficos de estabilidad térmica"
+      ],
+      "pros": [
+        "Diseñado específicamente para apicultura con carcasa que frena la propolización",
+        "Permite confirmar inicio de puesta primaveral y supervivencia invernal sin enfriar el nido",
+        "Compatible con el ecosistema BeeCounted para comparar datos con colmenares vecinos"
+      ],
+      "cons": [
+        "El alcance Bluetooth sin Hub remoto obliga a acercarse a unos 10-15 metros de la colmena",
+        "Precio elevado por unidad si quieres equipar más de diez colmenas"
+      ],
+      "analysis": "A diferencia de los termómetros domésticos adaptados, el BroodMinder-TH nació de un proyecto de ingeniería orientado exclusivamente a abejas. Su perfil delgado se apoya directamente sobre los cabezales centrales de la cámara de cría sin alterar el paso de abeja ni aplastar obreras. La magia ocurre en la interpretación de la curva térmica: una colonia sana con cría operculada mantiene la zona central clavada entre 34 °C y 35,5 °C sin importar si fuera hiela a -5 °C. Cuando la curva empieza a oscilar al ritmo de la temperatura exterior, sabes al instante que la reina dejó de poner o que la colonia ha colapsado.",
+      "queryES": "BroodMinder-TH sensor colmena",
+      "queryUS": "BroodMinder-TH beehive temperature humidity sensor"
+    },
+    {
+      "name": "BroodMinder-W Báscula Inalámbrica para Colmena",
+      "badge": "Complemento ideal",
+      "bestFor": "Medir la entrada diaria de néctar y el consumo invernal en kilos",
+      "priceRange": "170 – 220 € / USD",
+      "keySpecs": [
+        "Célula de carga de aluminio resistente a intemperie bajo la colmena",
+        "Sincronización Bluetooth en la misma app que el BroodMinder-TH",
+        "Detección automática de pérdida brusca de peso por enjambrazón"
+      ],
+      "pros": [
+        "Muestra exactamente qué día arranca y termina la mielada en tu zona",
+        "Permite saber en febrero si quedan reservas suficientes sin levantar cajas",
+        "Integración perfecta con los datos térmicos del sensor TH"
+      ],
+      "cons": [
+        "Inversión notable para equipar una sola colmena testigo",
+        "Requiere nivelar bien la base de apoyo para evitar lecturas erráticas"
+      ],
+      "analysis": "Mientras el BroodMinder-TH te dice cómo está el corazón térmico de la colonia, la báscula BroodMinder-W te indica cuánto pesa la colmena día a día. Colocando ambos en una colmena testigo de tu colmenar, obtienes una radiografía completa: puedes ver un pico repentino de temperatura seguido de una caída de 1,5 a 2 kg en diez minutos, señal inequívoca de que acaba de salir un enjambre.",
+      "queryES": "BroodMinder-W bascula colmena",
+      "queryUS": "BroodMinder-W beehive scale"
+    },
+    {
+      "name": "Govee Termómetro Higrómetro Bluetooth H5075",
+      "badge": "Alternativa económica",
+      "bestFor": "Apicultores aficionados que quieren probar telemetría básica a bajo coste",
+      "priceRange": "15 – 22 € / USD",
+      "keySpecs": [
+        "Sensor suizo Sensirion de alta precisión en formato compacto",
+        "Almacenamiento de datos de hasta 20 días y exportación CSV",
+        "Funciona con pilas AAA estándar"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que el sensor apícola dedicado",
+        "Pantalla LCD visible al levantar el techo exterior",
+        "Muy preciso en humedad relativa y temperatura"
+      ],
+      "cons": [
+        "Su grosor obliga a colocarlo sobre el agujero de la entretapa protegido con malla metálica",
+        "Las abejas tienden a propolizar las ranuras del sensor si tienen acceso directo"
+      ],
+      "analysis": "El Govee H5075 no es un producto apícola, pero muchos apicultores con presupuesto ajustado lo adaptan colocándolo sobre la rejilla del respiradero de la entretapa. Cumple para ver si el racimo invernal sigue generando calor, aunque su app carece de métricas apícolas y exige proteger las ranuras de ventilación con malla fina para que las obreras no inutilicen el sensor con propóleo.",
+      "queryES": "Govee H5075 termometro higrometro bluetooth",
+      "queryUS": "Govee H5075 bluetooth hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-revelan-temperatura-y-humedad-colmena",
+      "heading": "Qué revelan la temperatura y la humedad interna sobre tu colmena",
+      "level": 2,
+      "paragraphs": [
+        "Una colonia de Apis mellifera es un superorganismo termorregulador. Durante la etapa de cría activa, las nodrizas mantienen el nido a una temperatura constante de 34,5 °C (± 1 °C) para que las larvas se desarrollen sin malformaciones. Si la temperatura cae por debajo de 32 °C durante varios días seguidos en primavera, suele indicar enfriamiento de cría, falta de nodrizas o pérdida de la reina.",
+        "La humedad relativa en el nido ronda normalmente entre el 50 % y el 65 %, pero se dispara por encima del 80 % cuando entra néctar fresco que las abejas están ventilando para evaporar agua. En invierno, una humedad interna superior al 85 % combinada con techos mal aislados advierte riesgo de condensación fría goteando sobre el racimo."
+      ],
+      "table": {
+        "headers": [
+          "Lectura térmica en centro de cámara",
+          "Interpretación biológica habitual",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "34,0 – 35,5 °C estable 24 h",
+            "Cría activa abundante y reina poniendo",
+            "No molestar; vigilar espacio y flujo"
+          ],
+          [
+            "20,0 – 30,0 °C en enero/febrero",
+            "Racimo invernal vivo sin cría (o inicio leve)",
+            "Comprobar reservas por peso exterior"
+          ],
+          [
+            "Pico breve > 36,5 °C en primavera",
+            "Posible estrés térmico o salida de enjambre",
+            "Revisar celdas reales en siguiente visita"
+          ],
+          [
+            "Igual a temperatura exterior",
+            "Racimo desplazado o colonia muerta",
+            "Inspección rápida en primer día templado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-broodminder-th",
+      "heading": "Colocación exacta dentro de la colmena para lecturas fiables",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación del BroodMinder-TH determina por completo la utilidad de sus gráficos. Si lo colocas en un lateral extremo junto a la pared de madera, medirás la influencia del viento exterior más que el calor del nido. El punto óptimo es justo sobre el centro de los dos cuadros centrales de la cámara de cría, con la ventana del sensor orientada hacia abajo entre los cabezales.",
+        "Gracias a su grosor mínimo, puedes situarlo directamente bajo la entretapa o protegido dentro de un marco alimentador vacío si trabajas con alzas muy ajustadas. Si utilizas un excluidor de reina y añades alzas melarias en primavera, deja el sensor entre la cámara de cría y el excluidor (sobre el borde lateral del nido o sujeto en el cabezal) para no perder la referencia térmica de la puesta."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Pega un trozo pequeño de cinta de aluminio o malla metálica fina sobre la ranura de ventilación si ves que tus colmenas tienen tendencia extrema a propolizar. Así las abejas no taponarán el higrómetro y seguirás leyendo la humedad real."
+      }
+    },
+    {
+      "id": "app-broodminder-y-monitoreo-remoto",
+      "heading": "Funcionamiento de la app móvil y ampliación a internet (Hub 4G/WiFi)",
+      "level": 2,
+      "paragraphs": [
+        "El BroodMinder-TH funciona de forma autónoma mediante Bluetooth Low Energy. No necesitas cobertura móvil en el colmenar para que registre datos: el sensor guarda miles de mediciones en su memoria interna y, cuando te acercas al apiario con tu teléfono Android o iOS, la aplicación descarga todo el historial en pocos segundos sin abrir ni una sola caja.",
+        "Si tu colmenar está lejos de casa y quieres recibir alertas en tiempo real de enjambrazón o caída térmica, puedes añadir posteriormente un BroodMinder Cell Hub (4G/LTE) o WiFi Hub en el apiario, que recoge las señales Bluetooth de todos tus sensores cercanos y las sube a la nube MyBroodMinder."
+      ]
+    },
+    {
+      "id": "ahorro-invernal-y-prevencion-enjambrazon",
+      "heading": "Cómo evita abrir la colmena en invierno y perder calor del racimo",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que un apicultor impaciente levanta la entretapa en enero o febrero a 8 °C para comprobar si la colonia sigue viva, rompe el sello de propóleo y obliga a las abejas a quemar reservas de miel extra para recalentar el nido. Con el BroodMinder-TH basta caminar frente a las piqueras con el móvil en la mano para confirmar que el núcleo térmico late por encima de los 25-34 °C.",
+        "Además, en primavera temprana permite detectar cuándo arranca la puesta de la reina (al estabilizarse la línea en 34,5 °C), ayudándote a calcular con precisión cuándo aplicar alimentaciones estimulantes o colocar la primera alza antes de que bloqueen la cámara."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Para quién es rentable el BroodMinder-TH?",
+    "paragraphs": [
+      "No hace falta equipar cien colmenas para aprovechar la telemetría apícola. Instalar un BroodMinder-TH en una o dos colmenas representativas de tu apiario te proporciona datos objetivos sobre el arranque de la cría y la humedad invernal de todo el colmenar por una inversión moderada.",
+      "Es especialmente recomendable para apicultores de zonas con inviernos fríos, principiantes que tienden a abrir la colmena demasiado a menudo por curiosidad, y productores que buscan documentar el microclima de sus colonias año tras año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la batería del BroodMinder-TH y cómo se cambia?",
+      "answer": "Utiliza una pila de botón CR2032 estándar que dura aproximadamente 12 meses tomando lecturas cada hora. Se sustituye fácilmente abriendo la carcasa con una moneda o destornillador plano entre temporadas."
+    },
+    {
+      "question": "¿Necesita tarjeta SIM o cuota mensual para funcionar por Bluetooth?",
+      "answer": "No. El sensor por sí solo se conecta gratis vía Bluetooth a tu teléfono móvil mediante la app BroodMinder. Solo necesitarías un Hub y suscripción si quisieras recibir datos en remoto por internet sin acudir al colmenar."
+    },
+    {
+      "question": "¿Las abejas muerden o destruyen el sensor dentro de la colmena?",
+      "answer": "No. Su carcasa de polímero rígido y perfil plano no les resulta atractiva para roer; como máximo pueden fijarlo con un poco de propóleo a los cabezales, lo cual se limpia fácilmente con la palanca."
+    }
+  ],
+  "relatedSlugs": [
+    "acido-oxalico-apicultura-goteo-vs-sublimacion",
+    "como-medir-infestacion-varroa-lavado-alcohol",
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "instantvap-18v-sublimador-inalambrico"
+  ]
+}

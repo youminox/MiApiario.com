@@ -1,0 +1,193 @@
+{
+  "id": 268,
+  "slug": "como-cosechar-miel-en-alza-flow-hive",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Cómo Cosechar Miel en una Flow Hive sin Desbordes ni Fugas",
+  "metaDescription": "Pasos exactos para abrir las celdas por secciones de 20 %, comprobar el operculado previo y evitar goteos dentro de la cámara de cría.",
+  "primaryKeyword": "como cosechar miel en flow hive paso a paso",
+  "secondaryKeywords": [
+    "como cosechar miel en flow hive paso a paso guia",
+    "como cosechar miel en flow hive paso a paso paso a paso",
+    "como cosechar miel en flow hive paso a paso consejos",
+    "apicultura como cosechar miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como cosechar miel en flow hive paso a paso con datos reales.",
+  "amazonBrandsModels": [
+    "Flow Hive 2+",
+    "VEVOR ATC Refractometer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Cosecha Autodrenante",
+    "compatibility": "Cuadros Flow Frame Original",
+    "materialGrade": "Polímero Libre de BPA / Óptica ATC",
+    "idealScale": "Apiarios Domésticos (1-5 cajas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cosechar una Flow Hive sin derramar miel dentro de la cámara de cría, confirma primero levantando el cuadro que al menos el 80 % de las celdas están operculadas (no te fíes solo de la ventana lateral), nivela la colmena ligeramente hacia atrás, cosecha máximo 2 o 3 cuadros por jornada y gira la llave metálica en incrementos del 20 % esperando varios minutos entre cada avance para que el canal inferior drene sin desbordarse.",
+  "products": [
+    {
+      "name": "Flow Hive 2+ Colmena Autodrenante Completa Cedro Rojo",
+      "badge": "Sistema Original",
+      "bestFor": "Apicultores domésticos que desean cosechar sin extractor centrífugo",
+      "priceRange": "750 – 950 € / USD",
+      "keySpecs": [
+        "Alza melaria con 6 o 7 cuadros Flow Frame originales libres de BPA",
+        "Patas niveladoras integradas con nivel de burbuja",
+        "Cámara de cría Langstroth de cedro rojo occidental"
+      ],
+      "pros": [
+        "Elimina el desoperculado, el centrifugado y la limpieza de extractor",
+        "Cosecha directa al tarro con mínimo estrés para la colonia",
+        "Base con inclinación ajustable clave para un drenaje limpio"
+      ],
+      "cons": [
+        "Requiere igual manejo sanitario de Varroa y cría que cualquier colmena",
+        "No funciona bien con mieles tixotrópicas (brezo) o cristalizadas en el panal"
+      ],
+      "analysis": "El éxito de la cosecha en una Flow Hive 2+ depende de dos detalles mecánicos que la versión mejorada incorpora de serie: el nivelado preciso hacia la parte trasera mediante patas regulables y la suavidad de los cuadros Flow originales sin holguras que goteen miel sobre el nido inferior.",
+      "queryES": "colmena flow hive 2 completa autodrenante",
+      "queryUS": "Flow Hive 2+ cedar beekeeping complete kit"
+    },
+    {
+      "name": "VEVOR Refractómetro de Miel ATC 58-90 % Brix",
+      "badge": "Control de Madurez",
+      "bestFor": "Comprobar que la miel que sale por el tubo tiene menos del 18 % de humedad",
+      "priceRange": "18 – 26 € / USD",
+      "keySpecs": [
+        "Rango de humedad 12 % – 27 % con compensación térmica ATC",
+        "Calibración rápida y lectura nítida",
+        "Incluye pipeta para tomar muestra directa del tubo Flow"
+      ],
+      "pros": [
+        "Evita envasar miel inmadura si había celdas sin opercular en el centro",
+        "Permite medir en segundos las primeras gotas que caen al tarro",
+        "Garantiza que la cosecha no fermentará en la despensa"
+      ],
+      "cons": [
+        "Requiere limpiar el prisma con agua tibia tras cada medición"
+      ],
+      "analysis": "En las Flow Hive es tentador girar la llave en cuanto la ventana trasera se ve llena de miel. Un refractómetro ATC como el VEVOR permite tomar una gota de las primeras salidas del tubo y confirmar al instante que la humedad está por debajo del 18 %, evitando fermentaciones en tarro.",
+      "queryES": "refractometro miel atc humedad vevor",
+      "queryUS": "VEVOR honey refractometer ATC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-ventana-lateral-operculado",
+      "heading": "La trampa de la ventana trasera: por qué debes revisar el cuadro antes",
+      "level": 2,
+      "paragraphs": [
+        "El error más común entre usuarios de Flow Hive es mirar por la ventana trasera de observación, ver todas las celdas llenas y selladas con cera blanca, y girar la llave directamente. Sin embargo, las abejas suelen llenar y opercular primero los bordes exteriores y dejar el centro interno del cuadro con néctar todavía verde y húmedo.",
+        "Antes de cosechar un cuadro Flow, ponte el traje, abre la tapa y saca el cuadro un momento para inspeccionar visualmente sus dos caras centrales. Solo debes drenar el cuadro cuando al menos el 80 % de toda su superficie esté cubierta por opérculo de cera seca. Además, así compruebas de paso que no haya miel cristalizada dentro de las celdas."
+      ],
+      "bullets": [
+        "Usa siempre el excluidor de reina entre la cámara de cría y el alza Flow para evitar cría en los cuadros plásticos.",
+        "Si ves miel ya cristalizada en los cuadros (por ejemplo de colza o romero dejado demasiado tiempo), no fuerces la llave porque romperás los engranajes internos."
+      ]
+    },
+    {
+      "id": "regla-del-20-por-ciento",
+      "heading": "Apertura progresiva en tramos del 20 % para evitar inundar el nido",
+      "level": 2,
+      "paragraphs": [
+        "Cada cuadro Flow contiene entre 2,5 y 3 kilogramos de miel. Si introduces la llave metálica hasta el fondo y giras todo el cuadro de golpe, las 3.000 celdas se parten simultáneamente liberando casi 3 kilos de miel de golpe hacia el canal inferior de recolección.",
+        "Ese caudal excesivo supera la capacidad de desagüe del tubo transparente, hace que la miel rebose por la parte superior del canal y escurra entre las rendijas hacia la cámara de cría inferior, ahogando abejas y provocando pillaje. La técnica correcta consiste en insertar la llave solo un 20 % de la longitud del cuadro, girar, esperar 5–10 minutos a que baje el nivel en el tubo, avanzar otro 20 % y repetir hasta completar el cuadro."
+      ],
+      "table": {
+        "headers": [
+          "Fase de cosecha",
+          "Acción exacta",
+          "Tiempo de espera"
+        ],
+        "rows": [
+          [
+            "1. Nivelado previo",
+            "Inclinar la colmena 2–3° hacia atrás (lado tubos)",
+            "Antes de empezar"
+          ],
+          [
+            "2. Desagüe inicial",
+            "Quitar tapón inferior, insertar tubo y retirar tapa trasera",
+            "2 min"
+          ],
+          [
+            "3. Apertura 20 % – 40 %",
+            "Insertar llave 1/5 y girar; esperar flujo estable",
+            "5 a 10 min"
+          ],
+          [
+            "4. Apertura 60 % – 100 %",
+            "Avanzar por quintos sin forzar hasta abrir todo",
+            "15 a 25 min totales"
+          ],
+          [
+            "5. Cierre de celdas",
+            "Girar llave en posición de cierre y dejar escurrir resto",
+            "10 min antes de tapar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inclinacion-y-proteccion-pillaje",
+      "heading": "Inclinación trasera y protección de los tarros frente a pilladoras",
+      "level": 2,
+      "paragraphs": [
+        "La física manda: si la colmena está inclinada hacia la piquera delantera, la miel acumulada en el canal inferior del cuadro Flow no correrá hacia el tubo trasero, sino que se acumulará al frente y rebosará dentro de la caja. Asegúrate con un nivel de burbuja de que el alza tenga una caída de 2 a 3 grados hacia la parte trasera durante la extracción.",
+        "Mientras la miel cae al tarro, cubre la boca del frasco alrededor del tubo con un paño limpio o papel film y coloca una malla mosquitera o bolsa de tela alrededor para que el aroma de miel fresca no atraiga abejas de la propia colmena ni avispas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "No coseches los 6 o 7 cuadros Flow el mismo día. Extrae máximo 2 o 3 cuadros por jornada; así las abejas solo tienen que limpiar y reparar una parte del alza cada vez y se reduce el goteo residual sobre el nido."
+      }
+    },
+    {
+      "id": "que-hacer-despues-de-cosechar",
+      "heading": "Cierre de celdas, limpieza de residuos y final de temporada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando deje de gotear por el tubo (puede tardar 30–45 minutos en días frescos), introduce la llave en la ranura superior de cierre y gírala para volver a alinear los hexágonos. Retira el tubo, limpia bien la boca inferior con un paño húmedo para que no quede miel por fuera y vuelve a colocar el tapón estanco para que no entren hormigas ni polilla.",
+        "Al terminar la temporada en otoño, si ya no hay flujo de néctar, retira el alza Flow completa de la colmena igual que cualquier alza melaria convencional para evitar que las abejas propolicen en exceso los mecanismos móviles durante el invierno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios clave para cosechar tu Flow Hive con éxito",
+    "paragraphs": [
+      "Además del propio kit Flow Hive con sus tubos y llaves originales, un refractómetro de miel ATC y un nivel de burbuja pequeño son los dos compañeros imprescindibles para cosechar miel madura sin sorpresas.",
+      "Ten preparados varios tarros de cristal limpios con tapa Twist-Off y una tela elástica cubre-tarros para evitar que caigan insectos en la miel durante el llenado al aire libre."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué a veces gotea miel dentro de la colmena aunque abra poco a poco?",
+      "answer": "Suele ocurrir si las abejas no terminaron de sellar la junta inferior con cera antes de llenar las celdas, o si la colmena está inclinada hacia adelante. También puede pasar si hay miel muy líquida o sin opercular."
+    },
+    {
+      "question": "¿Las abejas vuelven a usar los cuadros Flow sin tener que lavarlos?",
+      "answer": "Sí. Una vez cerradas las celdas con la llave, las obreras abren el opérculo residual, lamen los restos de miel y vuelven a sellar las uniones plásticas con cera limpia en pocos días."
+    },
+    {
+      "question": "¿Qué hago si la miel se cristalizó dentro de un cuadro Flow?",
+      "answer": "No fuerces la llave o romperás el plástico. Deberás retirar el cuadro de la caja, desopercularlo suavemente y extraerlo o dejarlo en un lugar cálido (35–38 °C) unas horas para intentar ablandar los cristales antes de drenar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "extraccion-miel-frio-que-significa-ventajas",
+    "como-evitar-burbujas-espuma-en-miel-extraida"
+  ]
+}

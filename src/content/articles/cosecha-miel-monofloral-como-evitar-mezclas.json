@@ -1,0 +1,193 @@
+{
+  "id": 198,
+  "slug": "cosecha-miel-monofloral-como-evitar-mezclas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Cómo Cosechar Mieles Monoflorales (Romero, Azahar, Lavanda)",
+  "metaDescription": "Estrategia de colocación de alzas vacías justo al inicio de cada floración y cosecha escalonada antes del cambio botánico.",
+  "primaryKeyword": "como cosechar miel monofloral pura",
+  "secondaryKeywords": [
+    "como cosechar miel monofloral pura guia",
+    "como cosechar miel monofloral pura paso a paso",
+    "como cosechar miel monofloral pura consejos",
+    "apicultura como cosechar miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como cosechar miel monofloral pura con datos reales.",
+  "amazonBrandsModels": [
+    "VEVOR 4/8 Electric",
+    "ATAGO PAL-22S"
+  ],
+  "apiarySpecBadge": {
+    "category": "Cosecha selectiva y trazabilidad botánica",
+    "compatibility": "Alzas melarias limpias + refractómetro de miel",
+    "materialGrade": "Acero inoxidable 304 y óptica digital",
+    "idealScale": "Apiarios con floraciones escalonadas o trashumancia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1318,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cosechar mieles monoflorales puras de romero, azahar, lavanda o castaño sin que se mezclen con floraciones anteriores o posteriores, debes trabajar con alzas vacías dedicadas a cada mielada, colocarlas justo cuando abre la flor objetivo, comprobar la humedad por debajo del 18 % con refractómetro y retirar esas alzas inmediatamente al terminar esa floración antes de que las abejas recolecten de la siguiente especie.",
+  "products": [
+    {
+      "name": "VEVOR Extractor Eléctrico 4/8 Cuadros Inox",
+      "badge": "Extracción por lotes",
+      "bestFor": "Extraer lotes separados de cada floración sin mezclar mieles en el tambor",
+      "priceRange": "240 – 320 € / USD",
+      "keySpecs": [
+        "Tambor de acero inoxidable 304 fácil de lavar entre mieladas distintas",
+        "Capacidad para 4 cuadros profundos u 8 cuadros medios de alza",
+        "Motor eléctrico de velocidad regulable y grifo inferior de guillotina"
+      ],
+      "pros": [
+        "Tamaño ideal para procesar 30–60 kg de una floración concreta en una tarde",
+        "Se enjuaga y seca rápido antes de pasar a la siguiente cosecha monofloral"
+      ],
+      "cons": [
+        "No es radial para cuadros profundos, requiere girar los cuadros a mitad de ciclo"
+      ],
+      "analysis": "Cuando produces mieles monoflorales en un apiario de 5 a 25 colmenas, no puedes esperar al final del verano para extraerlo todo junto. Un extractor ágil de 4/8 cuadros como el VEVOR eléctrico te permite extraer en primavera el azahar o el romero en un par de horas, limpiar el tambor y dejar las alzas listas para la lavanda o el bosque de verano.",
+      "queryES": "VEVOR extractor miel electrico 4 8 cuadros",
+      "queryUS": "VEVOR 4 8 frame electric honey extractor"
+    },
+    {
+      "name": "ATAGO PAL-22S Refractómetro Digital para Miel",
+      "badge": "Control de humedad",
+      "bestFor": "Cosechar justo al cierre de la floración sin riesgo de fermentación en tarro",
+      "priceRange": "260 – 330 € / USD",
+      "keySpecs": [
+        "Rango específico 12,0 – 30,0 % de humedad con precisión ±0,2 %",
+        "Compensación automática de temperatura (ATC) y protección IP65 lavable",
+        "Lectura digital instantánea con una sola gota de miel"
+      ],
+      "pros": [
+        "Te permite cosechar cuadros al 70 % de operculado si el néctar ya bajó del 18 % de humedad",
+        "Evita que esperes demasiado tiempo y se mezcle la siguiente floración"
+      ],
+      "cons": [
+        "Inversión superior a un refractómetro óptico manual básico"
+      ],
+      "analysis": "En mieles monoflorales rápidas como el azahar o el romero, esperar a que el 100 % del cuadro esté operculado a veces significa que ya empezó a florecer el tomillo o la zarza. Medir in situ con un refractómetro preciso como el ATAGO PAL-22S te da seguridad matemática para retirar el alza justo a tiempo cuando la humedad marca entre 16,5 % y 17,8 %.",
+      "queryES": "refractometro miel atago pal 22s",
+      "queryUS": "ATAGO PAL-22S honey refractometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calendario-y-limpieza-previa-del-alza",
+      "heading": "El secreto está en el calendario: alzas limpias al inicio de la floración",
+      "level": 2,
+      "paragraphs": [
+        "Una miel se considera monofloral en laboratorio cuando el polen de la especie botánica principal supera el porcentaje mínimo exigido por la norma (que varía según la planta: por ejemplo, en mieles hipopolinizadas como el azahar o el romero basta con un 10-20 % de polen característico más el perfil sensorial y físico-químico, mientras que el castaño exige más del 70-85 %).",
+        "Para lograr esa pureza en campo, nunca dejes alzas con restos de miel primaveral multifloral cuando empieza la floración objetivo. Dos días antes de que abra el 10-15 % de las flores de romero, lavanda o naranjo, coloca alzas con cuadros vacíos limpios y recién centrifugados. Si la colonia tenía néctar previo en el alza antigua, retira esa alza aparte como miel multifloral antes de que las abejas mezclen los dos flujos."
+      ]
+    },
+    {
+      "id": "como-evitar-que-suban-reservas-de-la-camara",
+      "heading": "Evitar el trasiego de miel vieja desde la cámara de cría",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico ocurre al alimentar con jarabe de azúcar justo antes de la floración o al dejar cuadros con miel oscura de invierno en la cámara de cría mientras se colocan alzas nuevas. Cuando la reina necesita espacio para expandir la puesta, las obreras mueven la miel o el jarabe antiguo hacia arriba, contaminando el color y el sabor de una miel clara de romero o acacia.",
+        "La solución preventiva es sencilla: suspende cualquier alimentación líquida estimulante al menos 15 a 20 días antes de colocar las alzas de producción, y asegúrate de que la cámara de cría tenga espacio limpio suficiente para la puesta de la reina."
+      ],
+      "bullets": [
+        "Marca las alzas con cinta de color o tiza indicando la floración de entrada y la fecha exacta.",
+        "Usa siempre cuadros estirados limpios en floraciones cortas (15–20 días) para que las abejas no pierdan tiempo fabricando cera.",
+        "Coloca excluidor de reina para evitar cuadros con cría y polen oscuro mezclados en las alzas monoflorales."
+      ]
+    },
+    {
+      "id": "cosecha-escalonada-antes-del-cambio-de-flor",
+      "heading": "Cosecha escalonada: cuándo retirar el alza antes de la siguiente flor",
+      "level": 2,
+      "paragraphs": [
+        "La ventana de una miel monofloral pura dura entre dos y cuatro semanas. En cuanto notes en el campo que las flores principales se marchitan y las abejas comienzan a visitar zarzamoras, cardos o eucaliptos cercanos, debes retirar las alzas de inmediato aunque queden zonas sin opercular en las esquinas.",
+        "Es preferible retirar el alza en ese punto, comprobar con el refractómetro que la miel está por debajo del 18 % de humedad y extraerla de inmediato, antes que dejarla diez días más esperando el operculado total y obtener una miel oscura y mezclada."
+      ],
+      "table": {
+        "headers": [
+          "Miel monofloral",
+          "Época habitual",
+          "Color / Aroma clave",
+          "Punto crítico de corte"
+        ],
+        "rows": [
+          [
+            "Romero",
+            "Final invierno – inicio primavera",
+            "Ámbar muy claro, floral suave",
+            "Retirar antes de floración de almendro/colza tardía o tomillo"
+          ],
+          [
+            "Azahar (Cítricos)",
+            "Primavera (abril – mayo)",
+            "Blanco a ámbar claro, antranilato de metilo",
+            "Retirar al caer pétalos antes de pradera de verano"
+          ],
+          [
+            "Lavanda / Cantueso",
+            "Final primavera – verano",
+            "Ámbar claro a dorado, notas aromáticas",
+            "Cortar antes de mielatos de encina o zarza"
+          ],
+          [
+            "Castaño",
+            "Junio – julio",
+            "Ámbar oscuro, toque amaderado y tánico",
+            "Separar de flores de pradera previas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "extraccion-y-maduracion-sin-contaminar",
+      "heading": "Limpieza de extractor y maduradores entre lotes",
+      "level": 2,
+      "paragraphs": [
+        "El trabajo de campo se pierde en diez minutos si vuelcas un alza de azahar en un madurador que aún tenía dos kilos de miel de brezo o eucalipto en el fondo. Entre cosecha y cosecha de distinta especie botánica, vacía por completo la batea de desoperculado, el extractor y los filtros de malla.",
+        "Si vas a cambiar de una miel oscura a una clara, lava el acero inoxidable con agua tibia y sécalo perfectamente antes de volver a extraer; si pasas de una miel muy clara a una oscura intensa, basta con escurrir a fondo durante toda la noche."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Guarda una muestra de 100 gramos en frasco etiquetado de cada lote que extraigas. Si alguna vez dudas o quieres enviar a analizar polen y humedad a un laboratorio, tendrás la trazabilidad exacta de ese día y paraje."
+      }
+    },
+    {
+      "id": "humedad-y-ventilacion-si-falta-operculo",
+      "heading": "Qué hacer si cosechas con un 20 % de humedad para salvar la pureza",
+      "level": 2,
+      "paragraphs": [
+        "Si una floración termina de golpe y al retirar el alza mides un 19 % o 19,5 % de humedad en las zonas no operculadas, no extraigas directamente para envasar porque fermentará en pocos meses. En lugar de dejar el alza en la colmena mezclándose con la flor siguiente, llévala a una sala de extracción cerrada y seca.",
+        "Apila las alzas en chimenea sobre palets dentro de la sala junto a un deshumidificador doméstico durante 48 a 72 horas con un ventilador moviendo el aire suave entre las cajas. En dos días el néctar pierde ese 1,5 % sobrante de agua y queda listo para centrifugar con total seguridad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede obtener miel monofloral en colmenar fijo sin hacer trashumancia?",
+      "answer": "Sí, siempre que tu colmenar esté rodeado de una masa vegetal dominante en esa época del año (por ejemplo, grandes pinares con romero, campos de naranjos o bosques de castaño) y coloques alzas vacías exclusivamente durante esas semanas de floración."
+    },
+    {
+      "question": "¿Cómo sé con certeza si mi miel es monofloral antes de etiquetarla?",
+      "answer": "La única forma legal y técnica de certificarla es enviar una muestra a un laboratorio apícola para realizar un análisis melisopalinológico (conteo de pólenes) acompañado de conductividad eléctrica y parámetros físico-químicos."
+    },
+    {
+      "question": "¿Qué hago con la miel que ya estaba en el alza antes de la floración principal?",
+      "answer": "Retírala en una cosecha previa de limpieza (aunque sea poca cantidad) o marca esos cuadros para dejarlos como alimento de invierno o consumo propio como miel multifloral de primavera, evitando mezclarlos con la nueva tanda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "cuantos-kilos-miel-tiene-un-cuadro-langstroth",
+    "como-separar-miel-de-operculos-cera"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": 236,
+  "slug": "broodminder-sensores-basculas-apicultura",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "BroodMinder: Análisis de Todo su Ecosistema de Monitoreo",
+  "metaDescription": "Repasamos sensores BroodMinder-TH, básculas W/W2, hubs celulares y app MyBroodMinder para apiarios conectados.",
+  "primaryKeyword": "broodminder sensores basculas apicultura",
+  "secondaryKeywords": [
+    "broodminder sensores basculas apicultura amazon",
+    "broodminder sensores basculas apicultura opiniones",
+    "broodminder sensores basculas apicultura precio",
+    "broodminder-th apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar broodminder sensores basculas apicultura con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "BroodMinder-TH",
+    "BroodMinder-W",
+    "BroodMinder Cell Hub"
+  ],
+  "apiarySpecBadge": {
+    "category": "Ecosistema de Telemetría Apícola",
+    "compatibility": "Langstroth, Dadant, Top Bar y núcleos",
+    "materialGrade": "Policarbonato estanco + Aluminio",
+    "idealScale": "De 1 colmena urbana a apiarios remotos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1392,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El ecosistema BroodMinder es el sistema de monitoreo modular más extendido en apicultura doméstica y semiprofesional. Permite empezar con un simple sensor interno de temperatura y humedad (BroodMinder-TH) por menos de 70 € y escalar progresivamente hacia básculas de carga trasera (BroodMinder-W), sensores dobles (T2) y hubs celulares solares (Cell Hub) que suben todas las gráficas a la plataforma MyBroodMinder sin cables ni instalaciones invasivas.",
+  "comparisonTable": {
+    "caption": "Gama de dispositivos del ecosistema BroodMinder",
+    "headers": [
+      "Dispositivo",
+      "Función principal",
+      "Instalación",
+      "Conectividad",
+      "Batería"
+    ],
+    "rows": [
+      [
+        "BroodMinder-TH",
+        "Temperatura + Humedad interna",
+        "Sobre cabezales de cría",
+        "Bluetooth LE",
+        "CR2032 (~1 año)"
+      ],
+      [
+        "BroodMinder-T2",
+        "Temperatura interna (económico)",
+        "Sobre cabezales o entre cuadros",
+        "Bluetooth LE",
+        "CR2032 (~1,5 años)"
+      ],
+      [
+        "BroodMinder-W",
+        "Peso neto y flujo diario",
+        "Bajo parte trasera del piso",
+        "Bluetooth LE",
+        "2× AAA / CR2032 (2+ años)"
+      ],
+      [
+        "BroodMinder Cell Hub",
+        "Puente remoto a la nube",
+        "Poste junto al colmenar",
+        "LTE-M celular + BLE",
+        "Batería + panel solar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BroodMinder-TH",
+      "badge": "Sensor estrella del nido",
+      "bestFor": "Confirmar inicio de cría, orfandad y humedad interna",
+      "priceRange": "55 – 75 € / USD",
+      "keySpecs": [
+        "Medición horaria de temperatura (±0,2 °C) y humedad relativa",
+        "Carcasa extraplana de 6 mm que cabe bajo cualquier entretapa",
+        "Memoria interna continua para varios meses de registros"
+      ],
+      "pros": [
+        "Instalación en diez segundos sin modificar la colmena",
+        "Detecta con precisión el arranque de puesta en enero-febrero",
+        "Compatible con alertas de enfriamiento o exceso de humedad"
+      ],
+      "cons": [
+        "Las obreras pueden propolizar el orificio del sensor tras una temporada",
+        "Mide solo la zona donde se apoya, no todo el volumen de la caja"
+      ],
+      "analysis": "El BroodMinder-TH es la pieza más popular de la marca porque aporta información biológica directa con una inversión contenida. Colocado en el centro de los cabezales de la cámara de cría, registra cada hora la temperatura y la humedad del nido. Cuando la colonia tiene cría activa, la gráfica se clava cerca de los 34,5 °C; si se produce un fallo de puesta o la colonia muere en invierno, la curva cae y sigue la temperatura exterior, avisándote en tu próxima sincronización.",
+      "queryES": "BroodMinder-TH sensor colmena",
+      "queryUS": "BroodMinder-TH beehive sensor"
+    },
+    {
+      "name": "BroodMinder-W",
+      "badge": "Báscula modular sin complicaciones",
+      "bestFor": "Medir ganancia diaria de néctar y detectar enjambrazones",
+      "priceRange": "155 – 210 € / USD",
+      "keySpecs": [
+        "Barra de carga de aluminio con celdas de alta precisión",
+        "Soporta colmenas Langstroth y Dadant de varios pisos",
+        "Registro horario con cálculo automático de peso total"
+      ],
+      "pros": [
+        "No requiere levantar toda la colmena para colocarla ni para cambiar pilas",
+        "Detecta salidas de enjambres al instante por caída brusca de 1,5-2 kg",
+        "Funciona de forma autónoma con Bluetooth o conectada al Cell Hub"
+      ],
+      "cons": [
+        "El cálculo asume reparto uniforme del peso sobre la base",
+        "Requiere un listón delantero de apoyo de la misma altura"
+      ],
+      "analysis": "La báscula BroodMinder-W destaca por su diseño inteligente en barra trasera: basta inclinar ligeramente la colmena hacia delante unos centímetros, deslizar la báscula bajo el borde posterior y apoyar el frente sobre un listón fijo incluido o de madera. Desde ese momento mide el peso cada hora, permitiéndote saber desde el sofá cuándo empezó la floración fuerte de primavera y cuántos gramos pierde la colonia cada semana de invierno.",
+      "queryES": "BroodMinder-W bascula colmena",
+      "queryUS": "BroodMinder-W beehive scale"
+    },
+    {
+      "name": "BroodMinder Cell Hub",
+      "badge": "Conectividad remota total",
+      "bestFor": "Colmenares alejados o de trashumancia sin Wi-Fi",
+      "priceRange": "240 – 320 € / USD",
+      "keySpecs": [
+        "Recoge datos Bluetooth de todas las colmenas en un radio de 10-15 metros",
+        "Envío automático a la nube MyBroodMinder vía red celular LTE-M",
+        "Alimentación autónoma con panel solar y batería recargable"
+      ],
+      "pros": [
+        "Un solo hub cubre decenas de sensores TH y básculas W en el mismo apiario",
+        "Envía alertas inmediatas al móvil ante caída de peso por enjambre o vuelco",
+        "Evita desplazamientos innecesarios a colmenares de montaña"
+      ],
+      "cons": [
+        "Requiere plan anual de datos celulares después del periodo inicial",
+        "Necesita cobertura móvil básica en la ubicación del apiario"
+      ],
+      "analysis": "El Cell Hub convierte sensores Bluetooth locales en un sistema de telemetría remota en tiempo real. Su mayor ventaja económica es que no necesitas pagar una tarjeta SIM por cada colmena: un único hub instalado en un poste recoge las lecturas de todos los sensores BroodMinder cercanos y las sube a la nube varias veces al día.",
+      "queryES": "BroodMinder Cell Hub apicultura",
+      "queryUS": "BroodMinder Cell Hub beekeeping"
+    },
+    {
+      "name": "BroodMinder-T2",
+      "badge": "Opción básica de temperatura",
+      "bestFor": "Equipar muchas colmenas con control térmico al menor coste",
+      "priceRange": "38 – 50 € / USD",
+      "keySpecs": [
+        "Sensor exclusivo de temperatura interna de alta precisión",
+        "Formato compacto que cabe entre cuadros o sobre cabezales",
+        "Autonomía superior a un año con pila estándar"
+      ],
+      "pros": [
+        "Más económico que el TH si no necesitas medir humedad",
+        "Ideal para vigilar supervivencia invernal en varias colmenas",
+        "Sin ranuras de humedad que se obstruyan con propóleo"
+      ],
+      "cons": [
+        "No registra humedad relativa",
+        "Algunas funciones avanzadas de la app requieren suscripción premium"
+      ],
+      "analysis": "Si quieres monitorizar diez colmenas a la vez para saber cuáles siguen vivas y criando al salir del invierno sin gastar demasiado, el BroodMinder-T2 simplifica el diseño eliminando el higrómetro y centrándose en una lectura térmica limpia y muy duradera.",
+      "queryES": "BroodMinder-T2 sensor temperatura colmena",
+      "queryUS": "BroodMinder-T2 beehive temperature sensor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-app-mybroodminder",
+      "heading": "La plataforma MyBroodMinder: qué ves en la pantalla y qué cuesta",
+      "level": 2,
+      "paragraphs": [
+        "Todos los sensores de la marca se gestionan desde la aplicación móvil BroodMinder (iOS y Android) y el panel web MyBroodMinder. La sincronización básica vía Bluetooth al acercarte a las colmenas es gratuita y te permite descargar el historial completo en el teléfono para verlo en gráficas claras de temperatura, humedad y peso.",
+        "Si además quieres comparar múltiples apiarios en el ordenador, exportar archivos CSV o conectar un Cell Hub remoto, la marca ofrece planes anuales de suscripción web muy asumibles para colmenares medianos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Pega una pequeña etiqueta numerada en la parte trasera de cada colmena que coincida exactamente con el nombre asignado en la app BroodMinder; cuando tengas diez sensores activos evitarás confundir datos entre cajas."
+      }
+    },
+    {
+      "id": "interpretar-graficas-flujo-y-cria",
+      "heading": "Cómo interpretar las curvas reales de peso y temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Una gráfica de peso saludable en primavera dibuja una especie de escalera ascendente con dientes de sierra diarios: baja ligeramente por la mañana cuando salen miles de pecoreadoras, sube con fuerza al mediodía y tarde con la entrada de néctar, y desciende entre 300 y 600 gramos por la noche mientras las obreras ventilan y evaporan agua.",
+        "Por el contrario, una caída vertical de 1,5 a 2,5 kg en veinte minutos a mediodía es la firma inequívoca de un enjambre saliendo de la colmena, algo que coincide a menudo con un pico breve de temperatura interna justo antes de la salida."
+      ],
+      "bullets": [
+        "Temperatura fija en 34-35 °C = cría activa y reina presente.",
+        "Oscilación paralela al exterior en abril = posible orfandad o fallo de puesta.",
+        "Ganancia diaria sostenida > 1 kg = momento de colocar alza melaria."
+      ]
+    },
+    {
+      "id": "mantenimiento-pilas-propoleo",
+      "heading": "Mantenimiento anual: pilas CR2032 y limpieza de propóleo",
+      "level": 2,
+      "paragraphs": [
+        "El mantenimiento del ecosistema BroodMinder es mínimo. Los sensores TH y T2 utilizan pilas de botón CR2032 estándar de buena marca (Panasonic o Energizer) que conviene renovar una vez al año al preparar la invernada en otoño para no quedarse sin datos en febrero.",
+        "Aprovecha ese cambio de pila para raspar con suavidad los restos de cera o propóleo de los laterales de la carcasa sin introducir objetos punzantes en el orificio del sensor de humedad."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-broodminder",
+      "heading": "Para quién tiene sentido invertir en BroodMinder",
+      "level": 2,
+      "paragraphs": [
+        "BroodMinder brilla especialmente para el apicultor curioso que disfruta entendiendo el ritmo biológico de sus colmenas sin abrirlas cada cinco días, y para quien tiene un colmenar apartado donde una sola báscula testigo le ahorra decenas de kilómetros de viajes innecesarios.",
+        "Su enfoque modular permite empezar con un solo sensor TH en tu mejor colmena e ir ampliando el sistema temporada a temporada sin que las piezas anteriores queden obsoletas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Combinación recomendada para empezar con BroodMinder",
+    "paragraphs": [
+      "Si es tu primer acercamiento a la telemetría apícola, la combinación más rentable es adquirir un BroodMinder-W para la colmena testigo más representativa de tu apiario junto con dos BroodMinder-TH para vigilar la cámara de cría de tus dos colonias principales.",
+      "Si el apiario está a más de media hora en coche, añade el Cell Hub en la segunda temporada: una vez ves en directo desde casa cuándo arranca la mielada de primavera, no vuelves a trabajar a ciegas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los sensores BroodMinder molestan a las abejas o emiten radiación peligrosa?",
+      "answer": "No. Utilizan Bluetooth de muy baja energía (BLE) que emite pulsos breves y de potencia mínima, totalmente inocuos para las abejas y para la calidad de la miel."
+    },
+    {
+      "question": "¿Sirve la báscula BroodMinder-W para colmenas Layens o Warre?",
+      "answer": "Sí, puede instalarse bajo cualquier colmena de base plana siempre que se apoye el borde opuesto sobre un listón de la misma altura y el peso esté razonablemente centrado."
+    },
+    {
+      "question": "¿Qué ocurre si mi teléfono no tiene cobertura en el colmenar?",
+      "answer": "Los sensores se conectan directamente al móvil por Bluetooth local, sin necesitar internet en el campo. Los datos se guardan en el teléfono y se suben a la nube en cuanto recuperes señal."
+    }
+  ],
+  "relatedSlugs": [
+    "acido-oxalico-apicultura-goteo-vs-sublimacion",
+    "como-medir-infestacion-varroa-lavado-alcohol",
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-cuadro-interno-antiahogo"
+  ]
+}

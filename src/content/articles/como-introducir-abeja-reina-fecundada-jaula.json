@@ -1,0 +1,197 @@
+{
+  "id": 130,
+  "slug": "como-introducir-abeja-reina-fecundada-jaula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Cómo Introducir una Abeja Reina Fecundada con Éxito (>90 %)",
+  "metaDescription": "Protocolo de orfandad previa, revisión de realeras ocultas, jaula con tapón de candi y días de espera sin abrir la colmena.",
+  "primaryKeyword": "como introducir abeja reina fecundada sin que la maten",
+  "secondaryKeywords": [
+    "como introducir abeja reina fecundada sin que la maten guia",
+    "como introducir abeja reina fecundada sin que la maten paso a paso",
+    "como introducir abeja reina fecundada sin que la maten consejos",
+    "apicultura como introducir abeja"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como introducir abeja reina fecundada sin que la maten con datos reales.",
+  "amazonBrandsModels": [
+    "Nicot Kit",
+    "Mann Lake HD565"
+  ],
+  "apiarySpecBadge": {
+    "category": "Genética y Manejo de Reinas",
+    "compatibility": "Colmenas Langstroth, Dadant, Layens y Núcleos",
+    "materialGrade": "Jaulas de introducción JZBZ / Nicot con candi",
+    "idealScale": "Sustitución de reinas y creación de núcleos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1347,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para introducir una abeja reina fecundada con más del 90 % de éxito, asegúrate primero de que la colmena está realmente huérfana y destruye cualquier celda real propia antes de colgar la jaula. Retira las abejas acompañantes si es posible, destapa el tapón del compartimento de candi para que las obreras la liberen en 48-72 horas mientras se acostumbran a su feromona, y no abras la colmena en los 7 días siguientes.",
+  "products": [
+    {
+      "name": "Kit de Cría e Introducción de Reinas Tipo Nicot (Jaulas + Cúpulas)",
+      "badge": "Estándar de manejo",
+      "bestFor": "Introducir reinas de forma controlada con jaulas de plástico alimentario",
+      "priceRange": "22 – 38 € / USD",
+      "keySpecs": [
+        "Jaulas de introducción con compuerta doble para candi y liberación",
+        "Diseño plano fácil de colgar entre dos cabezales centrales",
+        "Material plástico lavable y reutilizable sin olores"
+      ],
+      "pros": [
+        "Permite a las nodrizas alimentar a la reina a través de la rejilla",
+        "Fácil comprobación de actitud agresiva o receptiva antes de retirar el tapón",
+        "Compatible con cualquier tipo de colmena de cuadros móviles"
+      ],
+      "cons": [
+        "Requiere preparar o comprar pasta candi de azúcar si viene vacía",
+        "Las mallas estrechas pueden taparse si las abejas las propolizan mucho"
+      ],
+      "analysis": "Contar con jaulas fiables tipo Nicot o JZBZ facilita enormemente la aceptación de reinas compradas o criadas en el propio apiario. Su diseño permite observar si las obreras muerden la rejilla con abdomen curvado (rechazo) o si sacan la lengua para alimentarla y abanicar (aceptación) antes de liberar el paso hacia el tapón de candi.",
+      "queryES": "jaulas introduccion abejas reinas Nicot",
+      "queryUS": "queen bee introduction cages JZBZ Nicot"
+    },
+    {
+      "name": "Mann Lake HD565 Palanca J-Hook de Acero Endurecido",
+      "badge": "Herramienta auxiliar clave",
+      "bestFor": "Separar cuadros con suavidad sin vibraciones ni aplastamientos",
+      "priceRange": "12 – 19 € / USD",
+      "keySpecs": [
+        "Acero endurecido de 24 cm con gancho en J",
+        "Bisel afilado para limpiar cera entre cabezales",
+        "Alta visibilidad en el colmenar"
+      ],
+      "pros": [
+        "Saca cuadros de cría en línea recta sin sacudir a la nueva reina",
+        "Elimina realeras ocultas con precisión",
+        "Mínima perturbación de la colonia en momentos críticos"
+      ],
+      "cons": [
+        "Requiere desinfección regular si se trabaja con varios colmenares",
+        "No incluye funda"
+      ],
+      "analysis": "El mayor enemigo de una reina recién introducida es el nerviosismo de la colonia provocado por golpes bruscos al revisar. Una palanca rígida J-Hook como la Mann Lake HD565 permite levantar los marcos suavemente para buscar realeras escondidas y abrir el hueco exacto para la jaula sin irritar a las guardianas.",
+      "queryES": "Mann Lake HD565 palanca apicultura",
+      "queryUS": "Mann Lake HD565 J-hook hive tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-orfandad-sin-realeras",
+      "heading": "Regla número uno: verificar orfandad real y eliminar toda celda real",
+      "level": 2,
+      "paragraphs": [
+        "El motivo principal por el que las obreras matan a una reina fecundada nueva ('embolado') es que no se sienten huérfanas. Si dentro de la colmena queda una reina vieja agotada, una reina virgen recién nacida que aún no pone huevos, o incluso una sola celda real operculada escondida en una esquina inferior del panal, la colonia rechazará sin piedad a la intrusa.",
+        "Al sustituir una reina vieja, busca y retira a la saliente el mismo día o 24 horas antes de introducir la nueva. Si la colmena llevaba días huérfana, revisa cuadro por cuadro sacudiendo suavemente las abejas para inspeccionar todas las caras en busca de realeras de emergencia antes de colgar la jaula."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca intentes introducir una reina fecundada en una colmena zanganera (con obreras ponedoras que dejan varios huevos desordenados en cada celda). Las colmenas zanganeras casi siempre matan a la reina nueva; es mejor sacudirlas lejos o fusionarlas con otra fuerte."
+      }
+    },
+    {
+      "id": "preparacion-jaula-y-abejas-acompanantes",
+      "heading": "Preparación de la jaula: acompañantes y tapón de candi",
+      "level": 2,
+      "paragraphs": [
+        "Las reinas compradas por correo llegan en una jaula de transporte (plástico o madera) junto con 5 a 8 obreras acompañantes que la alimentaron durante el viaje. Aunque muchas veces se introduce la jaula tal cual, retirar con cuidado a las acompañantes dentro de un coche cerrado o habitación luminosa aumenta las probabilidades de aceptación porque elimina obreras extrañas que pueden pelear con las receptoras.",
+        "Comprueba que el tapón plástico del lado del candi está retirado (dejando el azúcar accesible para que las abejas lo coman desde fuera), mientras mantienes cerrado el tapón del extremo opuesto. Si no hay flujo de néctar en el campo, coloca un poco de jarabe 1:1 en alimentador interior: una colonia bien alimentada acepta reinas con mucha más docilidad."
+      ],
+      "table": {
+        "headers": [
+          "Escenario de introducción",
+          "Probabilidad de éxito",
+          "Tiempo de liberación en candi",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Núcleo nuevo (solo cría operculada + nodrizas)",
+            "> 95 %",
+            "48 horas",
+            "Sin abejas pecoreadoras agresivas"
+          ],
+          [
+            "Sustitución directa en colmena fuerte",
+            "85 – 90 %",
+            "48 – 72 horas",
+            "Confirmar 0 realeras y 0 vírgenes"
+          ],
+          [
+            "Colmena huérfana > 10 días",
+            "50 – 65 %",
+            "72 – 96 horas (candi duro)",
+            "Revisar que no sea zanganera"
+          ],
+          [
+            "Colmena zanganera activa",
+            "< 10 % (no recomendado)",
+            "N/A",
+            "Sacudir o unir con periódico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "colocacion-correcta-de-la-jaula",
+      "heading": "Dónde y cómo colgar la jaula entre los cuadros de cría",
+      "level": 2,
+      "paragraphs": [
+        "Cuelga la jaula entre dos cuadros centrales del nido de cría (preferiblemente donde haya cría abierta o recién operculada y nodrizas jóvenes, que son mucho más receptivas que las pecoreadoras viejas). Coloca la cara de la rejilla mirando hacia un lateral o ligeramente hacia abajo, nunca aplastada contra la madera o contra otro panal.",
+        "Asegúrate de que las abejas tengan acceso libre a la malla de la jaula para lamer la feromona mandibular de la reina y alimentarla. Si presionas demasiado los cuadros entre sí, las obreras no podrán llegar al candi y la reina morirá de hambre o frío."
+      ],
+      "bullets": [
+        "Aplica el mínimo humo posible al colgar la jaula para no alterar el olor de la colonia.",
+        "Si hace calor extremo (> 35 °C), evita que la jaula quede en la parte superior expuesta al sol.",
+        "En días de mucho pillaje, reduce la piquera antes de manipular la colmena."
+      ]
+    },
+    {
+      "id": "lectura-comportamiento-y-dias-de-espera",
+      "heading": "Los 7 días prohibidos: cuándo abrir y cómo leer a las obreras",
+      "level": 2,
+      "paragraphs": [
+        "Una vez cerrada la colmena, el error más frecuente de los principiantes es abrir la tapa a las 48 horas 'solo para mirar si ya salió'. Esa perturbación prematura puede desencadenar que las obreras nerviosas entren en pánico y embolen a la nueva reina aunque ya la hubieran liberado del candi.",
+        "Si quieres comprobar la actitud antes de retirar el tapón definitivo del candi (método en dos tiempos), basta con mirar la jaula a las 24 horas: si las obreras están pegadas a la malla mordiendo con las mandíbulas abiertas y abdomen curvado, espera otras 48 horas y busca posibles realeras. Si caminan tranquilas, abanican y ofrecen alimento, destapa el candi y deja la colmena completamente en paz durante al menos 7 días completos antes de buscar los primeros huevos."
+      ]
+    },
+    {
+      "id": "plan-b-jaula-de-empuje-para-reinas-valiosas",
+      "heading": "El truco de la jaula de empuje en panal para reinas de alto valor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando introduces una reina seleccionada de genética cara en una colmena difícil o que ya rechazó un intento previo, la jaula de empuje metálica (push-in cage) ofrece cerca del 99 % de éxito. Consiste en una malla cuadrada con bordes de 1,5 cm que se clava directamente sobre un trozo de panal donde haya cría naciendo y unas pocas celdas con miel y polen.",
+        "La reina queda liberada bajo esa cúpula de malla junto a las abejas recién nacidas (incapaces de picarla) y empieza a poner huevos allí mismo. Al cabo de 4 días, impregnada del olor del panal y en plena postura, se retira la malla con total seguridad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo puede sobrevivir una reina en su jaula si no la libero?",
+      "answer": "Bien cuidada a temperatura ambiente (20-25 °C) con candi fresco y una gota de agua diaria sobre la malla, puede aguantar 7 a 10 días fuera de la colmena, aunque lo ideal es introducirla en las primeras 48 horas tras recibirla."
+    },
+    {
+      "question": "¿Qué hago si tras 7 días la reina sigue dentro de la jaula sin salir?",
+      "answer": "Comprueba que el tapón del candi esté realmente quitado y que el azúcar no esté duro como una piedra. Si las obreras están tranquilas alrededor, perfora suavemente un canal fino en el candi con un palillo o deja la jaula abierta sobre los cabezales para que salga por su pie."
+    },
+    {
+      "question": "¿Se puede introducir una reina fecundada en otoño o invierno?",
+      "answer": "Es mucho más arriesgado porque la colonia tiene pocas nodrizas jóvenes y baja entrada de néctar. Solo conviene hacerlo con temperaturas diurnas por encima de 15 °C y estimulando ligeramente con jarabe 1:1."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "celdas-reales-enjambrazon-reemplazo-emergencia",
+    "ciclo-biologico-reina-obrera-zangano-dias"
+  ]
+}

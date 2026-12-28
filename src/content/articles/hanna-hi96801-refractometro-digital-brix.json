@@ -1,0 +1,254 @@
+{
+  "id": 104,
+  "slug": "hanna-hi96801-refractometro-digital-brix",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "envasado-filtrado-cera",
+  "title": "Hanna Instruments HI96801: Análisis para Miel y Brix",
+  "metaDescription": "Analizamos el refractómetro digital Hanna HI96801: lectura instantánea con compensación térmica y comparación con ATAGO.",
+  "primaryKeyword": "hanna hi96801 refractometro digital miel",
+  "secondaryKeywords": [
+    "hanna hi96801 refractometro digital miel amazon",
+    "hanna hi96801 refractometro digital miel opiniones",
+    "hanna hi96801 refractometro digital miel precio",
+    "hanna hi96801 apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar hanna hi96801 refractometro digital miel con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Hanna HI96801",
+    "ATAGO PAL-22S",
+    "VEVOR ATC Refractometer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Control de Calidad y Envasado",
+    "compatibility": "Muestras líquidas y mieles densas (0–85 % Brix)",
+    "materialGrade": "Prisma de vidrio óptico y pocillo en acero inoxidable 316",
+    "idealScale": "Colmenares medianos, envasadoras y control previo a cosecha"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1916,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Hanna Instruments HI96801 ofrece lecturas digitales de grados Brix (0,0 a 85,0 %) en apenas 1,5 segundos con compensación automática de temperatura entre 10 y 40 °C. Aunque no muestra el porcentaje de humedad de forma directa en pantalla como el ATAGO PAL-22S, su relación precisión-precio y su pocillo sellado IP65 lo convierten en una herramienta fiable para verificar la madurez de la miel antes de desopercular.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre el Hanna HI96801 y sus alternativas directas para miel",
+    "headers": [
+      "Modelo",
+      "Rango de medición",
+      "Precisión",
+      "Lectura directa de humedad",
+      "Protección y calibración"
+    ],
+    "rows": [
+      [
+        "Hanna HI96801",
+        "0,0 – 85,0 % Brix",
+        "±0,2 % Brix / ±0,3 °C",
+        "No (requiere resta 100 − Brix aprox.)",
+        "IP65, calibración a cero con agua destilada"
+      ],
+      [
+        "ATAGO PAL-22S",
+        "12,0 – 30,0 % Humedad",
+        "±0,2 % Humedad",
+        "Sí, específica para miel",
+        "IP65, lavable bajo grifo, agua/dioptría"
+      ],
+      [
+        "VEVOR ATC Refractometer",
+        "58 – 90 % Brix / 12 – 27 % Humedad",
+        "±0,5 % (óptico)",
+        "Sí, triple escala óptica",
+        "Sin pila; calibración con aceite de clavo/bloque"
+      ],
+      [
+        "Hanna HI96800",
+        "0,0 – 85,0 % Brix + nD",
+        "±0,2 % Brix",
+        "No (Índice de refracción)",
+        "IP65, doble escala laboratorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hanna Instruments HI96801",
+      "badge": "Análisis Principal",
+      "bestFor": "Apicultores y envasadoras que buscan precisión digital rápida con agua destilada",
+      "priceRange": "185 – 230 € / USD",
+      "keySpecs": [
+        "Rango de 0,0 a 85,0 % Brix con resolución de 0,1 %",
+        "Compensación automática de temperatura (ATC) de 10 a 40 °C",
+        "Carcasa hermética IP65 y pocillo de acero inoxidable"
+      ],
+      "pros": [
+        "Calibración instantánea con dos gotas de agua destilada sin aceites ni bloques",
+        "Tiempo de respuesta de 1,5 segundos con doble lectura simultánea (Brix y °C)",
+        "Repetitividad muy estable entre lotes de miel monofloral y multifloral"
+      ],
+      "cons": [
+        "No convierte automáticamente los grados Brix a porcentaje de humedad en pantalla",
+        "La miel cristalizada debe licuarse al baño María suave antes de medir"
+      ],
+      "analysis": "El Hanna HI96801 traslada la precisión de laboratorio al banco de extracción sin exigir conocimientos técnicos avanzados. Su sensor óptico lee la refracción en un pocillo de acero inoxidable que rodea el prisma de vidrio flint, lo que facilita tanto la limpieza con un paño húmedo como la estabilidad térmica de la muestra. Al encenderlo, permite calibrar a cero usando únicamente agua destilada o desionizada, evitando el engorroso aceite de dioptrías de los refractómetros ópticos clásicos. En mieles operculadas, un valor entre 81,5 % y 83,5 % Brix equivale de forma práctica a un 16,5 %–18,5 % de humedad, margen seguro frente a la fermentación. La pantalla LCD de dos niveles muestra a la vez el porcentaje Brix y la temperatura de la muestra, evitando errores cuando las alzas llegan frías desde el colmenar.",
+      "queryES": "Hanna Instruments HI96801 refractometro digital Brix",
+      "queryUS": "Hanna Instruments HI96801 digital Brix refractometer"
+    },
+    {
+      "name": "ATAGO PAL-22S",
+      "badge": "Alternativa Específica Miel",
+      "bestFor": "Quienes desean lectura directa de humedad porcentual sin hacer cálculos",
+      "priceRange": "290 – 340 € / USD",
+      "keySpecs": [
+        "Escala dedicada exclusivamente a humedad en miel (12,0 – 30,0 %)",
+        "Resolución de 0,1 % y precisión de ±0,2 %",
+        "Diseño compacto de bolsillo con protección IP65"
+      ],
+      "pros": [
+        "Muestra el porcentaje exacto de agua en pantalla sin tablas de conversión",
+        "Cuerpo extremadamente ligero y resistente a salpicaduras en sala de extracción",
+        "Compensación térmica optimizada para la curva de viscosidad de la miel"
+      ],
+      "cons": [
+        "Precio notablemente superior al modelo de Hanna",
+        "No sirve para medir siropes de alimentación al 50 % o 67 % Brix"
+      ],
+      "analysis": "El ATAGO PAL-22S es el estándar de referencia cuando la única prioridad es conocer el porcentaje de humedad de la miel con un solo botón. A diferencia del Hanna HI96801, cuya escala Brix abarca desde zumos o jarabes hasta mieles densas, el PAL-22S acota su lectura entre el 12 % y el 30 % de agua. Esto elimina cualquier duda mental en jornadas largas de cosecha donde se revisan decenas de bidones o maduradores. Sin embargo, esa especialización impide usarlo para comprobar la concentración de jarabe de azúcar en otoño o primavera, algo que el Hanna resuelve sin problema.",
+      "queryES": "ATAGO PAL-22S refractometro digital humedad miel",
+      "queryUS": "ATAGO PAL-22S digital honey moisture refractometer"
+    },
+    {
+      "name": "VEVOR ATC Refractometer",
+      "badge": "Opción Económica",
+      "bestFor": "Colmenares pequeños de 1 a 5 colmenas con presupuesto ajustado",
+      "priceRange": "18 – 28 € / USD",
+      "keySpecs": [
+        "Escala óptica triple: 58–90 % Brix, 12–27 % humedad y grados Baumé",
+        "Compensación térmica bimetálica manual/automática (10–30 °C)",
+        "No requiere baterías ni electrónica"
+      ],
+      "pros": [
+        "Coste muy bajo y lectura directa de humedad en la escala central",
+        "Funciona sin pilas en medio del campo sin riesgo de apagarse",
+        "Incluye pipeta, destornillador de ajuste y estuche rígido"
+      ],
+      "cons": [
+        "Exige luz natural intensa y buena vista para distinguir la línea azul-blanca",
+        "Requiere fluido de referencia (aceite de clavo) para calibrar con rigor"
+      ],
+      "analysis": "Si gestionas pocas colmenas y solo mides humedad dos veces al año durante la cata, el refractómetro óptico VEVOR ATC cumple su cometido por una fracción del precio de un equipo digital. Su prisma muestra simultáneamente Brix, humedad y Baumé, aunque la línea divisoria puede verse borrosa si la miel contiene microburbujas de aire o cristales incipientes. Frente al Hanna HI96801 pierde en velocidad, repetitividad entre distintos operarios y facilidad de limpieza, pero sigue siendo un respaldo útil para llevar en la caja de herramientas.",
+      "queryES": "VEVOR refractometro miel ATC humedad brix",
+      "queryUS": "VEVOR honey refractometer ATC moisture brix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "brix-vs-humedad-en-miel",
+      "heading": "Cómo interpretar los grados Brix del Hanna HI96801 en humedad de miel",
+      "level": 2,
+      "paragraphs": [
+        "El Hanna HI96801 mide sólidos solubles totales expresados en grados Brix, una escala calibrada originalmente para soluciones de sacarosa. En el caso de la miel cruda, compuesta mayoritariamente por fructosa, glucosa y agua, existe una relación inversa directa: cuanto mayor es el valor Brix, menor es la proporción de agua libre. Como regla práctica en sala de extracción, una lectura de 82,0 % Brix se sitúa entorno al 16,5 %–17,0 % de humedad real, mientras que bajar de 80,0 % Brix alerta de una miel inmadura por encima del 18,5 %–19,0 % de agua.",
+        "Conviene tener presente que la normativa comercial estándar y los criterios de conservación segura fijan el límite máximo de humedad en el 20 % para la mayoría de mieles florales, aunque las mieles de brezo (Calluna) admiten hasta un 23 %. Si cosechas cuadros con menos del 80 % de opérculo sellado, medir tres o cuatro celdillas abiertas con el HI96801 te confirma en segundos si las abejas ya han deshidratado el néctar lo suficiente para evitar fermentaciones por levaduras osmófilas."
+      ],
+      "table": {
+        "headers": [
+          "Lectura Hanna HI96801 (% Brix)",
+          "Humedad aproximada en miel (%)",
+          "Estado de madurez y riesgo de fermentación"
+        ],
+        "rows": [
+          [
+            "83,5 % – 85,0 %",
+            "14,8 % – 16,2 %",
+            "Miel muy densa y madura; estabilidad prolongada en tarro"
+          ],
+          [
+            "81,5 % – 83,4 %",
+            "16,3 % – 18,0 %",
+            "Rango óptimo comercial; riesgo mínimo de fermentación"
+          ],
+          [
+            "80,0 % – 81,4 %",
+            "18,1 % – 19,5 %",
+            "Aceptable para envasado rápido; vigilar temperatura de almacén"
+          ],
+          [
+            "Menos de 79,5 %",
+            "Más de 20,0 %",
+            "Miel inmadura; devolver al alza o deshumidificar antes de envasar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calibracion-y-uso-en-colmenar",
+      "heading": "Calibración con agua destilada y protocolo de lectura sin burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Una de las ventajas operativas del Hanna HI96801 frente a los refractómetros ópticos es que prescinde por completo de bloques de vidrio y aceites de referencia. Antes de iniciar la jornada de extracción, basta con limpiar el pocillo de acero inoxidable, depositar tres gotas de agua destilada a temperatura ambiente, pulsar el botón ZERO y esperar a que la pantalla confirme el cero absoluto. Si la temperatura de la sala varía más de 5 °C a lo largo del día, repetir este ajuste lleva menos de diez segundos.",
+        "Para obtener una lectura fiable de miel, evita tomar la muestra directamente de la superficie del madurador donde flotan restos de cera o microburbujas tras el centrifugado. Recoge una gota limpia con una espátula o pipeta seca, deposítala cubriendo por completo el prisma del fondo del pocillo y deja pasar unos diez segundos antes de pulsar READ para que la miel iguale su temperatura con el acero del sensor. Si observas un valor inusualmente bajo o errático, limpia con agua tibia y seca con papel suave sin pelusa."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si trabajas con mieles de primavera muy densas o que han empezado a granular en el panal, los microcristales dispersan la luz y alteran el índice de refracción. Templa una muestra pequeña en un frasco cerrado al baño María a 40 °C durante unos minutos, deja que vuelva a temperatura ambiente y mide entonces con el HI96801."
+      }
+    },
+    {
+      "id": "utilidad-adicional-jarabes-alimentacion",
+      "heading": "Doble uso en el apiario: preparación exacta de jarabes de alimentación",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los refractómetros dedicados en exclusiva a la humedad de la miel, el rango completo de 0 a 85 % Brix del Hanna HI96801 resulta muy práctico fuera de la temporada de cosecha. Al preparar jarabe estimulante en primavera (proporción 1:1 en peso, equivalente a 50 % Brix) o jarabe de reserva invernal (proporción 2:1, entorno al 66,7 % Brix), puedes verificar la concentración exacta de azúcar disuelto tras hervir o mezclar en cubos grandes.",
+        "Controlar la densidad del alimento líquido evita dos fallos frecuentes en otoño: ofrecer jarabes demasiado diluidos que obligan a la colonia a gastar energía extra ventilando humedad, o preparar mezclas sobresaturadas que cristalizan dentro de los alimentadores de cuadro antes de que las obreras puedan succionarlas."
+      ],
+      "bullets": [
+        "Jarabe estimulante 1:1: objetivo de lectura entre 49,5 % y 50,5 % Brix.",
+        "Jarabe de invernada 2:1: objetivo de lectura entre 66,0 % y 67,5 % Brix.",
+        "Apagar la unidad tras limpiar el pocillo con agua tibia para evitar que restos de azúcar se sequen sobre el prisma."
+      ]
+    },
+    {
+      "id": "mantenimiento-bateria-durabilidad",
+      "heading": "Resistencia IP65, autonomía y cuidados del prisma óptico",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo amarillo característico de Hanna Instruments cuenta con certificación IP65, lo que protege la electrónica interna frente a salpicaduras de agua y polvo de propóleo o polen, aunque no debe sumergirse por completo en el fregadero. El pocillo está mecanizado en acero inoxidable resistente a los ácidos orgánicos suaves presentes en la miel (como el ácido glucónico), evitando la corrosión que sufren las tapas plásticas de modelos baratos tras varias campañas.",
+        "Funciona con una pila estándar de 9 V que ofrece alrededor de 5.000 mediciones gracias al autoapagado tras tres minutos de inactividad. El único punto delicado es el prisma de vidrio óptico del fondo: nunca raspes restos de miel seca con la punta metálica de una espátula ni uses estropajos abrasivos, ya que cualquier microarañazo dispersará el haz LED de 589 nm de forma permanente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir el Hanna HI96801 frente a un refractómetro específico de humedad",
+    "paragraphs": [
+      "El Hanna HI96801 es la compra más equilibrada si buscas precisión digital reproducible, calibración sencilla con agua destilada y un instrumento versátil que te sirva tanto para validar la madurez de la cosecha como para formular jarabes de alimentación o medir otras producciones de la finca. Su coste es aproximadamente un 30 % inferior al del ATAGO PAL-22S y ofrece la misma repetitividad de ±0,2 %.",
+      "Solo te compensará dar el salto al ATAGO si gestionas una sala de extracción con varios operarios donde prefieres que cualquier persona lea directamente el porcentaje de agua en pantalla sin recordar la equivalencia Brix, o si envasas mieles de altísima exigencia normativa donde documentas cada lote en boletines de humedad directa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Hanna HI96801 mide directamente el porcentaje de humedad de la miel?",
+      "answer": "No de forma directa en pantalla; muestra grados Brix (0 a 85 %) y temperatura. Para conocer la humedad aproximada de la miel, basta con consultar la tabla estándar de conversión Brix-humedad o restar el valor Brix a 100 como estimación rápida (por ejemplo, 82,5 % Brix equivale a ~16,2 % de agua real en miel)."
+    },
+    {
+      "question": "¿Se puede calibrar el Hanna HI96801 con agua del grifo?",
+      "answer": "No es recomendable. Las sales disueltas en el agua corriente alteran ligeramente el índice de refracción. Debes utilizar siempre agua destilada o desionizada a una temperatura cercana a los 20 °C para fijar el cero con precisión."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Hanna HI96801 y el HI96800?",
+      "answer": "El HI96801 mide grados Brix y temperatura, mientras que el HI96800 añade la lectura del índice de refracción (nD) sin compensación térmica junto con Brix. Para apicultura práctica en sala de extracción, el HI96801 resulta más cómodo y económico."
+    }
+  ],
+  "relatedSlugs": [
+    "como-filtrar-y-decantar-miel-sin-quitar-polen",
+    "como-saber-si-miel-es-pura-o-adulterada",
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-tarros-cristal-envases-miel"
+  ]
+}

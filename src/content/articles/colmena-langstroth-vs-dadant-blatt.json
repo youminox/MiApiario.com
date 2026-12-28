@@ -1,0 +1,225 @@
+{
+  "id": 260,
+  "slug": "colmena-langstroth-vs-dadant-blatt",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Colmena Langstroth vs Dadant: Diferencias y Cuál Comprar",
+  "metaDescription": "Análisis técnico entre colmena Langstroth y Dadant Blatt/US: tamaño de cámara de cría, intercambio de cuadros y cosecha.",
+  "primaryKeyword": "colmena langstroth vs dadant comparativa",
+  "secondaryKeywords": [
+    "colmena langstroth vs dadant comparativa amazon",
+    "colmena langstroth vs dadant comparativa opiniones",
+    "colmena langstroth vs dadant comparativa precio",
+    "mann lake langstroth apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar colmena langstroth vs dadant comparativa con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Mann Lake Langstroth",
+    "Dadant Blatt Colmena",
+    "Lyson Dadant"
+  ],
+  "apiarySpecBadge": {
+    "category": "Comparativa de Colmenas",
+    "compatibility": "Langstroth vs Dadant Blatt/US",
+    "materialGrade": "Madera / Poliestireno",
+    "idealScale": "Hobby y Profesional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1388,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La colmena Langstroth utiliza cuadros idénticos en cámara de cría y alzas (si se trabaja con alzas profundas), ofreciendo máxima estandarización mundial y facilidad para intercambiar panales entre cajas. La Dadant Blatt emplea una cámara de cría mucho más profunda (30 cm) en un solo cuerpo para no partir el nido, combinada con medias alzas más ligeras para la cosecha de miel.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Colmena Langstroth vs Colmena Dadant Blatt",
+    "headers": [
+      "Característica",
+      "Langstroth (10 cuadros)",
+      "Dadant Blatt (10 cuadros)",
+      "Impacto en manejo"
+    ],
+    "rows": [
+      [
+        "Medida cuadro cría",
+        "48,2 × 23,2 cm",
+        "47 × 30 cm",
+        "Dadant ofrece 30 % más superficie por cuadro"
+      ],
+      [
+        "Cuerpos para cría",
+        "1 o 2 cuerpos iguales",
+        "1 sola cámara profunda",
+        "En Dadant la reina no cruza madera intermedia"
+      ],
+      [
+        "Peso alza de miel",
+        "25–30 kg (profunda) / 16 kg (media)",
+        "15–18 kg (media alza estándar)",
+        "Medias alzas Dadant cuidan más la espalda"
+      ],
+      [
+        "Intercambio cría/alza",
+        "Total si usas cuerpos profundos",
+        "No intercambiables (alzas más bajas)",
+        "Langstroth simplifica repuestos y núcleos"
+      ],
+      [
+        "Disponibilidad repuestos",
+        "Universal en todo el mundo",
+        "Muy alta en Europa y Sudamérica",
+        "Langstroth domina mercado US y global"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mann Lake Colmena Langstroth Completa 10 Cuadros",
+      "badge": "Estándar Mundial",
+      "bestFor": "Quienes buscan máxima compatibilidad, núcleos fáciles y repuestos en cualquier tienda",
+      "priceRange": "175 – 230 € / USD",
+      "keySpecs": [
+        "Madera de pino de grado comercial con ensamblaje preciso",
+        "10 cuadros profundos con láminas Rite-Cell de plástico encerado",
+        "Base ventilada, tapa telescópica galvanizada y entretapa"
+      ],
+      "pros": [
+        "Total compatibilidad con el 90 % de accesorios, excluidores y alimentadores del mercado",
+        "Permite invertir cámaras en primavera y hacer divisiones rápidas",
+        "Cuadros más fáciles de encontrar en extractores estándar"
+      ],
+      "cons": [
+        "Un solo cuerpo profundo puede quedarse justo para reinas muy prolíficas",
+        "El alza profunda llena de miel supera los 28 kg"
+      ],
+      "analysis": "El kit Langstroth de Mann Lake representa el estándar de referencia en América y gran parte de Europa. Su precisión de corte garantiza que el espacio abeja se mantenga uniforme, evitando construcciones puente molestas. Es la opción más versátil si planeas multiplicar colmenas, vender núcleos de 5 cuadros o ampliar tu apiario gradualmente con piezas compatibles de distintos fabricantes.",
+      "queryES": "colmena langstroth completa 10 cuadros madera",
+      "queryUS": "Mann Lake 10 frame Langstroth complete beehive"
+    },
+    {
+      "name": "Colmena Dadant Blatt 10 Cuadros Madera con Media Alza",
+      "badge": "Nido Continuo",
+      "bestFor": "Apicultores estantes en Europa o climas fríos que prefieren una sola cámara de cría",
+      "priceRange": "160 – 215 € / USD",
+      "keySpecs": [
+        "Cámara de cría profunda de 30 cm de altura (10 cuadros Dadant)",
+        "Media alza melaria de 16 cm mucho más ligera al cosechar",
+        "Techo de chapa galvanizada y piquera metálica reversible"
+      ],
+      "pros": [
+        "La reina desarrolla el nido en un solo bloque sin interrupción de listones",
+        "Invernada excelente gracias a reservas abundantes justo encima de la cría",
+        "Alzas melarias ligeras (15–17 kg llenas) muy cómodas para la espalda"
+      ],
+      "cons": [
+        "Los cuadros de cría no caben en todos los extractores pequeños domésticos",
+        "Cámara de cría muy pesada si necesitas trasladar la colmena completa"
+      ],
+      "analysis": "La colmena Dadant Blatt está diseñada para respetar el ritmo biológico de la colonia sin obligar al apicultor a gestionar dos cámaras de cría. Con una única cámara profunda de 10 cuadros (equivalente a unos 13 cuadros Langstroth en superficie), la reina rara vez se queda sin espacio en primavera, mientras tú cosechas únicamente cómodas medias alzas de unos 16 kg.",
+      "queryES": "colmena dadant blatt 10 cuadros madera completa",
+      "queryUS": "Dadant beehive 10 frame deep brood box"
+    },
+    {
+      "name": "Lyson Colmena Dadant Poliestireno Alta Densidad",
+      "badge": "Aislamiento Térmico",
+      "bestFor": "Zonas de montaña, inviernos duros y arranques tempranos en primavera",
+      "priceRange": "155 – 205 € / USD",
+      "keySpecs": [
+        "Poliestireno expandido de alta densidad (100 kg/m³)",
+        "Paredes de 35 mm con encajes reforzados en plástico duro",
+        "Fondo sanitario antivarroa con bandeja de conteo"
+      ],
+      "pros": [
+        "Arranque primaveral hasta 2 semanas antes que la madera",
+        "Peso en vacío muy reducido frente al pino grueso",
+        "Cero mantenimiento de pintura si se protege con pintura acrílica exterior"
+      ],
+      "cons": [
+        "No se puede esterilizar con soplete de llama directa",
+        "Hay que tener cuidado al hacer palanca para no mellar los bordes"
+      ],
+      "analysis": "Lyson combina la amplitud de la cámara Dadant con el poder aislante del poliestireno de alta densidad. En regiones con primaveras cambiantes o inviernos largos, las abejas consumen menos miel para calentar ese gran volumen de cámara y expanden la cría con mucha mayor rapidez que en madera fina.",
+      "queryES": "colmena dadant poliestireno lyson 10 cuadros",
+      "queryUS": "Lyson polystyrene Dadant beehive 10 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-cuadros",
+      "heading": "Dimensiones reales de los cuadros y capacidad de cría",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera una Langstroth y una Dadant Blatt de 10 cuadros ocupan casi el mismo espacio en el soporte, por dentro su geometría cambia por completo el manejo. El cuadro Langstroth mide 48,2 cm de largo por 23,2 cm de alto, ofreciendo unos 1.800 cm² de superficie útil de panal por ambas caras. El cuadro Dadant Blatt mide 47 × 30 cm, alcanzando casi 2.400 cm² útiles.",
+        "Eso significa que una sola cámara Dadant de 10 cuadros equivale en área de postura a unos 13 cuadros Langstroth. Por esta razón, muchos apicultores con Langstroth terminan usando dos cuerpos profundos como cámara de cría, mientras que en Dadant casi siempre basta con una única cámara."
+      ],
+      "bullets": [
+        "Langstroth: cuadro único universal, fácil de pasar del nido al alza o a un núcleo.",
+        "Dadant Blatt: cámara profunda de 30 cm + medias alzas de 16 cm únicamente para miel.",
+        "Cuidado con la confusión: la 'Dadant US' (Modified Dadant) usa cuadros de 48,2 cm de largo compatibles en longitud con Langstroth, mientras que la Dadant Blatt europea es ligeramente más corta (47 cm)."
+      ]
+    },
+    {
+      "id": "manejo-en-primavera-y-enjambracion",
+      "heading": "Comportamiento del nido en primavera y control de enjambrazón",
+      "level": 2,
+      "paragraphs": [
+        "En colmenas Dadant, la reina pone en círculos amplios y continuos sobre panales altos, manteniendo encima de la cría una corona natural de miel y polen. Al no haber cabezales de madera dividiendo el nido en dos pisos, la colonia termorregula mejor las primeras posturas de febrero y marzo y suele mostrarse algo menos propensa a bloquear la cámara.",
+        "En Langstroth, cuando se trabaja con un solo cuerpo profundo, la cámara se llena rápido en floraciones intensas y obliga a ampliar a doble cámara, hacer inversión primaveral o sacar núcleos de equilibrio. Esa misma modularidad es una ventaja enorme para quien busca multiplicar colmenas: cualquier cuadro sirve para crear un núcleo nuevo."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si estás empezando, elige el formato que usen los apicultores y cooperativas de tu comarca. Poder comprar o intercambiar un núcleo de 5 cuadros compatible con tus cajas te ahorrará muchos dolores de cabeza."
+      }
+    },
+    {
+      "id": "cosecha-peso-y-extraccion",
+      "heading": "Peso de las alzas en cosecha y compatibilidad con extractores",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde la Dadant Blatt conquista a quienes cuidan su espalda. Sus medias alzas melarias cargadas pesan entre 15 y 18 kg, frente a los 26–30 kg de un alza profunda Langstroth. No obstante, hoy en día casi todos los apicultores Langstroth combinan cámara de cría profunda con medias alzas (medium/super) para miel, igualando la comodidad de carga.",
+        "En el extractor también hay matices: un extractor radial económico suele admitir cuadros medios de ambos sistemas sin problema, pero para centrifugar cuadros de cámara Dadant de 30 cm necesitarás un tambor de mayor diámetro o cestas tangenciales amplias."
+      ]
+    },
+    {
+      "id": "trashumancia-frente-a-apiario-fijo",
+      "heading": "Apiario fijo vs trashumancia: cuál rinde mejor",
+      "level": 2,
+      "paragraphs": [
+        "Para apicultura estante (colmenar fijo en finca o monte), la Dadant Blatt ofrece una estabilidad invernal sobresaliente y menos manipulaciones pesadas durante la cosecha. Para trashumancia en camión o remolque, la Langstroth con cuerpos uniformes apila mejor, facilita la ventilación y permite cargar más colmenas por superficie manteniendo un peso unitario manejable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Langstroth y Dadant antes de comprar",
+    "paragraphs": [
+      "Compra Langstroth si vives en Latinoamérica, Norteamérica o zonas de España donde predomina este estándar, si quieres vender o comprar núcleos con facilidad, o si te atrae la flexibilidad de intercambiar cuadros entre todas tus cajas.",
+      "Compra Dadant Blatt si trabajas en apiario fijo en Europa, prefieres gestionar una sola cámara de cría sin invertir cuerpos y valoras cosechar siempre medias alzas ligeras que no castiguen la zona lumbar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un alza Langstroth encima de una cámara Dadant Blatt?",
+      "answer": "No directamente. Las medidas exteriores de la caja Dadant Blatt (50 × 50 cm cuadrada) no coinciden con la Langstroth (51 × 41 cm rectangular), por lo que quedarían huecos abiertos."
+    },
+    {
+      "question": "¿Cuál produce más miel, una Langstroth o una Dadant?",
+      "answer": "Con el mismo manejo, genética de reina y floración, la producción de miel es prácticamente idéntica. La diferencia no está en los kilos de miel por colmena, sino en la ergonomía de trabajo y la forma de gestionar el nido."
+    },
+    {
+      "question": "¿Por qué en España también es muy famosa la colmena Layens?",
+      "answer": "La Layens es una colmena horizontal sin alzas muy usada por trashumantes profesionales en España por su facilidad para cargarse cerrada en camiones. Sin embargo, para apicultores aficionados o productores de miel monofloral limpia, Langstroth y Dadant ofrecen mejor separación de cría y miel."
+    }
+  ],
+  "relatedSlugs": [
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "hoover-hives-hh10-vs-beecastle-10-cuadros"
+  ]
+}

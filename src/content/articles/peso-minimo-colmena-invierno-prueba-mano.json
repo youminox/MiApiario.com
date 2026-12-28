@@ -1,0 +1,190 @@
+{
+  "id": 279,
+  "slug": "peso-minimo-colmena-invierno-prueba-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Cómo Evaluar Reservas Invernales Levantando la Colmena por Detrás",
+  "metaDescription": "Regla práctica de peso de alzado trasero y báscula de gancho para saber en 5 segundos qué colonias necesitan candi urgente.",
+  "primaryKeyword": "como pesar colmena en invierno reservas",
+  "secondaryKeywords": [
+    "como pesar colmena en invierno reservas guia",
+    "como pesar colmena en invierno reservas paso a paso",
+    "como pesar colmena en invierno reservas consejos",
+    "apicultura como pesar colmena"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como pesar colmena en invierno reservas con datos reales.",
+  "amazonBrandsModels": [
+    "BroodMinder-W",
+    "Báscula Comercial Inox 30 kg"
+  ],
+  "apiarySpecBadge": {
+    "category": "Manejo Invernal y Alimentación",
+    "compatibility": "Colmenas Langstroth, Dadant y Layens",
+    "materialGrade": "Báscula de gancho / Sensor de peso bajo colmena",
+    "idealScale": "Inspección invernal sin abrir la colmena"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1328,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En invierno jamás debes abrir el nido de cría para mirar reservas porque rompes la bola térmica. En su lugar, levanta la parte trasera de la colmena dos o tres centímetros con una mano (o con una báscula de gancho): si la lectura trasera es inferior a 10–12 kg (peso total estimado bajo 22–24 kg en Langstroth de 10 cuadros), la colonia está en riesgo crítico de hambre y necesita pasta candi de inmediato.",
+  "products": [
+    {
+      "name": "Báscula Digital de Gancho Inoxidable 50 kg para Colmenas",
+      "badge": "Medición Objetiva en 5 Segundos",
+      "bestFor": "Apicultores que quieren datos exactos de evolución invernal sin subjetividad",
+      "priceRange": "15 – 28 € / USD",
+      "keySpecs": [
+        "Capacidad hasta 50 kg con precisión de 10 gramos",
+        "Gancho de acero inoxidable fácil de enganchar en el borde trasero",
+        "Pantalla retroiluminada con función Hold (bloqueo de lectura)"
+      ],
+      "pros": [
+        "Multiplicando el peso trasero por dos obtienes una estimación muy fiel del peso total",
+        "No molesta en absoluto a la colonia en reposo invernal",
+        "Cuesta menos que un solo saco de alimento perdido por inanición"
+      ],
+      "cons": [
+        "Requiere que la colmena no esté atornillada ni atada al soporte",
+        "Con lluvia o nieve conviene usar funda protectora"
+      ],
+      "analysis": "El levantamiento manual a ojo engaña mucho cuando pasas de levantar una colmena Dadant pesada a un núcleo ligero o cuando estás cansado al final del colmenar. Una báscula de gancho digital con función Hold convierte la inspección invernal en un dato numérico fiable: enganchas la base trasera, elevas apenas 2 centímetros y anotas los kilos en la tapa con tiza para detectar qué colmenas están consumiendo reservas más rápido de lo normal.",
+      "queryES": "bascula digital gancho 50 kg acero inoxidable",
+      "queryUS": "digital hanging scale 50 kg stainless hook"
+    },
+    {
+      "name": "BroodMinder-W Báscula Electrónica Bluetooth para Colmenas",
+      "badge": "Monitoreo Sin Visitas",
+      "bestFor": "Colmenares alejados o de montaña donde la nieve impide visitas frecuentes",
+      "priceRange": "165 – 210 € / USD",
+      "keySpecs": [
+        "Sensor de carga de aluminio bajo la parte trasera de la colmena",
+        "Registro automático horario con descarga Bluetooth / Hub celular",
+        "Autonomía superior a un año con pila de botón o litio"
+      ],
+      "pros": [
+        "Detecta el consumo diario exacto en gramos durante todo el invierno",
+        "Alarma temprana antes de que la reserva caiga a zona crítica",
+        "Sirve en primavera para medir la entrada diaria de néctar"
+      ],
+      "cons": [
+        "Inversión elevada si se instala en muchas colmenas (ideal en 1 o 2 colmenas testigo)",
+        "Requiere nivelar bien el soporte trasero"
+      ],
+      "analysis": "Colocar un BroodMinder-W debajo de una o dos colmenas representativas del apiario te da una radiografía exacta de cómo consume alimento el colmenar entero semana a semana. Cuando ves en el gráfico que el peso cae 150 gramos diarios tras un febrero cálido (señal de que la reina ya arrancó la puesta y las larvas demandan mucha miel), sabes exactamente cuándo subir con las tortas de candi.",
+      "queryES": "bascula colmena bluetooth monitoreo peso apicultura",
+      "queryUS": "BroodMinder-W beehive scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-abrir-en-invierno",
+      "heading": "Por qué nunca debes abrir la colmena en pleno invierno",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la temperatura exterior cae por debajo de los 10 °C, las abejas forman un racimo compacto llamado bola invernal alrededor de la reina. Las obreras del exterior actúan como abrigo térmico manteniendo unos 10–12 °C en la corteza, mientras el centro se conserva entre 20 °C y 34 °C si ya hay algo de cría.",
+        "Destapar la cámara de cría y sacar cuadros para mirar cuánta miel queda rompe ese sello de propóleo, deja escapar de golpe todo el aire caliente acumulado y puede enfriar la cría incipiente o dejar a un puñado de abejas aisladas en los cuadros exteriores muriendo de frío. La prueba de peso trasera resuelve la duda en cinco segundos sin levantar siquiera la entretapa."
+      ]
+    },
+    {
+      "id": "tecnica-alzado-trasero-paso-a-paso",
+      "heading": "La técnica del alzado trasero con la mano o báscula de gancho",
+      "level": 2,
+      "paragraphs": [
+        "Ponte detrás de la colmena, agarra con una mano el borde inferior del fondo o el asidero trasero de la cámara de cría (justo en el centro) y levanta suavemente solo 2 o 3 centímetros, dejando que el borde delantero siga apoyado sobre el caballete como una bisagra.",
+        "Al hacerlo así, estás midiendo aproximadamente la mitad del peso total de la colmena (un 50 % si los cuadros están equilibrados). Si usas una báscula de gancho, pasa una pequeña correa o engancha directamente bajo el listón trasero del fondo y multiplica la cifra que marca la pantalla por 2 para obtener el peso bruto real."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Calibra tu mano antes de empezar: pesa en casa un cubo con 12 litros de agua (12 kg). Si al levantar la colmena por detrás te parece más ligera que ese cubo, esa colonia está en peligro inmediato de morir de hambre."
+      }
+    },
+    {
+      "id": "tabla-pesos-minimos-por-modelo",
+      "heading": "Pesos mínimos de seguridad según el tipo de colmena",
+      "level": 2,
+      "paragraphs": [
+        "El peso en vacío de la madera, los cuadros y las abejas varía mucho entre una colmena Langstroth, una Dadant Blatt o un núcleo de 5 cuadros. Para saber cuánta miel real queda dentro, debes restar la tara del material seco a la lectura total."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de colmena (1 cámara)",
+          "Tara aproximada (madera + cuadros + abejas)",
+          "Peso trasero mínimo crítico",
+          "Peso total óptimo entrada invierno"
+        ],
+        "rows": [
+          [
+            "Langstroth 10 cuadros (madera)",
+            "16 – 18 kg",
+            "< 11 – 12 kg detrás (< 23 kg total)",
+            "32 – 36 kg totales (15+ kg miel)"
+          ],
+          [
+            "Dadant Blatt 10 cuadros",
+            "20 – 23 kg",
+            "< 13 – 14 kg detrás (< 27 kg total)",
+            "38 – 42 kg totales (18+ kg miel)"
+          ],
+          [
+            "Núcleo 5 cuadros Langstroth",
+            "8 – 10 kg",
+            "< 6 – 7 kg detrás (< 13 kg total)",
+            "18 – 20 kg totales (8+ kg miel)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-consumen-mas-las-abejas",
+      "heading": "El mes más peligroso no es enero, sino finales de febrero y marzo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos apicultores noveles respiran tranquilos al ver que todas sus colmenas sobrevivieron a las heladas de diciembre y enero, y bajan la guardia justo cuando empieza el mayor peligro de inanición. En pleno invierno, sin cría, una colonia consume apenas entre 1 y 1,5 kilos de miel al mes.",
+        "En cuanto los días alargan y la reina inicia la puesta a finales de enero o febrero, las nodrizas deben mantener el nido a 34–35 °C constantes y fabricar jalea real. El consumo se dispara a 3 o 4 kilos mensuales, y si llega una semana de lluvias frías en marzo que impide salir a pecorear, una colmena fuerte puede morir de hambre teniendo cría preciosa en cuatro cuadros."
+      ]
+    },
+    {
+      "id": "como-actuar-si-pesa-poco",
+      "heading": "Qué hacer si una colmena suspende la prueba de peso",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas una colmena ligera al levantarla por detrás, no esperes al próximo fin de semana ni prepares jarabe líquido (el jarabe frío en invierno provoca humedad excesiva y diarreas, y las abejas no lo suben si hace menos de 10 °C).",
+        "Abre brevemente la tapa superior durante las horas centrales de un día sin viento, coloca una bolsa o torta de 1,5 a 2 kg de pasta candi apícola directamente sobre los cabezales de los cuadros justo encima de donde esté agrupado el racimo de abejas (haciendo dos cortes en cruz en la cara inferior del plástico), y vuelve a cerrar en menos de 30 segundos."
+      ],
+      "bullets": [
+        "Coloca el candi pegado al racimo: las abejas en bola fría no se desplazan a buscar alimento a las esquinas.",
+        "Anota con piedra o tiza en el techo qué colmenas recibieron candi para revisar su consumo a los 15 días.",
+        "Si tienes cuadros de miel operculada guardados de otoño, puedes intercalar uno pegado al racimo en un día templado (>14 °C)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El peso de la tapa con piedra encima no distorsiona la prueba trasera?",
+      "answer": "Sí. Retira siempre la piedra y, si usas tapas metálicas muy pesadas, ten en cuenta su peso constante (aproximadamente 2–3 kg) o haz la prueba siempre con la misma configuración de tapa en todas las colmenas."
+    },
+    {
+      "question": "¿Puedo levantar la colmena por delante en lugar de por detrás?",
+      "answer": "Se recomienda hacerlo por detrás por dos motivos: no bloqueas ni molestas la piquera de entrada, y las abejas suelen almacenar la mayor parte de la corona de miel en la parte trasera y superior del nido."
+    },
+    {
+      "question": "¿Cuánta miel necesita una colmena para pasar todo el invierno?",
+      "answer": "En climas templados de España o zonas suaves de Latinoamérica suelen bastar 12 a 15 kg de reservas. En zonas de montaña o inviernos largos de más de cuatro meses sin floración, conviene entrar al otoño con 18 a 22 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "control-biologico-varroa-cuadro-zanganero",
+    "bioseguridad-apiario-desinfeccion-herramientas"
+  ]
+}

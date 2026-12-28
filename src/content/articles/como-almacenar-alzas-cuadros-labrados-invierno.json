@@ -1,0 +1,190 @@
+{
+  "id": 238,
+  "slug": "como-almacenar-alzas-cuadros-labrados-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cómo Almacenar Cuadros Labrados en Invierno sin Polilla",
+  "metaDescription": "Métodos seguros de ventilación, luz natural, congelación preventiva y apilado hermético para conservar tus panales vacíos intactos.",
+  "primaryKeyword": "como guardar cuadros labrados invierno polilla",
+  "secondaryKeywords": [
+    "como guardar cuadros labrados invierno polilla guia",
+    "como guardar cuadros labrados invierno polilla paso a paso",
+    "como guardar cuadros labrados invierno polilla consejos",
+    "apicultura como guardar cuadros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como guardar cuadros labrados invierno polilla con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Medium Super",
+    "VEVOR Wax Melter"
+  ],
+  "apiarySpecBadge": {
+    "category": "Conservación de Material Apícola",
+    "compatibility": "Cuadros Langstroth, Dadant y Layens",
+    "materialGrade": "Alzas ventiladas / Congelación / Sellado",
+    "idealScale": "Apiarios de 1 a 100 colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para guardar cuadros labrados durante el invierno sin que los destruya la polilla de la cera (Galleria mellonella) ni los roedores, tienes dos estrategias 100 % seguras sin químicos: el almacenamiento abierto con luz natural y corriente de aire cruzada entre los panales, o la congelación previa a -18 °C durante 48 horas seguida de un apilado completamente hermético en bolsas o torres selladas con cinta aislante y malla metálica en base y techo.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos de almacenamiento invernal de cuadros labrados",
+    "headers": [
+      "Método",
+      "Eficacia antipolilla",
+      "Protección frente a ratones",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Torre al aire libre con luz y corriente",
+        "Muy alta (la polilla odia luz y viento)",
+        "Requiere malla metálica abajo y arriba",
+        "Apiarios con porche techado y seco"
+      ],
+      [
+        "Congelación 48 h + sellado hermético",
+        "100 % (mata huevos y larvas)",
+        "Alta en cajas cerradas con tapa",
+        "Lotes pequeños y medios (1-15 alzas)"
+      ],
+      [
+        "Ácido acético glacial / B401 biológico",
+        "Muy alta",
+        "Requiere cierre hermético",
+        "Almacenes grandes oscuros y cerrados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BeeCastle Medium Super",
+      "badge": "Alza de repuesto estándar",
+      "bestFor": "Ampliar capacidad melaria con cajas limpias enceradas listas para almacenar",
+      "priceRange": "45 – 65 € / USD",
+      "keySpecs": [
+        "Caja media alza Langstroth de 10 cuadros en madera sumergida en cera",
+        "Incluye 10 cuadros con láminas preenceradas de alta resistencia",
+        "Encajes firmes que facilitan el apilado en torres estancas"
+      ],
+      "pros": [
+        "Juntas rectas que sellan bien al apilar varias alzas para invierno",
+        "Madera protegida contra humedad ambiental en cobertizos",
+        "Compatible con todas las colmenas Langstroth de 10 cuadros"
+      ],
+      "cons": [
+        "Conviene guardar los cuadros separados si se almacenan al aire libre",
+        "No incluye tapa de malla metálica para ventilación"
+      ],
+      "analysis": "Contar con alzas de buena escuadra como las BeeCastle Medium Super facilita muchísimo el almacenamiento invernal en torre. Cuando las paredes de madera ajustan sin huecos ni alabeos, basta colocar una chapa o excluidor fino abajo y arriba y sellar las juntas con cinta de pintor ancha tras congelar los cuadros, evitando que entre una sola polilla o ratón hasta abril.",
+      "queryES": "BeeCastle media alza Langstroth 10 cuadros",
+      "queryUS": "BeeCastle medium super 10 frame"
+    },
+    {
+      "name": "VEVOR Wax Melter",
+      "badge": "Recuperación de cera vieja",
+      "bestFor": "Fundir panales oscuros de cámara antes de guardar solo los limpios",
+      "priceRange": "95 – 145 € / USD",
+      "keySpecs": [
+        "Cuba de acero inoxidable con termostato regulable",
+        "Capacidad amplia para procesar opérculos y panales descartados",
+        "Grifo de salida inferior para colar cera limpia en lingotes"
+      ],
+      "pros": [
+        "Permite reciclar cuadros viejos que de otro modo atraerían polilla",
+        "Fácil control de temperatura para no quemar ni oscurecer la cera",
+        "Útil también para encerar láminas nuevas en primavera"
+      ],
+      "cons": [
+        "Requiere limpieza templada tras cada tanda de fundido",
+        "Ocupa espacio en el taller fuera de campaña"
+      ],
+      "analysis": "La polilla de la cera siente predilección por los panales oscuros que han tenido cría y restos de capullos o polen. Antes de guardar material para el invierno, lo más inteligente es seleccionar únicamente los cuadros blancos o dorados limpios y fundir los cuadros viejos deformados en un fundidor eléctrico como el VEVOR Wax Melter para recuperar cera pura en bloques.",
+      "queryES": "VEVOR fundidor cera abejas electrico",
+      "queryUS": "VEVOR electric wax melter beekeeping"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-previa-abejas-o-secado",
+      "heading": "Paso previo: ¿guardar cuadros húmedos de miel o limpios por las abejas?",
+      "level": 2,
+      "paragraphs": [
+        "Tras centrifugar las alzas en verano, los panales quedan impregnados con una fina película de miel. Si los guardas húmedos en un almacén sin ventilación, esa miel residual absorbe humedad ambiental, fermenta y atrae hormigas y avispas.",
+        "La práctica más limpia es devolver las alzas vacías sobre colmenas fuertes al atardecer durante 48 horas (con la piquera reducida) para que las abejas laman y dejen completamente secos los panales antes de retirarlos para el invierno."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Separa siempre los cuadros con polen o restos de cría vieja de los panales blancos exclusivos de miel. Los cuadros con polen son el objetivo número uno de la polilla de la cera y conviene guardarlos congelados o fundirlos si están oscuros."
+      }
+    },
+    {
+      "id": "metodo-luz-y-corriente-aire",
+      "heading": "El método sin congelador: luz natural y ventilación cruzada",
+      "level": 2,
+      "paragraphs": [
+        "La polilla mayor y menor de la cera prosperan en ambientes oscuros, cálidos y con aire estancado. Por el contrario, evitan por completo la luz del día y las corrientes de aire frío. Si tienes un porche cubierto, un cobertizo luminoso o una nave ventilada, puedes apilar las alzas en torre dejando un espacio de 2 a 3 centímetros entre cuadro y cuadro (8 cuadros por alza en lugar de 10).",
+        "Coloca en la base una rejilla metálica fuerte o un excluidor de reina apoyado sobre dos ladrillos, y tapa la parte superior de la torre con otra malla metálica y un techo con peso encima para que el viento no la tire. El aire circulará libremente por todo el túnel sin dejar entrar ni polillas ni ratones."
+      ],
+      "bullets": [
+        "No uses naftalina ni paradiclorobenceno: sus vapores químicos contaminan la cera de por vida.",
+        "Revisa visualmente la base de la torre una vez al mes por si algún roedor intenta excavar.",
+        "Evita que la lluvia directa moje la madera o los panales."
+      ]
+    },
+    {
+      "id": "metodo-congelacion-sellado-hermetico",
+      "heading": "Congelación preventiva y sellado en bolsas o torres estancas",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una zona cálida donde no hiela ni en enero y no tienes un cobertizo ventilado, el método más seguro para lotes pequeños es el choque térmico. Mete los cuadros (o el alza entera si cabe) en un arcón congelador a -18 °C durante 48 horas seguidas: el frío extremo destruye adultos, larvas y el 100 % de los huevos microscópicos de polilla.",
+        "Nada más sacarlos del congelador y esperar a que desaparezca la condensación superficial, guárdalos en bolsas gruesas de plástico herméticas o apila las alzas sellando cada junta con cinta ancha de embalaje y una tapa ciega arriba y abajo."
+      ]
+    },
+    {
+      "id": "ventaja-reutilizar-panales-labrados-primavera",
+      "heading": "Por qué un cuadro labrado intacto vale oro en primavera",
+      "level": 2,
+      "paragraphs": [
+        "Las abejas necesitan consumir entre 6 y 8 kilos de miel para producir un solo kilo de cera nueva. Entregar un alza con diez panales ya estirados e intactos al inicio de la floración de primavera permite a la colonia empezar a almacenar néctar desde el primer día en lugar de gastar energía y tiempo construyendo celdas.",
+        "Conservar bien tus cuadros labrados durante el invierno puede aumentar la primera cosecha de primavera entre un 25 % y un 40 % respecto a usar solo láminas nuevas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en tus cuadros antes de almacenarlos hasta marzo",
+    "paragraphs": [
+      "Dedica diez minutos tras la última extracción a clasificar tus panales en dos grupos: los cuadros dorados o claros bien estirados van directos a almacenamiento invernal; los panales negros, deformados o con exceso de celdas de zángano se apartan para fundir cera en un melter eléctrico.",
+      "Mantener un ritmo de renovación de cera del 25-30 % cada año mejora la sanidad general del colmenar y reduce drásticamente el atractivo de tus alzas para las plagas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo guardar los cuadros labrados dentro de la propia colmena encima de la entretapa?",
+      "answer": "No es buena idea en invierno porque obligas a la colonia a calentar un volumen vacío enorme o favoreces la entrada de polilla en los rincones fríos alejados del racimo. Es mucho mejor retirar las alzas vacías en otoño."
+    },
+    {
+      "question": "¿Qué temperatura mínima mata los huevos de la polilla de la cera?",
+      "answer": "A -15 °C o -18 °C durante 48 horas mueren todos los estadios (huevos, larvas y adultos). A -7 °C se requieren al menos 4 a 5 días continuos."
+    },
+    {
+      "question": "¿Cómo evito que los ratones entren en las alzas guardadas en el garaje?",
+      "answer": "Coloca siempre la torre elevada del suelo y pon una malla metálica galvanizada (luz máxima de 6 mm) tanto debajo de la primera alza como encima de la última, asegurada con un peso."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "como-construir-bebedero-abejas-apiario",
+    "colmena-layens-espana-trashumancia-caracteristicas"
+  ]
+}

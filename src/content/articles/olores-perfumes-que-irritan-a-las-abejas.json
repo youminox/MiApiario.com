@@ -1,0 +1,192 @@
+{
+  "id": 157,
+  "slug": "olores-perfumes-que-irritan-a-las-abejas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-proteccion-guantes",
+  "title": "Olores, Alimentos y Perfumes que Vuelven Agresivas a las Abejas",
+  "metaDescription": "Por qué el aroma a plátano (acetato de isoamilo imita la feromona de alarma), sudor rancio, alcohol y perfumes desatan ataques.",
+  "primaryKeyword": "olores que irritan a las abejas apicultura",
+  "secondaryKeywords": [
+    "olores que irritan a las abejas apicultura guia",
+    "olores que irritan a las abejas apicultura paso a paso",
+    "olores que irritan a las abejas apicultura consejos",
+    "apicultura olores que irritan"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver olores que irritan a las abejas apicultura con datos reales.",
+  "amazonBrandsModels": [
+    "Humble Bee 430",
+    "Dadant M00927"
+  ],
+  "apiarySpecBadge": {
+    "category": "Comportamiento y Bioseguridad",
+    "compatibility": "Todo tipo de colmenares",
+    "materialGrade": "Prevención olfativa + humo frío + tejido blanco",
+    "idealScale": "Inspecciones seguras sin picaduras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1237,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El olfato de Apis mellifera es extremadamente sensible y las abejas guardianas interpretan ciertos compuestos volátiles como amenaza directa. El aroma a plátano maduro contiene acetato de isoamilo, la misma molécula de la feromona de alarma que liberan al picar. También disparan su defensividad el sudor rancio, el alcohol, los perfumes florales intensos, la cebolla, el ajo, el olor a gasolina de desbrozadoras y los restos de veneno acumulado en trajes y guantes sin lavar.",
+  "products": [
+    {
+      "name": "Humble Bee 430 Traje Completo Ventilado 3D",
+      "badge": "Protección Fresca Sin Retener Olores",
+      "bestFor": "Reducir sudoración intensa y trabajar seguro ante colonias alteradas",
+      "priceRange": "145 – 175 € / USD",
+      "keySpecs": [
+        "Triple malla sintética transpirable de 220 gsm",
+        "Color blanco neutro con velo desmontable para lavado fácil",
+        "Cremalleras de latón y elásticos sellados en puños y tobillos"
+      ],
+      "pros": [
+        "Evita la acumulación de sudor rancio dentro del traje en verano",
+        "Se seca rápido tras lavar restos de feromona de alarma",
+        "Grosor tricapa que frena el aguijón incluso con ropa ligera debajo"
+      ],
+      "cons": [
+        "Precio superior al de un mono de algodón clásico",
+        "Requiere detergente sin perfume para no impregnar la malla"
+      ],
+      "analysis": "El sudor abundante y caliente en días de verano atrae y altera a las guardianas. Al sustituir la lona cerrada por un tejido ventilado tricapa como el del Humble Bee 430, reduces drásticamente la transpiración corporal y evitas convertirte en un foco de olor ácido. Además, al poder desmontar el velo y lavar el traje con frecuencia usando jabón neutro sin fragancia, eliminas la feromona de alarma de picaduras anteriores.",
+      "queryES": "Humble Bee 430 traje apicultor ventilado",
+      "queryUS": "Humble Bee 430 Ventilated Beekeeping Suit"
+    },
+    {
+      "name": "Dadant M00927 Ahumador Profesional Acero Inoxidable",
+      "badge": "Enmascaramiento Eficaz de Feromonas",
+      "bestFor": "Calmar la piquera con humo blanco frío antes de abrir la tapa",
+      "priceRange": "75 – 95 € / USD",
+      "keySpecs": [
+        "Cámara de acero inoxidable de gran capacidad con escudo térmico",
+        "Fuelle de cuero auténtico de respuesta suave y constante",
+        "Boquilla angulada para dirigir el humo con precisión"
+      ],
+      "pros": [
+        "Genera humo denso y frío que bloquea la comunicación por feromonas",
+        "Fuelle duradero que no se agrieta con el uso intensivo",
+        "Mantiene la brasa estable durante largas jornadas de inspección"
+      ],
+      "cons": [
+        "Tamaño mayor que un ahumador básico de iniciación",
+        "Conviene limpiarlo periódicamente para que la boquilla no gotee alquitrán"
+      ],
+      "analysis": "Cuando una abeja pica el guante y libera acetato de isoamilo, la respuesta más rápida para cortar la reacción en cadena es aplicar dos bocanadas suaves de humo frío sobre la zona afectada. El ahumador Dadant M00927 ofrece una combustión limpia y un flujo de humo constante que satura temporalmente los receptores antenales de las obreras, evitando que otras guardianas acudan al punto de picadura.",
+      "queryES": "Dadant ahumador profesional acero inoxidable",
+      "queryUS": "Dadant M00927 professional bee smoker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "platano-feromona-alarma-quimica",
+      "heading": "El caso del plátano: por qué el acetato de isoamilo desata ataques",
+      "level": 2,
+      "paragraphs": [
+        "No es un mito de apicultores veteranos: comer un plátano maduro justo antes de entrar al colmenar puede provocar que las abejas te persigan sin motivo aparente. El compuesto responsable del aroma dulce del plátano es el acetato de isoamilo, exactamente la misma sustancia química principal que libera la glándula de Koschevnikov de una abeja cuando clava su aguijón.",
+        "Para las guardianas de la piquera, percibir ese éster en tu aliento o en tus manos equivale a escuchar una sirena de emergencia química. En cuestión de segundos reclutan decenas de obreras defensivas alrededor de tu velo."
+      ],
+      "bullets": [
+        "Evita plátanos, caramelos de plátano y aromas artificiales frutales antes de visitar el apiario.",
+        "Si una abeja te pica el guante, ahuma de inmediato ese punto para enmascarar la feromona.",
+        "Retira siempre el aguijón raspando con la uña o la palanca, nunca apretando la bolsa de veneno."
+      ]
+    },
+    {
+      "id": "perfumes-colonias-suavizantes-ropa",
+      "heading": "Perfumes, desodorantes, lacas y suavizantes en el traje",
+      "level": 2,
+      "paragraphs": [
+        "Las fragancias sintéticas intensas (colonias, aftershave, cremas solares perfumadas o suavizantes de lavadora con olor floral) confunden por completo el sistema olfativo de la colonia. Un aroma concentrado en el cuello o las muñecas enmascara el olor propio de la colmena y activa la respuesta defensiva frente a un intruso extraño.",
+        "Lava siempre tu traje de apicultor, camisetas de trabajo y calcetines con detergente líquido neutro sin perfume y prescinde por completo del suavizante. En días soleados, usa protector solar mineral sin fragancia antes de salir de casa."
+      ],
+      "table": {
+        "headers": [
+          "Olor / Sustancia",
+          "Reacción típica de las abejas",
+          "Medida preventiva recomendada"
+        ],
+        "rows": [
+          [
+            "Plátano / Acetato de isoamilo",
+            "Ataque inmediato (imita feromona de alarma)",
+            "No consumir antes de ir al colmenar y lavar manos"
+          ],
+          [
+            "Perfumes, colonias y suavizantes",
+            "Persecución insistente alrededor del velo",
+            "Lavar equipo con jabón neutro sin fragancia"
+          ],
+          [
+            "Sudor rancio, alcohol o ajo/cebolla",
+            "Irritabilidad alta y picaduras en muñecas/cuello",
+            "Ducha previa neutra y traje ventilado limpio"
+          ],
+          [
+            "Gasolina, aceite 2T y humo de motor",
+            "Defensividad extrema en todo el colmenar",
+            "No desbrozar el mismo día ni manipular combustible cerca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sudor-alcohol-alimentos-fuertes",
+      "heading": "Sudor humano, alcohol y aliento tras comidas fuertes",
+      "level": 2,
+      "paragraphs": [
+        "Las abejas también reaccionan mal ante el olor a sudor fermentado en ropa de trabajo reutilizada sin lavar, así como ante el consumo reciente de alcohol o alimentos muy sulfurados como ajo y cebolla cruda. El dióxido de carbono del aliento agitado —cuando llegas jadeando tras cargar material— combinado con olores corporales fuertes las pone en alerta máxima.",
+        "Acude al apiario con ropa limpia, bien hidratado y realizando movimientos pausados. Si necesitas hidratarte durante una jornada larga de verano, bebe agua sola y evita refrescos dulces o bebidas alcohólicas cerca de las cajas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si acabas de cortar la hierba alrededor de las colmenas con desbrozadora de gasolina, deja pasar al menos 24 horas antes de abrir los cuadros. La mezcla de vibración del motor, olor a escape de dos tiempos y savia cortada deja a las colonias muy nerviosas."
+      }
+    },
+    {
+      "id": "veneno-viejo-guantes-cuero",
+      "heading": "El veneno acumulado en guantes de cuero y trajes sucios",
+      "level": 2,
+      "paragraphs": [
+        "Muchos apicultores notan que una colonia habitualmente mansa se vuelve agresiva de repente cuando usan un par de guantes viejos. La razón es que la piel de cabra o serraje absorbe gotas de veneno y feromonas de inspecciones pasadas, convirtiendo tus manos en un imán para nuevas picaduras.",
+        "Limpia la superficie de los guantes con un paño húmedo y bicarbonato o lávalos suavemente con jabón neutro al final de cada mes, o utiliza guantes de nitrilo grueso sobre los de cuero cuando manejes colmenas con tendencia defensiva."
+      ]
+    },
+    {
+      "id": "otros-factores-no-olfativos",
+      "heading": "Olores combinados con clima: cuándo el cóctel se vuelve explosivo",
+      "level": 2,
+      "paragraphs": [
+        "Un perfume suave que apenas molesta en una mañana soleada de primavera con abundante néctar puede desatar un ataque severo en una tarde bochornosa previa a tormenta o durante una época de escasez floral en agosto. Cuando hay pillaje latente en el colmenar, el umbral de tolerancia de las guardianas cae a cero.",
+        "Combinar higiene olfativa neutra, ropa clara de algodón o malla ventilada y un uso moderado de humo blanco frío transforma por completo la experiencia en el apiario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me pican siempre en el mismo guante aunque la colmena sea tranquila?",
+      "answer": "Porque probablemente recibió una picadura previa y quedó impregnado con feromona de alarma o veneno seco. Limpia el guante con jabón neutro o aplica una bocanada ligera de humo frío sobre los dedos antes de abrir la siguiente caja."
+    },
+    {
+      "question": "¿El humo del ahumador elimina los olores que irritan a las abejas?",
+      "answer": "El humo blanco frío enmascara temporalmente las feromonas de alarma y otros volátiles cercanos, dando margen para trabajar con calma, pero no sustituye llevar el traje limpio y libre de perfumes o restos de gasolina."
+    },
+    {
+      "question": "¿Los repelentes de mosquitos también irritan a las abejas?",
+      "answer": "Sí, la mayoría de repelentes comerciales (con DEET o aceites esenciales fuertes como citronela concentrada) alteran a las abejas o resultan tóxicos para ellas por contacto. Evita aplicarlos en manos, muñecas o cuello antes de revisar colmenas."
+    }
+  ],
+  "relatedSlugs": [
+    "humble-bee-430-traje-apicultor-ventilado",
+    "mejores-guantes-apicultor-piel-cabra-cuero",
+    "como-quitar-propoleo-cera-ropa-apicultura",
+    "calzado-recomendado-apicultura-botas-seguridad"
+  ]
+}

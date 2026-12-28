@@ -1,0 +1,238 @@
+{
+  "id": 258,
+  "slug": "tipos-de-miel-espana-latinoamerica-propiedades",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "envasado-filtrado-cera",
+  "title": "Guía de Tipos de Miel por Floración: Color, Sabor y Cristalización",
+  "metaDescription": "Tabla maestra de miel de romero, azahar, lavanda, eucalipto, tomillo, castaño, encina/mielato, ulmo, aguacate y multifloral.",
+  "primaryKeyword": "tipos de miel por floracion color cristalizacion",
+  "secondaryKeywords": [
+    "tipos de miel por floracion color cristalizacion guia",
+    "tipos de miel por floracion color cristalizacion paso a paso",
+    "tipos de miel por floracion color cristalizacion consejos",
+    "apicultura tipos de miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver tipos de miel por floracion color cristalizacion con datos reales.",
+  "amazonBrandsModels": [
+    "Tarros Hexagonales 500g",
+    "VEVOR ATC Refractometer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Envasado y Calidad de Miel",
+    "compatibility": "Mieles Monoflorales y Mielatos",
+    "materialGrade": "Vidrio Alimentario / Óptica ATC",
+    "idealScale": "Venta Directa y Cata"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1278,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El color, aroma y velocidad de cristalización de una miel cruda dependen directamente de su origen botánico y de la proporción natural entre fructosa y glucosa. Las mieles ricas en glucosa (como romero, colza o ulmo) cristalizan rápido en grano fino, mientras que los mielatos de encina, castaño o acacia permanecen líquidos muchos meses debido a su mayor contenido en fructosa y oligosacáridos.",
+  "products": [
+    {
+      "name": "VEVOR Refractómetro Óptico de Miel ATC 58-90 % Brix",
+      "badge": "Control de Humedad",
+      "bestFor": "Medir con precisión la humedad antes de extraer cada cosecha monofloral",
+      "priceRange": "18 – 26 € / USD",
+      "keySpecs": [
+        "Escala de humedad 12 % – 27 % y Brix 58 % – 90 %",
+        "Compensación automática de temperatura (ATC)",
+        "Incluye pipeta, destornillador de calibración y estuche"
+      ],
+      "pros": [
+        "Lectura instantánea con una sola gota de miel",
+        "Evita fermentaciones en mieles claras como azahar o romero",
+        "Cuerpo metálico resistente para llevar al apiario"
+      ],
+      "cons": [
+        "Necesita calibración ocasional con aceite de dioptría o bloque de referencia",
+        "Mieles ya cristalizadas deben licuarse suavemente antes de medir"
+      ],
+      "analysis": "Cada floración presenta un contenido de humedad distinto al extraer: las mieles de primavera como el azahar suelen tener mayor humedad que los mielatos de verano. Contar con un refractómetro VEVOR con compensación térmica (ATC) permite comprobar que cada lote está por debajo del 18 % de agua antes de envasar, protegiendo las propiedades enzimáticas de la miel cruda.",
+      "queryES": "refractometro miel humedad atc brix vevor",
+      "queryUS": "VEVOR honey refractometer ATC moisture"
+    },
+    {
+      "name": "Lote Tarros de Cristal Hexagonales 500 g con Tapa Twist-Off",
+      "badge": "Presentación Gourmet",
+      "bestFor": "Diferenciar cosechas monoflorales en venta directa y ferias",
+      "priceRange": "22 – 35 € / USD (pack 24 uds)",
+      "keySpecs": [
+        "Vidrio transparente de alta claridad óptica",
+        "Tapa metálica hermética Twist-Off libre de BPA",
+        "Capacidad 380 ml (equivale a 500 g de miel)"
+      ],
+      "pros": [
+        "Realza el contraste de color entre mieles claras y oscuras",
+        "Cierre hermético que frena la absorción de humedad ambiental",
+        "Superficie lisa ideal para etiquetado de origen floral"
+      ],
+      "cons": [
+        "Las esquinas hexagonales dificultan algo apurar el fondo con cuchara",
+        "Mayor fragilidad en envíos postales sin buen embalaje"
+      ],
+      "analysis": "Cuando ofreces varias cosechas en un mismo puesto —por ejemplo romero claro junto a encina casi negra—, el vidrio hexagonal transparente actúa como el mejor escaparate visual. Su cierre Twist-Off mantiene aislada la miel de olores externos y humedad, conservando intactos los aromas volátiles de cada floración.",
+      "queryES": "tarros cristal hexagonales miel 500g tapa twist off",
+      "queryUS": "hexagon glass honey jars 12 oz 16 oz lids"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cristalizan-diferente",
+      "heading": "La química detrás del color, el sabor y la cristalización",
+      "level": 2,
+      "paragraphs": [
+        "Una duda constante entre consumidores es por qué una miel se vuelve sólida en pocas semanas y otra permanece líquida todo el año. La respuesta no tiene relación con añadidos de azúcar, sino con el equilibrio natural entre glucosa y fructosa del néctar recolectado. La glucosa es menos soluble en agua y tiende a precipitar formando cristales; la fructosa, en cambio, retiene mejor el estado líquido.",
+        "El color también guarda relación directa con la composición mineral. Las mieles claras (escala Pfund baja, como romero o azahar) suelen ser suaves, florales y bajas en minerales, mientras que las mieles oscuras (castaño, encina o aguacate) concentran hasta cinco veces más potasio, hierro, manganeso y polifenoles antioxidantes."
+      ],
+      "bullets": [
+        "Mieles de primavera (romero, azahar): aromas delicados, tono ámbar muy claro.",
+        "Mieles de verano (tomillo, lavanda, eucalipto): notas intensas, balsámicas o herbales.",
+        "Mielatos y bosques (encina, roble, ulmo, aguacate): sabores tostados, poco dulces y gran riqueza mineral."
+      ]
+    },
+    {
+      "id": "tabla-maestra-mieles-espana-latinoamerica",
+      "heading": "Tabla maestra de 10 mieles emblemáticas de España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la península ibérica como los distintos pisos térmicos de Latinoamérica producen mieles monoflorales con perfiles sensoriales inconfundibles. Conocer estas características te ayuda a etiquetar con rigor, orientar al cliente y ajustar la temperatura de almacenamiento en tu sala de extracción."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de miel",
+          "Color (Pfund)",
+          "Perfil aromático y sabor",
+          "Velocidad de cristalización"
+        ],
+        "rows": [
+          [
+            "Romero",
+            "Ámbar muy claro / Blanco",
+            "Suave, floral, ligeramente alcanforado",
+            "Rápida, cristal fino y cremoso"
+          ],
+          [
+            "Azahar (Cítricos)",
+            "Ámbar extra claro",
+            "Fresco, cítrico, notas de antranilato de metilo",
+            "Media, grano fino a medio"
+          ],
+          [
+            "Lavanda / Cantueso",
+            "Ámbar claro",
+            "Aromático, floral persistente, toque ácido",
+            "Media-rápida, textura cremosa"
+          ],
+          [
+            "Eucalipto",
+            "Ámbar medio",
+            "Balsámico, amaderado, notas de madera húmeda",
+            "Rápida, cristal compacto"
+          ],
+          [
+            "Tomillo",
+            "Ámbar rojizo",
+            "Intenso, herbal, persistente en garganta",
+            "Media, grano medio"
+          ],
+          [
+            "Castaño",
+            "Ámbar oscuro",
+            "Leñoso, tánico, ligeramente amargo al final",
+            "Muy lenta (meses o más de 1 año)"
+          ],
+          [
+            "Encina / Mielato",
+            "Ámbar muy oscuro / Negro",
+            "Malteado, regaliz, poco dulce, muy mineral",
+            "Lenta o casi nula"
+          ],
+          [
+            "Ulmo (Chile)",
+            "Blanco marfil / Ámbar claro",
+            "Vainilla, floral intenso, anisado",
+            "Rápida, cristal muy fino y untuoso"
+          ],
+          [
+            "Aguacate (México/Andes)",
+            "Ámbar muy oscuro",
+            "Melaza, cacao, notas tostadas profundas",
+            "Lenta, rica en fructosa"
+          ],
+          [
+            "Multifloral (Milflores)",
+            "Variable (claro a oscuro)",
+            "Complejo, cambia según zona y estación",
+            "Variable según flora dominante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "miel-de-flores-vs-mielato",
+      "heading": "Diferencias clave entre miel de néctar y mielato de bosque",
+      "level": 2,
+      "paragraphs": [
+        "No toda la miel procede del néctar de las flores. Las mieles de encina, roble o abeto son en realidad mielatos: las abejas recolectan las secreciones azucaradas que producen las bellotas, hojas o áfidos (pulgones) sobre la savia de los árboles durante el final del verano, cuando ya casi no quedan flores en el monte.",
+        "Frente a las mieles florales, el mielato presenta una conductividad eléctrica superior a 0,8 mS/cm, un pH menos ácido (entre 4,5 y 5,5) y un contenido muy elevado en trisacáridos como la melezitosa. Por eso resulta menos empalagosa al paladar y muy valorada en mercados centroeuropeos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si quieres demostrar que una miel es realmente monofloral ante clientes exigentes o tiendas gourmet, realiza un análisis polínico (melisopalinología) de un lote representativo de cada cosecha."
+      }
+    },
+    {
+      "id": "como-conservar-propiedades-envasado",
+      "heading": "Temperatura y luz: cómo proteger la actividad enzimática",
+      "level": 2,
+      "paragraphs": [
+        "La miel cruda mantiene sus enzimas (diastasa, invertasa, glucosa oxidasa) intactas siempre que no supere los 35 °C – 40 °C durante el filtrado o envasado. Calentar miel cristalizada a más de 50 °C para volverla líquida dispara el HMF (hidroximetilfurfural), oscurece su tono y destruye los aromas delicados de mieles como el azahar o el ulmo.",
+        "Almacena los bidones y tarros en un lugar fresco (entre 14 °C y 20 °C), seco y protegido de la luz solar directa. Curiosamente, la cristalización se acelera justo alrededor de los 14 °C; si deseas conservar una miel líquida algo más de tiempo sin dañarla, mantenla cerca de los 22 °C en despensa."
+      ]
+    },
+    {
+      "id": "educar-al-consumidor-sobre-cristalizacion",
+      "heading": "Cómo explicar la cristalización en tus etiquetas y ferias",
+      "level": 2,
+      "paragraphs": [
+        "Incluir una breve frase en la contraetiqueta explicando que la cristalización es garantía de miel pura y no sometida a pasteurización evita devoluciones y genera confianza inmediata. Muchos apicultores incluso baten suavemente mieles de cristalización rápida como el romero o el ulmo para venderlas como miel crema, obteniendo un producto untuoso con mayor valor añadido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico para clasificar y envasar por floración",
+    "paragraphs": [
+      "Separar las alzas por floración requiere extraer antes de que empiece la siguiente floración principal y comprobar la humedad con un refractómetro ATC. Envasar por debajo del 17,5 % – 18 % de humedad asegura estabilidad durante años.",
+      "Elige tarros de vidrio transparentes con boca ancha para mieles de cristalización rápida como romero o ulmo, facilitando así que el cliente pueda cogerla con cuchara cuando solidifique."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi miel de romero ha tardado un año en cristalizar si debería ser rápida?",
+      "answer": "Probablemente no era romero puro, sino una mezcla con néctar de otras plantas tardías ricas en fructosa o algo de mielato. La presencia de pequeñas proporciones de otras floraciones altera la relación glucosa/fructosa y retrasa la cristalización."
+    },
+    {
+      "question": "¿La miel oscura es más saludable que la miel clara?",
+      "answer": "Las mieles oscuras (encina, castaño, aguacate) contienen mayor concentración de minerales y compuestos antioxidantes fenólicos, mientras que las claras (romero, azahar) destacan por su suavidad digestiva y aromas florales. Ambas son excelentes en crudo."
+    },
+    {
+      "question": "¿Cómo se devuelve a estado líquido una miel cristalizada sin dañarla?",
+      "answer": "Introduce el tarro de cristal al baño María manteniendo el agua por debajo de 40 °C (tibia al tacto, nunca hirviendo) y remueve despacio. Evita el microondas, ya que genera puntos de calor extremo que destruyen las enzimas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad",
+    "como-reducir-humedad-miel-antes-extraer",
+    "analisis-polinico-laboratorio-miel-cuando-hacerlo"
+  ]
+}

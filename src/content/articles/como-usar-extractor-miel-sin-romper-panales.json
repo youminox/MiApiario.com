@@ -1,0 +1,191 @@
+{
+  "id": 37,
+  "slug": "como-usar-extractor-miel-sin-romper-panales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Cómo Centrifugar Miel en Extractor sin Romper los Panales",
+  "metaDescription": "Secuencia exacta de equilibrado de pesos, primera vuelta suave al 30 %, volteo tangencial y centrifugado final sin dañar cera nueva.",
+  "primaryKeyword": "como usar extractor de miel sin romper panales",
+  "secondaryKeywords": [
+    "como usar extractor de miel sin romper panales guia",
+    "como usar extractor de miel sin romper panales paso a paso",
+    "como usar extractor de miel sin romper panales consejos",
+    "apicultura como usar extractor"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como usar extractor de miel sin romper panales con datos reales.",
+  "amazonBrandsModels": [
+    "VEVOR 4/8 Electric",
+    "VIVO BEE-V004E"
+  ],
+  "apiarySpecBadge": {
+    "category": "Extracción de Miel",
+    "compatibility": "Extractores tangenciales y radiales (manuales o eléctricos)",
+    "materialGrade": "Cuba en acero inoxidable con regulador de velocidad",
+    "idealScale": "Apiarios de 2 a 40 colmenas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1336,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para centrifugar miel sin romper los panales en un extractor tangencial, equilibra siempre cuadros de peso similar en posiciones opuestas, empieza girando muy despacio (25-30 % de velocidad) durante 1 o 2 minutos para extraer solo la mitad de la primera cara, voltea todos los cuadros y vacía por completo la segunda cara subiendo la velocidad progresivamente, y vuelve a girar la primera cara al final.",
+  "products": [
+    {
+      "name": "VEVOR 4/8 Electric",
+      "badge": "Mejor Control de Giro",
+      "bestFor": "Evitar roturas gracias al variador electrónico progresivo",
+      "priceRange": "240 – 310 € / USD",
+      "keySpecs": [
+        "Capacidad para 4 cuadros profundos u 8 cuadros medios",
+        "Motor eléctrico de 140 W con control de velocidad continuo",
+        "Cuba de acero inoxidable con patas atornillables al suelo"
+      ],
+      "pros": [
+        "Arranque suave que no da tirones bruscos a la cera virgen",
+        "Patas regulables que reducen vibraciones al centrifugar",
+        "Tapa transparente para vigilar la salida de miel sin parar"
+      ],
+      "cons": [
+        "El ajuste entre cestas requiere emparejar bien los pesos",
+        "Grifo inferior algo alto respecto al fondo (requiere inclinar al final)"
+      ],
+      "analysis": "La gran ventaja de un extractor eléctrico con potenciómetro gradual como el VEVOR 4/8 Electric frente a una manivela manual es que te permite mantener una velocidad baja constante durante el primer vaciado parcial. Con la manivela es muy fácil emocionarse y acelerar demasiado pronto, estampando el panal lleno contra la rejilla por el peso de la cara trasera.",
+      "queryES": "extractor miel electrico vevor 4 8 cuadros acero",
+      "queryUS": "VEVOR 4/8 Frame Electric Honey Extractor"
+    },
+    {
+      "name": "VIVO BEE-V004E",
+      "badge": "Compacto Fiable",
+      "bestFor": "Apiarios pequeños de 2 a 10 colmenas con cuadros Langstroth",
+      "priceRange": "210 – 270 € / USD",
+      "keySpecs": [
+        "Cesta tangencial de 4 cuadros estándar o profundos",
+        "Motor superior con interruptor y dial de velocidad",
+        "Rejilla interna de acero con buena superficie de apoyo"
+      ],
+      "pros": [
+        "Malla de apoyo bien tramada que sujeta panales tiernos",
+        "Fácil desmontaje del eje para limpieza post-cosecha",
+        "Ocupa poco espacio de almacenamiento en trastero"
+      ],
+      "cons": [
+        "Requiere voltear manualmente los 4 cuadros dos veces por tanda",
+        "Vibrará si se cargan cuadros muy descompensados"
+      ],
+      "analysis": "El VIVO BEE-V004E cuenta con una jaula interior de varillas relativamente juntas que ofrece un respaldo uniforme al panal cuando la fuerza centrífuga empuja la cera hacia fuera. Eso reduce el típico hundimiento o corte en cuadrícula que producen los extractores baratos con alambres demasiado separados.",
+      "queryES": "extractor miel electrico 4 cuadros acero inoxidable",
+      "queryUS": "VIVO BEE-V004E Electric 4 Frame Honey Extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rompen-panales-extractor",
+      "heading": "Por qué estallan los panales dentro del extractor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un panal recién desoperculado entra en el extractor, pesa entre 2 y 3,5 kilos debido a la miel almacenada en ambas caras. Si sometes ese cuadro a una fuerza centrífuga alta desde el primer segundo en un extractor tangencial, la miel de la cara interior (la que mira hacia el eje) empuja con toda su masa contra el tabique central de cera intentando salir hacia fuera, aplastando la cera contra la rejilla y desgarrando el panal desde los alambres.",
+        "El riesgo se multiplica en cuadros de cera nueva construida esa misma primavera (cera virgen sin refuerzo de capullos de cría) o cuando la sala de extracción supera los 30-32 °C, temperatura a la que la cera de abejas se ablanda notablemente."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si vas a centrifugar panales muy tiernos o sin alambrar, trabaja a primera hora de la mañana cuando la sala esté fresca (22-25 °C) y no dejes los cuadros al sol en el remolque antes de desopercular."
+      }
+    },
+    {
+      "id": "equilibrado-pesos-evitar-vibraciones",
+      "heading": "Paso 1: equilibrado de pesos y colocación de los cuadros",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar la tapa y encender el motor, agrupa tus cuadros desoperculados por peso similar a simple tacto. En un extractor de 4 cuadros tangenciales, coloca dos cuadros pesados enfrentados en las posiciones 1 y 3, y dos cuadros más ligeros (o vacíos/de reserva) en las posiciones 2 y 4. Si solo tienes 2 cuadros para terminar una tanda, colócalos siempre en lados opuestos, nunca contiguos.",
+        "Un extractor desequilibrado empieza a caminar por el suelo de la cocina o del local, golpea las paredes de la cuba y somete los panales a sacudidas laterales que parten los cabezales o arrancan la cera de los laterales de madera. Si es posible, ancla las patas del extractor al suelo o coloca alfombrillas de goma antideslizantes debajo."
+      ],
+      "bullets": [
+        "En extractores tangenciales, orienta el cabezal del cuadro en el sentido de giro o según indique el diseño de la cesta.",
+        "En extractores radiales, el cabezal grueso del marco debe mirar siempre hacia la pared exterior de la cuba.",
+        "Comprueba que no quedan trozos duros de opérculo pegados a los bordes que desequilibren la rotación."
+      ]
+    },
+    {
+      "id": "secuencia-tres-tiempos-tangencial",
+      "heading": "Paso 2: la secuencia exacta en 3 tiempos para extractores tangenciales",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro del centrifugado tangencial es el vaciado en tres fases. En la Fase 1, gira a velocidad muy lenta (alrededor del 25-30 % de potencia) durante 60 a 90 segundos. El objetivo aquí NO es vaciar la cara externa por completo, sino extraer aproximadamente el 50-60 % de su peso para aliviar la carga sobre el tabique central.",
+        "En la Fase 2, detén el extractor, da la vuelta a todos los cuadros y gira primero al 30 % durante un minuto, subiendo después al 70-85 % durante 2 o 3 minutos hasta vaciar por completo esa segunda cara. Ahora que el otro lado ya está ligero, pasa a la Fase 3: voltea de nuevo los cuadros y gira la primera cara al 80-90 % durante 2 minutos para terminar de escurrirla sin riesgo alguno de rotura."
+      ],
+      "table": {
+        "headers": [
+          "Fase del ciclo",
+          "Cara hacia el exterior",
+          "Velocidad recomendada",
+          "Duración aproximada"
+        ],
+        "rows": [
+          [
+            "1. Alivio inicial",
+            "Cara A (llena al 100 %)",
+            "25 - 30 % (suave)",
+            "1 - 1,5 minutos"
+          ],
+          [
+            "2. Vaciado completo B",
+            "Cara B (llena, Cara A al 50 %)",
+            "30 % (1 min) -> 80 % (2 min)",
+            "3 minutos"
+          ],
+          [
+            "3. Remate final A",
+            "Cara A (50 % restante)",
+            "80 - 90 % (alta)",
+            "2 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-extractor-radial-vs-tangencial",
+      "heading": "Cómo cambia la técnica en un extractor radial",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un extractor radial (donde los cuadros se colocan como los radios de una bicicleta con el cabezal hacia fuera), no necesitas dar la vuelta a los marcos porque ambas caras se vacían simultáneamente aprovechando la inclinación natural hacia arriba de las celdillas del panal.",
+        "Sin embargo, el arranque progresivo sigue siendo obligatorio. Empieza muy despacio durante los primeros 3 minutos para que la miel fluya poco a poco sin doblar los panales por turbulencia de aire, y ve aumentando la velocidad en tres escalones hasta alcanzar el máximo durante los últimos 4 o 5 minutos."
+      ]
+    },
+    {
+      "id": "que-hacer-si-un-panal-se-parte-o-despega",
+      "heading": "Qué hacer si un panal se despega o no sale la miel",
+      "level": 2,
+      "paragraphs": [
+        "Si a pesar de las precauciones un panal tierno se abomba o se desprende de un lado, para de inmediato el motor. Si la cera solo se ha agrietado pero sigue entera, coloca el cuadro con cuidado en el alza para que las abejas lo reparen y suelden en 48 horas cuando devuelvas los cuadros limpios al colmenar. Si se ha desmenuzado por completo, recógelo en el cubo de desoperculado para prensar o escurrir esa miel aparte y funde la cera.",
+        "Por último, recuerda mantener abierto el grifo inferior del extractor sobre el colador doble durante todo el proceso: si el nivel de miel dentro de la cuba sube hasta tocar la parte baja de la cesta giratoria, frenará el giro y salpicará toda la sala."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que queden unas gotas de miel brillante en el fondo de las celdas?",
+      "answer": "Sí, es completamente normal. El extractor recupera alrededor del 95-98 % de la miel, dejando una fina película brillante en el fondo de los alvéolos. Al devolver esas alzas vacías a las colmenas al atardecer, las abejas las limpian y secan en menos de 48 horas."
+    },
+    {
+      "question": "¿Puedo centrifugar cuadros con miel de brezo en un extractor normal?",
+      "answer": "La miel de brezo auténtica (Calluna vulgaris) es tixotrópica y gelatinosa, por lo que no sale con un centrifugado normal sin romper antes el gel con un punzón aflojador de brezo o utilizando prensas de miel."
+    },
+    {
+      "question": "¿A cuántas revoluciones por minuto debe girar un extractor?",
+      "answer": "Un extractor tangencial suele trabajar bien entre 150 y 300 rpm en su fase final (empezando por debajo de 100 rpm), mientras que un extractor radial necesita alcanzar entre 300 y 400 rpm al final del ciclo para vaciar la parte más cercana al eje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "como-desopercular-panales-miel-limpiamente",
+    "cuando-cosechar-miel-regla-80-operculo"
+  ]
+}

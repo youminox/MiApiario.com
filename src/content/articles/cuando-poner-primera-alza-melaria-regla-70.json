@@ -1,0 +1,187 @@
+{
+  "id": 71,
+  "slug": "cuando-poner-primera-alza-melaria-regla-70",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cuándo Poner la Primera Alza Melaria: La Regla del 70 %",
+  "metaDescription": "Aprende a identificar el momento exacto de colocar el alza para maximizar la cosecha sin enfriar la cámara de cría ni provocar enjambrazón.",
+  "primaryKeyword": "cuando poner primera alza melaria colmena",
+  "secondaryKeywords": [
+    "cuando poner primera alza melaria colmena guia",
+    "cuando poner primera alza melaria colmena paso a paso",
+    "cuando poner primera alza melaria colmena consejos",
+    "apicultura cuando poner primera"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cuando poner primera alza melaria colmena con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Medium Super",
+    "Mann Lake Queen Excluder"
+  ],
+  "apiarySpecBadge": {
+    "category": "Manejo Primaveral de Colmenas",
+    "compatibility": "Colmenas Langstroth y Dadant de 8 y 10 cuadros",
+    "materialGrade": "Criterio de ocupación: 70–80 % de cuadros cubiertos",
+    "idealScale": "Todo tipo de apiarios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes colocar la primera alza melaria cuando la colonia cubra y tenga trabajados al menos entre el 70 % y el 80 % de los cuadros de la cámara de cría superior (es decir, 7 u 8 cuadros en una colmena de 10, o 6 cuadros en una de 8) y coincida con el inicio de una floración activa o blanqueo de cera nueva en los cabezales.",
+  "products": [
+    {
+      "name": "BeeCastle Medium Super",
+      "badge": "Alza Lista para Usar",
+      "bestFor": "Colocar el primer piso melario sin esperas de pintura",
+      "priceRange": "45 – 65 € / USD",
+      "keySpecs": [
+        "Caja mediana Langstroth de 10 cuadros sumergida en cera",
+        "Incluye 10 cuadros medianos con láminas enceradas",
+        "Peso ligero para inspecciones frecuentes"
+      ],
+      "pros": [
+        "Lista para instalar en el momento que se cumple la regla del 70 %",
+        "Excelente estanqueidad en juntas exteriores"
+      ],
+      "cons": [
+        "Si lleva láminas nuevas, conviene incentivar la subida con algún cuadro estirado"
+      ],
+      "analysis": "Contar con un alza mediana pretratada como la BeeCastle Medium Super preparada en el almacén permite reaccionar en el día exacto en que ves el blanqueo de cera sobre los cabezales.",
+      "queryES": "alza melaria mediana langstroth 10 cuadros",
+      "queryUS": "BeeCastle Medium Honey Super 10 Frame"
+    },
+    {
+      "name": "Mann Lake Queen Excluder",
+      "badge": "Separador Recomendado",
+      "bestFor": "Mantener la cámara de cría separada de la miel limpia sin dañar alas",
+      "priceRange": "15 – 25 € / USD",
+      "keySpecs": [
+        "Rejilla metálica de varillas soldadas con marco de madera o metal",
+        "Paso calibrado exacto para obreras pero infranqueable para la reina",
+        "Superficie lisa que reduce el desgaste alar"
+      ],
+      "pros": [
+        "No se deforma con el calor estival como los excluidores plásticos",
+        "Facilita enormemente el paso hacia el alza superior"
+      ],
+      "cons": [
+        "Las abejas pueden tardar unos días más en subir si solo hay láminas sin estirar arriba"
+      ],
+      "analysis": "Un excluidor metálico de varillas redondeadas como el de Mann Lake evita que la reina suba a poner huevos en el alza melaria, manteniendo tus panales de cosecha libres de cría.",
+      "queryES": "excluidor de reinas metalico langstroth 10 cuadros",
+      "queryUS": "Mann Lake Metal Queen Excluder 10 Frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-regla-del-70-por-ciento",
+      "heading": "En qué consiste exactamente la regla del 70 % al 80 %",
+      "level": 2,
+      "paragraphs": [
+        "Poner el alza melaria es una decisión de equilibrio térmico y espacial. En primavera, una colmena está expandiendo su nido de cría a toda velocidad y necesita mantener los panales con huevos y larvas a unos estables 34,5 °C. La regla del 70 % indica que no debemos ampliar el volumen vertical hasta que las abejas ocupen físicamente 7 u 8 de los 10 cuadros de la cámara superior (o 6 de 8 en colmenas de 8 cuadros).",
+        "Cuando abres la entretapa y observas abejas cubriendo por completo los 7 cuadros centrales y empezando a trabajar en los laterales exteriores, la población tiene suficiente masa térmica para calentar un piso extra sin enfriar la cría durante las noches frescas de abril o mayo."
+      ],
+      "table": {
+        "headers": [
+          "Formato de colmena",
+          "Cuadros mínimos ocupados",
+          "Señal visual adicional",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Langstroth 10 cuadros",
+            "7 – 8 cuadros cubiertos",
+            "Blanqueo de cera en cabezales",
+            "Colocar primera alza melaria"
+          ],
+          [
+            "Langstroth 8 cuadros",
+            "6 cuadros cubiertos",
+            "Néctar fresco en cuadros exteriores",
+            "Colocar primera alza melaria"
+          ],
+          [
+            "Cualquier formato (< 50 %)",
+            "4 – 5 cuadros cubiertos",
+            "Sin entrada fuerte de néctar",
+            "Esperar; no ampliar todavía"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-visuales-que-confirman-el-momento",
+      "heading": "Tres señales infalibles en el colmenar además del conteo de cuadros",
+      "level": 2,
+      "paragraphs": [
+        "El conteo de cuadros ocupados debe ir acompañado de la lectura del campo. La señal física más clara dentro de la colmena es el 'blanqueo de cera': las abejas empiezan a añadir cera nueva muy blanca sobre los bordes superiores de los cuadros de cría porque ya no les cabe el néctar nuevo abajo.",
+        "En paralelo, al inclinar ligeramente un cuadro de cría verás gotas brillantes de néctar recién traído formando un arco sobre las celdas de cría operculada, y en el exterior notarás un tráfico intenso de pecoreadoras regresando con las patas cargadas de polen desde primera hora de la mañana."
+      ],
+      "bullets": [
+        "Cera blanca recién secretada en la parte alta de los cuadros.",
+        "Arco de néctar fresco brillante rodeando la zona de cría.",
+        "Floración principal de la zona recién iniciada (almendro tardío, romero, azahar, pradera)."
+      ]
+    },
+    {
+      "id": "riesgos-de-ponerla-demasiado-pronto-o-tarde",
+      "heading": "Qué ocurre si te adelantas o si llegas tarde",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas el alza cuando la colonia solo ocupa 4 o 5 cuadros y llegan tres días de lluvia fría, el aire caliente de la cámara de cría sube hacia el alza vacía (el llamado efecto chimenea). Las obreras tienen que abandonar los cuadros laterales para apretarse sobre la cría central, frenando la puesta de la reina e incluso provocando cría enfriada o ascosferosis (pollo escayolado).",
+        "Por el contrario, si esperas a que los 10 cuadros estén bloqueados de miel y polen hasta los bordes, la reina se queda sin celdas donde poner. En cuestión de días, las obreras construyen realeras en la parte baja de los panales y pierdes la mitad de la colonia en un enjambre justo antes de la cosecha."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si tu primera alza lleva solo láminas nuevas sin estirar y colocas un excluidor de reinas metálico, a veces las abejas dudan en subir. Para evitarlo, coloca el alza sin excluidor durante 5 días hasta que empiecen a estirar las celdas centrales, y después inserta el excluidor (comprobando antes que la reina esté abajo)."
+      }
+    },
+    {
+      "id": "como-incentivar-la-subida-al-alza",
+      "heading": "Trucos para que acepten el primer alza sin bloquear la cría",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el alza melaria cuenta con panales ya estirados de la temporada anterior, las abejas suben a ocuparla en cuestión de horas. Si partes de cero con láminas plásticas o de cera estampada, rocía ligeramente las láminas con un poco de agua azucarada o coloca en el centro del alza un cuadro con algo de miel operculada si dispones de él.",
+        "Evita alimentar con jarabe de azúcar mientras tengas puesta el alza melaria, ya que las abejas subirán el jarabe y lo almacenarán junto a la miel floral, adulterando el producto final."
+      ]
+    },
+    {
+      "id": "cuando-no-poner-alza-el-primer-ano",
+      "heading": "Excepción importante en núcleos recién instalados",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de instalar un núcleo de 5 cuadros en primavera, tu prioridad absoluta no es cosechar miel en dos meses, sino lograr que esa colonia llene por completo su cámara de cría de 10 cuadros y acumule reservas para sobrevivir al invierno.",
+        "En la mayoría de zonas, un núcleo nuevo tardará entre 6 y 10 semanas en cumplir la regla del 70 %. Solo si la floración estival sigue muy fuerte cuando alcance los 8 cuadros estirados tendrá sentido añadir un alza mediana encima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo usar excluidor de reinas desde el primer día que pongo el alza?",
+      "answer": "Si el alza tiene cera ya estirada, puedes poner el excluidor desde el primer día sin problema. Si lleva láminas vírgenes sin estirar, es más eficaz dejarla 4 o 5 días sin excluidor para que suban rápido y luego colocarlo."
+    },
+    {
+      "question": "¿Qué hago si llega una ola de frío justo después de haber puesto el alza?",
+      "answer": "Reduce temporalmente la abertura de la piquera a unos 4-5 cm para ayudar a conservar el calor interno. Si la colonia ya cumplía la regla del 70 %, gestionará bien el espacio extra."
+    },
+    {
+      "question": "¿Cuántos cuadros van dentro de un alza melaria de 10 cuadros?",
+      "answer": "Al principio coloca los 10 cuadros completos para que los estiren rectos. Si ya están estirados, muchos apicultores dejan solo 9 cuadros espaciados de forma uniforme para que las abejas alarguen las celdas y sea más fácil desopercular."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "como-proteger-pintar-colmenas-madera-sin-toxicos",
+    "cuantas-alzas-necesita-una-colmena-miel"
+  ]
+}

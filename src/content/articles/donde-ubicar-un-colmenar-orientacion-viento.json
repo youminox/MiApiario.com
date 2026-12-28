@@ -1,0 +1,200 @@
+{
+  "id": 41,
+  "slug": "donde-ubicar-un-colmenar-orientacion-viento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Dónde Ubicar un Colmenar: Orientación, Sol, Agua y Viento",
+  "metaDescription": "Criterios exactos de insolación matinal, protección frente a vientos dominantes, acceso rodado y fuentes de agua para elegir asentamiento.",
+  "primaryKeyword": "donde ubicar un colmenar orientacion sol viento",
+  "secondaryKeywords": [
+    "donde ubicar un colmenar orientacion sol viento guia",
+    "donde ubicar un colmenar orientacion sol viento paso a paso",
+    "donde ubicar un colmenar orientacion sol viento consejos",
+    "apicultura donde ubicar un"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver donde ubicar un colmenar orientacion sol viento con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Hive Stand",
+    "Hoover Hives HH10-2D1M"
+  ],
+  "apiarySpecBadge": {
+    "category": "Instalación de Apiario",
+    "compatibility": "Todo tipo de colmenas",
+    "materialGrade": "Guía de asentamiento",
+    "idealScale": "Colmenar fijo o trashumante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El asentamiento ideal para un colmenar orienta las piqueras al sureste o sur (noreste en el hemisferio sur) para captar el primer sol de la mañana y activar el pecoreo temprano, cuenta con un cortavientos natural al norte o noroeste, ofrece sombra ligera en las horas centrales de verano, dispone de agua limpia a menos de 200 metros y respeta las distancias legales a caminos y viviendas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "BeeCastle Soporte Elevador Metálico para Colmena",
+      "badge": "Aislamiento de Humedad",
+      "bestFor": "Elevar cajas sobre suelo húmedo y frenar hormigas",
+      "priceRange": "45 – 70 € / USD",
+      "keySpecs": [
+        "Acero galvanizado regulable para colmenas de 8 y 10 cuadros",
+        "Altura de 35 a 45 cm sobre el terreno",
+        "Patas compatibles con cazoletas de aceite antihormigas"
+      ],
+      "pros": [
+        "Evita pudrición de fondos sanitarios por humedad del suelo",
+        "Protege la piquera frente a sapos, erizos y ratones",
+        "Mejora la ergonomía lumbar al revisar alzas"
+      ],
+      "cons": [
+        "Requiere nivelar bien el apoyo en terrenos en pendiente",
+        "Cada colmena necesita su base o un banco corrido"
+      ],
+      "analysis": "Incluso en el mejor asentamiento, apoyar la colmena directamente sobre la tierra acorta la vida útil de la madera y dispara la humedad interna en invierno. El soporte elevado BeeCastle despega la piquera del rocío matinal, mejora la ventilación del fondo sanitario y dificulta el acceso de depredadores terrestres sin necesidad de construir bancadas de hormigón.",
+      "queryES": "BeeCastle soporte metalico colmena langstroth",
+      "queryUS": "BeeCastle metal beehive stand"
+    },
+    {
+      "name": "Hoover Hives HH10-2D1M Colmena Langstroth Encerada",
+      "badge": "Resistencia Exterior",
+      "bestFor": "Asentamientos expuestos a lluvia y cambios térmicos",
+      "priceRange": "180 – 240 € / USD",
+      "keySpecs": [
+        "Madera de abeto inmersa en cera de abeja caliente",
+        "Incluye 2 cámaras profundas, 1 alza media y 30 cuadros",
+        "Techo telescópico metálico resistente a intemperie"
+      ],
+      "pros": [
+        "No requiere pintado inmediato al llegar al colmenar",
+        "Juntas cola de milano estables frente a humedad ambiental",
+        "Lista para instalar núcleos o enjambres tras el montaje"
+      ],
+      "cons": [
+        "Peso elevado al manipular cajas profundas llenas",
+        "Conviene añadir correa de trinquete en zonas de viento fuerte"
+      ],
+      "analysis": "Si tu colmenar está en una ladera húmeda o expuesta a lluvias frecuentes, el acabado encerado en caliente de la Hoover Hives HH10-2D1M repele el agua mejor que una pintura acrílica convencional y evita que las esquinas se abran por dilatación. Es una opción sólida para quien busca durabilidad en campo desde el primer día.",
+      "queryES": "Hoover Hives colmena langstroth encerada 10 cuadros",
+      "queryUS": "Hoover Hives HH10 2D1M Langstroth beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orientacion-solar-y-microclima",
+      "heading": "Orientación de las piqueras: sol temprano y alivio en horas punta",
+      "level": 2,
+      "paragraphs": [
+        "Las abejas ajustan su reloj de salida a la temperatura y luminosidad que inciden directamente en la piquera. En el hemisferio norte, orientar las colmenas hacia el sureste o sur logra que los primeros rayos de sol calienten la entrada al amanecer, adelantando entre 30 y 60 minutos el inicio del pecoreo frente a colmenas orientadas al norte o en umbría cerrada. En el hemisferio sur, la orientación equivalente es noreste o norte.",
+        "Sin embargo, exponer la colmena al sol pleno de julio o agosto a las cuatro de la tarde en climas cálidos obliga a cientos de obreras a abandonar el campo para ventilar y acarrear agua, frenando la entrada de néctar y elevando el riesgo de derretimiento de panales. Lo óptimo es situar las cajas bajo árboles caducifolios —como nogales, robles o almendros— que dejan pasar el sol de invierno y filtran la radiación estival."
+      ],
+      "table": {
+        "headers": [
+          "Factor del terreno",
+          "Condición óptima",
+          "Error frecuente",
+          "Consecuencia en la colonia"
+        ],
+        "rows": [
+          [
+            "Orientación (Hemisferio Norte)",
+            "Sureste / Sur",
+            "Norte o umbría cerrada",
+            "Arranque tardío y mayor humedad"
+          ],
+          [
+            "Viento dominante",
+            "Seto o muro al N / NO",
+            "Piqueras de cara al viento",
+            "Enfriamiento de cría y defensividad"
+          ],
+          [
+            "Drenaje del suelo",
+            "Ligera pendiente seca",
+            "Vaguada o fondo de valle",
+            "Nieblas frías y ascosferosis"
+          ],
+          [
+            "Agua disponible",
+            "A 50 – 200 metros",
+            "Sin fuente en 1 km",
+            "Pérdida de pecoreadoras de néctar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-contra-el-viento",
+      "heading": "Cómo proteger el colmenar del viento sin crear bolsas de aire frío",
+      "level": 2,
+      "paragraphs": [
+        "El viento frío que golpea frontalmente las piqueras dificulta el aterrizaje de las pecoreadoras cargadas de polen, enfría los cuadros periféricos de cría e irrita el carácter de la colonia durante las inspecciones. Un cortavientos natural —un seto vivo de arbustos densos, una pared de piedra seca o un talud del terreno— detrás de las colmenas desvía las rachas por encima de los techos.",
+        "Evita, eso sí, encerrar el apiario en un hoyo sin salida de aire o entre cuatro muros altos. El aire frío y húmedo pesa más y se estanca en las hondonadas nocturnas, creando escarchas tardías y un ambiente propicio para hongos como el pollo escayolado (Ascosphaera apis). Una ligera pendiente orientada al mediodía permite que el aire frío drene hacia abajo."
+      ]
+    },
+    {
+      "id": "agua-limpia-y-radio-de-pecoreo",
+      "heading": "Agua cercana y flora melífera en un radio de tres kilómetros",
+      "level": 2,
+      "paragraphs": [
+        "Una colonia fuerte consume entre 1 y 2 litros de agua al día en primavera y verano para diluir alimento larval y refrigerar la cámara mediante evaporación. Si no dispones de un arroyo somero, acequia o bebedero con piedras flotantes y corchos para evitar ahogamientos a menos de 200 metros, las abejas terminarán acudiendo a piscinas vecinas o abrevaderos de ganado, generando conflictos evitables.",
+        "Respecto al pasto apícola, aunque las obreras pueden volar hasta 5 km en casos de necesidad, su radio rentable de pecoreo se concentra en los primeros 1,5 a 2,5 km alrededor del colmenar. Evalúa que exista sucesión floral escalonada: polen temprano (almendro, sauce, jara) para levantar población y floración principal densa (romero, espliego, eucalipto, frutales o praderas) para llenar alzas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Instala los bebederos con flotadores de madera o grava dos semanas antes de llevar las colmenas y añade una pizca de sal marina al inicio; las exploradoras memorizarán esa fuente segura desde el primer vuelo de orientación."
+      }
+    },
+    {
+      "id": "acceso-rodado-y-seguridad-en-campo",
+      "heading": "Acceso para vehículo, suelo firme y disposición de las cajas",
+      "level": 2,
+      "paragraphs": [
+        "Transportar alzas de 15 a 20 kg a pulso por un sendero empinado acaba pasando factura en la espalda y reduciendo la frecuencia de tus revisiones. El asentamiento ideal permite acercar un todoterreno o remolque a menos de 15 metros de las bancadas sobre terreno firme que no se convierta en barrizal tras una tormenta de otoño.",
+        "Distribuye las colmenas dejando al menos 80 cm entre parejas o grupos de dos sobre soportes elevados a 35–45 cm del suelo, con un pasillo trasero mínimo de 1,5 metros para trabajar siempre desde detrás de la piquera sin interponerte en la línea de vuelo. Si colocas muchas cajas en una fila larga y recta con colores idénticos, las pecoreadoras de los extremos tienden a derivar hacia las centrales por el viento lateral; alternar orientaciones o pintar pequeños motivos geométricos en la piquera reduce la deriva y la transmisión de enfermedades."
+      ]
+    },
+    {
+      "id": "distancias-legales-y-convivencia",
+      "heading": "Distancias legales a caminos, carreteras y viviendas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de descargar una sola colmena, consulta la normativa apícola vigente en tu país o comunidad autónoma. En España, el Real Decreto 209/2002 establece referencias generales como 400 metros respecto a núcleos urbanos o centros de población, 100 metros a viviendas rurales aisladas, 200 metros a carreteras nacionales y 25 metros a caminos vecinales, aunque algunas legislaciones permiten reducir distancias a la mitad si instalas un seto o malla opaca de al menos 2 metros de altura que obligue a las abejas a elevar su vuelo por encima de la altura humana.",
+        "En países latinoamericanos las distancias municipales y requisitos de registro sanitario (como SENASA, SAG o ICA) varían por provincia o departamento. Comprobar estos límites por escrito y mantener buena relación con los propietarios colindantes evita traslados forzosos en plena campaña."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento básico para acondicionar el asentamiento",
+    "paragraphs": [
+      "Un buen terreno pierde eficacia si las colmenas descansan sobre el barro o la hierba alta. Invierte en soportes metálicos galvanizados o vigas tratadas sobre bloques de hormigón para mantener las piqueras despejadas y secas todo el año.",
+      "Complementa el montaje con cajas tratadas para intemperie —como maderas enceradas en caliente o bien protegidas con aceite de linaza— y correas de amarre si el colmenar queda en zonas de montaña ventosas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor poner las colmenas al sol directo o a la sombra?",
+      "answer": "Lo ideal es semisombra caducifolia: sol directo durante toda la mañana para estimular la salida temprana y sombra ligera entre las 13:00 y las 17:00 en los meses más calurosos. La sombra permanente favorece humedad y enfermedades de cría, mientras que el sol extremo de tarde obliga a ventilar en exceso."
+    },
+    {
+      "question": "¿A qué altura del suelo deben estar las colmenas?",
+      "answer": "Se recomienda elevarlas entre 30 y 45 cm del suelo mediante soportes metálicos o bancadas. Esta altura protege la madera de la humedad, dificulta la entrada de sapos, hormigas y roedores, y permite al apicultor inspeccionar los cuadros sin forzar la espalda."
+    },
+    {
+      "question": "¿Cuántas colmenas puedo poner juntas en el mismo colmenar?",
+      "answer": "Depende de la riqueza floral del entorno: en zonas de secano o monte bajo conviene limitar el colmenar estante a 15–25 colmenas para evitar competencia excesiva, mientras que en floraciones intensas de regadío o bosque húmedo pueden convivir 40 o más cajas."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "que-es-el-espacio-abeja-medidas-colmena"
+  ]
+}

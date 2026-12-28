@@ -1,0 +1,242 @@
+{
+  "id": 220,
+  "slug": "royal-catering-extractores-miel",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "extractores-desoperculado",
+  "title": "Royal Catering Apicultura: Extractores Inox en Amazon ES",
+  "metaDescription": "Analizamos la línea apícola de Royal Catering disponible en Europa: extractores manuales, eléctricos, prensas y maduradores.",
+  "primaryKeyword": "royal catering extractores miel",
+  "secondaryKeywords": [
+    "royal catering extractores miel amazon",
+    "royal catering extractores miel opiniones",
+    "royal catering extractores miel precio",
+    "royal catering 4-frame electric apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar royal catering extractores miel con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Royal Catering 4-Frame Electric",
+    "Royal Catering Radial",
+    "Royal Catering Settling Tank"
+  ],
+  "apiarySpecBadge": {
+    "category": "Maquinaria de Extracción",
+    "compatibility": "Langstroth, Dadant y Layens",
+    "materialGrade": "Acero inoxidable alimentario",
+    "idealScale": "De 3 a 40 colmenas (mercado europeo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1424,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Royal Catering (marca alemana de equipamiento hostelero distribuida en Amazon Europa) ofrece una gama apícola muy sólida en acero inoxidable para apicultores aficionados y semiprofesionales. Destacan sus extractores eléctricos tangenciales de 4 cuadros, sus modelos radiales de 12 a 20 cuadros y sus maduradores herméticos con grifo de guillotina, todos con repuestos estándar y garantía europea.",
+  "comparisonTable": {
+    "caption": "Gama destacada de Royal Catering Apicultura en Amazon",
+    "headers": [
+      "Modelo Royal Catering",
+      "Capacidad cuadros",
+      "Accionamiento",
+      "Diámetro tambor",
+      "Escala recomendada"
+    ],
+    "rows": [
+      [
+        "Royal Catering 4-Frame Electric",
+        "4 grandes / 8 medios",
+        "Motor 140W – 200W",
+        "48 – 50 cm",
+        "5 a 20 colmenas"
+      ],
+      [
+        "Royal Catering Radial 12/20 Cuadros",
+        "12 – 20 medios cuadros",
+        "Motor con variador",
+        "60 – 65 cm",
+        "15 a 45 colmenas"
+      ],
+      [
+        "Royal Catering Manual 3/4 Cuadros",
+        "3 o 4 cuadros",
+        "Manivela con freno",
+        "38 – 47 cm",
+        "1 a 6 colmenas"
+      ],
+      [
+        "Royal Catering Madurador 50-100 L",
+        "N/A (decantación)",
+        "Grifo cortagotas",
+        "30 – 40 cm",
+        "Todo tamaño de apiario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Royal Catering Extractor de Miel Eléctrico 4 Cuadros Acero Inoxidable",
+      "badge": "Más Vendido en Europa",
+      "bestFor": "Apiarios de 5 a 20 colmenas que buscan motor fiable y buena estabilidad",
+      "priceRange": "280 – 360 € / USD",
+      "keySpecs": [
+        "Tambor de acero inoxidable pulido con 3 patas estables",
+        "Motor superior de velocidad regulable en ambos sentidos",
+        "Tapa doble de policarbonato transparente con microinterruptor de seguridad"
+      ],
+      "pros": [
+        "Acabado de soldaduras y bordes más limpio que marcas blancas genéricas",
+        "Inversión de giro muy útil para vaciar cuadros sin sacarlos tan a menudo",
+        "Incluye grifo de corte limpio situado a ras de fondo inclinado"
+      ],
+      "cons": [
+        "En modo tangencial exige dar la vuelta manualmente a los cuadros grandes",
+        "Ocupa bastante espacio en trasteros pequeños"
+      ],
+      "analysis": "El extractor eléctrico de 4 cuadros de Royal Catering es uno de los equipos más equilibrados disponibles en Amazon España y Europa. Su motor de 230V entrega un par suave desde bajas revoluciones, lo que permite empezar despacio para proteger panales recién estirados y subir progresivamente hasta dejar los alvéolos secos. La doble tapa transparente permite observar el centrifugado en todo momento y detiene el motor automáticamente si se abre por seguridad.",
+      "queryES": "Royal Catering extractor miel electrico 4 cuadros acero inoxidable",
+      "queryUS": "Royal Catering 4 Frame Electric Honey Extractor"
+    },
+    {
+      "name": "Royal Catering Extractor Radial Eléctrico (12-20 Cuadros)",
+      "badge": "Salto Semiprofesional",
+      "bestFor": "Apicultores con más de 15 colmenas que usan medias alzas Langstroth o Dadant",
+      "priceRange": "480 – 650 € / USD",
+      "keySpecs": [
+        "Cesta radial en acero inoxidable para extraer ambas caras a la vez",
+        "Controlador digital o potenciómetro de velocidad progresiva",
+        "Patas robustas con orificios para anclaje al suelo"
+      ],
+      "pros": [
+        "Ahorra el 50 % del tiempo al no tener que voltear los cuadros",
+        "Menor rotura de cera en cuadros de alza bien alambrados",
+        "Fondo cónico que dirige la miel directamente al grifo de salida"
+      ],
+      "cons": [
+        "No admite extracción radial de cuadros muy altos de cámara Dadant sin rejillas tangenciales",
+        "Requiere suelo firme y nivelado para evitar vibraciones"
+      ],
+      "analysis": "Cuando manejas veinte o treinta alzas en agosto, tener que parar el extractor cada cuatro cuadros para girarlos a mano duplica las horas de trabajo en el obrador. El modelo radial de Royal Catering coloca los medios cuadros dispuestos como radios de bicicleta, aprovechando la inclinación natural hacia arriba de las celdas para vaciar las dos caras en un solo ciclo continuo.",
+      "queryES": "Royal Catering extractor miel radial electrico",
+      "queryUS": "Royal Catering Radial Honey Extractor Stainless"
+    },
+    {
+      "name": "Royal Catering Madurador / Tanque Decantador de Miel Inox (50-100 kg)",
+      "badge": "Acabado Limpio",
+      "bestFor": "Decantar burbujas y envasar tarros sin goteos ni impurezas",
+      "priceRange": "95 – 145 € / USD",
+      "keySpecs": [
+        "Acero inoxidable de grado alimentario con tapa de cierre por presillas",
+        "Grifo inferior de guillotina en acero o nylon alimentario",
+        "Asas laterales remachadas de alta resistencia"
+      ],
+      "pros": [
+        "Sellado hermético con junta de silicona que impide entrada de humedad u hormigas",
+        "Borde superior reforzado que no se abolla al moverlo",
+        "Compatible con tamices dobles estándar de 30-40 cm"
+      ],
+      "cons": [
+        "El formato de 100 kg lleno es imposible de levantar a pulso sin soporte previo",
+        "No incluye resistencia térmica integrada (es tanque de decantación en frío)"
+      ],
+      "analysis": "Un buen madurador marca la diferencia en la presentación final de tu miel. Royal Catering fabrica tanques decantadores con tapas que incorporan junta de goma y cierres metálicos laterales, algo muy valioso en zonas húmedas donde la miel absorbe agua del ambiente si queda destapada durante los tres días de reposo.",
+      "queryES": "Royal Catering madurador miel acero inoxidable grifo",
+      "queryUS": "Royal Catering Honey Settling Tank Stainless"
+    },
+    {
+      "name": "Royal Catering Extractor Manual de Miel 3/4 Cuadros",
+      "badge": "Mejor Iniciación",
+      "bestFor": "Primeros años con 1 a 5 colmenas o colmenares sin conexión eléctrica",
+      "priceRange": "155 – 210 € / USD",
+      "keySpecs": [
+        "Engranaje metálico cerrado con freno de retroceso",
+        "Tambor de acero inoxidable con patas desmontables",
+        "Cesta compatible con cuadros Langstroth, Dadant y Layens"
+      ],
+      "pros": [
+        "Funciona en cualquier caseta de campo sin generador eléctrico",
+        "Engranaje más silencioso y duradero que modelos económicos de plástico",
+        "Fácil de desmontar y limpiar en cinco minutos"
+      ],
+      "cons": [
+        "Requiere esfuerzo manual en cosechas superiores a 80-100 kg",
+        "Conviene sujetar las patas con pesos o tornillos si los cuadros pesan desigual"
+      ],
+      "analysis": "Para empezar con pocas colmenas sin gastar de más, el extractor manual de Royal Catering ofrece una calidad mecánica notable en la caja de engranajes y una cesta bien soldada que no araña los cabezales de madera. Su freno integrado detiene la rotación suavemente sin forzar la muñeca.",
+      "queryES": "Royal Catering extractor miel manual acero inoxidable",
+      "queryUS": "Royal Catering Manual Honey Extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-destaca-royal-catering-europa",
+      "heading": "Por qué Royal Catering es una apuesta segura frente a marcas sin soporte",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven decenas de extractores asiáticos bajo nombres cambiantes que comparten fotos idénticas pero varían en el grosor de la chapa y la calidad del motor. Royal Catering pertenece al grupo alemán Expondo, especializado en equipamiento profesional para hostelería y alimentación, lo que se traduce en controles de calidad más consistentes y disponibilidad de factura y repuestos en Europa.",
+        "En sus extractores, esto se nota especialmente en el pulido de las soldaduras del fondo (donde no quedan grietas negras difíciles de higienizar) y en la rigidez de las patas."
+      ]
+    },
+    {
+      "id": "tangencial-vs-radial-royal-catering",
+      "heading": "Extractor tangencial de 4 cuadros o radial de 12-20: qué elegir",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con cuadros grandes de cámara (como Layens o cuadros profundos Langstroth/Dadant) o tienes menos de diez colmenas, el modelo tangencial eléctrico de 4 cuadros es más compacto, más económico y vacía cuadros pesados con mayor fuerza centrífuga directa.",
+        "Por el contrario, si cosechas principalmente medias alzas Langstroth o Dadant y tienes más de quince colmenas, el salto al extractor radial de 12 o 20 cuadros reduce tus tardes de extracción a la mitad y evita manipular cuadros pegajosos a mitad de cada ciclo."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Antes de estrenar cualquier extractor nuevo de acero inoxidable, limpia el interior del tambor y la cesta con agua tibia y un poco de alcohol alimentario o detergente neutro para retirar posibles restos de aceite de fábrica."
+      }
+    },
+    {
+      "id": "como-anclar-y-equilibrar-extractor",
+      "heading": "Anclaje al suelo y equilibrado de cuadros para evitar vibraciones",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el mejor extractor del mercado vibrará si cargas un cuadro de 2,5 kg frente a otro medio vacío de 1 kg. Pesa visualmente o con báscula los cuadros al desopercular y empareja los de peso similar en posiciones opuestas de la cesta.",
+        "Las patas de los modelos Royal Catering incluyen pletinas perforadas en la base: atornillar el extractor sobre un tablero grueso de contrachapado marino o fijarlo con tacos de goma al suelo del obrador elimina por completo los desplazamientos."
+      ]
+    },
+    {
+      "id": "complementos-royal-catering-obrador",
+      "heading": "Cómo montar un obrador completo con maduradores y prensas",
+      "level": 2,
+      "paragraphs": [
+        "Además de extractores, Royal Catering comercializa maduradores de 50 a 100 litros, prensas de acero inoxidable para cera y mieles densas (como brezo), y mesas o bandejas de desoperculado. Combinar un extractor de 4 cuadros con un madurador de 50 litros y un tamiz doble de acero crea una línea de extracción higiénica capaz de procesar más de 300 kg de miel por campaña sin cuellos de botella."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué equipo Royal Catering elegir",
+    "paragraphs": [
+      "Si estás dando el salto desde un extractor manual o arrancas con 5 a 15 colmenas, el Royal Catering Eléctrico de 4 Cuadros ofrece la mejor combinación de precio, seguridad de tapa y durabilidad mecánica en Amazon España.",
+      "Si ya superas las 20 colmenas con medias alzas, ve directamente al modelo Radial de 12-20 cuadros acompañado de al menos un madurador hermético de 100 litros para decantar y envasar con ritmo profesional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven los extractores Royal Catering para cuadros Layens?",
+      "answer": "Depende del diámetro del tambor y las dimensiones de la cesta tangencial. Los modelos de 4 cuadros con tambor de 50 cm suelen admitir cuadros Layens estándar (37 x 31 cm), pero conviene comprobar las medidas exactas de la rejilla en la ficha del modelo concreto."
+    },
+    {
+      "question": "¿El grifo del extractor Royal Catering gotea al cerrar?",
+      "answer": "Vienen equipados con grifo de guillotina con junta tórica y tornillo de ajuste superior. Si tras varios usos notas un hilo fino de miel, basta con apretar un cuarto de vuelta la palomilla superior de la guillotina."
+    },
+    {
+      "question": "¿Se puede usar un extractor Royal Catering con miel cristalizada?",
+      "answer": "Ningún extractor centrífugo puede extraer miel ya cristalizada dentro del panal porque rompería la cera antes de salir. Para mieles densas de brezo o panales cristalizados se necesita una prensa de miel o desoperculador de púas previo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-desopercular-panales-miel-limpiamente",
+    "como-usar-extractor-miel-sin-romper-panales",
+    "mejores-cuchillos-desoperculadores-electricos",
+    "vevor-apicultura-extractores-equipos"
+  ]
+}

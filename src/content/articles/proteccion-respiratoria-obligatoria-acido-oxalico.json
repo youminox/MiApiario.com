@@ -1,0 +1,185 @@
+{
+  "id": 185,
+  "slug": "proteccion-respiratoria-obligatoria-acido-oxalico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-proteccion-guantes",
+  "title": "Equipo de Protección Obligatorio al Sublimar Ácido Oxálico",
+  "metaDescription": "Especificaciones de filtros ABEK1P3 / 60923, gafas herméticas y colocación a favor del viento para trabajar con seguridad química.",
+  "primaryKeyword": "mascarilla proteccion obligatoria acido oxalico",
+  "secondaryKeywords": [
+    "mascarilla proteccion obligatoria acido oxalico guia",
+    "mascarilla proteccion obligatoria acido oxalico paso a paso",
+    "mascarilla proteccion obligatoria acido oxalico consejos",
+    "apicultura mascarilla proteccion obligatoria"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver mascarilla proteccion obligatoria acido oxalico con datos reales.",
+  "amazonBrandsModels": [
+    "3M 6200",
+    "3M 60923"
+  ],
+  "apiarySpecBadge": {
+    "category": "Seguridad Química Apícola",
+    "compatibility": "Sublimadores 12V / 18V / Gas",
+    "materialGrade": "Filtros ABEK1P3 / NIOSH P100",
+    "idealScale": "Todo apiario con control de varroa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al sublimar ácido oxálico contra Varroa destructor es obligatorio usar una media máscara o máscara completa de elastómero con filtros combinados para vapores ácidos y partículas finas: norma europea ABEK1P3 (o B1P3) y en América filtros NIOSH 60923 (vapores orgánicos/gases ácidos + P100). Además, se requieren gafas estancas sin ventilación directa, guantes resistentes a químicos y trabajar siempre a favor del viento.",
+  "products": [
+    {
+      "name": "3M 6200 Media Máscara Reutilizable (Serie 6000)",
+      "badge": "Estándar de Ajuste Seguro",
+      "bestFor": "Conseguir sellado hermético facial compatible con gafas y velo de apicultor",
+      "priceRange": "18 – 28 € / USD",
+      "keySpecs": [
+        "Cuerpo de elastómero termoplástico ligero hipoalergénico (talla M estándar)",
+        "Sistema de conexión de bayoneta doble compatible con filtros Serie 6000",
+        "Arnés de cabeza regulable de 4 puntos de ajuste"
+      ],
+      "pros": [
+        "Sellado firme sobre puente nasal y mejillas sin fugas laterales",
+        "Perfil compacto que cabe debajo de la mayoría de velos de esgrima o redondos",
+        "Repuestos de válvulas y filtros disponibles en todo el mundo"
+      ],
+      "cons": [
+        "Requiere cara bien afeitada en la zona de sellado; la barba impide la estanqueidad",
+        "Se vende habitualmente sin filtros; hay que adquirir los cartuchos aparte"
+      ],
+      "analysis": "Una mascarilla quirúrgica o una FFP2 sencilla de obra NO protege frente al vapor caliente de ácido oxálico sublimado. La media máscara 3M 6200 forma un sello hermético de goma sobre el rostro y utiliza doble cartucho lateral que reduce la resistencia al respirar mientras caminas entre colmenas. Su perfil bajo permite bajar el velo del traje de apicultor por encima sin aplastar la máscara ni abrir huecos por donde puedan colarse abejas defensivas.",
+      "queryES": "3M 6200 media mascara respirador reutilizable",
+      "queryUS": "3M 6200 half facepiece reusable respirator"
+    },
+    {
+      "name": "Filtros 3M 60923 (Gases Ácidos / Vapores Orgánicos + P100) o ABEK1P3",
+      "badge": "Filtración Certificada",
+      "bestFor": "Retener tanto el aerosol cristalino como los vapores ácidos del oxálico",
+      "priceRange": "24 – 36 € / USD (par de filtros)",
+      "keySpecs": [
+        "Cartucho combinado: carbón activo para gases ácidos/orgánicos + filtro P100/P3",
+        "Eficiencia mínima del 99,97 % frente a micropartículas sólidas y líquidas",
+        "Conexión rápida de bayoneta 3M para series 6000 y 7500"
+      ],
+      "pros": [
+        "Bloquea las microcristales recristalizados en suspensión y el gas ácido irritante",
+        "Carcasa plástica sellada que protege el filtro frente a salpicaduras y lluvia ligera",
+        "Vida útil prolongada si se guardan en bolsa hermética tras cada sesión"
+      ],
+      "cons": [
+        "Aumentan ligeramente el peso frontal de la máscara",
+        "Deben desecharse si notas olor ácido o dificultad para inhalar"
+      ],
+      "analysis": "Al calentar el dihidrato de ácido oxálico por encima de 157 °C, el sólido sublima formando una nube blanca densa compuesta por vapor ácido caliente y microcristales en suspensión que se vuelven a solidificar al contacto con el aire frío. Si se inhala, reacciona con la humedad de las mucosas y provoca quemaduras químicas graves y daño renal. Los cartuchos combinados 3M 60923 (en EE. UU./LatAm) o su equivalente europeo 3M 6099 / ABEK1P3 detienen ambas fases al mismo tiempo.",
+      "queryES": "filtros 3M ABEK1P3 6099 6059 apicultura",
+      "queryUS": "3M 60923 organic vapor acid gas P100 cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "riesgo-quimico-real-oxalico",
+      "heading": "Por qué una mascarilla FFP2 normal no sirve para sublimar oxálico",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso en el colmenar al aplicar tratamientos sublimados es confiar en mascarillas antipolvo FFP2 o FFP3 desechables. Aunque una FFP3 retiene partículas sólidas, no contiene carbón activo ni neutralizadores químicos capaces de frenar los gases ácidos y vapores irritantes que se liberan durante la sublimación y la posible descomposición térmica parcial en ácido fórmico y monóxido de carbono.",
+        "La nube blanca que escapa por la piquera o por las juntas de una colmena mal sellada es extremadamente cáustica para el epitelio pulmonar, la tráquea y la córnea. Incluso una exposición breve sin protección adecuada produce tos severa, irritación ocular intensa y riesgo de broncoespasmo."
+      ]
+    },
+    {
+      "id": "nomenclatura-filtros-europa-america",
+      "heading": "Cómo leer los códigos de filtros: ABEK1P3 vs NIOSH 60923",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar recambios en Amazon o ferreterías industriales, la nomenclatura cambia según la normativa europea (EN 14387) o estadounidense (NIOSH). Nunca compres un filtro solo por el color sin revisar las letras impresas en la etiqueta del cartucho."
+      ],
+      "table": {
+        "headers": [
+          "Código / Norma",
+          "Qué filtra exactamente",
+          "Válido para oxálico sublimado"
+        ],
+        "rows": [
+          [
+            "ABEK1P3 / B1P3 (Europa EN)",
+            "Gases ácidos (B), orgánicos (A) + partículas P3",
+            "Sí — Protección completa recomendada"
+          ],
+          [
+            "3M 60923 / OV-AG-P100 (NIOSH)",
+            "Vapores orgánicos, gases ácidos + P100 (99,97 %)",
+            "Sí — Estándar equivalente en América"
+          ],
+          [
+            "A1P2 o solo P3 / FFP3",
+            "Solo partículas o solo vapores orgánicos",
+            "No — Insuficiente frente a gas ácido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-ocular-piel-y-guantes",
+      "heading": "Gafas estancas, guantes químicos y compatibilidad con el velo",
+      "level": 2,
+      "paragraphs": [
+        "La protección respiratoria debe acompañarse de barrera ocular y dérmica. Una ráfaga de viento puede dirigir el humo ácido directamente a los ojos, por lo que las gafas normales de lectura o de seguridad con patillas abiertas no bastan: necesitas gafas panorámicas de montura integral estanca (sin orificios de ventilación directa) si usas media máscara, o bien una máscara facial completa como la 3M 6800.",
+        "Para manipular las pastillas o el polvo de ácido oxálico dihidrato y rellenar el cazo caliente del sublimador, utiliza guantes de nitrilo grueso o neopreno resistente a ácidos (nunca guantes de tela o cuero fino que absorben el polvo)."
+      ],
+      "bullets": [
+        "Comprueba la estanqueidad haciendo la prueba de presión negativa: tapa los filtros con las palmas e inhala suavemente; la máscara debe pegarse a la cara.",
+        "Colócate siempre de espaldas al viento dominante para que la nube salga hacia delante y lejos de tu cuerpo.",
+        "Lleva una botella de agua limpia y solución salina en el coche para lavar ojos o piel en caso de accidente."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-caducidad-filtros",
+      "heading": "Cuándo caducan los filtros y cómo guardarlos tras el tratamiento",
+      "level": 2,
+      "paragraphs": [
+        "El carbón activo de los cartuchos químicos sigue absorbiendo humedad y compuestos del aire ambiente aunque no estés sublimando. Si dejas la máscara colgada en la cochera entre octubre y enero, los filtros perderán eficacia antes de la siguiente campaña.",
+        "Al terminar la jornada en el colmenar, limpia el cuerpo de goma de la máscara con una toallita sin alcohol y guarda los cartuchos dentro de una bolsa zip hermética extrayendo el aire sobrante. Anota con rotulador la fecha de apertura en el lateral del filtro y sustitúyelos cada seis meses de uso o en cuanto percibas el más mínimo olor ácido o sabor metálico."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si tienes barba poblada, las medias máscaras de goma no sellan herméticamente sobre las mejillas y dejan pasar vapor ácido. En ese caso, valora afeitar la línea de ajuste o usar un equipo motorizado de presión positiva (PAPR) con capucha."
+      }
+    },
+    {
+      "id": "seguridad-termica-y-electrica",
+      "heading": "Precauciones adicionales con el sublimador caliente y baterías",
+      "level": 2,
+      "paragraphs": [
+        "Además del riesgo químico, el cazo del sublimador supera los 200 °C. Ten a mano un cubo metálico con agua o una base ignífuga donde apoyar la varilla entre colmena y colmena sin quemar la hierba seca del apiario en verano u otoño, y desconecta las pinzas de la batería de 12 V antes de limpiar residuos de cera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar la máscara también si preparo ácido oxálico por goteo?",
+      "answer": "Al preparar la disolución líquida con polvo cristalino de ácido oxálico sigue siendo necesario usar mascarilla P3, gafas antisalpicaduras y guantes de nitrilo al pesar y mezclar el polvo. Una vez disuelto en jarabe, durante el goteo sobre los cuadros no hay vaporización, aunque los guantes y gafas siguen siendo recomendables."
+    },
+    {
+      "question": "¿Se puede llevar el velo del traje de apicultor encima de la máscara 3M 6200?",
+      "answer": "Sí, la serie 6000 de perfil bajo entra cómodamente bajo la mayoría de capuchas de esgrima y velos redondos amplios. Asegúrate de ajustar primero la máscara y las gafas antes de subir la cremallera del traje."
+    },
+    {
+      "question": "¿Cuántas colmenas dura un par de filtros 3M 60923 o ABEK1P3?",
+      "answer": "En condiciones de aire libre y manteniéndolos guardados en bolsa hermética tras cada sesión, un par de filtros cubre perfectamente toda la temporada de tratamientos de un colmenar pequeño o mediano (varios cientos de aplicaciones), siempre que no superen los 6 meses desde que se abrió el precinto."
+    }
+  ],
+  "relatedSlugs": [
+    "humble-bee-430-traje-apicultor-ventilado",
+    "mejores-guantes-apicultor-piel-cabra-cuero",
+    "olores-perfumes-que-irritan-a-las-abejas",
+    "como-calmar-colmena-agresiva-defensiva"
+  ]
+}

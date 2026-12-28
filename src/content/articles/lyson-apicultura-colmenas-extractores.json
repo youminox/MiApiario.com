@@ -1,0 +1,274 @@
+{
+  "id": 204,
+  "slug": "lyson-apicultura-colmenas-extractores",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Lyson Apicultura: Colmenas Poliestireno y Maquinaria",
+  "metaDescription": "Guía de compra del catálogo europeo Lyson: colmenas térmicas de poliestireno, extractores Optima y depósitos maduradores inox.",
+  "primaryKeyword": "lyson apicultura equipos profesionales",
+  "secondaryKeywords": [
+    "lyson apicultura equipos profesionales amazon",
+    "lyson apicultura equipos profesionales opiniones",
+    "lyson apicultura equipos profesionales precio",
+    "lyson polystyrene hive apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar lyson apicultura equipos profesionales con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lyson Polystyrene Hive",
+    "Lyson Optima Extractor",
+    "Lyson Settling Tank"
+  ],
+  "apiarySpecBadge": {
+    "category": "Catálogo europeo Lyson (Colmenas EPS y Sala Inox)",
+    "compatibility": "Formatos Langstroth, Dadant y Layens según línea",
+    "materialGrade": "Poliestireno expandido de alta densidad (EPS) y acero inox AISI 304",
+    "idealScale": "Apicultores semi-profesionales y profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1763,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Lyson es el fabricante europeo de referencia en colmenas térmicas de poliestireno de alta densidad (EPS) y maquinaria de acero inoxidable para sala de extracción. Sus tres productos estrella para apiarios exigentes son la Lyson Polystyrene Hive (ideal para climas fríos y arranque primaveral temprano), la gama de extractores Lyson Optima Line (tangenciales y radiales con variador electrónico) y sus maduradores Lyson Settling Tank en acero AISI 304 con grifo soldado.",
+  "comparisonTable": {
+    "caption": "Gama destacada de Lyson Apicultura disponible para colmenar y taller",
+    "headers": [
+      "Producto Lyson",
+      "Línea / Categoría",
+      "Material principal",
+      "Capacidad / Formato",
+      "Punto fuerte técnico"
+    ],
+    "rows": [
+      [
+        "Lyson Polystyrene Hive (Langstroth / Dadant)",
+        "Colmena térmica",
+        "EPS alta densidad (~100 kg/m³)",
+        "10 cuadros + alza melaria",
+        "Aislamiento térmico 5x superior a madera"
+      ],
+      [
+        "Lyson Optima Extractor (4 a 20 cuadros)",
+        "Extracción",
+        "Acero inoxidable AISI 304",
+        "Eléctrico 12V/230V o manual",
+        "Cesta robusta y control de velocidad suave"
+      ],
+      [
+        "Lyson Settling Tank (Madurador 50–200 kg)",
+        "Decantación / Envasado",
+        "Acero inoxidable AISI 304",
+        "50 L, 100 L o 200 L",
+        "Soldadura TIG sanitaria y grifo guillotina"
+      ],
+      [
+        "Lyson Núcleo Poliestireno 6 Cuadros",
+        "Cría / Invernada",
+        "EPS alta densidad",
+        "6 cuadros Langstroth / Dadant",
+        "Excelente supervivencia invernal de enjambres"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lyson Colmena de Poliestireno Alta Densidad (Langstroth / Dadant)",
+      "badge": "Aislamiento térmico líder",
+      "bestFor": "Zonas de inviernos largos, montañas y primaveras frías donde la cría arranca antes",
+      "priceRange": "130 – 185 € / USD (colmena completa)",
+      "keySpecs": [
+        "Poliestireno expandido moldeado de alta densidad (~100 kg/m³) resistente a picotazos",
+        "Piso sanitario con malla ventilada y bandeja de conteo varroa incluida",
+        "Refuerzos plásticos duros en los bordes de apoyo para raspar con espátula sin dañar el EPS"
+      ],
+      "pros": [
+        "Reduce drásticamente el consumo de miel en invierno al conservar el calor del racimo",
+        "Acelera el desarrollo de la cría en primavera frente a colmenas de madera fina",
+        "Peso muy ligero en vacío para mover cajas con facilidad"
+      ],
+      "cons": [
+        "Requiere pintura acrílica exterior al agua para proteger el EPS de los rayos UV",
+        "En climas muy cálidos (>40 °C) sin sombra necesita buena ventilación inferior"
+      ],
+      "analysis": "A diferencia del corcho blanco blando de embalaje, las colmenas Lyson se inyectan a altísima densidad y soportan perfectamente la presión de las abejas y el peso de varias alzas llenas. Su gran acierto de diseño son los bordes superiores e inferiores reforzados con plástico rígido: puedes apalancar con la espátula para despegar cajas propolizadas sin morder el poliestireno. En climas continentales o de sierra, el ahorro de alimento invernal y la precocidad de primavera amortizan la colmena en dos campañas.",
+      "queryES": "Lyson colmena poliestireno langstroth",
+      "queryUS": "Lyson polystyrene beehive 10 frame"
+    },
+    {
+      "name": "Lyson Optima Extractor de Miel Eléctrico (4/8 cuadros o Radial)",
+      "badge": "Ingeniería de taller",
+      "bestFor": "Apicultores de 10 a 50 colmenas que buscan maquinaria europea con repuestos",
+      "priceRange": "550 – 1.150 € / USD (según capacidad)",
+      "keySpecs": [
+        "Tambor de acero inoxidable 0H18N9 (AISI 304) de espesor industrial",
+        "Controlador digital Optima (regulación progresiva de RPM y sentido de giro)",
+        "Tapa transparente de metacrilato con microinterruptor de seguridad"
+      ],
+      "pros": [
+        "Equilibrio dinámico muy estable incluso con cuadros de distinto peso",
+        "Soldaduras interiores pulidas al plasma sin rincones donde quede miel vieja",
+        "Disponibilidad real de motores, correas y tarjetas electrónicas de recambio"
+      ],
+      "cons": [
+        "Inversión inicial superior a extractores genéricos sin marca de importación",
+        "Plazo de envío a veces algo mayor fuera de Europa continental"
+      ],
+      "analysis": "La línea Optima es el corazón del catálogo Lyson para quien quiere dar el salto desde un extractor manual barato hacia maquinaria duradera. El acero es más grueso que el de los tambores económicos, no vibra como una lavadora al acelerar y su panel de control permite arrancar muy despacio para sacar el 60 % de la miel antes de subir revoluciones, evitando romper panales vírgenes recién estirados.",
+      "queryES": "Lyson extractor miel electrico optima",
+      "queryUS": "Lyson Optima honey extractor electric"
+    },
+    {
+      "name": "Lyson Madurador / Decantador Inox (Settling Tank 50–100 kg)",
+      "badge": "Acabado sanitario",
+      "bestFor": "Decantar burbujas y microceras antes de envasar en tarros de cristal",
+      "priceRange": "130 – 220 € / USD",
+      "keySpecs": [
+        "Depósito cilíndrico de acero inoxidable AISI 304 con tapa hermética con cierres",
+        "Grifo de guillotina inferior soldado al ras para vaciado completo",
+        "Asas laterales reforzadas y fondo inclinado o plano según capacidad"
+      ],
+      "pros": [
+        "Cero fugas por juntas mal apretadas gracias al grifo soldado en acero",
+        "Acabado interior espejo fácil de desinfectar entre mieles monoflorales",
+        "Compatible con filtros cónicos o dobles de acero sobre la boca superior"
+      ],
+      "cons": [
+        "Sin soporte elevador incluido; conviene colocarlo sobre una mesa robusta o caballete"
+      ],
+      "analysis": "Un buen madurador marca la diferencia visual en el tarro final. El depósito de decantación de Lyson evita el punto débil de los tanques baratos: las tuercas de plástico en el grifo que terminan goteando miel pegajosa por la mesa. Al tener válvula soldada y tapa con broches, puedes dejar reposar 100 kilos de miel durante cinco días para que suba toda la espuma fina y envasar tarros cristalinos directamente.",
+      "queryES": "Lyson madurador miel acero inoxidable",
+      "queryUS": "Lyson stainless steel honey settling tank"
+    },
+    {
+      "name": "Lyson Núcleo Portanúcleos de Poliestireno (6 Cuadros)",
+      "badge": "Mejor tasa de invernada",
+      "bestFor": "Cría de reinas, divisiones tempranas de primavera e invernada de enjambres pequeños",
+      "priceRange": "55 – 78 € / USD",
+      "keySpecs": [
+        "Capacidad para 6 cuadros estándar con alimentador integrado opcional o techo plano",
+        "Piquera giratoria con disco de ventilación y cierre para traslados",
+        "Paredes gruesas de EPS que mantienen 35 °C con la mitad de abejas"
+      ],
+      "pros": [
+        "Un núcleo de 3 cuadros de cría despega semanas antes que en una caja de madera",
+        "Muy ligero para llevar en el coche al capturar enjambres o mover reinas",
+        "Ventilación inferior regulable para evitar asfixia en días de calor"
+      ],
+      "cons": [
+        "Hay que sujetar la tapa con cincha o piedra en zonas muy ventosas por su poco peso"
+      ],
+      "analysis": "Si alguna vez has intentado sacar adelante un núcleo pequeño de primavera en una caja de madera fría y viste cómo la cría de los extremos se enfriaba en abril, el núcleo de poliestireno Lyson cambia las reglas del juego. Al minimizar las pérdidas térmicas, las pocas nodrizas disponibles pueden cubrir un área mayor de puesta y hacer crecer el enjambre a ritmo de colmena adulta.",
+      "queryES": "Lyson nucleo poliestireno 6 cuadros apicultura",
+      "queryUS": "Lyson polystyrene nuc box 6 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quien-es-lyson-y-por-que-domina-europa",
+      "heading": "El ecosistema Lyson: por qué el EPS y el inox polaco se impusieron en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Fundada en Polonia en 1995, Przedsiębiorstwo Pszczelarskie Łysoń pasó de ser un taller local a convertirse en el mayor fabricante europeo de equipamiento apícola. Su éxito se apoya en dos pilares muy concretos: la estandarización industrial de colmenas de poliestireno de alta densidad pensadas para inviernos duros y una línea de maquinaria en acero inoxidable (series Optima, Minima y Classic) con electrónica propia.",
+        "Mientras las colmenas de madera tradicional dominan en regiones áridas y calurosas por su resistencia al sol y a la trashumancia brusca, el catálogo de colmenas EPS y maquinaria de sala Lyson se ha ganado un hueco enorme entre apicultores de climas templados y fríos que buscan productividad biológica y limpieza sanitaria."
+      ]
+    },
+    {
+      "id": "poliestireno-vs-madera-ventajas-y-limites",
+      "heading": "Colmena Lyson de poliestireno frente a madera: cuándo elegir cada una",
+      "level": 2,
+      "paragraphs": [
+        "El poliestireno de 100 kg/m³ aísla aproximadamente cinco veces más que una tabla de pino de 22 mm. En la práctica, esto significa dos cosas medibles en el colmenar: menos consumo de reservas en invierno (de 2 a 4 kg menos por colonia) y un arranque de cría más temprano y compacto cuando llegan las primeras floraciones de febrero y marzo.",
+        "Sin embargo, no es el material perfecto para todo. Si haces trashumancia intensa golpeando cajas contra camiones o trabajas en dehesas secas con 42 °C a pleno sol sin sombra, la madera de pino o cedro sigue siendo más resistente a los impactos mecánicos y no se abolla con las cinchas de carga."
+      ],
+      "table": {
+        "headers": [
+          "Criterio",
+          "Lyson Poliestireno (EPS)",
+          "Madera estándar (Pino / Cedro)"
+        ],
+        "rows": [
+          [
+            "Aislamiento térmico",
+            "Excelente (invierno y primavera fría)",
+            "Moderado"
+          ],
+          [
+            "Peso en vacío",
+            "Muy ligero (~4–5 kg caja completa)",
+            "Más pesado (~9–12 kg)"
+          ],
+          [
+            "Resistencia a golpes / cinchas",
+            "Media (requiere cuidado al cargar)",
+            "Alta (ideal trashumancia dura)"
+          ],
+          [
+            "Mantenimiento exterior",
+            "Pintura acrílica al agua cada 5–6 años",
+            "Aceite de linaza, cera o pintura cada 3–5 años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lineas-de-extractores-minima-optima-classic",
+      "heading": "Cómo entender las gamas de extractores Lyson: Minima, Optima y Classic",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar un extractor Lyson es fácil confundirse con sus nombres de serie. La gama Minima está pensada para aficionados de 2 a 8 colmenas con motores más sencillos y menor altura de patas. La gama Optima es el punto dulce para el apicultor semi-profesional (10 a 60 colmenas): ofrece control electrónico estable, cestas desmontables sin herramientas para limpieza y opciones reversibles o radiales.",
+        "Por encima queda la línea Classic / Pro, orientada a salas profesionales con motores trifásicos o automatización por ciclos programados. Si vas a invertir una sola vez para los próximos veinte años, la serie Optima en configuración radial de 12 o 20 cuadros medios te ahorrará horas en cada cosecha."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si compras una colmena de poliestireno Lyson sin pintar, dale dos manos de pintura acrílica exterior transpirable (al agua, nunca disolvente que derrite el EPS) antes de llevarla al campo. Así evitas que el sol degrade la superficie y que los pájaros carpinteros se fijen en el brillo blanco."
+      }
+    },
+    {
+      "id": "compatibilidad-entre-marcos-y-alzas",
+      "heading": "Atención a las medidas: Langstroth, Dadant US vs Dadant Blatt",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir una caja Lyson al carrito, comprueba exactamente el estándar de tus cuadros actuales. Lyson fabrica sus colmenas EPS en versión Langstroth estándar, Dadant US, Dadant Blatt europeo (muy común en España, Francia e Italia) y formatos locales como Zander o Wielkopolski.",
+        "Un error de estándar hará que tus cuadros antiguos no apoyen en los rebajes de la caja nueva o dejen un espacio abeja incorrecto que las obreras llenarán de puentes de cera."
+      ],
+      "bullets": [
+        "Verifica siempre largo de cabezal (480 mm en Langstroth/Dadant US frente a 470 mm en Dadant Blatt).",
+        "Aprovecha las tapas con alimentador superior Lyson si compras el sistema completo para invernar sin abrir el nido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu primera compra Lyson",
+    "paragraphs": [
+      "Si quieres probar la marca sin cambiar todo tu colmenar de golpe, empieza por dos productos de éxito seguro: un par de núcleos de poliestireno de 6 cuadros para multiplicar tus colmenas en primavera, o un madurador de acero inoxidable de 50–100 kg para tu sala de envasado.",
+      "Si vas a comprar un extractor Optima, elige siempre el modelo radial si trabajas principalmente con alzas medias (Langstroth 3/4 o Dadant alza): extraer las dos caras a la vez sin voltear cuadros reduce el tiempo de cosecha a la mitad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las abejas muerden o roen las colmenas de poliestireno Lyson?",
+      "answer": "Al estar moldeadas a alta densidad (~100 kg/m³), las abejas rara vez roen las paredes lisas interiores. Solo pueden ensanchar ligeramente un borde si hay una astilla o si la entrada quedó demasiado estrecha y quieren abrir paso."
+    },
+    {
+      "question": "¿Se puede usar soplete para desinfectar una colmena de poliestireno?",
+      "answer": "Jamás. El fuego derrite al instante el poliestireno y libera gases tóxicos. Las colmenas EPS se desinfectan sumergiendo o lavando las piezas con solución de sosa cáustica al 2-3 % en agua caliente (con guantes y gafas) o lejía diluida, aclarando a fondo después."
+    },
+    {
+      "question": "¿Los extractores Lyson funcionan a 230 V y 12 V?",
+      "answer": "Muchos modelos de la serie Optima y Minima incorporan fuente de alimentación conmutada que permite trabajar enchufados a la red de 230 V en el taller o conectados a una batería de coche de 12 V si extraes directamente en el campo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "colmenas-beecastle-guia-catalogo"
+  ]
+}

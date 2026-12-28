@@ -1,0 +1,252 @@
+{
+  "id": 92,
+  "slug": "atago-pal-22s-refractometro-digital-miel",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "envasado-filtrado-cera",
+  "title": "ATAGO PAL-22S Refractómetro Digital de Miel: Análisis",
+  "metaDescription": "Revisión profesional del refractómetro de bolsillo ATAGO PAL-22S: precisión ±0,2 %, resistencia IP65 y velocidad en sala de cosecha.",
+  "primaryKeyword": "atago pal-22s refractometro digital miel",
+  "secondaryKeywords": [
+    "atago pal-22s refractometro digital miel amazon",
+    "atago pal-22s refractometro digital miel opiniones",
+    "atago pal-22s refractometro digital miel precio",
+    "atago pal-22s apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar atago pal-22s refractometro digital miel con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "ATAGO PAL-22S",
+    "Hanna HI96801",
+    "Refractómetro Óptico ATC"
+  ],
+  "apiarySpecBadge": {
+    "category": "Control de Calidad y Humedad",
+    "compatibility": "Mieles florales, mielatos y jalea",
+    "materialGrade": "Cuerpo ABS IP65 + prisma de vidrio óptico",
+    "idealScale": "Salas de extracción y envasadores profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1667,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ATAGO PAL-22S es la referencia profesional para medir el porcentaje de humedad en miel cruda gracias a su precisión de ±0,2 %, lectura digital en tres segundos y protección IP65 lavable bajo el grifo. Aunque su precio supera ampliamente al de un modelo óptico convencional, evita errores de interpretación por fatiga visual y protege tu cosecha frente a la fermentación por levaduras.",
+  "comparisonTable": {
+    "caption": "ATAGO PAL-22S frente a sus principales alternativas en medición de humedad",
+    "headers": [
+      "Modelo",
+      "Rango de Medición",
+      "Precisión",
+      "Compensación Térmica",
+      "Protección / Limpieza"
+    ],
+    "rows": [
+      [
+        "ATAGO PAL-22S",
+        "12,0 % a 30,0 % humedad",
+        "±0,2 %",
+        "Automática (10 a 40 °C)",
+        "IP65 (lavable bajo chorro de agua)"
+      ],
+      [
+        "Hanna Instruments HI96801",
+        "0,0 % a 85,0 % Brix",
+        "±0,2 % Brix",
+        "Automática (0 a 40 °C)",
+        "IP65 (cámara de acero inoxidable)"
+      ],
+      [
+        "Refractómetro Óptico ATC Genérico",
+        "12,0 % a 27,0 % humedad",
+        "±0,5 % (lectura visual)",
+        "ATC mecánica (10 a 30 °C)",
+        "No sumergible (solo paño húmedo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ATAGO PAL-22S",
+      "badge": "Referencia de Laboratorio y Campo",
+      "bestFor": "Apicultores profesionales y envasadores que exigen trazabilidad exacta sin errores de lectura",
+      "priceRange": "290 – 360 € / USD",
+      "keySpecs": [
+        "Rango específico para humedad de miel: 12,0 % – 30,0 % (resolución 0,1 %)",
+        "Tiempo de respuesta de 3 segundos con 0,3 ml de muestra",
+        "Calibración cero con agua destilada o aceite de dioptro según protocolo"
+      ],
+      "pros": [
+        "Elimina la subjetividad de leer una línea azul borrosa en mirillas ópticas",
+        "Resistencia IP65 real: puedes limpiar el prisma pegajoso directamente bajo el grifo",
+        "Tamaño compacto de bolsillo (100 gramos) apto para revisar alzas en el colmenar"
+      ],
+      "cons": [
+        "Inversión elevada para aficionados con una o dos colmenas",
+        "Requiere un par de pilas AAA de buena calidad y no incluye maletín rígido en todas las ofertas"
+      ],
+      "analysis": "Fabricado en Japón, el ATAGO PAL-22S está diseñado exclusivamente para medir humedad en miel sin obligarte a convertir grados Brix mentalmente. Basta depositar dos gotas de miel sobre el prisma, pulsar el botón Start y esperar tres segundos para leer en la pantalla LCD un valor directo como 17,4 % junto con la temperatura de la muestra. En salas de extracción con poca luz o cuando llevas horas desoperculando cuadros, esa lectura digital inequívoca marca la diferencia entre envasar un lote seguro o arriesgarse a que fermente en el tarro tres meses después. Además, su función ELI (External Light Interference) avisa si la luz solar directa en el campo está alterando el sensor óptico, evitando lecturas falsas al pie de la colmena.",
+      "queryES": "ATAGO PAL-22S refractometro digital miel",
+      "queryUS": "ATAGO PAL-22S digital pocket honey moisture refractometer"
+    },
+    {
+      "name": "Hanna Instruments HI96801",
+      "badge": "Alternativa Multiuso Brix",
+      "bestFor": "Productores que también miden mostos, mermeladas o jarabes de alimentación",
+      "priceRange": "185 – 230 € / USD",
+      "keySpecs": [
+        "Rango amplio de 0 a 85 % Brix con resolución de 0,1 %",
+        "Anillo de acero inoxidable sellado alrededor del prisma de vidrio",
+        "Apagado automático tras 3 minutos de inactividad"
+      ],
+      "pros": [
+        "Más económico que el ATAGO manteniendo precisión digital de laboratorio",
+        "Sirve para verificar la concentración exacta de jarabe 2:1 en alimentación otoñal",
+        "Pantalla retroiluminada de dos líneas muy legible"
+      ],
+      "cons": [
+        "Mide en grados Brix, por lo que debes restar el valor a 100 (aprox.) o usar tabla de conversión",
+        "Algo más voluminoso en el bolsillo del buzo apícola"
+      ],
+      "analysis": "Si buscas precisión digital sin llegar al presupuesto del PAL-22S, el Hanna HI96801 es el competidor más sólido. Su pozo de acero inoxidable resiste bien los golpes cotidianos en la mesa de desoperculado y se calibra en segundos con agua destilada. Su única limitación para el apicultor puro es que expresa el resultado en grados Brix (porcentaje de sólidos solubles) en lugar de humedad directa de miel según la escala Chataway. Aun así, para quien prepara jarabes de azúcar invertido o controla distintos productos agrícolas, resulta sumamente versátil y fiable.",
+      "queryES": "Hanna HI96801 refractometro digital Brix",
+      "queryUS": "Hanna Instruments HI96801 digital refractometer"
+    },
+    {
+      "name": "Refractómetro Óptico ATC",
+      "badge": "Opción Básica Económica",
+      "bestFor": "Apiarios pequeños de menos de 5 colmenas con cosecha anual única",
+      "priceRange": "20 – 35 € / USD",
+      "keySpecs": [
+        "Escala triple: humedad de miel (12-27 %), Brix (58-90 %) y Baumé",
+        "Compensación automática de temperatura bimetálica (ATC)",
+        "Incluye pipeta, destornillador de calibración y estuche acolchado"
+      ],
+      "pros": [
+        "Coste muy bajo y no depende de pilas ni electrónica",
+        "Precisión suficiente para descartar mieles verdes por encima del 19 %",
+        "Muy robusto si se guarda limpio en su caja"
+      ],
+      "cons": [
+        "No se puede lavar bajo el grifo; la humedad interna arruina la escala",
+        "Necesita calibrarse con aceite de dioptro o referencia conocida antes de cada campaña"
+      ],
+      "analysis": "El refractómetro óptico de prisma tradicional cumple su función cuando el presupuesto es limitado y solo realizas diez o quince mediciones al año. No obstante, exige paciencia: debes extender la miel de forma uniforme bajo la tapa abatible sin atrapar burbujas de aire, apuntar hacia una fuente de luz blanca y ajustar el enfoque ocular. Si la miel está algo cristalizada o turbia por alto contenido en polen, la línea divisoria azul y blanca se difumina, dejando un margen de duda de medio punto porcentual.",
+      "queryES": "refractometro miel optico ATC humedad brix",
+      "queryUS": "honey refractometer ATC optical moisture brix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-controlar-humedad-miel-al-decimo",
+      "heading": "Por qué una décima de humedad decide la estabilidad de tu miel",
+      "level": 2,
+      "paragraphs": [
+        "La miel cruda contiene de forma natural levaduras osmófilas capaces de multiplicarse en medios muy concentrados de azúcar en cuanto disponen de agua libre suficiente. Por debajo del 17,0 % de humedad, la presión osmótica bloquea casi por completo la fermentación incluso tras meses de almacenamiento a temperatura ambiente.",
+        "Cuando la humedad asciende al rango entre 18,0 % y 20,0 %, el riesgo de fermentación se dispara si los tarros o bidones superan los 20 °C en almacén. La normativa europea (Directiva 2001/110/CE) y los estándares internacionales fijan el límite legal general en el 20 %, pero los compradores mayoristas y las denominaciones de origen suelen exigir valores por debajo del 18,0 %."
+      ],
+      "table": {
+        "headers": [
+          "Humedad medida",
+          "Clasificación práctica",
+          "Riesgo de fermentación",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Menos de 17,0 %",
+            "Miel muy madura y densa",
+            "Prácticamente nulo",
+            "Apta para envasado directo y guarda prolongada"
+          ],
+          [
+            "17,1 % – 18,0 %",
+            "Óptima comercial",
+            "Muy bajo",
+            "Envasado seguro en tarros de cristal herméticos"
+          ],
+          [
+            "18,1 % – 19,5 %",
+            "Límite aceptable (riesgo medio)",
+            "Moderado en verano",
+            "Mezclar con lotes más secos o deshumidificar sala"
+          ],
+          [
+            "Más de 20,0 %",
+            "Miel inmadura / fuera de norma",
+            "Alto",
+            "No envasar; devolver cuadros a la colmena o usar en hidromiel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-funciona-y-calibracion-pal-22s",
+      "heading": "Funcionamiento real en sala de extracción y calibración en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "El ATAGO PAL-22S mide el índice de refracción de la luz al atravesar la interfase entre el prisma de vidrio y la gota de miel, traduciendo ese ángulo automáticamente mediante la tabla internacional de Chataway a porcentaje de agua. A diferencia de los modelos ópticos que exigen líquidos de calibración específicos porque su escala empieza en 58 % Brix, el PAL-22S permite verificar el punto cero o comprobar la estabilidad térmica con procedimientos muy rápidos.",
+        "En la práctica diaria, conviene tomar la muestra directamente de los cuadros antes de desopercular si notas celdas sin sellar al 100 %. Una vez extraída la miel en el madurador, toma una muestra de la parte superior —que suele concentrar la fracción ligeramente más húmeda tras decantar 48 horas— y realiza dos lecturas consecutivas para confirmar repetibilidad."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca midas miel recién centrifugada si todavía contiene microburbujas de aire en suspensión: el aire dispersa la luz en el prisma y puede arrojar lecturas erróneas o el código de error NNN en la pantalla."
+      }
+    },
+    {
+      "id": "limpieza-ip65-y-cuidado-del-prisma",
+      "heading": "Ventajas de la protección IP65 frente a la limpieza tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Quien ha trabajado en una sala de extracción sabe que la miel acaba impregnando guantes, mesas y herramientas. En un refractómetro óptico tradicional, limpiar el prisma con un paño húmedo sin rayar el cristal ni colar agua por la bisagra resulta lento cuando tienes que muestrear veinte alzas seguidas.",
+        "Con el ATAGO PAL-22S, su sellado IP65 permite enjuagar el pozo del prisma directamente bajo un chorro suave de agua tibia tras cada medición, secarlo con papel celulosa suave y pasar de inmediato al siguiente bidón. Ese ahorro de tiempo y la imposibilidad de que entre humedad al circuito óptico justifican buena parte de su sobrecoste."
+      ],
+      "bullets": [
+        "Usa agua tibia (nunca hirviendo) para disolver restos de miel cristalizada sin someter el prisma a choque térmico.",
+        "Evita estropajos o papeles abrasivos; el vidrio óptico debe secarse con tisú limpio.",
+        "Si trabajas en exterior a pleno sol, cubre el pocillo con la palma de la mano durante los 3 segundos de lectura."
+      ]
+    },
+    {
+      "id": "cuando-compensa-invertir-en-el-atago",
+      "heading": "Cuándo amortizas realmente el ATAGO PAL-22S",
+      "level": 2,
+      "paragraphs": [
+        "Un refractómetro digital de casi trescientos euros no es imprescindible si gestionas tres colmenas familiares y cosechas únicamente cuadros operculados al noventa por ciento. En ese escenario, un modelo óptico ATC bien calibrado te dará la tranquilidad necesaria por una fracción del precio.",
+        "Sin embargo, a partir de 15 o 20 colmenas, o si comercializas miel en tiendas gourmet, cooperativas o ferias locales, un solo bidón de 300 kilos fermentado por una lectura imprecisa supone una pérdida económica muy superior al coste del PAL-22S. Además, poder entregar boletines de lote con mediciones fiables refuerza la confianza del comprador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar el ATAGO PAL-22S en Amazon",
+    "paragraphs": [
+      "Al buscar el ATAGO PAL-22S en Amazon España o Estados Unidos, verifica que el título y la referencia correspondan exactamente al código PAL-22S (n.º de catálogo 4422), ya que ATAGO comercializa variantes visualmente idénticas como el PAL-1 (para Brix bajo) o el PAL-3 (Brix amplio) que no muestran el porcentaje directo de humedad de la miel.",
+      "Comprueba también que el vendedor incluya garantía oficial de ATAGO y ten a mano pilas alcalinas AAA frescas. Con un cuidado básico del prisma, este instrumento te acompañará durante más de diez campañas de cosecha sin perder calibración."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El ATAGO PAL-22S viene calibrado de fábrica?",
+      "answer": "Sí, sale calibrado de fábrica desde Japón con trazabilidad óptica y no requiere aceite de dioptro para ajustarse antes de cada cosecha. Solo se recomienda comprobar que el prisma esté impecable antes de pulsar el botón de lectura."
+    },
+    {
+      "question": "¿Sirve para medir humedad en miel cristalizada o cremosa?",
+      "answer": "No directamente en estado sólido, ya que los cristales de glucosa impiden el contacto homogéneo con el prisma. Debes tomar una muestra pequeña en un vial cerrado y calentarla brevemente al baño María suave (40 °C) hasta licuarla por completo antes de medir."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el ATAGO PAL-22S y el PAL-H?",
+      "answer": "El PAL-22S mide exclusivamente humedad en miel (12-30 %), mientras que modelos combinados más recientes permiten alternar escalas o conectar por NFC. Para uso estándar en colmenar y envasado, el PAL-22S sigue siendo el más directo y extendido."
+    }
+  ],
+  "relatedSlugs": [
+    "como-filtrar-y-decantar-miel-sin-quitar-polen",
+    "como-saber-si-miel-es-pura-o-adulterada",
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad"
+  ]
+}

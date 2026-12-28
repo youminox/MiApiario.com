@@ -1,0 +1,195 @@
+{
+  "id": 106,
+  "slug": "polilla-de-la-cera-galleria-mellonella-control",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Polilla de la Cera (Galleria mellonella): Prevención y Control",
+  "metaDescription": "Por qué solo destruye colmenas débiles y cuadros almacenados, y cómo frenarla con colonias fuertes, luz, ventilación y congelado.",
+  "primaryKeyword": "polilla de la cera como prevenir eliminar",
+  "secondaryKeywords": [
+    "polilla de la cera como prevenir eliminar guia",
+    "polilla de la cera como prevenir eliminar paso a paso",
+    "polilla de la cera como prevenir eliminar consejos",
+    "apicultura polilla de la"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver polilla de la cera como prevenir eliminar con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Medium Super",
+    "VEVOR Wax Melter"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola y Almacenamiento",
+    "compatibility": "Cuadros Langstroth, Dadant y Layens",
+    "materialGrade": "Manejo físico, térmico y biológico (sin químicos residuales)",
+    "idealScale": "Colmenares de cualquier tamaño y almacenes de alzas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1455,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La polilla mayor de la cera (Galleria mellonella) rara vez destruye una colonia sana; actúa como un parásito oportunista que solo prolifera en colmenas debilitadas por varroa, orfandad o exceso de espacio, y en cuadros oscuros almacenados a oscuras y sin ventilación. El control más eficaz combina colonias compactas, congelado de panales a −15 °C durante 48 horas y almacenamiento ventilado con luz natural.",
+  "products": [
+    {
+      "name": "BeeCastle Medium Super (Alza de Repuesto)",
+      "badge": "Almacenamiento Ordenado",
+      "bestFor": "Apilar y ventilar cuadros estirados entre campañas sin contacto con el suelo",
+      "priceRange": "45 – 65 € / USD",
+      "keySpecs": [
+        "Cuerpo Langstroth de 10 cuadros en madera de cedro encerada",
+        "Permite apilado en chimenea con rejilla inferior y superior",
+        "Compatible con cuadros estándar de 159 mm (6-1/4\")"
+      ],
+      "pros": [
+        "Facilita el almacenamiento en torre ventilada en el almacén",
+        "La madera encerada evita la humedad ambiental que favorece los hongos"
+      ],
+      "cons": [
+        "Requiere añadir malla mosquitera en base y techo al almacenar cuadros vacíos"
+      ],
+      "analysis": "Disponer de alzas adicionales bien escuadradas permite organizar los cuadros estirados por antigüedad y color tras la extracción. Si apilas las alzas en columnas sobre caballetes colocando una malla metálica fina en la base y otra arriba, creas un efecto chimenea que mantiene los panales secos y alejados de las hembras adultas de polilla.",
+      "queryES": "BeeCastle alza melaria Langstroth 10 cuadros",
+      "queryUS": "BeeCastle medium honey super 10 frame"
+    },
+    {
+      "name": "VEVOR Wax Melter (Fundidor de Cera Eléctrico)",
+      "badge": "Saneamiento de Panales",
+      "bestFor": "Reciclar cuadros viejos y negros que atraen la puesta de polilla",
+      "priceRange": "110 – 160 € / USD",
+      "keySpecs": [
+        "Depósito en acero inoxidable con termostato regulable",
+        "Capacidad para procesar opérculos y panales oscuros descartados",
+        "Grifo de vaciado limpio para moldear bloques de cera pura"
+      ],
+      "pros": [
+        "Elimina por completo el atractivo principal de la polilla: los panales oscuros con mudas larvales",
+        "Permite recuperar cera limpia para laminar o fabricar velas"
+      ],
+      "cons": [
+        "Exige limpieza en caliente tras cada tanda de fundido"
+      ],
+      "analysis": "Las larvas de Galleria mellonella no buscan cera pura blanca; necesitan las proteínas de los capullos de cría y el polen residual de los panales oscuros. Fundir cada año el 25–30 % de los cuadros más viejos de la cámara de cría reduce drásticamente el alimento disponible para la plaga y mejora la sanidad general del apiario.",
+      "queryES": "VEVOR fundidor cera abejas acero inoxidable",
+      "queryUS": "VEVOR electric wax melter stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biologia-por-que-ataca-panales",
+      "heading": "Por qué Galleria mellonella devora los cuadros oscuros y respeta la cera virgen",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas creen que la polilla de la cera sobrevive comiendo únicamente cera de abeja, pero la realidad biológica es distinta. Las larvas de Galleria mellonella (polilla mayor) y Achroia grisella (polilla menor) necesitan nitrógeno, proteínas y restos de polen para completar su desarrollo. Por eso atacan de forma fulminante los cuadros negros donde han nacido varias generaciones de cría, mientras que apenas tocan las láminas estampadas nuevas o los cuadros blancos exclusivos de alza melaria.",
+        "Durante su fase larval, la oruga excava túneles sedosos a través del centro del panal, destruyendo la cera estampada y dejando un entramado de telarañas y excrementos oscuros. Cuando alcanza los 25–30 mm de longitud, busca madera blanda (como los cabezales de los cuadros o las paredes internas de la colmena) para roer una pequeña cavidad ovalada donde pupar, dañando irreversiblemente el material si no se interviene a tiempo."
+      ]
+    },
+    {
+      "id": "ciclo-temperatura-umbral",
+      "heading": "Ciclo térmico: cuándo se dispara la plaga y cuándo se detiene",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad de reproducción de la polilla depende por completo de la temperatura ambiental. Una sola hembra puede depositar entre 300 y 1.000 huevos diminutos en grietas oscuras de la colmena o en los bordes de los cuadros. Con temperaturas cálidas de verano (28–32 °C), el ciclo completo de huevo a adulto se cierra en apenas 5 a 7 semanas, generando varias oleadas consecutivas en un mismo almacén.",
+        "Por debajo de 10 °C la actividad larval se paraliza casi por completo, y los extremos térmicos —tanto el frío de congelador como el calor controlado— destruyen huevos, larvas y pupas sin dejar ningún residuo químico en la cera ni en la miel futura."
+      ],
+      "table": {
+        "headers": [
+          "Temperatura de exposición",
+          "Tiempo mínimo necesario",
+          "Efecto sobre Galleria mellonella"
+        ],
+        "rows": [
+          [
+            "−15 °C (Congelador doméstico)",
+            "48 horas",
+            "Elimina huevos, larvas y adultos al 100 %"
+          ],
+          [
+            "−12 °C",
+            "72 horas",
+            "Mortalidad total de todas las fases"
+          ],
+          [
+            "−7 °C",
+            "4,5 días",
+            "Eficaz, aunque menos práctico en almacén"
+          ],
+          [
+            "46 °C – 49 °C (Cámara térmica)",
+            "80 – 90 minutos",
+            "Mata larvas sin fundir la cera (fusión a 62 °C)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prevencion-en-colmena-viva",
+      "heading": "Control dentro de la colmena: densidad de abejas y espacio justo",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de una colmena poblada, las propias obreras patrullan cada celdilla y expulsan cualquier larva de polilla que intente instalarse. El desastre ocurre cuando el apicultor deja demasiados cuadros vacíos para una colonia pequeña en otoño o primavera, o cuando la colmena pierde a su reina y su población cae en picado por varroasis.",
+        "La regla de oro es ajustar siempre el volumen de la caja al tamaño real del racimo de abejas. Utiliza tableros divisores (particiones) para confinar los núcleos en 4 o 5 cuadros si aún no cubren los 10, retira las alzas melarias en cuanto termine el flujo de néctar y mantén limpios los fondos sanitarios de restos de cera y detritos donde las hembras esconden sus puestas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si encuentras un cuadro con túneles de polilla dentro de una colmena viva, no basta con sacudir las abejas. Raspa la zona afectada o congela el cuadro 48 horas; si lo dejas dentro de una colonia débil, las larvas seguirán avanzando protegidas por su seda."
+      }
+    },
+    {
+      "id": "almacenamiento-cuadros-fuera-temporada",
+      "heading": "Cómo guardar cuadros estirados en el almacén sin usar químicos",
+      "level": 2,
+      "paragraphs": [
+        "El mayor dolor de cabeza llega al guardar los cuadros tras la cosecha. Los métodos antiguos a base de naftalina o paradiclorobenceno están prohibidos porque se disuelven en la cera de abeja y contaminan la miel con residuos tóxicos persistentes. Hoy disponemos de tres técnicas limpias y compatibles entre sí:",
+        "En primer lugar, si tienes pocos cuadros, congélalos 48 horas en bolsas herméticas y guárdalos sellados tras descongelarlos para impedir nuevas puestas. En segundo lugar, para volúmenes grandes, almacena las alzas en torres verticales al aire libre bajo techo, separando los cuadros para que circule corriente de aire y entre luz natural indirecta, ya que las polillas adultas evitan los espacios iluminados y ventilados. Por último, el uso biológico de Bacillus thuringiensis aizawai (B401) pulverizado sobre los cuadros antes de guardarlos ofrece protección específica contra larvas de lepidópteros sin afectar a las abejas."
+      ],
+      "bullets": [
+        "Evita apilar cajas cerradas a oscuras en trasteros cálidos sin haber congelado los cuadros antes.",
+        "Separa 8 cuadros en un alza de 10 para maximizar el paso de aire y luz entre panales.",
+        "Funde sin demora los cuadros negros con más de 3 años de uso en cámara de cría."
+      ]
+    },
+    {
+      "id": "recuperacion-cuadros-afectados",
+      "heading": "Qué hacer con cuadros ya atacados por telarañas y larvas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando descubres un alza invadida, separa de inmediato los cuadros intactos de los dañados para frenar la dispersión. Si el ataque es leve y afecta solo a una esquina del panal, congela el cuadro completo durante dos días, retira las telarañas con un cepillo y devuélvelo en primavera a una colmena fuerte para que lo limpie y repare.",
+        "Si más del 30 % de la cera está destruida y llena de excrementos oscuros, no merece la pena intentar salvarlo: recorta toda la cera para fundirla en un cerificador solar o eléctrico, raspa las cavidades de los listones de madera con un soplete rápido de mano y coloca una lámina de cera estampada nueva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen operativo para proteger tus cuadros todo el año",
+    "paragraphs": [
+      "Prevenir la polilla de la cera cuesta mucho menos esfuerzo que reponer decenas de cuadros estirados destruidos. Mantén tus colonias fuertes frente a la varroa, ajusta el espacio interior en otoño y funde periódicamente la cera vieja de la cámara de cría.",
+      "Para los cuadros de reserva, combina el paso por congelador con un almacenamiento ventilado e iluminado o protegido con mallas finas en torre. Así tendrás panales impecables listos para el primer flujo de néctar de la primavera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La polilla de la cera puede picar a las abejas o transmitir enfermedades?",
+      "answer": "No pica ni ataca directamente a las abejas adultas ni a la cría sana. Sin embargo, las polillas adultas que entran y salen de colmenas colapsadas pueden transportar esporas de loque americana o restos de patógenos en sus patas si el material afectado no se sanea."
+    },
+    {
+      "question": "¿Sirve dejar los cuadros húmedos de miel después de la cosecha para que no entre la polilla?",
+      "answer": "Al contrario, es un riesgo. Los cuadros húmedos con restos de miel atraen hormigas y pueden fermentar si hay humedad ambiental, además de no frenar a la polilla si contienen algo de polen. Es preferible darlos a limpiar a una colmena fuerte 48 horas y guardarlos secos."
+    },
+    {
+      "question": "¿Cuánto tiempo dura el efecto del congelado en los cuadros almacenados?",
+      "answer": "El congelado mata los huevos y larvas presentes en ese momento, pero no inmuniza el panal frente a futuras polillas. Una vez descongelados, debes guardarlos en bolsas selladas, bidones herméticos o torres con malla anti-insectos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "candi-fondant-torta-proteica-alimentacion-invierno",
+    "como-combatir-avispa-asiatica-vespa-velutina"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 87,
+  "slug": "como-instalar-nucleo-abejas-en-colmena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cómo Instalar un Núcleo de 5 Cuadros en tu Colmena Definitiva",
+  "metaDescription": "Orden exacto de los cuadros de cría y reservas, uso de tabla separadora y alimentación de apoyo durante las primeras dos semanas.",
+  "primaryKeyword": "como pasar un nucleo de abejas a colmena",
+  "secondaryKeywords": [
+    "como pasar un nucleo de abejas a colmena guia",
+    "como pasar un nucleo de abejas a colmena paso a paso",
+    "como pasar un nucleo de abejas a colmena consejos",
+    "apicultura como pasar un"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como pasar un nucleo de abejas a colmena con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle 5-Frame Nuc",
+    "Hoover Hives HH10-2D1M"
+  ],
+  "apiarySpecBadge": {
+    "category": "Instalación y Arranque de Colonias",
+    "compatibility": "Núcleos de 5 cuadros hacia colmena Langstroth o Dadant",
+    "materialGrade": "Cámara de 10 cuadros + láminas estampadas + tabla separadora",
+    "idealScale": "Iniciación y ampliación primaveral de apiarios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pasar un núcleo de 5 cuadros a una colmena definitiva de 10 cuadros, coloca la caja nueva exactamente en el mismo sitio y orientación donde reposaba el portanúcleos, traslada los 5 cuadros en el mismo orden exacto hacia el centro o un lateral cálido de la cámara, añade dos cuadros con cera estampada en los flancos y utiliza una tabla separadora hasta que las abejas los estiren.",
+  "products": [
+    {
+      "name": "Hoover Hives HH10-2D1M Colmena Langstroth 10 Cuadros Madera Encerada",
+      "badge": "Colmena definitiva ideal",
+      "bestFor": "Recibir núcleos primaverales con protección exterior lista de fábrica",
+      "priceRange": "185 – 245 € / USD",
+      "keySpecs": [
+        "Madera de abeto inmersa en cera de abeja",
+        "Incluye 2 cámaras profundas, 1 media alza y 30 cuadros",
+        "Ensamblaje en cola de milano con fondo y techo telescópico"
+      ],
+      "pros": [
+        "Incluye cuadros de sobra para ir ampliando el núcleo hacia arriba",
+        "No requiere pintar antes de instalar las abejas",
+        "Medidas Langstroth exactas compatibles con cualquier núcleo estándar"
+      ],
+      "cons": [
+        "Requiere montaje previo con tornillos antes de recibir el núcleo",
+        "Peso considerable cuando se llena de miel en verano"
+      ],
+      "analysis": "La colmena Hoover Hives HH10-2D1M te ofrece todo el volumen que necesitará tu núcleo de 5 cuadros durante su primer año: empiezas usando únicamente la cámara inferior de 10 cuadros y guardas las otras dos cajas en el almacén hasta que la colonia llene ocho o nueve panales. Al venir ya tratada con cera caliente, puedes estrenarla el mismo día que llega el núcleo.",
+      "queryES": "colmena Langstroth 10 cuadros madera encerada",
+      "queryUS": "Hoover Hives HH10-2D1M Langstroth beehive"
+    },
+    {
+      "name": "BeeCastle Núcleo 5 Cuadros Madera Encerada",
+      "badge": "Para traslados y divisiones",
+      "bestFor": "Transportar el núcleo con seguridad o hacer tu primera división el año siguiente",
+      "priceRange": "55 – 85 € / USD",
+      "keySpecs": [
+        "Capacidad 5 cuadros Langstroth Deep",
+        "Piquera rotatoria con rejilla ventilada de transporte",
+        "Madera de cedro/abeto bañada en cera"
+      ],
+      "pros": [
+        "Muy útil para aclimatar el núcleo 24 horas antes del trasvase",
+        "Permite reutilizarlo como caja caza-enjambres en primavera",
+        "Compatible al 100 % con colmenas Langstroth de 10 cuadros"
+      ],
+      "cons": [
+        "Si recibes el núcleo en caja de cartón temporal, conviene trasvasar cuanto antes",
+        "Limitado a 5 cuadros antes de requerir paso a caja grande"
+      ],
+      "analysis": "Si recoges un núcleo nuevo o lo compras en caja desechable de cartón, tener un portanúcleos sólido como el BeeCastle 5 cuadros te da margen para manejarlo con comodidad o crear nuevas divisiones en las campañas siguientes sin dañar el material.",
+      "queryES": "BeeCastle nucleo 5 cuadros madera encerada",
+      "queryUS": "BeeCastle 5 frame nuc box beeswax coated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-previa-ubicacion-aclimatacion",
+      "heading": "Preparación previa: orientación, soporte y reposo de 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al recibir un núcleo recién traído en coche es abrir la caja inmediatamente en un sitio distinto al que ocupará la colmena definitiva, o hacerlo con las abejas agitadas por el viaje. Si el núcleo viene en una caja de transporte cerrada, colócalo primero encima del soporte definitivo (elevado unos 30 cm del suelo y orientado al sureste o sur), abre la piquera con calma y deja que las pecoreadoras salgan y hagan sus vuelos de orientación durante 24 a 48 horas.",
+        "Cuando vayas a realizar el trasvase a la colmena de 10 cuadros, retira el portanúcleos un metro hacia un lado, apoya la colmena definitiva exactamente en el mismo lugar y altura donde estaba la piquera del núcleo, y trabaja sin prisas con un par de bocanadas suaves de humo frío."
+      ],
+      "bullets": [
+        "Ten montados y alambrados con cera estampada los 5 cuadros vacíos adicionales antes de abrir el núcleo.",
+        "Elige una mañana soleada y sin viento (>16 °C) para no enfriar la cría durante el cambio.",
+        "Reduce la piquera de la colmena nueva al mínimo (paso de 2-3 cm) durante las primeras dos semanas."
+      ]
+    },
+    {
+      "id": "orden-exacto-cuadros-y-tabla-separadora",
+      "heading": "Orden exacto de los 5 cuadros dentro de la cámara de 10 cuadros",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro del trasvase es respetar escrupulosamente el orden y la orientación original de los cinco cuadros del núcleo. En un núcleo bien equilibrado encontrarás un cuadro exterior con miel y polen, tres cuadros centrales con cría operculada y abierta en distintos estadios, y otro cuadro exterior con reservas o puesta reciente.",
+        "Nunca separes los cuadros de cría metiendo un cuadro de cera estampada frío en medio el primer día: dividirías el nido en dos y las nodrizas podrían abandonar parte de la cría si refresca por la noche. Coloca los 5 cuadros juntos en el centro de la colmena nueva (posiciones 3 a 7) o pegados al lateral más soleado (posiciones 1 a 5), añade un cuadro con lámina de cera estampada pegado a cada extremo de la cría y cierra el espacio restante con una tabla separadora (follower board) hasta que la población crezca."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Después de pasar los 5 cuadros, mira dentro del portanúcleos vacío: casi siempre queda un racimo de abejas en las paredes y esquinas. Sacúdelo suavemente con un golpe seco sobre los cabezales de la colmena nueva para asegurarte de que la reina no se queda atrás."
+      }
+    },
+    {
+      "id": "esquema-distribucion-cuadros-semanas",
+      "heading": "Esquema visual de colocación: Día 1 vs Semana 3",
+      "level": 2,
+      "paragraphs": [
+        "La ampliación de espacio debe acompañar al nacimiento de nuevas abejas. La tabla siguiente muestra cómo organizar las 10 posiciones de una cámara Langstroth desde el día de la instalación hasta que la colonia ocupa toda la caja."
+      ],
+      "table": {
+        "headers": [
+          "Fase",
+          "Posiciones 1-2",
+          "Posiciones 3-7",
+          "Posiciones 8-10",
+          "Manejo clave"
+        ],
+        "rows": [
+          [
+            "Día 1 (Instalación)",
+            "Tabla separadora o 1 cuadro cera",
+            "Los 5 cuadros originales del núcleo",
+            "1 cuadro cera + tabla separadora",
+            "Piquera reducida + jarabe 1:1 si no hay néctar"
+          ],
+          [
+            "Semana 2 (Estirado)",
+            "1 cuadro ya estirado + 1 cera nueva",
+            "Nido ampliado a 6-7 cuadros",
+            "1 cuadro estirado + 1 cera nueva",
+            "Retirar tabla separadora al ocupar 7 cuadros"
+          ],
+          [
+            "Semana 4-5 (Llenado)",
+            "Reservas de miel y polen",
+            "Cría compacta en 6-7 cuadros",
+            "Reservas y cera en estirado",
+            "Valorar poner primera alza al superar 70-80 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alimentacion-apoyo-primeras-dos-semanas",
+      "heading": "Alimentación de apoyo y vigilancia en las dos primeras semanas",
+      "level": 2,
+      "paragraphs": [
+        "Un núcleo recién instalado necesita producir grandes cantidades de cera para estirar las cinco láminas nuevas que completarán su cámara de cría. Si coincide una racha de lluvias, viento o falta de floración, la reina frenará la puesta y las obreras no estirarán ni un centímetro de panal.",
+        "Suministra jarabe de azúcar ligero en proporción 1:1 (1 kg de azúcar blanco por 1 litro de agua) en un alimentador interno de cuadro o superior de techo durante las dos primeras semanas, en dosis moderadas de 500 ml a 1 litro cada tres días. Evita alimentadores de piquera exteriores porque atraen a abejas pilladoras de colmenas vecinas."
+      ]
+    },
+    {
+      "id": "primera-revision-que-comprobar",
+      "heading": "Qué comprobar en la primera revisión a los 7-10 días",
+      "level": 2,
+      "paragraphs": [
+        "Resiste la tentación de abrir la colmena cada dos días para mirar cómo van. Deja que la colonia se organice tranquila durante una semana entera tras el trasvase y realiza la primera inspección a los 7 u 8 días.",
+        "En esa visita no hace falta ni siquiera ver a la reina en persona: busca huevos frescos erguidos en el fondo de las celdillas del centro y comprueba si han empezado a estirar los dos cuadros nuevos colocados a los lados del nido. Si ves huevos de un día, cría compacta y cera blanca nueva estirada, tu núcleo ha quedado perfectamente instalado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor hora del día para pasar un núcleo a una colmena?",
+      "answer": "Al final de la mañana o primera hora de la tarde en un día soleado y sin viento, cuando muchas pecoreadoras están en el campo y las obreras de la colmena están más tranquilas."
+    },
+    {
+      "question": "¿Puedo poner el alza melaria el mismo día que instalo el núcleo?",
+      "answer": "No. Primero la colonia debe estirar y cubrir al menos 7 u 8 de los 10 cuadros de la cámara inferior (regla del 70-80 %) antes de darle una segunda caja arriba, o perderá calor."
+    },
+    {
+      "question": "¿Qué hago si el núcleo venía en una caja de cartón y hace mal tiempo?",
+      "answer": "Aunque la caja de cartón no sirve para vivir semanas, puede aguantar 2 o 3 días bajo un techo impermeable provisional mientras pasa una tormenta; espera a un claro templado para hacer el trasvase."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "como-alambrar-y-estampar-cuadros-cera",
+    "cuando-renovar-panales-cera-vieja-colmena"
+  ]
+}

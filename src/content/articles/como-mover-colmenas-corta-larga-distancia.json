@@ -1,0 +1,194 @@
+{
+  "id": 243,
+  "slug": "como-mover-colmenas-corta-larga-distancia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Cómo Mover Colmenas: Regla de 1 Metro o Más de 3 Kilómetros",
+  "metaDescription": "Cómo reubicar cajas dentro de la misma finca sin perder pecoreadoras desorientadas y preparación de cierre nocturno para traslados.",
+  "primaryKeyword": "como mover colmenas regla 1 metro 3 kilometros",
+  "secondaryKeywords": [
+    "como mover colmenas regla 1 metro 3 kilometros guia",
+    "como mover colmenas regla 1 metro 3 kilometros paso a paso",
+    "como mover colmenas regla 1 metro 3 kilometros consejos",
+    "apicultura como mover colmenas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como mover colmenas regla 1 metro 3 kilometros con datos reales.",
+  "amazonBrandsModels": [
+    "Cinchas Amarre Colmenas",
+    "BeeCastle Entrance Reducer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Manejo y Trashumancia",
+    "compatibility": "Colmenas Langstroth, Dadant y Núcleos",
+    "materialGrade": "Cinchas de nailon alta resistencia y malla metálica",
+    "idealScale": "Traslados en finca y cambios de asentamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1446,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pecoreadoras memorizan la ubicación exacta de su piquera con precisión de centímetros. Por eso existe la regla de oro en apicultura: dentro del mismo colmenar solo puedes mover una colmena menos de 1 metro al día (o unos 60-90 cm cada vez que vuelan), o bien trasladarla a más de 3 kilómetros durante al menos tres semanas para forzar un nuevo vuelo de orientación.",
+  "products": [
+    {
+      "name": "Cinchas Amarre Colmenas",
+      "badge": "Seguridad en transporte",
+      "bestFor": "Unir suelo, cámaras y tapa antes de mover",
+      "priceRange": "16 – 28 € / USD",
+      "keySpecs": [
+        "Set de 2 a 4 correas de nailon de 4 a 5 metros de longitud",
+        "Hebilla tensora metálica de leva o carraca de apriete firme",
+        "Resistencia a la tracción superior a 250 kg"
+      ],
+      "pros": [
+        "Impide que las cajas se deslicen al frenar o subir cuestas",
+        "Fácil de tensar y soltar con guantes puestos",
+        "Reutilizables durante años en múltiples traslados"
+      ],
+      "cons": [
+        "Las hebillas metálicas requieren revisión si se mojan con frecuencia",
+        "Conviene colocar dos cinchas cruzadas en colmenas altas"
+      ],
+      "analysis": "El mayor peligro al mover una colmena poblada no es el peso, sino que el suelo se separe de la cámara de cría en un bache y libere miles de abejas asustadas dentro del remolque o maletero. Un juego de cinchas de amarre específicas con hebilla metálica de leva fija el conjunto completo como un bloque sólido. Para desplazamientos cortos en carretilla por la propia finca basta una cincha vertical; para viajes en carretera, coloca siempre dos correas paralelas bien tensadas.",
+      "queryES": "cinchas amarre colmenas apicultura hebilla",
+      "queryUS": "beekeeping hive ratchet straps heavy duty"
+    },
+    {
+      "name": "BeeCastle Entrance Reducer",
+      "badge": "Cierre rápido ventilado",
+      "bestFor": "Bloquear la piquera sin asfixiar la colonia",
+      "priceRange": "12 – 20 € / USD",
+      "keySpecs": [
+        "Listones de madera o acero perforado ajustables a 10 cuadros",
+        "Malla transpirable para traslados diurnos o noches cálidas",
+        "Instalación en segundos sin clavos permanentes"
+      ],
+      "pros": [
+        "Permite la entrada de aire fresco mientras retiene a todas las obreras",
+        "Reduce el estrés térmico y evita la asfixia durante viajes largos",
+        "Sirve también para prevenir pillaje tras el traslado"
+      ],
+      "cons": [
+        "Debe asegurarse con un trozo de cinta americana o chincheta en viajes",
+        "Requiere verificar medida exacta si tu colmena es de 8 cuadros"
+      ],
+      "analysis": "Cerrar una colmena con espuma o trapos herméticos en una noche de verano puede asfixiar a toda la población en menos de treinta minutos debido al calor metabólico que generan las abejas estresadas. Usar un cierre o reductor ventilado con malla metálica permite que el aire circule hacia el nido mientras bloquea cualquier salida. En el momento en que colocas la colmena en el nuevo asentamiento, retira la malla al amanecer con un poco de humo suave.",
+      "queryES": "reductor piquera colmena ventilado transporte",
+      "queryUS": "BeeCastle beehive entrance reducer travel screen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existe-regla-1m-3km",
+      "heading": "La ciencia detrás de la regla: cómo funciona la memoria espacial de la abeja",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una obrera joven inicia sus vuelos de pecoreo, realiza giros ascendentes frente a la piquera grabando referencias visuales del entorno: árboles, rocas, desniveles del terreno y la posición solar. Si al regresar de recolectar néctar encuentra su colmena desplazada cinco metros hacia un lado, no la buscará; dará vueltas exactamente en el punto vacío donde estaba la entrada original.",
+        "Cuando muchas colmenas están alineadas y mueves una sola unos metros, las pecoreadoras perdidas terminarán entrando en la colmena vecina (deriva) o morirán agrupadas en el suelo por la noche. La regla de menos de 1 metro o más de 3 kilómetros evita este colapso demográfico respetando el radio de vuelo habitual."
+      ],
+      "callout": {
+        "label": "Excepción Invierno",
+        "text": "Si llevas más de 10-14 días seguidos de frío intenso por debajo de 8 °C sin ningún vuelo de limpieza, algunas colonias olvidan parcialmente las referencias cercanas y permiten traslados cortos con menor pérdida, aunque siempre es más seguro aplicar el método progresivo."
+      }
+    },
+    {
+      "id": "como-mover-corta-distancia-paso-a-paso",
+      "heading": "Método 1: Mover menos de 1 metro al día dentro de la misma finca",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas desplazar una colmena 8 o 10 metros dentro de tu parcela, la técnica clásica y más segura consiste en avanzar entre 60 y 90 centímetros cada día de buen tiempo. Al caer la tarde, cuando todas las abejas están dentro, levantas con suavidad la caja entre dos personas o con carretilla y la colocas un paso más allá en la dirección deseada.",
+        "Al día siguiente, las pecoreadoras salen, detectan la piquera a menos de un metro y reajustan su mapa mental sin problema. Ten paciencia: solo cuenta los días en los que las abejas hayan salido a volar. Si llueve tres días seguidos, no muevas la colmena hasta que vuelvan a hacer vuelos de orientación."
+      ],
+      "bullets": [
+        "Mueve al anochecer, nunca al mediodía en pleno vuelo.",
+        "Mantén la piquera apuntando hacia la misma orientación cardinal durante los pasos intermedios.",
+        "Coloca una rama verde frondosa justo delante de la entrada tras un movimiento para forzar un nuevo vuelo de reconocimiento."
+      ]
+    },
+    {
+      "id": "como-mover-larga-distancia-trashumancia",
+      "heading": "Método 2: Traslados a más de 3 kilómetros (o método del «doble salto»)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el cambio supera los 3 kilómetros en línea recta (mejor 5 km si la zona es muy llana y sin barreras), ninguna pecoreadora conoce el nuevo territorio. Al abrir la piquera por la mañana, toda la colonia realiza vuelos de orientación desde cero y fija el nuevo asentamiento.",
+        "¿Qué haces si necesitas mover la colmena 40 metros hoy mismo y no puedes ir paso a paso? Aplica el método del doble salto: traslada las colmenas a casa de un amigo o a otra finca situada a más de 4 kilómetros, déjalas allí durante 3 a 4 semanas para que la generación antigua de pecoreadoras se renueve y olvide la primera ubicación, y tráelas de vuelta al punto definitivo de tu parcela."
+      ],
+      "table": {
+        "headers": [
+          "Distancia de destino",
+          "Estrategia recomendada",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Menos de 1 metro",
+            "Movimiento directo al atardecer",
+            "No girar la orientación de la piquera bruscamente"
+          ],
+          [
+            "De 2 metros a 2,5 km",
+            "Pasos de <1 m/día o doble salto (>3 km)",
+            "Nunca mover de golpe; pierdes casi todas las pecoreadoras"
+          ],
+          [
+            "Más de 3 – 5 km",
+            "Traslado nocturno en vehículo con malla",
+            "Asegurar ventilación superior y cinchas tensas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-y-cierre-nocturno",
+      "heading": "Preparación paso a paso para un traslado nocturno sin sobresaltos",
+      "level": 2,
+      "paragraphs": [
+        "El día anterior al viaje, asegúrate de que los cuadros dentro de las cajas estén bien apretados unos contra otros. Si falta un cuadro o hay holguras laterales, el traqueteo del coche hará que los marcos choquen entre sí aplastando abejas y a la propia reina.",
+        "Espera a que oscurezca por completo (unos 30 minutos después de la puesta de sol) para que toda la fuerza pecoreadora esté recogida. Aplica un par de bocanadas de humo suave en la entrada, encaja la malla metálica ventilada en la piquera, fija las cinchas de amarre rodeando el suelo, la cámara y la tapa, y carga las cajas procurando que los cuadros queden orientados paralelos al sentido de la marcha del vehículo para minimizar el balanceo lateral."
+      ]
+    },
+    {
+      "id": "que-hacer-al-llegar-al-nuevo-apiario",
+      "heading": "Llegada al nuevo colmenar y apertura segura",
+      "level": 2,
+      "paragraphs": [
+        "Una vez descargadas las colmenas sobre sus soportes nivelados en el nuevo emplazamiento, espera al menos quince o veinte minutos a que la vibración del viaje se calme antes de retirar las mallas de las piqueras, o espera directamente a las primeras luces del alba. Abre primero las cajas con un golpe mínimo de humo y retírate hacia un lateral.",
+        "Colocar delante de cada piquera una rama con hojas o un poco de hierba fresca interrumpe la salida automática de las abejas y las obliga a frenar, girar y memorizar las nuevas referencias visuales antes de lanzarse al campo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo básico antes de mover cualquier colmena",
+    "paragraphs": [
+      "Nunca inicies un traslado en coche sin tener al menos dos cinchas de amarre por colmena, malla metálica o tapón ventilado y cinta americana ancha para sellar de urgencia cualquier rendija en una caja vieja.",
+      "Lleva siempre el ahumador encendido y el traje puesto durante la carga y descarga: un tropiezo nocturno con una caja suelta se gestiona con calma si vas protegido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mover una colmena 10 metros de golpe si la cierro durante 48 horas?",
+      "answer": "Es una técnica arriesgada y poco fiable en verano. Aunque el encierro con ramas en la piquera obliga a muchas abejas a reorientarse, entre un 20 % y un 40 % de las pecoreadoras más viejas volverán al punto antiguo y morirán si no hay otra colmena cerca."
+    },
+    {
+      "question": "¿En qué dirección deben mirar los cuadros dentro del remolque o furgoneta?",
+      "answer": "Los cabezales de los cuadros deben ir paralelos al eje longitudinal del vehículo (de delante hacia atrás). Así, al frenar o acelerar, el peso del panal se reparte a lo largo de la madera y no oscila lateralmente aplastando a las abejas."
+    },
+    {
+      "question": "¿Qué hago si tras mover una colmena quedan decenas de abejas volando en el sitio viejo?",
+      "answer": "Si moviste la colmena menos de dos metros y aún quedan abejas desorientadas en el punto antiguo, puedes colocar una caja vacía con un cuadro viejo para recogerlas al anochecer y sacudirlas suavemente delante de la nueva entrada."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "como-limpiar-creosota-ahumador-apicultura",
+    "como-criar-abejas-reinas-paso-a-paso-traslarve"
+  ]
+}

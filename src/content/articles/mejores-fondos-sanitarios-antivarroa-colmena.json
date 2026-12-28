@@ -1,0 +1,282 @@
+{
+  "id": 149,
+  "slug": "mejores-fondos-sanitarios-antivarroa-colmena",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Mejores Fondos Sanitarios Antivarroa y Soportes Metálicos",
+  "metaDescription": "Guía de compra de fondos con malla metálica, bandeja de conteo de ácaros y soportes antihormigas para proteger tu colmena.",
+  "primaryKeyword": "mejores fondos sanitarios antivarroa malla",
+  "secondaryKeywords": [
+    "mejores fondos sanitarios antivarroa malla amazon",
+    "mejores fondos sanitarios antivarroa malla opiniones",
+    "mejores fondos sanitarios antivarroa malla precio",
+    "beecastle screened bottom board apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar mejores fondos sanitarios antivarroa malla con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "BeeCastle Screened Bottom Board",
+    "Hoover Hives Bottom Board",
+    "Mann Lake Hive Stand"
+  ],
+  "apiarySpecBadge": {
+    "category": "Bases y Fondos Sanitarios",
+    "compatibility": "Langstroth 8 y 10 cuadros",
+    "materialGrade": "Malla acero galvanizado #8 + Madera encerada / Metal",
+    "idealScale": "Colmenares de 1 a 50 colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "10 min de lectura",
+  "wordCount": 2068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor fondo sanitario antivarroa combina una malla de acero galvanizado de calibre #8 (3,1 mm de luz) con una bandeja extraíble de plástico corrugado o chapa blanca para el conteo de ácaros. Para colmenas Langstroth de 10 cuadros, el BeeCastle Screened Bottom Board destaca por su madera sumergida en cera de abeja y su ajuste estanco, mientras que elevar el conjunto sobre un soporte metálico con cazoletas de aceite bloquea eficazmente hormigas y humedad ascendente.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de fondos sanitarios antivarroa y soportes recomendados",
+    "headers": [
+      "Modelo",
+      "Tipo de pieza",
+      "Material principal",
+      "Compatibilidad",
+      "Ventaja clave"
+    ],
+    "rows": [
+      [
+        "BeeCastle Screened Bottom Board",
+        "Fondo sanitario completo",
+        "Cedro/Abeto inmerso en cera + malla #8",
+        "Langstroth 10 cuadros",
+        "Bandeja de conteo blanca y reductor de piquera incluidos"
+      ],
+      [
+        "Hoover Hives Bottom Board",
+        "Fondo sanitario encerado",
+        "Madera de abeto encerada + malla metálica",
+        "Langstroth 8 o 10 cuadros",
+        "Ensamblaje cola de milano muy resistente a la intemperie"
+      ],
+      [
+        "Mann Lake Ultimate Hive Stand",
+        "Soporte elevado con cazoletas",
+        "Polímero de alta densidad / Acero",
+        "Universal 8 y 10 cuadros",
+        "Barrera antihormigas integrada y nivelación estable"
+      ],
+      [
+        "VEVOR Soporte Metálico Colmena",
+        "Base metálica ajustable",
+        "Acero inoxidable / Acero pintado",
+        "Langstroth y Dadant",
+        "Soporta más de 150 kg y eleva la piquera 40 cm del suelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BeeCastle Screened Bottom Board (10 Cuadros)",
+      "badge": "Mejor Fondo Sanitario Calidad-Precio",
+      "bestFor": "Apicultores que buscan monitoreo de varroa y ventilación sin pintar la madera",
+      "priceRange": "38 – 52 € / USD",
+      "keySpecs": [
+        "Malla metálica galvanizada calibre #8 (paso libre de ácaros, impide salida de abejas)",
+        "Tratamiento por inmersión en cera de abeja 100% natural",
+        "Incluye bandeja deslizante blanca cuadriculada y reductor de piquera"
+      ],
+      "pros": [
+        "Llega montado y listo para colocar bajo la cámara de cría",
+        "La inmersión en cera repele la lluvia mejor que las pinturas acrílicas convencionales",
+        "La bandeja trasera permite contar varroas caídas sin abrir la colmena ni ahumar"
+      ],
+      "cons": [
+        "Solo disponible en formato estándar de 10 cuadros Langstroth",
+        "En inviernos muy ventosos conviene fijar la bandeja con un pasador para que no vibre"
+      ],
+      "analysis": "El fondo sanitario de BeeCastle resuelve de un plumazo dos dolores de cabeza habituales en el colmenar: el control mecánico de Varroa destructor y el exceso de condensación invernal. Al utilizar malla #8 de acero tejido, los ácaros que se desprenden durante el acicalamiento o tras un tratamiento con ácido oxálico atraviesan la rejilla y caen sobre la bandeja blanca inferior, sin posibilidad de volver a subir a una abeja nodriza. Su bastidor de madera sumergida en cera caliente sella los poros contra la humedad del suelo y evita alabeos en las esquinas. Además, la guía trasera donde desliza el tablero de conteo mantiene una holgura justa para evitar corrientes de aire laterales indeseadas cuando cerramos el fondo en plena primavera.",
+      "queryES": "BeeCastle fondo sanitario antivarroa colmena langstroth",
+      "queryUS": "BeeCastle Screened Bottom Board 10 Frame"
+    },
+    {
+      "name": "Hoover Hives Screened Bottom Board",
+      "badge": "Mayor Durabilidad Estructural",
+      "bestFor": "Colmenares húmedos o con cambios bruscos de temperatura",
+      "priceRange": "42 – 58 € / USD",
+      "keySpecs": [
+        "Uniones en cola de milano preensambladas de fábrica",
+        "Acabado encerado de grado alimentario en todo el perímetro",
+        "Disponible en versiones de 8 y 10 cuadros Langstroth"
+      ],
+      "pros": [
+        "Madera gruesa que soporta varias alzas melarias llenas sin ceder",
+        "Malla rígida grapada y embutida en ranura para no soltarse con el peso",
+        "Compatible con reductores de piquera estándar de madera o metal"
+      ],
+      "cons": [
+        "Precio ligeramente superior frente a fondos sin tratamiento encerado",
+        "La bandeja de plástico requiere limpieza periódica del propóleo en las guías"
+      ],
+      "analysis": "Hoover Hives fabrica sus fondos sanitarios pensando en la longevidad de la base, que es precisamente la pieza que más sufre por contacto cercano con el terreno. Sus ensambles en cola de milano y el baño en cera de abeja reducen drásticamente la absorción de agua capilar. En manejo diario, la rigidez de la malla metálica permite apoyar la palanca al raspar ceras salvajes en la parte inferior de los cuadros sin deformar el tamiz. Es una apuesta muy sólida si ya trabajas con cámaras de cría de 8 o 10 marcos y quieres uniformidad milimétrica en el espacio abeja de la piquera.",
+      "queryES": "Hoover Hives fondo sanitario colmena abejas",
+      "queryUS": "Hoover Hives Screened Bottom Board"
+    },
+    {
+      "name": "Mann Lake Ultimate Hive Stand",
+      "badge": "Mejor Soporte Antihormigas y Base Elevada",
+      "bestFor": "Zonas con plagas de hormigas, tijeretas o exceso de barro",
+      "priceRange": "55 – 75 € / USD",
+      "keySpecs": [
+        "Estructura de polímero moldeado de alta resistencia UV",
+        "4 cazoletas integradas para aceite vegetal o grasa antihormigas",
+        "Elevación aproximada de 28 cm con superficie antideslizante"
+      ],
+      "pros": [
+        "Inmune a la pudrición, termitas y humedad directa del césped",
+        "Las cazoletas de las patas cortan el paso a hormigas sin usar insecticidas",
+        "Apto tanto para colmenas de 8 como de 10 cuadros"
+      ],
+      "cons": [
+        "No permite regular la altura independiente de cada pata en pendientes pronunciadas",
+        "El plástico requiere suelo firme o losas debajo para no hundirse con mucho peso"
+      ],
+      "analysis": "Colocar un fondo sanitario directamente sobre bloques de hormigón suele generar problemas de nivelación y deja vía libre a las hormigas hacia la piquera. El soporte Mann Lake Ultimate Hive Stand soluciona ambas limitaciones con una plataforma rígida que eleva la colonia lejos de salpicaduras de lluvia y depredadores nocturnos como sapos o ratones. Sus cuatro patas incorporan copas perimetrales donde basta verter un dedo de aceite mineral o vegetal para crear una trinchera infranqueable para las obreras de hormiga, protegiendo las reservas de miel cruda y el polen almacenado sin contaminar el colmenar.",
+      "queryES": "soporte colmena abejas plastico antihormigas",
+      "queryUS": "Mann Lake Ultimate Hive Stand"
+    },
+    {
+      "name": "VEVOR Soporte Metálico Ajustable para Colmena",
+      "badge": "Mejor Base Metálica de Gran Carga",
+      "bestFor": "Colmenares en terreno irregular y apicultores que cuidan la espalda",
+      "priceRange": "48 – 68 € / USD",
+      "keySpecs": [
+        "Acero inoxidable / acero estructural con patas niveladoras independientes",
+        "Altura de trabajo elevada (aprox. 40 cm) para evitar flexión lumbar",
+        "Capacidad de carga superior a 150 kg por colmena"
+      ],
+      "pros": [
+        "Se adapta a laderas o terrenos irregulares gracias a sus pies roscados",
+        "Mejora el flujo de aire bajo el fondo sanitario antivarroa",
+        "Incluye cazoletas o permite acoplar recipientes de aceite fácilmente"
+      ],
+      "cons": [
+        "Requiere montaje inicial con tornillería incluida",
+        "Conviene revisar el apriete de tuercas tras la primera temporada de carga"
+      ],
+      "analysis": "Cuando una colmena supera las tres alzas melarias en plena floración, el peso total sobre la base sobrepasa con facilidad los 90 kilogramos. Este soporte metálico de VEVOR aporta la estabilidad mecánica necesaria en campos con desnivel, manteniendo el fondo sanitario completamente horizontal para que los cuadros no se construyan torcidos. Al despegar la piquera unos 40 centímetros del suelo, las abejas pecoreadoras aterrizan limpias de hierbas altas y la ventilación bajo la malla #8 resulta mucho más eficiente en olas de calor.",
+      "queryES": "VEVOR soporte base metalica colmena abejas",
+      "queryUS": "VEVOR stainless steel beehive stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-fondo-sanitario-malla",
+      "heading": "Cómo funciona un fondo sanitario antivarroa y por qué reduce la carga parasitaria",
+      "level": 2,
+      "paragraphs": [
+        "Un fondo sanitario sustituye el tablero macizo tradicional por una malla metálica rígida de paso #8, equivalente a unos 3,1 milímetros de abertura. Este tamaño de cuadrícula está calculado al milímetro: permite que los ácaros Varroa destructor caigan al vacío cuando se desprenden del cuerpo de las abejas, pero impide que las obreras salgan por debajo o que avispas y escarabajos entren desde el suelo.",
+        "Por sí sola, la malla elimina alrededor de un 10 % a 15 % de los ácaros que caen de forma natural y que en un fondo ciego volverían a trepar por las paredes hacia la cría. Sin embargo, su verdadero valor técnico está en el diagnóstico rápido mediante la bandeja inferior deslizante, que permite contar la caída diaria de varroa en 24 o 48 horas sin perturbar el nido de cría ni enfriar las larvas."
+      ],
+      "bullets": [
+        "Malla #8 galvanizada o inoxidable: evita la oxidación por el ácido oxálico y la humedad.",
+        "Bandeja blanca cuadriculada: facilita localizar los ácaros rojizos a simple vista.",
+        "Separación mínima de 2,5 cm entre la malla y la bandeja para que las abejas no alcancen los desechos."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Unta una capa muy fina de vaselina neutra o aceite vegetal sobre la bandeja de conteo cuando hagas un muestreo de 24 horas. Así evitarás que hormigas o corrientes de aire se lleven los ácaros caídos y falseen el recuento."
+      }
+    },
+    {
+      "id": "ventilacion-invierno-verano-bandeja",
+      "heading": "Cuándo dejar el fondo abierto y cuándo cerrar la bandeja según el clima",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al estrenar un fondo sanitario es mantener la bandeja retirada todo el año en regiones frías o, al contrario, dejarla cerrada en pleno agosto. Durante el verano, retirar la bandeja favorece la termorregulación del nido, reduce el fenómeno de las abejas haciendo 'barba' en la piquera y acelera la deshidratación del néctar recién entrado.",
+        "En invierno o al inicio de la primavera, cuando la reina arranca la puesta y las temperaturas nocturnas caen por debajo de los 5 °C, insertar la bandeja protege el bolo invernal frente a corrientes ascendentes gélidas. En colmenares de montaña con inviernos húmedos, muchos apicultores dejan una rendija trasera de un centímetro en la bandeja para evacuar el vapor de agua sin generar viento directo sobre la cría."
+      ],
+      "table": {
+        "headers": [
+          "Estación / Situación",
+          "Estado de la bandeja",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Primavera temprana (inicio de cría)",
+            "Cerrada",
+            "Conservar calor del nido entre 34 y 35 °C"
+          ],
+          [
+            "Verano y olas de calor (>32 °C)",
+            "Abierta (retirada)",
+            "Facilitar ventilación y maduración de la miel"
+          ],
+          [
+            "Otoño (tratamientos antivarroa)",
+            "Cerrada 24-72 h",
+            "Medir eficacia del tratamiento y caída real"
+          ],
+          [
+            "Invierno ventoso o bajo cero",
+            "Cerrada con mínimo respiradero",
+            "Evitar enfriamiento del racimo y condensación"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soportes-elevados-antihormigas-humedad",
+      "heading": "Por qué combinar el fondo sanitario con un soporte metálico o polimérico",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve instalar un fondo ventilado si apoyas la colmena a cinco centímetros de la hierba húmeda. La vegetación bloquea la entrada de aire bajo la malla, dispara la humedad relativa en la base y facilita que el rocío matinal pudra los listones inferiores de madera en dos temporadas.",
+        "Un soporte elevado de entre 28 y 45 centímetros mantiene la piquera despejada, mejora la ergonomía al levantar alzas melarias pesadas y, sobre todo, corta el acceso a hormigas, babosas y roedores. Si el soporte incorpora cazoletas para aceite o permite colocarlas en sus patas, el control de hormigas queda resuelto sin recurrir a polvos químicos cerca de las abejas."
+      ],
+      "bullets": [
+        "Altura recomendada: 30 a 45 cm para trabajar con la espalda recta.",
+        "Nivelación: ligera inclinación delantera de 1 cm para drenar agua de lluvia que entre por la piquera.",
+        "Base firme: apoya las patas sobre losas o ladrillos para evitar que el peso hunda el soporte tras lluvias."
+      ]
+    },
+    {
+      "id": "mantenimiento-limpieza-fondos",
+      "heading": "Mantenimiento y limpieza de la malla y la bandeja de conteo",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los meses, los opérculos de cera caídos al desbloquear reservas invernales y el propóleo pueden obstruir parte de la malla metálica. Durante la revisión de primavera, conviene intercambiar rápidamente el fondo sucio por uno limpio o cepillar la malla con un cepillo de cerdas duras y raspar la bandeja con la palanca.",
+        "Si observas acumulación de larvas de polilla de la cera sobre los restos de la bandeja inferior, retírala, límpiala a fondo con agua caliente y verifica que las abejas tienen fuerza suficiente para cubrir todos los cuadros de la cámara de cría. Mantener la bandeja limpia también sirve como alerta temprana frente a enfermedades de la cría como la ascosferosis."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu fondo sanitario y soporte",
+    "paragraphs": [
+      "Antes de añadir un fondo sanitario al carrito, comprueba el formato exacto de tus cajas: Langstroth de 10 cuadros (aprox. 50,5 x 41,2 cm exteriores), Langstroth de 8 cuadros o Dadant. Un milímetro de descuadre en el apoyo de las paredes laterales deja rendijas que incitan al pillaje en épocas de escasez de néctar. Prioriza siempre mallas de acero inoxidable o galvanizado grueso (#8) frente a mallas plásticas finas que las abejas terminan royendo o deformando.",
+      "Si tu apiario sufre humedad invernal o ataques constantes de hormigas, invierte en conjunto en un fondo encerado y un soporte elevado con cazoletas. La diferencia de precio frente a unos bloques improvisados se amortiza en la primera campaña al evitar la pudrición de la madera, reducir el estrés térmico de la colonia y facilitar un monitoreo sanitario limpio durante todo el año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El fondo sanitario elimina la varroa sin necesidad de tratamientos?",
+      "answer": "No por completo. La malla ayuda a reducir la población de ácaros en torno a un 10-15 % al impedir que los que caen regresen al racimo, pero sigue siendo indispensable aplicar un plan sanitario autorizado (ácido oxálico, timol o tratamientos registrados) cuando el muestreo supere el umbral."
+    },
+    {
+      "question": "¿Las abejas pasan frío en invierno si uso fondo de malla?",
+      "answer": "Las abejas toleran bien el frío seco si tienen reservas suficientes, pero el viento directo desde abajo sí enfría la cría temprana. Por eso la mayoría de fondos sanitarios incluyen una bandeja deslizante que se inserta en invierno para frenar las corrientes de aire."
+    },
+    {
+      "question": "¿Qué líquido debo poner en las cazoletas antihormigas del soporte?",
+      "answer": "Lo más práctico y duradero es usar aceite vegetal usado de cocina, aceite mineral o grasa consistente. A diferencia del agua, el aceite no se evapora con el calor del verano ni crea un foco de mosquitos en el colmenar, y además impide que las abejas se ahoguen."
+    }
+  ],
+  "relatedSlugs": [
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "mejores-cuadros-langstroth-laminas-cera"
+  ]
+}

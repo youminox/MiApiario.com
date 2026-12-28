@@ -1,0 +1,192 @@
+{
+  "id": 213,
+  "slug": "seguridad-visitas-ninos-apiturismo-colmenar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "trajes-proteccion-guantes",
+  "title": "Protocolo de Seguridad para Visitas y Niños en el Colmenar",
+  "metaDescription": "Cómo equipar a acompañantes, briefing previo de movimientos lentos y selección de colmenas mansas para experiencias de apiturismo.",
+  "primaryKeyword": "seguridad visitas ninos apiturismo colmenar",
+  "secondaryKeywords": [
+    "seguridad visitas ninos apiturismo colmenar guia",
+    "seguridad visitas ninos apiturismo colmenar paso a paso",
+    "seguridad visitas ninos apiturismo colmenar consejos",
+    "apicultura seguridad visitas ninos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver seguridad visitas ninos apiturismo colmenar con datos reales.",
+  "amazonBrandsModels": [
+    "Humble Bee Kids Suit",
+    "Natural Apiary Kids Suit"
+  ],
+  "apiarySpecBadge": {
+    "category": "Seguridad y Apiturismo",
+    "compatibility": "Visitas familiares y grupos escolares",
+    "materialGrade": "Algodón grueso 280 gsm o malla 3D",
+    "idealScale": "Grupos de 2 a 8 visitantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1152,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Recibir visitas o niños en el colmenar exige un protocolo estricto: trajes integrales de talla ajustada sin holguras peligrosas, calzado cerrado con calcetines altos, revisión previa de alergias y un briefing de cinco minutos fuera del apiario. Además, conviene seleccionar de antemano las dos colmenas más mansas y evitar abrirlas en días de viento frío, lluvia o escasez de néctar.",
+  "products": [
+    {
+      "name": "Humble Bee Traje de Apicultor Infantil 420 / 410",
+      "badge": "Protección Infantil Segura",
+      "bestFor": "Niños y jóvenes en visitas familiares o talleres de apiturismo",
+      "priceRange": "75 – 95 € / USD",
+      "keySpecs": [
+        "Tejido grueso mezcla algodón/poliéster de 280 g/m²",
+        "Cremalleras de latón reforzadas con solapa velcro",
+        "Puños y tobillos elásticos con trabilla para el pulgar"
+      ],
+      "pros": [
+        "El grosor real del tejido impide que el aguijón alcance la piel",
+        "Velo redondo o esgrima desmontable con malla de alta visibilidad",
+        "Ajuste fiable en muñecas y tobillos sin huecos"
+      ],
+      "cons": [
+        "Puede resultar caluroso en julio o agosto a mediodía",
+        "Conviene elegir talla exacta según altura del niño, no demasiado grande"
+      ],
+      "analysis": "El mayor riesgo al vestir a un niño con un traje de adulto recogido con pinzas es que se formen pliegues por donde las abejas se cuelen o que la tela toque la piel. El traje infantil de Humble Bee ofrece el mismo gramaje profesional que su línea para adultos, con elásticos firmes en puños y tobillos que mantienen el equipo sellado durante toda la visita.",
+      "queryES": "Humble Bee traje apicultor niño infantil",
+      "queryUS": "Humble Bee Kids Beekeeping Suit"
+    },
+    {
+      "name": "Natural Apiary Traje Infantil Ventilado",
+      "badge": "Más Fresco en Verano",
+      "bestFor": "Visitas estivales de apiturismo en climas cálidos",
+      "priceRange": "80 – 105 € / USD",
+      "keySpecs": [
+        "Malla triple capa transpirable de 4 mm de espesor",
+        "Velo tipo esgrima con varilla separadora frontal",
+        "Cierre seguro bajo el cuello sin aberturas"
+      ],
+      "pros": [
+        "Evita golpes de calor o agobio en niños inquietos",
+        "La triple capa mantiene distancia física respecto al aguijón",
+        "Fácil de lavar tras varias sesiones de visitas"
+      ],
+      "cons": [
+        "Precio ligeramente superior a los monos de algodón básico",
+        "Requiere guantes infantiles ajustados para sellar los puños"
+      ],
+      "analysis": "En experiencias de apiturismo de verano, el calor dentro de una careta es el primer motivo por el que un niño se pone nervioso y quiere quitarse el velo antes de salir del apiario. La construcción ventilada de tres capas de Natural Apiary permite que corra la brisa manteniendo una barrera física segura.",
+      "queryES": "Natural Apiary traje apicultura niño ventilado",
+      "queryUS": "Natural Apiary Kids Ventilated Bee Suit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evaluacion-previa-y-alergias",
+      "heading": "Filtro previo: alergias, botiquín y condiciones del día",
+      "level": 2,
+      "paragraphs": [
+        "La seguridad empieza veinticuatro horas antes de la visita. Pregunta siempre por escrito o mediante formulario si algún asistente tiene antecedentes de reacción alérgica grave a picaduras de himenópteros. Cualquier persona con alergia conocida debe permanecer fuera de la zona de colmenas o portar su propio autoinyector de adrenalina prescrito.",
+        "Igual de importante es saber cancelar a tiempo. Si el parte meteorológico anuncia viento fuerte, tormenta eléctrica o bajada brusca de temperatura por debajo de 15 °C, pospón la visita o sustitúyela por una cata didáctica y observación de material vacío en el almacén."
+      ],
+      "table": {
+        "headers": [
+          "Factor de riesgo",
+          "Condición segura",
+          "Cuándo cancelar o posponer"
+        ],
+        "rows": [
+          [
+            "Temperatura ambiente",
+            "18 °C a 30 °C con sol",
+            "Menos de 14 °C o lluvia continua"
+          ],
+          [
+            "Viento en el apiario",
+            "Brisa suave (< 15 km/h)",
+            "Rachas fuertes que enfrían la cría"
+          ],
+          [
+            "Estado de floración",
+            "Flujo de néctar activo",
+            "Sequía o escasez con riesgo de pillaje"
+          ],
+          [
+            "Ratio guía / niños",
+            "1 adulto cada 2-3 niños",
+            "Grupos grandes sin acompañantes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vestimenta-correcta-visitantes",
+      "heading": "Checklist de vestimenta obligatoria antes de cruzar la valla",
+      "level": 2,
+      "paragraphs": [
+        "El equipo de protección para visitas debe ser integral (traje completo de cuerpo entero, nunca blusón suelto) y revisarse cremallera por cremallera antes de acercarse a las cajas. Un fallo frecuente es dejar que los visitantes vengan con zapatillas bajas de tela o tobillos al aire: las abejas que caen al suelo suelen trepar por los calcetines.",
+        "Pide a todos los asistentes que acudan con pantalones largos vaqueros o gruesos debajo del mono, botas o zapatillas cerradas de piel o lona densa, y sin perfumes intensos, lacas ni cremas con olor fuerte."
+      ],
+      "bullets": [
+        "Cierra el velcro de seguridad que cubre el encuentro de las cremalleras del cuello.",
+        "Coloca el elástico del pantalón por encima de la bota, nunca metido por dentro.",
+        "Evita colores oscuros en guantes o calcetines visibles; los tonos claros irritan menos a las guardianas."
+      ]
+    },
+    {
+      "id": "briefing-comportamiento-cinco-minutos",
+      "heading": "El briefing de 5 minutos: qué enseñar antes de encender el ahumador",
+      "level": 2,
+      "paragraphs": [
+        "Los niños reaccionan por instinto agitando los brazos si una abeja zumba cerca de la careta. Antes de entrar al colmenar, ensaya con ellos dos gestos sencillos en una zona segura: manos quietas en los bolsillos o cruzadas si se sienten nerviosos, y caminar siempre por detrás o al costado de las colmenas, nunca por delante de las piqueras.",
+        "Explica también el protocolo en caso de que alguien quiera marcharse: jamás se quita el velo ni los guantes dentro del apiario; se camina en silencio con el guía hasta alejarse al menos treinta metros de las cajas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "En visitas con niños pequeños, encarga a un segundo adulto que no manipule cuadros la tarea exclusiva de vigilar cremalleras, velos y distancias mientras tú manejas la palanca y el ahumador."
+      }
+    },
+    {
+      "id": "seleccion-colmena-mansa-y-manejo",
+      "heading": "Cómo elegir y manejar la colmena protagonista de la visita",
+      "level": 2,
+      "paragraphs": [
+        "No todas las colmenas de un colmenar sirven para hacer educación ambiental. Ten marcadas una o dos colonias con genética muy mansa (como líneas seleccionadas de Buckfast o italianas tranquilas que permanezcan quietas sobre el panal al sacarlo) y úsalas exclusivamente para las demostraciones.",
+        "Prepara la colmena veinte minutos antes si lleva días sin abrirse para despegar las entretapas propolizadas sin golpes secos. Durante la visita, muestra un par de cuadros de cría y reservas con movimientos suaves, sin sacudir abejas al aire, y cierra la caja en menos de diez minutos."
+      ]
+    },
+    {
+      "id": "salida-y-protocolo-picadura",
+      "heading": "Salida ordenada y actuación rápida ante una picadura",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar la observación, aleja al grupo en dirección contraria al viento y comprueba que ninguna abeja haya quedado posada en la espalda de los trajes antes de abrir las caretas. Un cepillo suave ayuda a retirar las rezagadas sin aplastarlas.",
+        "Si a pesar de las precauciones se produce una picadura, mantén la calma para no asustar al resto del grupo, retira el aguijón raspando con una uña o tarjeta (sin apretar el saco de veneno), aplica frío local y observa al visitante durante los siguientes veinte minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A partir de qué edad es recomendable que un niño entre a ver las colmenas?",
+      "answer": "A partir de los 6 o 7 años suelen comprender bien las instrucciones básicas de no agitar los brazos ni tocar la malla del velo. Para niños más pequeños es más seguro utilizar una colmena de observación acristalada fuera del colmenar."
+    },
+    {
+      "question": "¿Es obligatorio que los visitantes lleven guantes?",
+      "answer": "Sí, especialmente los niños. Aunque no vayan a coger cuadros, los guantes evitan picaduras si se apoyan por descuido sobre una tapa o sobre una abeja posada en la madera."
+    },
+    {
+      "question": "¿Qué debe incluir el botiquín básico del apiturismo?",
+      "answer": "Un botiquín de apiario debe llevar bolsas de frío instantáneo, crema antihistamínica o amoniaco suave de uso tópico, pinzas, gasas, agua limpia y teléfono operativo con cobertura confirmada."
+    }
+  ],
+  "relatedSlugs": [
+    "humble-bee-430-traje-apicultor-ventilado",
+    "mejores-guantes-apicultor-piel-cabra-cuero",
+    "proteccion-respiratoria-obligatoria-acido-oxalico",
+    "cuanto-dura-un-traje-apicultor-mantenimiento"
+  ]
+}

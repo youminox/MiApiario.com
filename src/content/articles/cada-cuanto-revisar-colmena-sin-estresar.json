@@ -1,0 +1,195 @@
+{
+  "id": 186,
+  "slug": "cada-cuanto-revisar-colmena-sin-estresar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Cada Cuánto Revisar una Colmena según la Estación del Año",
+  "metaDescription": "Frecuencia recomendada en primavera (7–10 días), verano y reposo invernal para vigilar salud sin frenar la producción de miel.",
+  "primaryKeyword": "cada cuanto tiempo revisar una colmena",
+  "secondaryKeywords": [
+    "cada cuanto tiempo revisar una colmena guia",
+    "cada cuanto tiempo revisar una colmena paso a paso",
+    "cada cuanto tiempo revisar una colmena consejos",
+    "apicultura cada cuanto tiempo"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cada cuanto tiempo revisar una colmena con datos reales.",
+  "amazonBrandsModels": [
+    "Dadant M00927",
+    "Mann Lake HD565"
+  ],
+  "apiarySpecBadge": {
+    "category": "Manejo del Colmenar",
+    "compatibility": "Langstroth / Dadant / Layens",
+    "materialGrade": "Calendario de Inspección",
+    "idealScale": "Colmenares aficionados y profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1213,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La frecuencia ideal para abrir una colmena depende de la estación: en primavera activa conviene revisar cada 7 a 10 días para controlar la enjambrazón y ampliar espacio; en verano basta cada 15 a 21 días para vigilar alzas y agua; en otoño se realizan 1 o 2 revisiones clave de reservas y varroa; y en invierno la colmena no debe abrirse salvo emergencia térmica o levantamiento rápido por peso.",
+  "products": [
+    {
+      "name": "Dadant M00927 Ahumador Profesional de Acero Inoxidable",
+      "badge": "Ahumador de Referencia",
+      "bestFor": "Emitir humo frío y denso que calme la colonia sin quemar alas ni estresar",
+      "priceRange": "48 – 68 € / USD",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable grueso con rejilla protectora antiquemaduras",
+        "Fuelle de piel natural de alta durabilidad con gancho lateral",
+        "Cámara amplia que mantiene la brasa encendida más de 45 minutos"
+      ],
+      "pros": [
+        "Humo fresco y constante que evita reaplicar cada dos minutos",
+        "El protector de alambre evita quemaduras en el traje o al colgarlo",
+        "Construcción robusta para durar décadas de uso intensivo"
+      ],
+      "cons": [
+        "Más grande y pesado que un ahumador económico básico",
+        "Precio superior, aunque amortizable a largo plazo"
+      ],
+      "analysis": "Abrir una colmena con frecuencia genera estrés solo si el manejo es brusco o el humo es escaso y caliente. El ahumador profesional Dadant M00927 produce un humo blanco y templado gracias a su volumen de cámara, lo que permite enmascarar las feromonas de alarma desde el primer segundo y realizar inspecciones rápidas de diez minutos dejando la colonia tranquila en cuanto cierras la tapa.",
+      "queryES": "Dadant M00927 ahumador apicultura acero inoxidable",
+      "queryUS": "Dadant M00927 stainless steel bee smoker"
+    },
+    {
+      "name": "Mann Lake HD565 Espátula en J de Acero Inoxidable",
+      "badge": "Menos Golpes al Abrir",
+      "bestFor": "Despegar entretapas y cuadros suavemente sin vibraciones",
+      "priceRange": "12 – 18 € / USD",
+      "keySpecs": [
+        "Acero inoxidable templado con borde biselado de precisión",
+        "Gancho en J ergonómico para elevar cuadros sin sacudidas",
+        "Longitud de 26 cm equilibrada para palanca limpia"
+      ],
+      "pros": [
+        "Rompe el propóleo sin dar tirones secos que alteran a las guardianas",
+        "Permite revisar un cuadro central en segundos sin desmontar toda la caja",
+        "Acabado de alta visibilidad fácil de localizar en el colmenar"
+      ],
+      "cons": [
+        "Conviene limpiarla entre colmenas si sospechas problemas sanitarios",
+        "El filo puede marcar maderas muy blandas si se apalanca sin cuidado"
+      ],
+      "analysis": "Cada golpe seco contra la madera de la colmena al intentar despegar una entretapa propolizada equivale a una alerta sísmica para miles de obreras. Usar una espátula rígida y bien biselada como la Mann Lake HD565 permite introducir la punta con suavidad, hacer una palanca progresiva y sacar justo los dos cuadros necesarios para diagnosticar la colonia en menos tiempo.",
+      "queryES": "Mann Lake HD565 espatula apicultura acero inoxidable",
+      "queryUS": "Mann Lake HD565 J-hook hive tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "costo-biologico-abrir-colmena",
+      "heading": "Qué ocurre dentro de la colmena cada vez que levantas la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Muchos apicultores que se inician caen en la tentación de abrir sus colmenas cada dos o tres días por pura curiosidad. Aunque la intención sea buena, cada inspección completa rompe el sello de propóleo, dispersa las feromonas de cohesión de la reina, enfría el nido de cría (que debe mantenerse a 35 °C) e interrumpe el trabajo de las nodrizas y pecoreadoras.",
+        "Estudios de campo han demostrado que una revisión profunda retrasa el ritmo normal de pecoreo entre dos y cuatro horas y obliga a la colonia a invertir energía extra en recalentar la cámara de cría y volver a sellar las grietas."
+      ]
+    },
+    {
+      "id": "frecuencia-estacion-por-estacion",
+      "heading": "Calendario de revisiones según la estación del año",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar tus visitas al ritmo biológico del colmenar te permite detectar problemas a tiempo sin molestar innecesariamente a las abejas."
+      ],
+      "table": {
+        "headers": [
+          "Estación",
+          "Frecuencia recomendada",
+          "Objetivo principal de la visita",
+          "Qué evitar"
+        ],
+        "rows": [
+          [
+            "Primavera (Mar – May)",
+            "Cada 7 – 10 días",
+            "Controlar realeras, ampliar espacio y añadir alzas",
+            "Dejar pasar > 12 días (riesgo de enjambre)"
+          ],
+          [
+            "Verano (Jun – Ago)",
+            "Cada 15 – 21 días",
+            "Vigilar llenado de miel, agua y sombra",
+            "Abrir en horas de calor extremo o sequía"
+          ],
+          [
+            "Otoño (Sep – Oct)",
+            "Cada 20 – 30 días (1–2 veces)",
+            "Medir varroa, reservas y calidad de reina",
+            "Desordenar la corona de miel invernal"
+          ],
+          [
+            "Invierno (Nov – Feb)",
+            "0 aperturas (solo exterior)",
+            "Comprobar peso levantando por detrás y piquera",
+            "Desarmar el racimo invernal con frío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "primavera-excepcion-de-7-dias",
+      "heading": "Por qué la primavera exige visitas cada 7 a 10 días",
+      "level": 2,
+      "paragraphs": [
+        "La única época en la que está justificado revisar semanalmente es la primavera explosiva, cuando la población se duplica en pocas semanas. Una celda real operculada tarda apenas ocho días desde que es larva hasta que nace una reina virgen y la vieja reina parte con la mitad de la colmena en un enjambre.",
+        "Revisar cada siete u ocho días te da margen para detectar cúpulas reales con huevo o jalea antes de que sean operculadas, dar espacio con cuadros estirados o cera estampada, o realizar un núcleo de división planificado."
+      ]
+    },
+    {
+      "id": "observacion-exterior-sin-abrir",
+      "heading": "Cómo diagnosticar el 80 % de la colmena desde la piquera",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas levantar un solo cuadro para saber si una colonia está viva, activa y criando. Acostúmbrate a observar la tabla de vuelo durante dos minutos antes de encender el ahumador. Si ves obreras entrando cargadas con pelotas de polen en las patas traseras, es señal casi segura de que hay cría abierta demandando proteína y, por tanto, reina activa.",
+        "En invierno o días frescos, apoya la mano suavemente sobre la entretapa o levanta la parte trasera de la colmena un par de centímetros con una mano para estimar el peso de reservas de miel sin abrir el racimo."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si observas abejas peleando en la piquera con alas rotas o restos de cera triturada en el suelo, no abras la colmena de par en par: estás ante un inicio de pillaje. Reduce la piquera de inmediato a 2 cm y moja la zona con agua."
+      }
+    },
+    {
+      "id": "reglas-para-revision-express",
+      "heading": "Cómo hacer inspecciones breves que no frenen la mielada",
+      "level": 2,
+      "paragraphs": [
+        "Para minimizar el impacto, planifica qué vas a mirar antes de quitar el techo. Elige días soleados, con poco viento y temperaturas superiores a 15 °C entre las 11:00 y las 17:00 horas, cuando la mayoría de pecoreadoras adultas están fuera en el campo y dentro solo quedan las nodrizas dóciles."
+      ],
+      "bullets": [
+        "Ten todo preparado (ahumador encendido, espátula, cuadros de repuesto) antes de abrir la primera caja.",
+        "No saques los 10 cuadros si los 3 del centro ya confirman huevos del día y buen patrón de cría.",
+        "Cierra la colmena en cuanto detectes que el zumbido cambia de tono grave a agudo y nervioso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo revisar una colmena recién instalada (núcleo o paquete) antes de una semana?",
+      "answer": "Tras instalar un núcleo o un paquete de abejas, conviene esperar entre 5 y 7 días sin molestarlas para que fijen su olor, reparen las uniones y la reina comience o retome la puesta con normalidad. Solo en paquetes con reina enjaulada se abre brevemente a los 3–4 días para verificar que fue liberada."
+    },
+    {
+      "question": "¿A qué temperatura mínima se puede abrir una colmena en invierno sin matar la cría?",
+      "answer": "Nunca se debe abrir una cámara de cría por debajo de 12–14 °C si hay viento o sombra, ya que las larvas pueden enfriarse en pocos minutos y las abejas del racimo pierden calor vital. Si necesitas comprobar alimento con frío, levanta solo la tapa exterior para mirar la entretapa o deslizar una torta de candi."
+    },
+    {
+      "question": "¿Es malo revisar la colmena cuando está lloviendo o nublado?",
+      "answer": "Sí, en días nublados, lluviosos o justo antes de una tormenta todas las pecoreadoras adultas permanecen dentro de la colmena, por lo que la colonia está mucho más defensiva y propensa a picar al sentir que se abre el techo."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "como-unir-dos-colmenas-metodo-papel-periodico",
+    "como-frenar-pillaje-entre-colmenas-abejas"
+  ]
+}

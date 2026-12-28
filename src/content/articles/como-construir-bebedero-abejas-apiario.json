@@ -1,0 +1,187 @@
+{
+  "id": 210,
+  "slug": "como-construir-bebedero-abejas-apiario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Cómo Instalar un Bebedero Seguro para Abejas en tu Apiario",
+  "metaDescription": "Por qué una colmena consume hasta 1 litro de agua al día en verano y cómo diseñar puntos de agua con flotadores sin ahogamientos.",
+  "primaryKeyword": "como hacer bebedero para abejas colmenar",
+  "secondaryKeywords": [
+    "como hacer bebedero para abejas colmenar guia",
+    "como hacer bebedero para abejas colmenar paso a paso",
+    "como hacer bebedero para abejas colmenar consejos",
+    "apicultura como hacer bebedero"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como hacer bebedero para abejas colmenar con datos reales.",
+  "amazonBrandsModels": [
+    "Little Giant Boardman",
+    "Mann Lake Entrance Feeder"
+  ],
+  "apiarySpecBadge": {
+    "category": "Manejo del Apiario",
+    "compatibility": "Cualquier tamaño de colmenar",
+    "materialGrade": "Recipientes alimentarios + flotadores inertes",
+    "idealScale": "Desde 1 hasta 50+ colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar un bebedero seguro en el apiario evita que las abejas acudan a piscinas con cloro, abrevaderos de ganado o charcos contaminados. Una colmena fuerte consume entre 0,5 y 1 litro de agua al día en verano para refrigerar el nido y diluir la miel con la que alimenta a las larvas. El diseño eficaz combina un depósito estable con gravilla, corchos o madera flotante donde posarse sin ahogarse.",
+  "products": [
+    {
+      "name": "Little Giant Alimentador/Bebedero de Piquera Boardman",
+      "badge": "Opción Práctica Individual",
+      "bestFor": "Suministrar agua limpia en primavera o en colmenas aisladas",
+      "priceRange": "10 – 16 € / USD",
+      "keySpecs": [
+        "Base de plástico resistente compatible con tarros estándar",
+        "Ranura estrecha que impide el ahogamiento",
+        "Control visual inmediato del nivel de agua"
+      ],
+      "pros": [
+        "Mantiene el agua libre de hojas y excrementos de aves",
+        "Muy rápido de rellenar sin abrir la colmena",
+        "Útil en días fríos cuando las abejas no salen lejos"
+      ],
+      "cons": [
+        "Solo abastece a una colmena por unidad",
+        "Con agua (sin azúcar) no provoca pillaje, pero conviene vigilar la higiene"
+      ],
+      "analysis": "Aunque la base Boardman se conoce como alimentador de piquera, muchos apicultores la destinan exclusivamente a suministrar agua limpia en épocas de calor extremo o tras tratamientos sanitarios. Al llenarse únicamente con agua, no despierta pillaje entre colonias y ofrece un punto de hidratación inmediato a pocos centímetros de la cría.",
+      "queryES": "Little Giant alimentador piquera abejas Boardman",
+      "queryUS": "Little Giant Boardman Entrance Feeder"
+    },
+    {
+      "name": "Mann Lake Entrance Feeder con Tarro",
+      "badge": "Alta Durabilidad",
+      "bestFor": "Apiarios pequeños que buscan hidratación sin suciedad",
+      "priceRange": "12 – 18 € / USD",
+      "keySpecs": [
+        "Base metálica o plástica de larga vida útil",
+        "Caudal constante por vacío",
+        "Orificios calibrados para la probóscide de la abeja"
+      ],
+      "pros": [
+        "Evita la evaporación rápida bajo el sol directo",
+        "Cero pérdidas por ahogamiento",
+        "Fácil de desinfectar entre semanas"
+      ],
+      "cons": [
+        "Requiere revisar cada 2-3 días en olas de calor",
+        "No sustituye a un bebedero colectivo en apiarios grandes"
+      ],
+      "analysis": "El sistema de piquera de Mann Lake funciona por diferencia de presión y resulta especialmente útil durante los primeros días tras instalar un núcleo o un paquete de abejas. Al tener el agua justo en la entrada, las nodrizas disponen de humedad constante para preparar la papilla larval sin gastar energía en vuelos largos.",
+      "queryES": "Mann Lake alimentador entrada colmena abejas",
+      "queryUS": "Mann Lake Entrance Bee Feeder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "consumo-real-agua-colmena",
+      "heading": "Cuánta agua bebe realmente una colmena según la estación",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del néctar, el agua no se almacena en celdas ni se opercula: las abejas aguadoras la recolectan al día según la demanda térmica y nutricional del nido. Durante el invierno, el consumo es mínimo porque la humedad de la miel desoperculada y la condensación interior suelen bastar. Sin embargo, en cuanto arranca la cría masiva de primavera y suben las temperaturas estivales, la demanda se dispara.",
+        "Las obreras utilizan el agua para dos tareas críticas: diluir la miel espesa o cristalizada antes de mezclarla con polen para alimentar a las larvas, y evaporar gotículas sobre los cabezales de los cuadros mediante el aleteo para mantener la cámara de cría exactamente entre 34 y 35 °C."
+      ],
+      "table": {
+        "headers": [
+          "Época del año",
+          "Consumo diario por colmena",
+          "Uso principal en el nido"
+        ],
+        "rows": [
+          [
+            "Invierno",
+            "Menos de 50 ml",
+            "Consumo puntual en días soleados"
+          ],
+          [
+            "Primavera (pico de cría)",
+            "250 – 500 ml",
+            "Dilución de miel para papilla larval"
+          ],
+          [
+            "Verano (más de 32 °C)",
+            "750 – 1.000 ml",
+            "Refrigeración evaporativa y cría"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-construir-bebedero-paso-a-paso",
+      "heading": "Diseño paso a paso de un bebedero colectivo antiahogamiento",
+      "level": 2,
+      "paragraphs": [
+        "Para un apiario de entre tres y veinte colmenas, el sistema más fiable y económico es un bebedero de superficie amplia con depósito invertido o válvula de boya. Necesitarás una bandeja poco profunda (de 6 a 8 cm de altura), un bidón de agua potable de 20 litros o un bebedero automático de aves de corral, y material de apoyo para las abejas.",
+        "Cubre todo el fondo de la bandeja con grava limpia de río de 1 a 2 cm de diámetro, bolas de arcilla expandida o tapones de corcho natural. El nivel del agua debe quedar siempre por debajo de la parte superior de las piedras o flotadores, formando pequeñas lagunas poco profundas donde las abejas puedan caminar en seco y extender la lengua sin tocar el agua con las alas."
+      ],
+      "bullets": [
+        "Lava la grava o las piedras antes de colocarlas para eliminar polvo fino que forme barro.",
+        "Añade dos o tres trozos de madera sin barnizar flotando como islas de rescate adicionales.",
+        "Si usas un bebedero de corral con boya de nivel constante, coloca una malla plástica dentro del canal de bebida."
+      ]
+    },
+    {
+      "id": "ubicacion-y-orientacion-en-el-colmenar",
+      "heading": "Dónde colocar el punto de agua para que las abejas lo encuentren rápido",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación determina si las abejas adoptan tu bebedero o siguen yendo a la piscina del vecino. Sitúalo a una distancia de entre 5 y 15 metros de las piqueras, preferiblemente en un lateral y nunca justo en la línea de vuelo de entrada y salida para evitar que se ensucie con las defecaciones aéreas de las obreras.",
+        "Busca un punto con sol de mañana y sombra parcial durante las horas centrales de la tarde. Las abejas prefieren el agua ligeramente templada al agua helada de pozo recién sacada, pero si el recipiente hierve bajo el sol de agosto, proliferarán algas verdes en cuarenta y ocho horas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Las abejas localizan el agua por el olor de la materia orgánica y los minerales. Si estrenas un bebedero nuevo y lo ignoran, añade una cucharadita de sal marina sin yodar por cada 10 litros de agua o frota el borde con un poco de cera vieja."
+      }
+    },
+    {
+      "id": "errores-comunes-en-bebederos",
+      "heading": "Errores frecuentes que convierten un bebedero en foco de enfermedades",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es colocar agua estancada sin renovación ni limpieza. Un charco artificial donde flotan abejas muertas, hojas en descomposición y excrementos se transforma rápidamente en un reservorio de esporas de Nosema ceranae y bacterias que se transmiten de colmena en colmena.",
+        "También conviene evitar el uso de agua con azúcar o miel en bebederos exteriores abiertos: aunque atrae a las abejas en minutos, desencadena peleas feroces entre colonias vecinas y atrae avispas al apiario."
+      ]
+    },
+    {
+      "id": "mantenimiento-semanal-verano",
+      "heading": "Rutina de limpieza semanal durante la temporada de calor",
+      "level": 2,
+      "paragraphs": [
+        "Cada siete días, vacía el plato por completo, cepilla el verdín de las piedras con agua limpia y rellena con agua fresca. Si utilizas un depósito de 20 litros invertido o conectado por manguera a una válvula de flotador, basta con envolver el bidón en una tela opaca o pintarlo de blanco para frenar la fotosíntesis de las algas.",
+        "Mantener este hábito desde abril hasta octubre reduce drásticamente el desgaste alar de tus pecoreadoras y evita conflictos vecinales en zonas rurales o periurbanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis abejas prefieren beber de charcos sucios en lugar de agua limpia del grifo?",
+      "answer": "El agua de charcos, tierra húmeda o compost contiene sales minerales y compuestos orgánicos que las abejas detectan por el olfato, mientras que el agua del grifo suele llevar cloro cuyo olor las repele. Dejar reposar el agua 24 horas y añadir una pizca mínima de sal marina resuelve este rechazo."
+    },
+    {
+      "question": "¿Cuándo debo instalar el bebedero para que no vayan a la piscina del vecino?",
+      "answer": "Colócalo a finales de invierno o muy al principio de la primavera, antes de que las exploradoras fijen su ruta hacia piscinas cercanas. Una vez que una colonia memoriza una fuente de agua abundante, cuesta semanas redirigirla hacia otro punto."
+    },
+    {
+      "question": "¿Puedo poner un bebedero encima de la tapa de la colmena?",
+      "answer": "Es mejor evitarlo en bebederos abiertos porque al abrir la colmena para revisar tendrás que mover el agua y corres el riesgo de mojar los cuadros o atraer hormigas hacia la tapa. Es más práctico situarlo a unos metros sobre un soporte estable."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "como-leer-un-cuadro-de-cria-polen-miel",
+    "bloqueo-camara-cria-por-nectar-solucion"
+  ]
+}

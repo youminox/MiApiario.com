@@ -1,0 +1,197 @@
+{
+  "id": 272,
+  "slug": "bioseguridad-apiario-desinfeccion-herramientas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Bioseguridad en el Colmenar: Desinfección de Palancas y Cajas",
+  "metaDescription": "Protocolo sencillo con soplete o sosa cáustica al revisar varios colmenares para no trasladar esporas de loque entre asentamientos.",
+  "primaryKeyword": "bioseguridad apiario desinfeccion palancas cuadros",
+  "secondaryKeywords": [
+    "bioseguridad apiario desinfeccion palancas cuadros guia",
+    "bioseguridad apiario desinfeccion palancas cuadros paso a paso",
+    "bioseguridad apiario desinfeccion palancas cuadros consejos",
+    "apicultura bioseguridad apiario desinfeccion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver bioseguridad apiario desinfeccion palancas cuadros con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake HD565",
+    "Dadant M00927"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad y Bioseguridad Apícola",
+    "compatibility": "Todo tipo de colmenares y material de acero/madera",
+    "materialGrade": "Acero inox + Soplete / Sosa cáustica / Lejía",
+    "idealScale": "Obligatorio al gestionar 2+ asentamientos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1279,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las esporas de loque americana (Paenibacillus larvae) sobreviven más de 35 años en madera y herramientas, y resisten el alcohol o los detergentes comunes. Para evitar contagiar colmenares sanos al cambiar de asentamiento, debes raspar el propóleo de tu palanca y flamearla con soplete de gas hasta el rojo incipiente o sumergir el material en sosa cáustica caliente al 2–4 %.",
+  "products": [
+    {
+      "name": "Mann Lake HD565 Palanca Apícola Tipo J en Acero Inoxidable",
+      "badge": "Fácil Esterilización",
+      "bestFor": "Apicultores que flamean herramientas con frecuencia entre colmenares",
+      "priceRange": "12 – 18 € / USD",
+      "keySpecs": [
+        "Acero inoxidable forjado de una sola pieza de 25 cm",
+        "Gancho elevador tipo J y filo biselado raspador",
+        "Sin cachas de madera ni plástico que se quemen con el soplete"
+      ],
+      "pros": [
+        "Soporta flameado directo con soplete de butano o propano sin deformarse",
+        "Resiste baños de sosa cáustica e hipoclorito sin oxidarse",
+        "No acumula suciedad en remaches ni juntas"
+      ],
+      "cons": [
+        "El acero desnudo transmite el calor si no esperas a que enfríe tras flamear",
+        "Sin pintura llamativa, fácil de extraviar en la hierba si se cae"
+      ],
+      "analysis": "Desde el punto de vista sanitario, una palanca de una sola pieza de acero inoxidable como la Mann Lake HD565 es muy superior a las herramientas con mango de madera o goma. La ausencia de juntas o remaches impide que queden restos de miel contaminada ocultos y permite pasarle el soplete en 15 segundos al terminar la revisión de un colmenar sospechoso.",
+      "queryES": "Mann Lake palanca apicultor acero inoxidable J",
+      "queryUS": "Mann Lake HD565 stainless steel J hive tool"
+    },
+    {
+      "name": "Dadant M00927 Ahumador Profesional de Acero Inoxidable",
+      "badge": "Material Higiénico",
+      "bestFor": "Trabajo continuado en múltiples asentamientos con limpieza rápida",
+      "priceRange": "45 – 65 € / USD",
+      "keySpecs": [
+        "Cuerpo y boquilla en acero inoxidable resistente a la corrosión",
+        "Rejilla protectora contra quemaduras con gancho lateral",
+        "Fuelle de piel resistente sustituible"
+      ],
+      "pros": [
+        "Fácil de raspar y desinfectar exteriormente entre apiarios",
+        "El gancho permite colgarlo sin apoyarlo en tierra húmeda",
+        "Durabilidad de décadas con mantenimiento mínimo"
+      ],
+      "cons": [
+        "El fuelle de cuero requiere limpieza húmeda suave, nunca inmersión",
+        "Precio superior a los modelos básicos de chapa galvanizada"
+      ],
+      "analysis": "Aunque el foco sanitario recae sobre palancas y cuadros, el ahumador también entra en contacto con el humo, la ceniza y las manos enguantadas llenas de propóleo y miel. Mantener un equipo de acero inoxidable como el Dadant M00927 facilita la desinfección de la boquilla y de las zonas de agarre cuando te desplazas entre colmenares de distinta procedencia.",
+      "queryES": "Dadant ahumador acero inoxidable apicultura",
+      "queryUS": "Dadant M00927 stainless steel bee smoker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-apicultor-es-vector",
+      "heading": "El apicultor como vector silencioso entre colmenares",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una colonia enferma de loque americana, loque europea o ascosferiosis (cría yesificada), la transmisión natural por deriva o pillaje suele limitarse a un radio de pocos kilómetros. Sin embargo, cuando un apicultor revisa cinco colmenas en un paraje, guarda la palanca manchada de propóleo y miel en el bolsillo y abre otra colmena a treinta kilómetros esa misma tarde, actúa como un vector ultrarrápido.",
+        "El problema se agrava con las esporas de Paenibacillus larvae: no mueren con agua y jabón, ni con alcohol de 70°, ni con la congelación invernal. Una sola escama seca adherida al filo de la palanca o al puño de un guante de cuero contiene millones de esporas viables listas para infectar la papilla larval de la siguiente colonia sana."
+      ]
+    },
+    {
+      "id": "protocolo-desinfeccion-herramientas",
+      "heading": "Protocolo rápido para palancas, cepillos y guantes",
+      "level": 2,
+      "paragraphs": [
+        "La bioseguridad eficaz no requiere procesos complejos de laboratorio, sino disciplina constante al pasar de una colmena sospechosa a otra sana y, obligatoriamente, al cambiar de asentamiento. Lo primero siempre es la limpieza mecánica: ningún desinfectante químico ni el fuego penetran bien debajo de una costra gruesa de cera y propóleo."
+      ],
+      "bullets": [
+        "Raspa primero la palanca sobre una superficie limpia o en un cubo de restos para eliminar toda cera y miel adherida.",
+        "Flamea la palanca de acero con un soplete de gas portátil durante 15–20 segundos hasta carbonizar cualquier resto orgánico microscópico.",
+        "Para los guantes, utiliza guantes de nitrilo desechables encima o sustituye los de cuero si has tocado cría sospechosa; lava los de cuero con lejía diluida o déjalos exclusivos para colmenares de cuarentena.",
+        "Los cepillos desabejadores de cerda natural acumulan miel con facilidad: lávalos en agua caliente con sosa o usa manojos de hierba fresca desechables en el propio campo."
+      ]
+    },
+    {
+      "id": "desinfeccion-cajas-y-material-madera",
+      "heading": "Desinfección de cajas de madera y cuadros reutilizables",
+      "level": 2,
+      "paragraphs": [
+        "Si heredas colmenas usadas de segundo mano o recuperas alzas de una colonia que murió sin causa clara, nunca las pongas en producción sin higienizarlas a fondo. La madera porosa retiene esporas y virus en sus grietas y uniones de cola de milano.",
+        "En colmenas afectadas por loque americana, la normativa sanitaria en la mayoría de países exige quemar los cuadros con cera contaminada y destruir o esterilizar severamente las cajas. Para cajas de madera maciza recuperables tras una baja común, existen dos métodos contrastados:"
+      ],
+      "table": {
+        "headers": [
+          "Método de higienización",
+          "Concentración / Temperatura",
+          "Eficacia frente a esporas de loque",
+          "Aplicación recomendada"
+        ],
+        "rows": [
+          [
+            "Soplete de propano (flameado)",
+            "Tostado superficial uniforme",
+            "Alta (si se quema sin dejar rincones)",
+            "Interior de cajas, piqueras y fondos de madera"
+          ],
+          [
+            "Baño en sosa cáustica (NaOH)",
+            "Solución al 2–4 % a 80–90 °C (5–10 min)",
+            "Muy alta (disuelve cera y destruye esporas)",
+            "Cajas vacías y cuadros de madera sin cera"
+          ],
+          [
+            "Inmersión en parafina caliente",
+            "150–160 °C durante 10 minutos",
+            "Muy alta (esteriliza e impermeabiliza)",
+            "Instalaciones profesionales y cooperativas"
+          ],
+          [
+            "Hipoclorito sódico (lejía)",
+            "0,5 % (1 parte lejía 5% en 9 de agua)",
+            "Media (eficaz en virus y hongos, menor en esporas)",
+            "Desinfección rutinaria de material limpio y plástico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "manejo-con-sosa-caustica",
+      "heading": "Seguridad al trabajar con sosa cáustica en la nave",
+      "level": 2,
+      "paragraphs": [
+        "El lavado por inmersión en sosa cáustica caliente (hidróxido sódico) es el sistema más limpio para recuperar alzas usadas porque saponifica la cera y el propóleo en minutos, dejando la madera como nueva. Sin embargo, exige equipo de protección individual estricto: gafas cerradas antisalpicaduras, guantes largos de goma gruesa y delantal impermeable.",
+        "Añade siempre la sosa lentamente sobre el agua fría o templada, nunca agua sobre la sosa seca, para evitar proyecciones térmicas violentas. Tras sumergir la caja entre cinco y diez minutos, aclárala abundantemente con agua a presión y deja secar a la sombra antes de pintar el exterior o aplicar aceite de linaza."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si sospechas de un brote de loque en una colmena concreta, déjala siempre para el final de la jornada de revisión. Nunca revises una colonia enferma al principio de la mañana para evitar llevar patógenos durante todo el día al resto del colmenar."
+      }
+    },
+    {
+      "id": "flujo-cuarentena-y-cera",
+      "heading": "Cuarentena de enjambres capturados y rotación de cera",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto olvidado de la bioseguridad es el origen de los enjambres silvestres y de los cuadros viejos. Todo enjambre capturado en una caja trampa debe mantenerse en un colmenar de cuarentena aislado durante al menos 30 a 45 días hasta confirmar que su primera cría operculada nace sana y sin síntomas de varroasis elevada ni loque.",
+        "Asimismo, renovar entre el 25 % y el 33 % de los cuadros de la cámara de cría cada año reduce drásticamente la carga acumulada de esporas, pesticidas liposolubles y patógenos en los panales negros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El alcohol de 96° o el gel hidroalcohólico matan la loque americana?",
+      "answer": "No. El alcohol es eficaz contra bacterias vegetativas y algunos virus, pero no destruye las esporas resistentes de Paenibacillus larvae ni las de Ascosphaera apis. Para herramientas metálicas necesitas calor directo con soplete o sosa cáustica."
+    },
+    {
+      "question": "¿Se puede flamear una colmena de poliestireno o plástico?",
+      "answer": "Jamás uses soplete sobre colmenas de poliestireno expandido (EPS) o plástico porque se funden o liberan gases tóxicos. En esos materiales utiliza raspado mecánico seguido de lavado con lejía diluida al 0,5 % o ácido peracético y aclarado abundante."
+    },
+    {
+      "question": "¿Cuánto dura el filo de una palanca si la flameo cada semana?",
+      "answer": "Una palanca de acero inoxidable estándar soporta cientos de flameados breves de 15 segundos sin perder rigidez. Evita calentarla al rojo vivo durante minutos seguidos y no la enfríes de golpe en agua helada para no destemplar el metal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "sindrome-despoblamiento-colmenas-causas-reales",
+    "control-biologico-varroa-cuadro-zanganero"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 156,
+  "slug": "cuanta-miel-dejar-a-las-abejas-al-cosechar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Cuánta Miel Debes Dejar a las Abejas para Sobrevivir",
+  "metaDescription": "Cálculo de reservas mínimas por clima (12 a 20 kg en cámara de cría) para cosechar solo el excedente real sin condenar la colonia.",
+  "primaryKeyword": "cuanta miel dejar a las abejas al cosechar",
+  "secondaryKeywords": [
+    "cuanta miel dejar a las abejas al cosechar guia",
+    "cuanta miel dejar a las abejas al cosechar paso a paso",
+    "cuanta miel dejar a las abejas al cosechar consejos",
+    "apicultura cuanta miel dejar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cuanta miel dejar a las abejas al cosechar con datos reales.",
+  "amazonBrandsModels": [
+    "BroodMinder-W",
+    "Hoover Hives HH10-2D1M"
+  ],
+  "apiarySpecBadge": {
+    "category": "Gestión de Reservas y Cosecha",
+    "compatibility": "Langstroth, Dadant y Layens",
+    "materialGrade": "12 a 25 kg según duración del invierno",
+    "idealScale": "Cosecha sostenible sin mortalidad invernal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cantidad de miel que debes dejar a las abejas al cosechar depende de la duración de tu invierno: en climas templados o mediterráneos bastan entre 12 y 15 kg (unos 4 a 5 cuadros Langstroth completos), mientras que en zonas frías o de montaña hacen falta entre 20 y 30 kg (6 a 8 cuadros o una media alza completa). Como regla práctica, nunca coseches la cámara de cría y retira únicamente el excedente operculado de las alzas melarias.",
+  "products": [
+    {
+      "name": "BroodMinder-W Báscula Electrónica para Colmena",
+      "badge": "Control Exacto de Reservas en Tiempo Real",
+      "bestFor": "Medir el peso neto de miel sin abrir la colmena en otoño e invierno",
+      "priceRange": "175 – 220 € / USD",
+      "keySpecs": [
+        "Célula de carga calibrada para pesar la colmena en continuo",
+        "Sincronización Bluetooth con gráfica histórica en el móvil",
+        "Instalación sencilla bajo la base de la colmena"
+      ],
+      "pros": [
+        "Te avisa exactamente cuándo empieza a bajar el peso de las reservas",
+        "Evita abrir la caja con frío para comprobar si les queda miel",
+        "Útil en verano para saber el ritmo exacto de entrada de néctar"
+      ],
+      "cons": [
+        "Inversión pensada para usar en 1 o 2 colmenas testigo representativas",
+        "Requiere una superficie nivelada y firme bajo la báscula"
+      ],
+      "analysis": "Calcular a ojo cuánto pesa una colmena levantándola por detrás requiere años de práctica. Con la báscula BroodMinder-W instalada bajo una colmena testigo del colmenar, ves en la aplicación cuántos kilos netos se han consumido cada semana desde octubre hasta marzo. Si la curva cae por debajo del umbral de seguridad de tu zona, sabes con certeza matemática cuándo toca aportar fondant sin molestar a las demás colmenas.",
+      "queryES": "BroodMinder W bascula colmena apicultura",
+      "queryUS": "BroodMinder-W beehive scale"
+    },
+    {
+      "name": "Hoover Hives HH10-2D1M (Colmena con Doble Cámara y Alza)",
+      "badge": "Configuración Ideal para Inviernos Largos",
+      "bestFor": "Zonas frías donde la colonia necesita dos cuerpos para invernar",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "2 cámaras profundas de 10 cuadros + 1 alza melaria media",
+        "Madera de abeto encerada resistente a la humedad invernal",
+        "Incluye 30 cuadros con láminas enceradas"
+      ],
+      "pros": [
+        "Permite dejar el segundo cuerpo profundo lleno de reservas en climas fríos",
+        "Separa claramente la zona de supervivencia de la zona de cosecha",
+        "Gran durabilidad exterior sin necesidad de barnices"
+      ],
+      "cons": [
+        "Una caja profunda llena de miel supera los 30 kg al levantarla",
+        "Requiere ajustar el volumen si la colonia entra débil al otoño"
+      ],
+      "analysis": "En regiones con cinco meses de frío real, una sola cámara Langstroth puede quedarse justa si hay cría tardía en otoño. La configuración de doble cuerpo profundo como la Hoover Hives HH10-2D1M permite que la colonia almacene entre 22 y 28 kg de miel en el cuerpo superior para el invierno, dejando el alza media únicamente para el excedente de primavera y verano.",
+      "queryES": "Hoover Hives colmena langstroth 10 cuadros",
+      "queryUS": "Hoover Hives HH10-2D1M beehive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-reservas-por-clima",
+      "heading": "Cuántos kilos de miel dejar según la duración de tu invierno",
+      "level": 2,
+      "paragraphs": [
+        "El consumo invernal de una colmena no es uniforme: mientras no hay cría, un racimo tranquilo consume apenas entre 1 y 1,5 kilos de miel al mes para mantener el calor basal. El verdadero gasto se dispara a finales de enero o febrero, cuando la reina reanuda la puesta y las nodrizas deben calentar el nido a 35 °C constantes.",
+        "Por eso el margen de seguridad varía tanto entre un clima mediterráneo suave y una zona continental o de montaña. Dejar reservas justas provoca que muchas colonias mueran de inanición en marzo, justo a dos semanas de la primera floración de primavera."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de clima",
+          "Duración sin floración",
+          "Miel mínima recomendada",
+          "Equivalencia en cuadros Langstroth"
+        ],
+        "rows": [
+          [
+            "Templado / Mediterráneo suave",
+            "2 a 3 meses",
+            "12 – 15 kg",
+            "4 a 5 cuadros profundos llenos"
+          ],
+          [
+            "Continental moderado",
+            "3 a 4 meses",
+            "16 – 20 kg",
+            "6 a 7 cuadros profundos llenos"
+          ],
+          [
+            "Frío / Montaña o Norte",
+            "5 a 6 meses",
+            "22 – 30 kg",
+            "8 cuadros o media alza completa sobre cámara"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Un cuadro Langstroth profundo completamente operculado por ambas caras contiene alrededor de 2,5 a 3 kg de miel. Un cuadro de media alza almacena entre 1,3 y 1,6 kg. Usa esta referencia visual al revisar la cámara antes de cerrar la temporada."
+      }
+    },
+    {
+      "id": "regla-camara-cria-vs-alza",
+      "heading": "La regla de oro: cosechar las alzas y respetar la cámara de cría",
+      "level": 2,
+      "paragraphs": [
+        "En colmenas verticales de alzas (Langstroth o Dadant), la gestión ética y segura es sencilla: la cámara de cría inferior pertenece a las abejas. Todo lo que almacenen en esos 10 cuadros (coronas de miel sobre la cría y cuadros laterales de miel y pan de abeja) se queda intacto.",
+        "Solo se cosechan los cuadros de las alzas melarias superiores que estén operculados al menos en un 75-80 % (o con humedad inferior al 18 % medida con refractómetro). Si al retirar la última alza en verano notas que la cámara de cría está muy ligera por una sequía tardía, deja esa alza puesta o devuelve cuadros llenos."
+      ]
+    },
+    {
+      "id": "diferencia-miel-vs-jarabe-invernada",
+      "heading": "Por qué es mejor dejar su propia miel que cosechar todo y dar jarabe",
+      "level": 2,
+      "paragraphs": [
+        "Algunos sistemas intensivos apuran al máximo la extracción de miel y compensan alimentando con jarabe de azúcar en otoño. Aunque el azúcar aporta energía pura para pasar el frío, carece de los minerales, ácidos orgánicos, polifenoles y trazas de polen presentes en la miel natural.",
+        "Las colonias que invernan sobre su propia miel —siempre que no sea una miel de mielada muy densa y rica en cenizas en climas con meses sin vuelos de limpieza— arrancan la primavera con mejor inmunidad y menor desgaste digestivo."
+      ],
+      "bullets": [
+        "Miel floral operculada: alimento ideal de invierno por su equilibrio nutricional.",
+        "Mielada o brezo puro en inviernos muy cerrados: conviene diluir riesgo dejando parte de miel clara o complemento.",
+        "Jarabe 2:1 en otoño: úsalo solo como rescate si la colonia no llegó al peso mínimo."
+      ]
+    },
+    {
+      "id": "como-comprobar-peso-sin-abrir",
+      "heading": "Cómo comprobar si les quedan reservas en invierno sin enfriar el nido",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que bajan las temperaturas por debajo de los 10 °C, abrir la cámara de cría rompe el sellado de propóleo y enfría al racimo. Para vigilar el nivel de reservas sin molestarlas, utiliza la técnica del 'pesado trasero': sujeta con una mano la parte trasera de la base de la colmena y levántala apenas dos centímetros.",
+        "Si la caja se siente pesada y anclada al soporte, tienen reservas abundantes. Si se levanta con demasiada facilidad como una caja vacía, es señal de alerta: coloca de inmediato una torta de fondant o pasta azucarada sólida sobre el orificio de la entretapa."
+      ]
+    },
+    {
+      "id": "peligro-primavera-falsa",
+      "heading": "El peligro oculto de la falsa primavera en febrero y marzo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bajas por hambre no ocurren en pleno enero, sino entre finales de febrero y marzo. Un par de semanas templadas engañan a la colonia, la reina expande la puesta con fuerza y, de repente, regresa un temporal de frío o lluvia durante diez días.",
+        "En ese momento el consumo de miel se triplica para mantener la cría a 35 °C y las reservas restantes desaparecen en cuestión de días. Dejar 4 o 5 kilos de margen extra en la cosecha de verano es el seguro de vida más barato para superar ese bache primaveral."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa aproximadamente un cuadro Langstroth lleno de miel?",
+      "answer": "Un cuadro Langstroth profundo (cámara de cría) operculado por completo pesa entre 2,5 y 3,2 kg brutos, de los cuales unos 2,5 a 2,8 kg son miel neta. Un cuadro de media alza contiene alrededor de 1,4 kg de miel."
+    },
+    {
+      "question": "¿Puedo cosechar miel en otoño si la colmena tiene dos alzas llenas?",
+      "answer": "Sí, siempre que verifiques primero que la cámara de cría inferior conserva al menos 12 a 20 kg de reservas (según tu clima) y que la miel del alza está operculada y madura. Si la cámara de abajo está vacía de miel, deja una de las alzas para ellas."
+    },
+    {
+      "question": "¿Qué hago si coseché de más y veo la colmena muy ligera en noviembre?",
+      "answer": "Si aún hace más de 12 °C de día puedes aportar jarabe denso 2:1 (dos partes de azúcar por una de agua) en alimentador interior para que lo almacenen rápido. Si ya hace frío invernal, utiliza únicamente alimento sólido en pasta (fondant o candi) sobre los cabezales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "como-extraer-miel-brezo-densa-tixotropica",
+    "miel-en-panal-comb-honey-como-producirla"
+  ]
+}

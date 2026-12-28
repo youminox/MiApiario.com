@@ -1,0 +1,197 @@
+{
+  "id": 32,
+  "slug": "como-filtrar-y-decantar-miel-sin-quitar-polen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "envasado-filtrado-cera",
+  "title": "Cómo Filtrar y Decantar la Miel sin Eliminar su Polen Natural",
+  "metaDescription": "Elección de mallas de 400 a 600 micras, por qué evitar microfiltrados industriales y tiempos óptimos de reposo en madurador.",
+  "primaryKeyword": "como filtrar y decantar miel correctamente",
+  "secondaryKeywords": [
+    "como filtrar y decantar miel correctamente guia",
+    "como filtrar y decantar miel correctamente paso a paso",
+    "como filtrar y decantar miel correctamente consejos",
+    "apicultura como filtrar y"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como filtrar y decantar miel correctamente con datos reales.",
+  "amazonBrandsModels": [
+    "VIVO BEE-V104",
+    "Lyson Madurador Inox"
+  ],
+  "apiarySpecBadge": {
+    "category": "Extracción y Envasado",
+    "compatibility": "Todo tipo de extractores y maduradores alimentarios",
+    "materialGrade": "Acero inoxidable 304 y mallas de 400 a 600 micras",
+    "idealScale": "Salas de extracción domésticas y semi-profesionales"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1386,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para filtrar y decantar miel cruda sin eliminar su polen natural debes pasarla por un colador doble de acero inoxidable con malla gruesa de 800-1000 micras y malla fina de 400 a 600 micras a temperatura ambiente o tibia (máximo 32 °C), y dejarla reposar después entre 5 y 10 días en un madurador hermético para retirar por arriba la espuma y las microburbujas.",
+  "products": [
+    {
+      "name": "VIVO BEE-V104",
+      "badge": "Colador Doble Esencial",
+      "bestFor": "Filtrado directo bajo el grifo del extractor sin atascos",
+      "priceRange": "22 – 32 € / USD",
+      "keySpecs": [
+        "Acero inoxidable 304 apto para uso alimentario",
+        "Malla superior gruesa de 1875 micras y malla inferior de 650 micras",
+        "Brazos extensibles ajustables a cubos y maduradores"
+      ],
+      "pros": [
+        "Retiene restos de cera y opérculos sin frenar el paso de polen",
+        "Soporte regulable que encaja sobre bidones de 20 a 100 litros",
+        "Fácil limpieza con agua tibia tras cada jornada"
+      ],
+      "cons": [
+        "Con mieles muy densas de brezo requiere vaciar la malla superior a menudo",
+        "No sustituye al reposo de decantación posterior"
+      ],
+      "analysis": "El colador doble VIVO BEE-V104 es la pieza estándar para cualquier sala de extracción que busque miel cruda auténtica. Su rejilla inferior de aproximadamente 650 micras deja pasar sin dificultad todos los granos de polen floral (que miden entre 10 y 100 micras) mientras detiene fragmentos de cera, patas de abejas o astillas de madera de los cuadros.",
+      "queryES": "colador doble miel acero inoxidable extensible",
+      "queryUS": "VIVO BEE-V104 Stainless Steel Honey Strainer"
+    },
+    {
+      "name": "Lyson Madurador Inox",
+      "badge": "Decantación Profesional",
+      "bestFor": "Reposo higiénico y envasado limpio sin burbujas ni espuma",
+      "priceRange": "110 – 160 € / USD",
+      "keySpecs": [
+        "Depósito de acero inoxidable pulido con grifo guillotina",
+        "Tapa con junta y cierres de pinza herméticos",
+        "Capacidades disponibles desde 50 hasta 200 kg"
+      ],
+      "pros": [
+        "Grifo de corte limpio que evita goteos al llenar tarros",
+        "Aislamiento hermético frente a la humedad ambiental",
+        "Fondo soldado sin rendijas donde quede miel antigua"
+      ],
+      "cons": [
+        "Inversión mayor frente a cubos alimentarios de plástico",
+        "Requiere soporte elevado para colocar debajo los frascos"
+      ],
+      "analysis": "Un madurador inoxidable como el Lyson permite completar la segunda mitad del trabajo: la decantación por gravedad. Al mantener la miel en reposo en un cilindro cerrado herméticamente durante una semana, todas las partículas ligeras de cera fina y las burbujas microscópicas del centrifugado ascienden a la superficie formando una capa blanca fácil de espumar, dejando abajo una miel limpia, brillante y rica en polen.",
+      "queryES": "madurador miel acero inoxidable lyson grifo",
+      "queryUS": "stainless steel honey settling tank gate valve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-polen-vs-mallas-filtrado",
+      "heading": "Por qué el tamaño de malla decide si conservas el polen",
+      "level": 2,
+      "paragraphs": [
+        "Los granos de polen presentes de forma natural en la miel miden entre 10 y 100 micras de diámetro, dependiendo de la especie botánica. Eso significa que un colador apícola convencional de 400 a 600 micras tiene aberturas entre cuatro y sesenta veces más grandes que un grano de polen, por lo que permite conservar intacto todo el espectro polínico y las enzimas de la colmena.",
+        "El problema surge cuando se utilizan filtros industriales de nailon ultrafino por debajo de 150 micras o sistemas de microfiltración a presión con tierras de diatomeas. Esos procesos arrancan el polen de la miel para retrasar la cristalización y darle un aspecto artificialmente cristalino en supermercados, pero eliminan su huella geográfica y gran parte de su valor biológico."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "En la Unión Europea y en la mayoría de normativas alimentarias, la miel a la que se ha retirado el polen mediante microfiltración debe etiquetarse específicamente como «miel filtrada» y pierde su derecho a indicar origen floral o geográfico. Mantente siempre entre 400 y 600 micras."
+      }
+    },
+    {
+      "id": "guia-micras-segun-uso",
+      "heading": "Guía de micras según el tipo de miel y objetivo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las mieles fluyen igual al salir del extractor. Las mieles claras de romero, azahar o acacia tienen baja viscosidad y atraviesan sin problemas una malla de 400 micras en frío. En cambio, las mieles tixotrópicas o muy densas como el brezo, el castaño o la mielada de encina se comportan casi como un gel y pueden colapsar una malla demasiado fina en cuestión de minutos.",
+        "Para trabajar con fluidez en casa o en una sala pequeña, la combinación ganadora es usar un colador doble en cascada (malla gruesa arriba para retener los trozos grandes de opérculo y malla de 500-600 micras debajo) y dejar que la gravedad termine el afinado dentro del madurador."
+      ],
+      "table": {
+        "headers": [
+          "Luz de malla (micras)",
+          "Qué retiene",
+          "¿Conserva el polen?",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "1500 - 2000 micras",
+            "Opérculos gruesos, restos de abejas y cera grande",
+            "Sí (100 %)",
+            "Pre-filtrado directo bajo el extractor"
+          ],
+          [
+            "400 - 600 micras",
+            "Cera fina y partículas visibles",
+            "Sí (100 %)",
+            "Filtrado final estándar para miel cruda"
+          ],
+          [
+            "200 - 250 micras",
+            "Cera muy fina y propóleo en polvo",
+            "Parcialmente (retiene pólenes grandes)",
+            "Solo con miel tibia para tarros de concurso"
+          ],
+          [
+            "< 100 micras (microfiltrado)",
+            "Granos de polen y coloides naturales",
+            "No (elimina trazabilidad)",
+            "Uso industrial (prohibido vender como miel cruda)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "decantacion-madurador-tiempos-temperatura",
+      "heading": "El arte de decantar: tiempos y temperatura en el madurador",
+      "level": 2,
+      "paragraphs": [
+        "El centrifugado en el extractor introduce miles de burbujas de aire en la miel. Si envasas directamente tras colar, esas burbujas subirán dentro del tarro de cristal formando un aro blanquecino poco estético junto a la tapa. La solución es verter la miel colada en un madurador de acero inoxidable o cubo alimentario con grifo inferior y dejarla reposar sin moverla.",
+        "En una sala a 22-26 °C, una miel fluida necesita entre 4 y 7 días para decantar por completo. Si tu local está frío (por debajo de 18 °C), puede requerir hasta 10 o 12 días, o bien un atemperado suave que nunca supere los 32-35 °C para no degradar la diastasa ni elevar el HMF. Pasado ese tiempo, retira la capa superior de espuma con una espátula limpia o extiende film transparente sobre la superficie para levantarlo de una sola vez."
+      ],
+      "bullets": [
+        "Llena el madurador dejando caer la miel por la pared lateral para atrapar menos aire.",
+        "Mantén la tapa cerrada herméticamente todo el reposo: la miel es higroscópica y absorbe humedad del ambiente.",
+        "Envasa abriendo el grifo inferior despacio y deja los últimos dos centímetros superiores para consumo propio."
+      ]
+    },
+    {
+      "id": "como-evitar-atascos-malla-extraccion",
+      "heading": "Cómo evitar que el filtro se colapse en mitad de la cosecha",
+      "level": 2,
+      "paragraphs": [
+        "El atasco del colador es una de las mayores pérdidas de tiempo durante la extracción. Ocurre casi siempre porque la miel arrastra cera microscópica mezclada con un primer indicio de cristalización en las celdas, o porque la habitación está demasiado fría. Nunca presiones ni rasques la malla fina con una cuchara para forzar el paso de la miel, ya que empujarás las partículas de cera a través de los poros.",
+        "En su lugar, ten siempre dos juegos de coladores de repuesto. Cuando el primero se llene hasta la mitad y baje el ritmo de goteo, cámbialo por el limpio y deja el colador obstruido escurriendo en un cubo aparte en una habitación cálida durante la noche. Al día siguiente estará limpio de miel sin haber forzado la malla."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-envasado-final",
+      "heading": "Errores finales que estropean una miel bien filtrada",
+      "level": 2,
+      "paragraphs": [
+        "Incluso después de una decantación perfecta, un mal envasado puede arruinar la textura y limpieza del tarro. Inclinar el frasco al abrir el grifo de guillotina del madurador permite que el chorro resbale por el vidrio sin generar nuevas burbujas ni salpicar la rosca.",
+        "Asegúrate también de que los tarros de vidrio recién lavados estén 100 % secos antes de llenarlos. Una sola gota de agua en el fondo de un tarro de 500 gramos puede iniciar fermentación superficial meses después si la miel ronda el 18,5 % de humedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se llama madurador si la miel ya viene madura de la colmena?",
+      "answer": "El término madurador es tradicional en España y Latinoamérica, aunque en realidad su función física es de decantador. La miel no madura ni pierde humedad dentro del depósito cerrado; simplemente reposa para que el aire y las microceras suban por flotación antes de envasar."
+    },
+    {
+      "question": "¿Cuánto tiempo puede estar la miel en el madurador antes de cristalizar?",
+      "answer": "Depende de la flora de origen. Una miel de romero, colza o girasol puede empezar a cristalizar en 7 a 15 días dentro del madurador si la sala es fresca, atascando el grifo. Por eso conviene envasar estas mieles rápidas en cuanto terminen los 5 días de decantación."
+    },
+    {
+      "question": "¿Sirven las medias de nailon nuevas para filtrar miel en casa?",
+      "answer": "No son recomendables porque su tejido elástico se deforma con el peso de la miel, no tiene micraje certificado para uso alimentario y puede liberar tintes o microfibras. Es mucho más seguro e higiénico usar una malla de acero inoxidable o nailon alimentario de 400-600 micras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad",
+    "por-que-cristaliza-la-miel-como-descristalizar",
+    "que-es-el-hmf-en-la-miel-como-evitarlo"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 101,
+  "slug": "que-hacer-con-cuadros-humedos-despues-cosechar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Qué Hacer con los Cuadros Húmedos tras Extraer la Miel",
+  "metaDescription": "Cuándo devolverlos al atardecer para que las abejas los limpien sin desencadenar pillaje y cómo evitarlo en épocas de escasez.",
+  "primaryKeyword": "que hacer cuadros humedos despues extraer miel",
+  "secondaryKeywords": [
+    "que hacer cuadros humedos despues extraer miel guia",
+    "que hacer cuadros humedos despues extraer miel paso a paso",
+    "que hacer cuadros humedos despues extraer miel consejos",
+    "apicultura que hacer cuadros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver que hacer cuadros humedos despues extraer miel con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Medium Super",
+    "Mann Lake Entrance Reducer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Postcosecha y Almacenamiento de Alzas",
+    "compatibility": "Cuadros estirados Langstroth, Dadant y Layens tras centrifugado",
+    "materialGrade": "Alzas apilables selladas y reductores de piquera",
+    "idealScale": "Todo tipo de apiarios tras la extracción estival o otoñal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1283,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tras extraer la miel, tienes dos opciones seguras para los cuadros húmedos: devolver las alzas sobre las colmenas más fuertes al atardecer (con la entretapa puesta y el orificio abierto, reduciendo piqueras) para que las abejas los sequen en 48 horas, o guardarlos húmedos en pilas herméticas dentro de un almacén fresco y seco hasta la primavera siguiente sin exponerlos jamás al aire libre.",
+  "products": [
+    {
+      "name": "BeeCastle Alza Melaria Media Langstroth 10 Cuadros Madera Encerada",
+      "badge": "Almacenamiento Hermético",
+      "bestFor": "Apilar cuadros recién extraídos sin rendijas que atraigan polilla ni pillaje",
+      "priceRange": "48 – 68 € / USD",
+      "keySpecs": [
+        "Ensamblaje preciso sin huecos entre paredes al apilar varias alzas",
+        "Madera encerada resistente a humedad ambiental del almacén",
+        "Compatible con 10 cuadros estándar de alza media"
+      ],
+      "pros": [
+        "Las uniones ajustadas impiden la entrada de hormigas y polilla de la cera",
+        "Ligera para manipular al subir y bajar alzas de limpieza al colmenar"
+      ],
+      "cons": [
+        "Conviene sellar la junta entre alzas con cinta de carrocero si guardas húmedo todo el invierno"
+      ],
+      "analysis": "Tanto si devuelves los cuadros a limpiar como si decides almacenarlos húmedos hasta abril, necesitas cajas con cantos rectos y sin grietas. Una alza BeeCastle bien ensamblada permite apilar seis o siete alturas sobre una base plana y cerrar arriba con un techo limpio, manteniendo fuera a ratones, hormigas y polillas.",
+      "queryES": "BeeCastle alza media Langstroth 10 cuadros",
+      "queryUS": "BeeCastle medium honey super 10 frame cedar"
+    },
+    {
+      "name": "Mann Lake Reductor de Piquera de Madera (Pack)",
+      "badge": "Escudo Anti-Pillaje",
+      "bestFor": "Proteger las colmenas en agosto-septiembre cuando devuelves alzas a limpiar",
+      "priceRange": "12 – 18 € / USD",
+      "keySpecs": [
+        "Dos aberturas calibradas (verano amplio e invierno reducido a 2,5 cm)",
+        "Madera maciza duradera para colmenas de 10 u 8 cuadros",
+        "Instalación inmediata sin tornillos"
+      ],
+      "pros": [
+        "Permite a las guardianas defender la entrada frente a abejas pilladoras",
+        "Imprescindible en época de escasez de néctar"
+      ],
+      "cons": [
+        "En días de calor extremo conviene vigilar que no falte ventilación si el fondo es cerrado"
+      ],
+      "analysis": "El mayor error de postcosecha es devolver alzas mojadas de miel en pleno agosto con las piqueras abiertas de par en par. Reducir la entrada con un listón Mann Lake da a las guardianas una línea de defensa estrecha y controlable mientras las abejas de la colonia limpian los cuadros arriba.",
+      "queryES": "reductor piquera madera colmena Langstroth",
+      "queryUS": "Mann Lake wooden hive entrance reducer 10 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-nunca-dejar-cuadros-al-aire-libre",
+      "heading": "El error fatal: dejar los cuadros húmedos fuera para que los «limpien»",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes caen en la tentación de apilar las alzas recién centrifugadas a cincuenta metros del colmenar para que las abejas acudan a lamerlas al sol. Es una de las peores prácticas de manejo apícola: en menos de veinte minutos se desata un frenesí de pillaje masivo.",
+        "Las obreras excitadas por la miel gratuita agotan el recurso, se pelean entre colonias en el aire y acto seguido buscan más olor a miel atacando las piqueras de tus colmenas más débiles o núcleos. Además, si hay esporas de loque americana en algún cuadro, las abejas de todo el vecindario las diseminan por todas las cajas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca expongas cuadros con restos de miel al aire libre del apiario. Si quieres que las abejas los sequen, hazlo siempre dentro de una colmena cerrada, encima de la entretapa y al anochecer."
+      }
+    },
+    {
+      "id": "metodo-limpieza-sobre-colmena-sin-pillaje",
+      "heading": "Cómo devolver los cuadros a la colmena al atardecer paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres guardar los panales completamente secos para el invierno, devuelve las alzas únicamente sobre tus colmenas más fuertes y sanas al caer la tarde (cuando queda media hora de luz y ha cesado el vuelo). Coloca la entretapa habitual sobre la cámara de cría, deja abierto el orificio central de ventilación/alimentación y sitúa encima el alza o alzas húmedas, tapando arriba con el techo.",
+        "Al estar separadas por la entretapa, las abejas suben por el agujero central durante la noche, recogen la miel residual y la bajan a su nido de cría sin interpretar el alza superior como espacio nuevo para almacenar néctar. Reduce la piquera de esas colmenas a 3-4 cm y retira las alzas limpias a las 48-72 horas."
+      ],
+      "table": {
+        "headers": [
+          "Estrategia postcosecha",
+          "Ventajas principales",
+          "Riesgos a vigilar",
+          "Cuándo elegirla"
+        ],
+        "rows": [
+          [
+            "Secado sobre colmena (con entretapa)",
+            "Cuadros secos, menos hormigas en almacén",
+            "Riesgo de pillaje si hay rendijas o piquera ancha",
+            "Colmenas fuertes y tiempo seco"
+          ],
+          [
+            "Almacenamiento en húmedo (sin limpiar)",
+            "Ahorra viajes, atrae rápido a abejas en primavera",
+            "Humedad/fermentación si el almacén es húmedo",
+            "Cosecha tardía con mucho riesgo de pillaje"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "opcion-almacenamiento-humedo-directo",
+      "heading": "Guardar los cuadros húmedos hasta primavera: ¿funciona?",
+      "level": 2,
+      "paragraphs": [
+        "Sí, guardar las alzas húmedas tal cual salen del extractor es una técnica habitual entre apicultores profesionales que cosechan en agosto o septiembre con fuerte sequía y pillaje. La fina película de miel que recubre las celdillas actúa como conservante y, cuando colocas esa alza en primavera sobre una colmena en crecimiento, el olor a miel atrae a las obreras a subir de inmediato a la nueva caja.",
+        "El único requisito es almacenarlos en un local fresco, seco y totalmente sellado frente a insectos y roedores: coloca una plancha metálica o madera maciza en el suelo, apila las alzas bien cuadradas, sella las juntas exteriores si no ajustan perfecto y cierra la parte superior con tapa hermética."
+      ],
+      "bullets": [
+        "No guardes cuadros con cría ni polen abundante mezclados: son el imán principal de la polilla de la cera.",
+        "Si el almacén supera el 70 % de humedad, la miel residual absorbe agua y puede fermentar en primavera.",
+        "En primavera, las abejas limpian la miel cristalizada en horas sin problema."
+      ]
+    },
+    {
+      "id": "proteccion-contra-polilla-de-la-cera",
+      "heading": "Protección frente a la polilla de la cera (Galleria mellonella)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez secos o húmedos en la pila, tu mayor enemigo durante el otoño cálido es la polilla de la cera. Si tus alzas solo han contenido miel limpia (donde nunca hubo cría ni capullos oscuros), la polilla apenas se desarrolla porque carece de proteínas para sus larvas. Aun así, basta un cuadro con restos de polen para que devore toda la pila.",
+        "Para proteger las alzas sin químicos residuales, puedes apilarlas al aire libre en columnas con tela metálica arriba y abajo formando chimenea de corriente de aire y luz natural (la polilla odia la luz y el viento), o aplicar Bacillus thuringiensis variedad aizawai sobre los panales antes de guardarlos en columnas cerradas."
+      ]
+    },
+    {
+      "id": "revision-antes-de-reutilizar-en-primavera",
+      "heading": "Inspección rápida antes de subir las alzas en primavera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de colocar las alzas guardadas sobre las colmenas en la floración primaveral, revisa cada cuadro a contraluz. Descarta y funde aquellos panales que presenten moho negro o verde por humedad excesiva, daños de polilla o cera muy oscura y vieja. Un par de minutos de selección garantizan que la nueva miel de temporada se almacene en celdillas impecables."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material práctico para gestionar tus alzas tras la cosecha",
+    "paragraphs": [
+      "Asegúrate de tener siempre reductores de piquera suficientes para todas tus colmenas antes de empezar a devolver cuadros húmedos a finales de verano.",
+      "Si guardas las alzas en un cobertizo o garaje, invierte en dos tapas estancas o bandejas metálicas de base para aislar la pila del suelo y bloquear la entrada de ratones de campo durante el invierno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tardan las abejas en limpiar un alza húmeda sobre la entretapa?",
+      "answer": "Una colmena fuerte limpia por completo un alza de 9 o 10 cuadros en 24 a 48 horas. No la dejes puesta más de tres días porque podrían empezar a almacenar néctar o subir cera nueva arriba."
+    },
+    {
+      "question": "¿Qué hago si empieza el pillaje mientras las abejas limpian los cuadros?",
+      "answer": "Retira el alza húmeda inmediatamente, reduce la piquera de la colmena atacada al paso de una sola abeja (1-2 cm), coloca hierba verde o una tabla inclinada delante de la piquera para desorientar a las pilladoras y guarda los cuadros húmedos en un local cerrado."
+    },
+    {
+      "question": "¿Puedo congelar los cuadros húmedos para matar huevos de polilla?",
+      "answer": "Sí, meter los cuadros en un arcón congelador durante 48 horas a -15 °C o menos elimina el 100 % de huevos, larvas y adultos de polilla de la cera sin dejar ningún residuo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "como-retirar-alzas-miel-sin-abejas-picaduras",
+    "como-montar-sala-extraccion-miel-casera-higienica"
+  ]
+}

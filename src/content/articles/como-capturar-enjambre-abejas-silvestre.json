@@ -1,0 +1,202 @@
+{
+  "id": 24,
+  "slug": "como-capturar-enjambre-abejas-silvestre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Cómo Capturar un Enjambre de Abejas de Forma Segura y Gratuita",
+  "metaDescription": "Equipamiento necesario, cómo sacudir el racimo en un portanúcleos con cuadro de cría abierta y trucos para que no abandonen la caja.",
+  "primaryKeyword": "como capturar un enjambre de abejas paso a paso",
+  "secondaryKeywords": [
+    "como capturar un enjambre de abejas paso a paso guia",
+    "como capturar un enjambre de abejas paso a paso paso a paso",
+    "como capturar un enjambre de abejas paso a paso consejos",
+    "apicultura como capturar un"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como capturar un enjambre de abejas paso a paso con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle 5-Frame Nuc",
+    "VIVO BEE-V001"
+  ],
+  "apiarySpecBadge": {
+    "category": "Rescate y Multiplicación Natural",
+    "compatibility": "Enjambres primarios y secundarios en rama o poste",
+    "materialGrade": "Portanúcleos 5 cuadros + equipo de protección completo",
+    "idealScale": "Todo tipo de apicultores"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1256,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Capturar un enjambre de abejas posado en una rama es seguro porque las abejas viajan con el buche lleno de miel y sin nido que defender, lo que las vuelve muy mansas. Basta con sacudir el racimo de un golpe seco dentro de un portanúcleos de 5 cuadros, esperar al atardecer a que entren las rezagadas atraídas por la feromona de la reina y colocar un cuadro con cría abierta al llegar al apiario para fijar la colonia definitivamente.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas según la ubicación y accesibilidad del enjambre",
+    "headers": [
+      "Ubicación del Enjambre",
+      "Dificultad",
+      "Técnica Recomendada",
+      "Precaución Clave"
+    ],
+    "rows": [
+      [
+        "Rama baja (<2 metros)",
+        "Baja",
+        "Sacudida directa o corte con tijera de podar",
+        "Colocar la caja justo debajo antes de mover"
+      ],
+      [
+        "Tronco grueso o poste",
+        "Media",
+        "Barrer suavemente con cepillo hacia la caja",
+        "Localizar o asegurar el paso de la reina"
+      ],
+      [
+        "Rama alta (>3 metros)",
+        "Alta",
+        "Cubo recogedor con pértiga o escalera asegurada",
+        "Nunca trepar sin ayuda ni arnés"
+      ],
+      [
+        "Hueco de muro o persiana",
+        "Muy alta",
+        "Aspirador apícola o embudo de escape (trap-out)",
+        "No intentar sacudir; requiere extracción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BeeCastle 5-Frame Nuc Box (Portanúcleos 5 Cuadros)",
+      "badge": "Caja Ideal de Captura",
+      "bestFor": "Recoger enjambres en campo y trasladarlos cómodamente al colmenar",
+      "priceRange": "55 – 80 € / USD",
+      "keySpecs": [
+        "Madera de cedro encerada resistente al campo",
+        "Incluye 5 cuadros estándar listos para alojar el racimo",
+        "Piquera manipulable para cierre seguro al anochecer"
+      ],
+      "pros": [
+        "Robusto y estable sobre el suelo bajo ramas o arbustos",
+        "Sirve después como núcleo permanente o colmena trampa"
+      ],
+      "cons": [
+        "Algo más pesado en escaleras que una caja de plástico corrugado",
+        "Conviene añadir ventilación extra si el traslado es largo en verano"
+      ],
+      "analysis": "Tener un portanúcleos de 5 cuadros siempre preparado en el maletero durante abril y mayo es la forma más barata de ampliar tu apiario. Su tamaño compacto permite meter todo el racimo de golpe y cerrarlo con seguridad al caer la tarde.",
+      "queryES": "beecastle portanucleos 5 cuadros abejas",
+      "queryUS": "BeeCastle 5 frame nuc box"
+    },
+    {
+      "name": "VIVO BEE-V001 Traje Completo de Apicultor",
+      "badge": "Protección Básica",
+      "bestFor": "Tener un equipo ligero de respeto en el coche para avisos imprevistos",
+      "priceRange": "45 – 70 € / USD",
+      "keySpecs": [
+        "Mono completo con careta tipo esgrima desmontable",
+        "Tejido algodón-poliéster ligero fácil de plegar",
+        "Elásticos en muñecas, cintura y tobillos"
+      ],
+      "pros": [
+        "Ocupa poco espacio guardado en una mochila de emergencias",
+        "Precio económico para equipo secundario de rescate"
+      ],
+      "cons": [
+        "Menos fresco en verano que los trajes ventilados de triple capa",
+        "Requiere guantes aparte para mayor seguridad"
+      ],
+      "analysis": "Los avisos de enjambres siempre llegan cuando estás fuera de casa o sin tu equipo principal. Llevar un mono plegable como el VIVO BEE-V001 junto a unos guantes y una tijera de podar en el maletero te permite responder en el acto.",
+      "queryES": "traje apicultor completo careta vivo bee",
+      "queryUS": "VIVO BEE-V001 beekeeping suit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equipamiento-kit-rescate",
+      "heading": "Kit Básico de Rescate para Llevar Siempre en el Coche",
+      "level": 2,
+      "paragraphs": [
+        "No improvises una captura con cajas de cartón endebles ni sin careta. Aunque un enjambre viajero suele estar dócil durante las primeras 24 horas tras salir de su colmena madre, si lleva varios días a la intemperie y tiene hambre puede volverse defensivo.",
+        "Tu kit mínimo debe incluir: traje completo con velo y guantes, un portanúcleos de 5 cuadros (con 3 o 4 cuadros con cera o estirados y espacio libre en el centro), tijeras de podar de dos manos, cepillo apícola suave, pulverizador con agua limpia (opcional para calmar el vuelo) y cinta o cincha para sujetar la caja en el traslado."
+      ]
+    },
+    {
+      "id": "paso-a-paso-sacudida-en-portanucleos",
+      "heading": "Paso 1: Cómo Sacudir el Racimo Dentro de la Caja",
+      "level": 2,
+      "paragraphs": [
+        "Retira un par de cuadros centrales del portanúcleos para dejar un hueco amplio en medio. Coloca la caja abierta justo debajo del racimo colgante. Si el enjambre está en una rama delgada prescindible, puedes cortar la rama suavemente con la tijera de podar y posarla dentro de la caja.",
+        "Si no puedes cortar la rama, sujétala con firmeza y da un único golpe seco y decidido hacia abajo para que el grueso de la bola de abejas caiga de golpe al interior. Inmediatamente después, vuelve a colocar con suavidad los cuadros que habías quitado (sin aplastar abejas) y pon la tapa dejando la piquera abierta en el suelo justo debajo de donde colgaba el enjambre."
+      ],
+      "callout": {
+        "label": "Señal de Éxito",
+        "text": "Si ves que las abejas en la piquera levantan el abdomen y baten las alas exponiendo su glándula blanca de Nasonov, la reina está dentro y están llamando al resto."
+      }
+    },
+    {
+      "id": "esperar-al-atardecer-y-traslado",
+      "heading": "Paso 2: Esperar al Ocaso y Trasladar sin Asfixia",
+      "level": 2,
+      "paragraphs": [
+        "Nunca cierres la caja y te marches cinco minutos después de sacudir: cientos de abejas pecoreadoras que estaban volando en círculo buscando a la reina quedarían abandonadas en la rama. Deja el portanúcleos en el suelo bajo la rama hasta que caiga la tarde y las temperaturas bajen.",
+        "Al anochecer, prácticamente todas las abejas habrán entrado atraídas por la feromona real. Cierra la piquera con malla ventilada (nunca hermética si hace calor), cincha la caja y llévala al colmenar con los cuadros alineados en el sentido de la marcha del vehículo."
+      ],
+      "bullets": [
+        "Si necesitas bajar las abejas de la rama antes, rocía muy ligeramente el exterior del racimo con agua limpia para pesarles las alas.",
+        "Usa muy poco humo (o ninguno): demasiado humo puede dispersar el racimo y hacer que la reina levante el vuelo."
+      ]
+    },
+    {
+      "id": "truco-cuadro-cria-para-que-no-se-vayan",
+      "heading": "Paso 3: El Truco Infalible del Cuadro de Cría Abierta",
+      "level": 2,
+      "paragraphs": [
+        "Un enjambre recién instalado puede decidir abandonar tu colmena al día siguiente si las exploradoras habían elegido ya otro hueco o si la caja huele a madera nueva o calor excesivo.",
+        "La solución definitiva al llegar a tu apiario consiste en extraer un cuadro con cría abierta (huevos y larvas jóvenes, sin abejas adultas) de una colmena sana tuya e introducirlo en el centro del nuevo portanúcleos. El instinto biológico de las nodrizas les impide abandonar larvas abiertas, fijando la colonia en tu caja casi al 100 %."
+      ]
+    },
+    {
+      "id": "cuarentena-y-control-varroa-enjambres",
+      "heading": "Paso 4: Cuarentena Sanitaria y Tratamiento Limpio Inicial",
+      "level": 2,
+      "paragraphs": [
+        "Un enjambre silvestre de origen desconocido es un regalo fantástico, pero también puede traer ácaros Varroa o enfermedades. Si tienes espacio, colócalo en un rincón apartado del apiario durante tres semanas para observar su salud.",
+        "Aprovecha los primeros 5 días —cuando el enjambre todavía NO tiene nada de cría operculada— para aplicar un tratamiento de choque limpio (como ácido oxálico autorizado). Al estar toda la varroa expuesta sobre las abejas adultas, iniciarás la nueva colmena prácticamente a cero de ácaros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo Decir No a una Captura de Enjambre",
+    "paragraphs": [
+      "Valora siempre tu seguridad física antes de aceptar un aviso. Si el enjambre está a más de 4 metros en una rama fina, cerca de tendidos eléctricos o dentro de una pared de ladrillo de difícil acceso, no arriesgues una caída.",
+      "Explica amablemente al propietario la diferencia entre un enjambre posado temporalmente (que suele resolverse en 30 minutos) y una colonia ya establecida dentro de un muro desde hace meses, que requiere herramientas de obra y aspiración."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se queda un enjambre colgado en una rama?",
+      "answer": "Normalmente entre unas pocas horas y 2 o 3 días como máximo, mientras las abejas exploradoras regresan tras localizar un hueco definitivo (un árbol hueco, tejado o caja vacía)."
+    },
+    {
+      "question": "¿Hay que alimentar a un enjambre recién capturado?",
+      "answer": "Los dos primeros días viven de la miel que traen en el buche. A partir del tercer día, si no hay floración fuerte o hace mal tiempo, un poco de jarabe 1:1 les ayuda enormemente a estirar la cera nueva."
+    },
+    {
+      "question": "¿Cómo sé si la reina ha entrado en la caja?",
+      "answer": "Si en 20 minutos todas las abejas que quedaron en la rama empiezan a bajar caminando o volando hacia la piquera del portanúcleos y ves abejas abanicando en la entrada, la reina está dentro. Si vuelven a agruparse arriba en la rama, la reina sigue fuera y debes repetir la sacudida."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "como-encontrar-abeja-reina-rapido-colmena",
+    "como-evitar-enjambrazon-primavera-colmenas"
+  ]
+}

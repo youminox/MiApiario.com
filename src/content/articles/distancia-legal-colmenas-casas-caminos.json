@@ -1,0 +1,213 @@
+{
+  "id": 59,
+  "slug": "distancia-legal-colmenas-casas-caminos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Distancia Legal de las Colmenas a Caminos, Viviendas y Vecinos",
+  "metaDescription": "Normativa práctica sobre distancias mínimas, pantallas vegetales deflectoras de vuelo y cartelería obligatoria en España y Latinoamérica.",
+  "primaryKeyword": "distancia legal colmenas casas caminos normativa",
+  "secondaryKeywords": [
+    "distancia legal colmenas casas caminos normativa guia",
+    "distancia legal colmenas casas caminos normativa paso a paso",
+    "distancia legal colmenas casas caminos normativa consejos",
+    "apicultura distancia legal colmenas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver distancia legal colmenas casas caminos normativa con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle 10-Frame",
+    "Mann Lake Entrance Reducer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Normativa y Emplazamiento",
+    "compatibility": "Colmenares estantes y trashumantes",
+    "materialGrade": "Guía regulatoria España y LATAM",
+    "idealScale": "Apiarios rurales y periurbanos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1225,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, el Real Decreto 209/2002 fija distancias mínimas de 400 metros a núcleos urbanos y 100 metros a viviendas rurales aisladas, además de 200 metros a carreteras nacionales y 50 metros a caminos vecinales. Estas distancias pueden reducirse hasta un 50 % o 75 % instalando cercados o setos deflectores de al menos 2 metros de altura que obliguen a las abejas a elevar el vuelo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "BeeCastle 10-Frame",
+      "badge": "Manejo Silencioso",
+      "bestFor": "Colmenares cercanos a lindes donde interesa inspeccionar con mínima agitación",
+      "priceRange": "195 – 260 € / USD",
+      "keySpecs": [
+        "Ventana lateral acrílica para revisar reservas sin abrir la colmena",
+        "Madera de cedro rojo encerada de 10 cuadros",
+        "Incluye excluidor de reinas y 30 cuadros completos"
+      ],
+      "pros": [
+        "Reduce el número de aperturas totales y el revuelo de abejas guardianas",
+        "Estética cuidada y discreta en fincas rurales"
+      ],
+      "cons": [
+        "No sustituye el cumplimiento estricto de distancias legales"
+      ],
+      "analysis": "En parcelas próximas a caminos o viviendas aisladas, reducir el número de manipulaciones bruscas mantiene a las colonias dóciles y evita molestias innecesarias.",
+      "queryES": "BeeCastle colmena Langstroth 10 cuadros cedro ventana",
+      "queryUS": "BeeCastle 10 frame cedar beehive wax dipped window"
+    },
+    {
+      "name": "Mann Lake Entrance Reducer",
+      "badge": "Control de Piquera",
+      "bestFor": "Evitar pillaje y regular la entrada de vuelo en apiarios compactos",
+      "priceRange": "12 – 22 € / USD",
+      "keySpecs": [
+        "Reductor de piquera para colmena estándar de 10 cuadros",
+        "Dos aperturas calibradas para verano e invierno",
+        "Madera robusta fácil de fijar"
+      ],
+      "pros": [
+        "Disminuye el estrés defensivo de las abejas guardianas durante la escasez",
+        "Instalación inmediata sin herramientas"
+      ],
+      "cons": [
+        "Verificar que el ancho coincida con cajas de 10 u 8 cuadros"
+      ],
+      "analysis": "El pillaje entre colmenas dispara la agresividad de todo el apiario. Mantener piqueras proporcionadas a la fuerza de la colonia es clave para la convivencia vecinal.",
+      "queryES": "reductor piquera colmena Langstroth 10 cuadros",
+      "queryUS": "Mann Lake entrance reducer 10 frame"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-distancias-minimas-espana-rd-209-2002",
+      "heading": "Distancias mínimas obligatorias en España (Real Decreto 209/2002)",
+      "level": 2,
+      "paragraphs": [
+        "El marco general español parte del artículo 8 del Real Decreto 209/2002, que regula la ordenación de las explotaciones apícolas. Su objetivo es doble: evitar accidentes con personas, vehículos y ganado por el cruce de trayectorias de vuelo bajo, y ordenar la distancia entre colmenares de distintos propietarios para frenar contagios sanitarios.",
+        "Es imprescindible consultar también la normativa autonómica y las ordenanzas municipales locales, ya que algunas comunidades —como Andalucía, Castilla y León o Cataluña— aplican matices propios sobre pistas forestales o explotaciones de autoconsumo."
+      ],
+      "table": {
+        "headers": [
+          "Elemento de referencia",
+          "Distancia estándar",
+          "Con cerca/seto ≥ 2 m (reducción)",
+          "Observaciones"
+        ],
+        "rows": [
+          [
+            "Establecimientos colectivos y núcleos urbanos",
+            "400 metros",
+            "100 a 200 m (según normativa autonómica)",
+            "Colegios, centros de salud, parques"
+          ],
+          [
+            "Viviendas rurales habitadas e instalaciones pecuarias",
+            "100 metros",
+            "25 a 50 metros",
+            "No aplica a la vivienda del propio apicultor"
+          ],
+          [
+            "Carreteras nacionales",
+            "200 metros",
+            "50 a 100 metros",
+            "Medido desde el borde exterior de la calzada"
+          ],
+          [
+            "Carreteras comarcales",
+            "50 metros",
+            "12,5 a 25 metros",
+            "Vías secundarias asfaltadas"
+          ],
+          [
+            "Caminos vecinales",
+            "25 metros",
+            "6,25 a 12,5 metros",
+            "Conviene orientar piqueras en sentido contrario"
+          ],
+          [
+            "Pistas forestales",
+            "Pueden instalarse en bordes si no obstruyen paso",
+            "No aplica reducción adicional",
+            "Señalizar siempre presencia de abejas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-referencia-latinoamerica",
+      "heading": "Criterios legales habituales en Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En América Latina no existe una norma única federal idéntica en todos los países, pero los reglamentos sanitarios y códigos rurales mantienen criterios muy parecidos basados en la seguridad del tránsito y la prevención frente a abejas africanizadas. En zonas con genética africanizada, las distancias suelen ser sensiblemente más estrictas que en Europa.",
+        "Por ejemplo, en numerosos estados de México y departamentos de Colombia se exigen al menos 200 a 300 metros respecto a viviendas, escuelas o corrales de animales, mientras que en Argentina y Chile muchas ordenanzas municipales fijan entre 100 y 500 metros al ejido urbano y exigen cercos perimetrales claros."
+      ],
+      "bullets": [
+        "Consulta siempre el reglamento de apicultura de tu municipio o secretaría de agricultura local.",
+        "En zonas con abeja africanizada, prioriza estirpes dóciles seleccionadas y reemplaza reinas agresivas de inmediato.",
+        "Mantén bebederos dentro de tu propia finca para que las abejas no acudan a piscinas o abrevaderos de vecinos."
+      ]
+    },
+    {
+      "id": "como-funcionan-las-pantallas-deflectoras-de-vuelo",
+      "heading": "Pantallas deflectoras de vuelo: cómo reducir distancias legalmente",
+      "level": 2,
+      "paragraphs": [
+        "La ley contempla reducciones de distancia de hasta el 50 % o el 75 % cuando el colmenar cuenta con una barrera física de al menos 2 metros de altura frente a la piquera (con una extensión lateral mínima establecida en cada territorio). Al encontrarse con un seto denso, un muro o una malla de sombreo tupida a pocos metros de la salida, las pecoreadoras se ven obligadas a ascender casi en vertical.",
+        "Una vez superados los dos metros de altura, el corredor aéreo queda por encima de la estatura de peatones, ciclistas y tractores, reduciendo casi a cero los choques fortuitos. Los setos vivos de ciprés, laurel o adelfa funcionan muy bien, aunque una malla de ocultación verde al 90 % sobre postes metálicos resuelve el requisito desde el primer día."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Coloca la pantalla deflectora a unos 2 o 3 metros por delante de las piqueras, nunca pegada a 30 centímetros, para que las abejas tengan espacio de maniobra, ventilación en verano y buena iluminación al entrar."
+      }
+    },
+    {
+      "id": "carteleria-orientacion-y-buena-vecindad",
+      "heading": "Cartelería obligatoria, orientación de piqueras y convivencia",
+      "level": 2,
+      "paragraphs": [
+        "Todo colmenar debe exhibir en un lugar visible —preferiblemente en el acceso principal de la finca— un cartel homologado que advierta de la presencia de abejas y muestre el número de registro oficial (REGA o equivalente). Este simple requisito protege al apicultor legalmente si alguien accede sin permiso.",
+        "Complementa la señalización orientando las piqueras hacia el interior de tu parcela y nunca hacia el camino público. Evita revisar las colmenas en días ventosos, nublados o al caer la tarde, momentos en que toda la población adulta está dentro y resulta más defensiva."
+      ]
+    },
+    {
+      "id": "distancia-entre-colmenares-de-distintos-apicultores",
+      "heading": "Distancia entre colmenares de distintos titulares",
+      "level": 2,
+      "paragraphs": [
+        "Además de las viviendas y carreteras, muchas normativas fijan una separación mínima entre asentamientos apícolas de diferentes propietarios (en España suele situarse entre 100 y 500 metros según comunidades y número de colmenas). El propósito es evitar la saturación floral y reducir la deriva de zánganos y pecoreadoras que transmiten varroa o loque americana.",
+        "Antes de solicitar el alta de un nuevo asentamiento, comprueba en la oficina agraria si ya existe otro colmenar registrado en las parcelas colindantes y dialoga con los apicultores de la zona."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pasos rápidos para validar tu parcela antes de instalar colmenas",
+    "paragraphs": [
+      "Mide sobre visor cartográfico (como SIGPAC en España o Google Earth) la distancia real en línea recta desde el futuro emplazamiento hasta la casa habitada más cercana, carreteras y caminos vecinales. Si alguna medida queda justa, proyecta desde el principio un cerramiento deflector de 2 metros de altura.",
+      "Documenta con fotografías la instalación del cartel identificativo, el cerramiento y el bebedero propio. Mantener orden, limpieza y genética mansa es la mejor garantía para disfrutar de tus abejas sin conflictos legales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner colmenas en mi propio jardín urbano?",
+      "answer": "En la gran mayoría de municipios está prohibido instalar colmenas en suelo urbano o a menos de 400 metros de núcleos de población, salvo contadas excepciones municipales con permisos especiales de apicultura urbana controlada y terrazas elevadas."
+    },
+    {
+      "question": "¿La distancia de 100 metros a viviendas aplica a mi propia casa?",
+      "answer": "No. La normativa de distancias mínimas protege a viviendas ajenas y establecimientos públicos, pero no impide que instales colmenas más cerca de tu propia vivienda si está en suelo rústico y cumples la distancia respecto a lindes de vecinos y caminos."
+    },
+    {
+      "question": "¿Qué multa conlleva no respetar las distancias legales de las colmenas?",
+      "answer": "Depende de la comunidad autónoma o país, pero suele calificarse como infracción leve o grave en sanidad animal y ordenación ganadera, con sanciones económicas de varios cientos de euros y la obligación inmediata de trasladar el colmenar."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "donde-ubicar-un-colmenar-orientacion-viento",
+    "que-es-el-espacio-abeja-medidas-colmena"
+  ]
+}

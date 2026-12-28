@@ -1,0 +1,226 @@
+{
+  "id": 261,
+  "slug": "extractor-radial-vs-tangencial-miel",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "extractores-desoperculado",
+  "title": "Extractor de Miel Radial vs Tangencial: Diferencias Clave",
+  "metaDescription": "Comparamos velocidad de extracción, riesgo de rotura de panales nuevos y compatibilidad con cuadros profundos y medios.",
+  "primaryKeyword": "extractor miel radial vs tangencial",
+  "secondaryKeywords": [
+    "extractor miel radial vs tangencial amazon",
+    "extractor miel radial vs tangencial opiniones",
+    "extractor miel radial vs tangencial precio",
+    "vevor radial apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar extractor miel radial vs tangencial con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "VEVOR Radial",
+    "Royal Catering Tangencial",
+    "Lyson Optima"
+  ],
+  "apiarySpecBadge": {
+    "category": "Extracción de Miel",
+    "compatibility": "Cuadros Langstroth y Dadant",
+    "materialGrade": "Acero Inoxidable 304",
+    "idealScale": "2 a 50+ colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1442,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El extractor tangencial coloca los cuadros paralelos a la pared del tambor y extrae una cara a la vez, exigiendo darles la vuelta manualmente; es económico y compacto para 1 a 8 colmenas. El extractor radial dispone los cuadros como los radios de una rueda, vaciando ambas caras simultáneamente sin voltearlos y multiplicando la capacidad por tanda, ideal a partir de 8–10 colmenas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Extractor Radial vs Extractor Tangencial",
+    "headers": [
+      "Criterio",
+      "Extractor Tangencial (2-4 cuadros)",
+      "Extractor Radial (9-24 cuadros)",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Posición del cuadro",
+        "Paralelo a la pared del tambor",
+        "Radial (cabezal hacia el exterior)",
+        "Radial evita voltear cuadros"
+      ],
+      [
+        "Caras extraídas por ciclo",
+        "1 cara (requiere girar cuadros)",
+        "Ambas caras a la vez",
+        "Radial ahorra 60 % de tiempo"
+      ],
+      [
+        "Riesgo rotura panal nuevo",
+        "Medio-alto si se gira rápido al inicio",
+        "Menor al aplicar fuerza en dirección celda",
+        "Siempre empezar a baja velocidad"
+      ],
+      [
+        "Cuadros profundos (cámara)",
+        "Excelente compatibilidad",
+        "Requiere tambor >= 60 cm diámetro",
+        "Tangencial para cuadros Dadant cría"
+      ],
+      [
+        "Escala de colmenar ideal",
+        "1 a 8 colmenas",
+        "8 a 60+ colmenas",
+        "Radial eléctrico amortiza rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VEVOR Extractor de Miel Eléctrico Radial 4/8 Cuadros Inox",
+      "badge": "Mejor Relación Capacidad/Precio",
+      "bestFor": "Apiarios en crecimiento (6 a 30 colmenas) que buscan motor eléctrico versátil",
+      "priceRange": "240 – 340 € / USD",
+      "keySpecs": [
+        "Tambor de acero inoxidable 304 de grado alimentario",
+        "Motor eléctrico con variador de velocidad continuo",
+        "Grifo de corte inferior y patas elevadas regulables"
+      ],
+      "pros": [
+        "Ahorra horas de trabajo frente a modelos manuales de manivela",
+        "Control de velocidad progresivo para proteger cera virgen",
+        "Tapa transparente de policarbonato para vigilar la extracción"
+      ],
+      "cons": [
+        "Con cuadros desequilibrados en peso puede vibrar si no se fija al suelo",
+        "Los modelos de tambor estrecho solo admiten cuadros medios en radial"
+      ],
+      "analysis": "El extractor eléctrico VEVOR da un salto enorme en comodidad frente a girar una manivela durante toda la tarde. Su variador de velocidad permite arrancar muy despacio para evacuar la primera mitad de miel sin desgarrar el panal, subiendo luego las revoluciones para dejar las celdas limpias antes de devolver las alzas a las colmenas.",
+      "queryES": "extractor miel electrico acero inoxidable vevor 8 cuadros",
+      "queryUS": "VEVOR electric honey extractor stainless steel radial"
+    },
+    {
+      "name": "Royal Catering Extractor de Miel Tangencial Manual 4 Cuadros",
+      "badge": "Compacto para Iniciación",
+      "bestFor": "Apicultores con 1 a 6 colmenas que cosechan pocas alzas al año",
+      "priceRange": "140 – 195 € / USD",
+      "keySpecs": [
+        "Cesta tangencial para 4 cuadros profundos o medios",
+        "Engranaje metálico con freno de retroceso en la manivela",
+        "Tambor de acero inoxidable con grifo de guillotina"
+      ],
+      "pros": [
+        "Admite sin problemas cuadros profundos Langstroth y Dadant Blatt",
+        "Ocupa poco espacio de almacenamiento en trastero o garaje",
+        "Precio accesible y cero dependencia eléctrica en el campo"
+      ],
+      "cons": [
+        "Hay que parar, sacar y girar cada cuadro dos veces por tanda",
+        "Cansado si se extraen más de 6 u 8 alzas en una jornada"
+      ],
+      "analysis": "Si tienes entre 2 y 5 colmenas, no necesitas gastar cientos de euros en un tambor radial gigante. El Royal Catering tangencial de 4 cuadros acepta tanto medias alzas como cuadros grandes de cámara de cría, y su freno integrado en la manivela evita golpes en la mano cuando la cesta gira por inercia.",
+      "queryES": "extractor miel tangencial 4 cuadros acero inoxidable",
+      "queryUS": "Royal Catering 4 frame tangential honey extractor"
+    },
+    {
+      "name": "Lyson Optima Extractor Radial Eléctrico 12/20 Cuadros",
+      "badge": "Gama Semi-Profesional",
+      "bestFor": "Productores de 15 a 60 colmenas que exigen máxima durabilidad y silencio",
+      "priceRange": "650 – 890 € / USD",
+      "keySpecs": [
+        "Tambor de gran diámetro (600 mm) en acero inoxidable soldado por plasma",
+        "Controlador digital programable con ciclos automáticos",
+        "Compatible en radial con 20 cuadros medios o 12 Langstroth"
+      ],
+      "pros": [
+        "Soldaduras sanitarias sin rincones donde se acumule miel vieja",
+        "Ciclos programables que dejan el equipo trabajando mientras desoperculas",
+        "Muy estable gracias a su chasis rígido"
+      ],
+      "cons": [
+        "Inversión elevada para aficionados con pocas cajas",
+        "Requiere espacio fijo en sala de extracción"
+      ],
+      "analysis": "Lyson fabrica equipos pensados para durar décadas. En la serie Optima el diámetro de 600 mm marca la diferencia real frente a extractores radiales estrechos: la fuerza centrífuga en la base del cuadro es suficiente para vaciar incluso mieles densas de finales de verano sin tener que girar los marcos.",
+      "queryES": "extractor miel radial electrico lyson",
+      "queryUS": "Lyson radial honey extractor electric"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-fisica-extraccion",
+      "heading": "Física de la extracción: por qué cambia todo según la posición del cuadro",
+      "level": 2,
+      "paragraphs": [
+        "Las celdas hexagonales de un panal no son completamente horizontales: tienen una ligera inclinación ascendente de unos 9 a 14 grados para evitar que el néctar líquido se derrame por gravedad. El extractor radial aprovecha esa geometría colocando el cabezal del cuadro hacia el exterior del tambor y el listón inferior hacia el eje central.",
+        "Al girar, la fuerza centrífuga empuja la miel hacia afuera siguiendo exactamente el ángulo natural de las celdas, vaciando ambas caras del panal al mismo tiempo. En cambio, en un extractor tangencial, la cara exterior del cuadro mira hacia la pared del tambor: sale la miel de esa cara, pero el peso de la miel de la cara interior presiona contra la lámina central de cera."
+      ],
+      "bullets": [
+        "Tangencial: exige girar en 3 fases (50 % cara A -> voltear -> 100 % cara B -> voltear -> 100 % cara A) para no romper panales nuevos.",
+        "Radial: solo requiere ajustar progresivamente las revoluciones de lento a rápido sin sacar los cuadros hasta el final.",
+        "Mieles tixotrópicas (brezo o manuka): no salen bien en radial ni tangencial convencional y requieren púas aflojadoras."
+      ]
+    },
+    {
+      "id": "compatibilidad-cuadros-profundos-vs-medios",
+      "heading": "El diámetro del tambor y la trampa de los cuadros profundos",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico que muchos compradores descubren tarde es que un extractor radial pequeño (tambor de 45–50 cm de diámetro) no extrae bien cuadros profundos Langstroth o Dadant en posición radial. Al ser el cuadro muy alto, su parte inferior queda demasiado cerca del eje central donde la fuerza centrífuga es casi nula, dejando miel atrapada en el tercio inferior del panal.",
+        "Si vas a extraer cuadros profundos en modo radial, necesitas un tambor mínimo de 60 cm de diámetro. Si tu presupuesto o espacio solo permite un tambor compacto de 40–50 cm, un extractor tangencial (o un radial con cestas tangenciales acoplables) extraerá tus cuadros profundos de forma mucho más completa."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Extrae siempre la miel el mismo día que retiras las alzas, cuando los panales aún conservan el calor de la colmena (30–34 °C). La miel tibia fluye al doble de velocidad y reduce a la mitad el riesgo de romper cera en el extractor."
+      }
+    },
+    {
+      "id": "manual-o-electrico-cuantas-colmenas",
+      "heading": "Cuándo compensa dar el salto a motor eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Con 1 a 4 colmenas, un extractor manual tangencial de 3 o 4 cuadros se limpia en diez minutos y permite cosechar una tarde de verano sin complicaciones. Sin embargo, a partir de 6 a 8 colmenas en plena producción (12 a 20 alzas por cosecha), girar la manivela y voltear cientos de cuadros se convierte en un cuello de botella agotador.",
+        "Un extractor radial eléctrico permite que, mientras el tambor completa su ciclo de 6 a 8 minutos por tanda, tú estés desoperculando la siguiente hornada de cuadros con el cuchillo o tenedor. Ese trabajo en paralelo reduce la jornada de extracción a menos de la mitad de tiempo."
+      ]
+    },
+    {
+      "id": "mantenimiento-e-higiene-inoxidable",
+      "heading": "Acero inoxidable 304, grifos y equilibrio de carga",
+      "level": 2,
+      "paragraphs": [
+        "Exige siempre acero inoxidable AISI 304 en contacto con la miel (evita modelos antiguos de chapa galvanizada o plásticos que absorben olores). Revisa también que el fondo tenga inclinación hacia el grifo de guillotina para que no quede un litro de miel estancada al terminar.",
+        "Por último, agrupa los cuadros por peso similar antes de cargar el tambor, colocando los más pesados enfrentados entre sí. Un tambor bien equilibrado gira silencioso sin caminar por la habitación ni forzar los rodamientos del eje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué extractor elegir según tu número de colmenas",
+    "paragraphs": [
+      "Si tienes entre 1 y 5 colmenas y usas cuadros profundos o Dadant, elige un extractor tangencial manual de 3 o 4 cuadros en acero inoxidable: económico, robusto y fácil de guardar.",
+      "Si gestionas más de 6 a 8 colmenas con medias alzas melarias y quieres escalar sin dejarte los brazos, invierte directamente en un extractor radial eléctrico con variador de velocidad; es una de las compras que más se agradecen en todo el año apícola."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se rompen más los panales en un extractor radial o en uno tangencial?",
+      "answer": "En un extractor radial los panales se rompen menos porque la fuerza empuja hacia el cabezal de madera y no presiona lateralmente contra la lámina de cera. En un tangencial hay que empezar despacio y dar dos vueltas por cara para evitar desgarros en cuadros recién estirados."
+    },
+    {
+      "question": "¿Sirve un extractor radial para miel muy densa de invierno o encina?",
+      "answer": "Las mieles muy viscosas o de mielato tardan más en salir en radial; requieren extraer con la sala caldeada a unos 26–28 °C y ciclos de giro algo más largos, o bien usar cestas tangenciales si la miel está muy espesa."
+    },
+    {
+      "question": "¿Cómo se limpia el extractor después de la cosecha?",
+      "answer": "Nunca uses agua caliente primero porque fundiría los restos de cera pegándola al acero. Aclara siempre primero con agua fría a presión para disolver la miel y arrastrar la cera sólida, y lava después con agua tibia y jabón neutro sin perfume."
+    }
+  ],
+  "relatedSlugs": [
+    "como-desopercular-panales-miel-limpiamente",
+    "como-usar-extractor-miel-sin-romper-panales",
+    "mejores-cuchillos-desoperculadores-electricos",
+    "vevor-4-8-electrico-vs-vivo-bee-v004e"
+  ]
+}

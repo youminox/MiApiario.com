@@ -1,0 +1,227 @@
+{
+  "id": 252,
+  "slug": "varrox-12v-vs-instantvap-18v-sublimador",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Varrox 12V vs InstantVap 18V: Mejor Sublimador Oxálico",
+  "metaDescription": "Comparamos tiempo por colmena, autonomía en campo, control de temperatura PID y amortización para apiarios pequeños vs grandes.",
+  "primaryKeyword": "varrox 12v vs instantvap 18v sublimador",
+  "secondaryKeywords": [
+    "varrox 12v vs instantvap 18v sublimador amazon",
+    "varrox 12v vs instantvap 18v sublimador opiniones",
+    "varrox 12v vs instantvap 18v sublimador precio",
+    "andermatt varrox 12v apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar varrox 12v vs instantvap 18v sublimador con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Andermatt Varrox 12V",
+    "InstantVap 18V"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad y Control de Varroa",
+    "compatibility": "Ácido oxálico dihidrato autorizado",
+    "materialGrade": "Acero inox / Control PID digital",
+    "idealScale": "De 2 colmenas a 300+ colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Andermatt Varrox 12V (150 – 190 €) funciona conectado a una batería de coche, tarda entre 3 y 4 minutos por colmena contando el enfriamiento de la cazoleta y resulta ideal para menos de 15 colmenas. El InstantVap 18V (420 – 490 €) utiliza baterías de taladro de 18V, mantiene la temperatura PID constante a 230 °C y sublima cada colmena en solo 25-30 segundos sin esperar a que enfríe, amortizándose a partir de 20-25 colmenas.",
+  "comparisonTable": {
+    "caption": "Andermatt Varrox 12V frente a InstantVap 18V en velocidad, autonomía y control térmico",
+    "headers": [
+      "Especificación técnica",
+      "Andermatt Varrox 12V",
+      "InstantVap 18V",
+      "Diferencia en colmenar"
+    ],
+    "rows": [
+      [
+        "Precio aproximado",
+        "155 – 195 € / USD",
+        "420 – 495 € / USD (sin batería)",
+        "InstantVap cuesta más del doble"
+      ],
+      [
+        "Tiempo total por colmena",
+        "3,5 – 4,5 minutos (con enfriado)",
+        "25 – 35 segundos en continuo",
+        "InstantVap es ~7 veces más rápido"
+      ],
+      [
+        "Fuente de alimentación",
+        "Pinzas a batería 12V (coche)",
+        "Batería 18V-20V (Makita, DeWalt, etc.)",
+        "Sin cables largos en el colmenar"
+      ],
+      [
+        "Control de temperatura",
+        "Sin termostato (calentamiento libre)",
+        "Control PID digital exacto (~230 °C)",
+        "Evita quemar el oxálico a fórmico"
+      ],
+      [
+        "Autonomía",
+        "Según batería de coche (~30 colmenas)",
+        "~10 colmenas por Ah (50 en 5Ah)",
+        "Muy cómodo llevar 2 baterías en bolsillo"
+      ],
+      [
+        "Escala recomendada",
+        "1 a 15 colmenas",
+        "20 a 300+ colmenas",
+        "Claro salto de hobby a profesional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Andermatt Varrox 12V",
+      "badge": "Clásico fiable para pequeños apiarios",
+      "bestFor": "1 a 15 colmenas con acceso en coche cercano",
+      "priceRange": "155 – 195 € / USD",
+      "keySpecs": [
+        "Resistencia eléctrica de 12V / 150W con cable de 3 metros y pinzas",
+        "Cazoleta plana de acero inoxidable que entra por la piquera (mín. 6 mm)",
+        "Fabricación suiza con alta robustez mecánica"
+      ],
+      "pros": [
+        "Precio contenido para iniciarse en la sublimación de oxálico",
+        "Casi indestructible: sin electrónica digital sensible a golpes o humedad",
+        "Entra por la piquera sin necesidad de taladrar la madera de la caja"
+      ],
+      "cons": [
+        "Lento en colmenares grandes: debes esperar 1 minuto de enfriado en cubo de agua entre cajas",
+        "Sin control de temperatura, por lo que si lo dejas conectado más tiempo sube demasiado"
+      ],
+      "analysis": "El Andermatt Varrox 12V ha sido durante años la puerta de entrada estándar a la sublimación limpia en Europa. Su funcionamiento es elemental: pones 2 gramos de ácido oxálico dihidrato en la cazoleta fría, la deslizas por la piquera cerrada con un trapo húmedo y conectas las pinzas a la batería de 12V durante dos minutos y medio. El único peaje es el tiempo: si intentas echar más ácido en la cazoleta aún ardiente, se sublimará antes de meterla en la siguiente colmena, obligándote a enfriar el cabezal en agua entre caja y caja. Para cinco o diez colmenas es perfecto.",
+      "queryES": "Andermatt Varrox 12V sublimador acido oxalico",
+      "queryUS": "Varrox 12V oxalic acid vaporizer"
+    },
+    {
+      "name": "InstantVap 18V",
+      "badge": "Estándar profesional sin cables",
+      "bestFor": "20 a 300+ colmenas y colmenares sin acceso rodado",
+      "priceRange": "420 – 495 € / USD",
+      "keySpecs": [
+        "Compatible con baterías de herramientas 18V (Makita, DeWalt, Milwaukee, Bosch)",
+        "Controlador PID digital con pantalla LED y ajuste exacto de 200 °C a 230 °C",
+        "Dosificador de émbolo rápido para recargar 2 g en 2 segundos"
+      ],
+      "pros": [
+        "Sublima una colmena cada 25 segundos en flujo continuo sin enfriar",
+        "Libertad total de movimiento sin arrastrar cables ni cargar baterías de plomo",
+        "El control PID evita descomponer el oxálico en ácido fórmico ineficaz"
+      ],
+      "cons": [
+        "Inversión elevada si además tienes que comprar batería y cargador aparte",
+        "Exige taladrar un orificio de 7-8 mm en la parte trasera o usar tapa adaptadora en piquera"
+      ],
+      "analysis": "El InstantVap 18V transformó la sublimación de campo al eliminar los dos cuellos de botella del Varrox: los cables a la batería del coche y los tiempos muertos de enfriamiento. Gracias a su cámara calefactada por control PID, el equipo permanece siempre a 230 °C constantes. Tú insertas la boquilla de latón, presionas el émbolo dosificador con los 2 gramos de oxálico, esperas 25 segundos mientras la cámara vaporiza instantáneamente la dosis, y caminas directo a la siguiente colmena. Si tienes 40 colmenas en un bancal donde no entra el coche, terminas todo el apiario en veinte minutos.",
+      "queryES": "InstantVap 18V sublimador acido oxalico",
+      "queryUS": "InstantVap 18V cordless oxalic acid vaporizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-tiempo-real-en-colmenar",
+      "heading": "Tiempo real por colmenar: la diferencia entre 2 horas y 15 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, esperar tres minutos por colmena no parece tanto. Pero haz la cuenta en pleno diciembre a las cuatro de la tarde, con frío y la mascarilla de gases puesta. Para tratar 25 colmenas con el Varrox 12V necesitas: 2,5 minutos de calentamiento + 1 minuto de reposo/enfriamiento + cambio de pinzas = ~4 minutos por colmena, es decir, 1 hora y 40 minutos cargando con una batería de plomo de 15 kilos por el barro.",
+        "Con el InstantVap 18V, tras un precalentamiento inicial de dos minutos, cada colmena te lleva unos 30 segundos. Esas mismas 25 colmenas quedan tratadas en menos de 15 minutos con una sola batería de taladro de 5Ah puesta en el equipo."
+      ],
+      "callout": {
+        "label": "Seguridad Obligatoria",
+        "text": "Tanto con Varrox como con InstantVap es imprescindible usar máscara respiratoria con filtros ABEK1P3 y gafas cerradas: los vapores de ácido oxálico irritan gravemente las vías respiratorias."
+      }
+    },
+    {
+      "id": "control-temperatura-pid-quimica-oxalico",
+      "heading": "Por qué importa la temperatura exacta (189 °C vs >250 °C)",
+      "level": 2,
+      "paragraphs": [
+        "El ácido oxálico dihidrato sublima (pasa de sólido a gas fino que recubre abejas y ácaros) entre 157 °C y 190 °C. Sin embargo, si la cazoleta supera los 240 °C – 260 °C, la molécula de ácido oxálico se descompone térmicamente en ácido fórmico, monóxido de carbono y agua, perdiendo eficacia acaricida.",
+        "Un sublimador sin termostato como el Varrox 12V depende de que cronometres exactamente los minutos; si te distraes 60 segundos con una llamada o hace mucho calor, sobrecalientas la dosis. El controlador PID del InstantVap regula la potencia eléctrica al segundo para clavar la cámara en 225 °C – 230 °C, garantizando sublimación pura sin degradar el principio activo."
+      ]
+    },
+    {
+      "id": "autonomia-y-acceso-al-colmenar",
+      "heading": "Autonomía eléctrica y colmenares sin acceso para el coche",
+      "level": 2,
+      "paragraphs": [
+        "Si tu colmenar está en el jardín de casa o puedes aparcar el coche a dos metros de las cajas, el cable de 3 metros del Varrox 12V no supone ningún problema. Pero en cuanto tienes asentamientos en monte bajo, bancales estrechos o fincas valladas donde toca caminar cien metros con el equipo a cuestas, arrastrar una batería de coche se vuelve inviable.",
+        "El sistema de 18V del InstantVap aprovecha las mismas baterías de litio que ya usas en tus taladros o atornilladores (Makita, DeWalt, Milwaukee o Bosch según el adaptador elegido). Una batería estándar de 5Ah sublima alrededor de 45 a 50 colmenas, y llevar otra de repuesto en el bolsillo apenas pesa 600 gramos."
+      ],
+      "table": {
+        "headers": [
+          "Tamaño de apiario",
+          "Sublimador recomendado",
+          "Amortización estimada"
+        ],
+        "rows": [
+          [
+            "1 a 10 colmenas",
+            "Andermatt Varrox 12V",
+            "Inversión mínima; 30-40 min por visita"
+          ],
+          [
+            "12 a 20 colmenas",
+            "Varrox si ahorras / InstantVap si valoras tiempo",
+            "Punto de transición según acceso rodado"
+          ],
+          [
+            "25 a 200+ colmenas",
+            "InstantVap 18V",
+            "Se amortiza en 1-2 campañas en horas de trabajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-y-mantenimiento-en-campo",
+      "heading": "Mantenimiento de la cámara y dosificador en campo",
+      "level": 2,
+      "paragraphs": [
+        "El Varrox 12V prácticamente no requiere mantenimiento: al terminar la jornada enfrías la cazoleta, limpias los restos negruzcos de azúcar quemada o propóleo con un estropajo suave y guardas el cable sin doblarlo en exceso cerca de la resistencia.",
+        "El InstantVap 18V exige un cuidado mínimo del émbolo dosificador y la boquilla: los restos de humedad ambiental pueden apelmazar el polvo de oxálico en la punta del émbolo si no lo limpias con un paño seco al finalizar, y conviene realizar una descarga vacía o pasar una broca limpia por el tubo de salida si notas obstrucción tras treinta usos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Decisión clara según tu número de colmenas",
+    "paragraphs": [
+      "Compra el Andermatt Varrox 12V si tienes hasta 12 o 15 colmenas accesibles con el coche y buscas una herramienta sencilla, sin electrónica y a mitad de precio.",
+      "Invierte en el InstantVap 18V si superas las 20 colmenas, aplicas varios tratamientos al año en corte de cría o tienes colmenares a pie donde llevar baterías de coche es un suplicio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El InstantVap 18V incluye la batería en el precio?",
+      "answer": "Normalmente no. Se vende el equipo configurado con la base compatible con tu marca de herramientas (Makita, DeWalt, Milwaukee, Bosch o Metabo) para que uses tus propias baterías de 18V y cargador, ahorrando costes."
+    },
+    {
+      "question": "¿Cuánto ácido oxálico se usa por colmena en ambos sublimadores?",
+      "answer": "La dosis estándar para una cámara de cría Langstroth o Dadant poblada es de 2 gramos de ácido oxálico dihidrato (1 gramo para núcleos de 5 cuadros y hasta 3 gramos si la colmena tiene doble cámara muy poblada), siguiendo siempre las indicaciones del producto veterinario autorizado en tu país."
+    },
+    {
+      "question": "¿Puedo usar ácido oxálico sublimado en verano con cría operculada?",
+      "answer": "La sublimación solo mata las varroas foréticas que están sobre las abejas adultas, no penetra el opérculo. En verano con cría requiere aplicar 3 o 4 rondas repetidas cada 4-5 días, o combinarse con enjaulado de reina, mientras que en invierno sin cría una sola aplicación logra eficacias superiores al 95 %."
+    }
+  ],
+  "relatedSlugs": [
+    "acido-oxalico-apicultura-goteo-vs-sublimacion",
+    "como-medir-infestacion-varroa-lavado-alcohol",
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-sensores-basculas-colmenas-inteligentes"
+  ]
+}

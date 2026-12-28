@@ -1,0 +1,242 @@
+{
+  "id": 153,
+  "slug": "topdon-tc001-camara-termica-colmenas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "TOPDON TC001 Cámara Térmica para Colmenas en Invierno",
+  "metaDescription": "Cómo inspeccionar la posición y tamaño del bolo invernal sin abrir la colmena ni enfriar la cría usando la cámara TOPDON TC001.",
+  "primaryKeyword": "topdon tc001 camara termica colmenas abejas",
+  "secondaryKeywords": [
+    "topdon tc001 camara termica colmenas abejas amazon",
+    "topdon tc001 camara termica colmenas abejas opiniones",
+    "topdon tc001 camara termica colmenas abejas precio",
+    "topdon tc001 apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar topdon tc001 camara termica colmenas abejas con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "TOPDON TC001",
+    "FLIR ONE Gen 3",
+    "BroodMinder-TH"
+  ],
+  "apiarySpecBadge": {
+    "category": "Termografía y Monitoreo Invernal",
+    "compatibility": "Android USB-C (TC001) / iOS (TC002)",
+    "materialGrade": "Resolución IR 256x192 px / 25 Hz",
+    "idealScale": "Inspección invernal sin abrir colmenas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1573,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cámara térmica TOPDON TC001 es una de las herramientas más útiles para el manejo invernal del colmenar: con su sensor infrarrojo de 256x192 píxeles conectado al móvil Android, permite ver desde fuera si la colonia sigue viva, qué tamaño tiene el bolo térmico y hacia qué lateral se ha desplazado, todo sin levantar la tapa ni romper el sellado de propóleo.",
+  "comparisonTable": {
+    "caption": "Comparativa de herramientas de diagnóstico térmico para colmenas en invierno",
+    "headers": [
+      "Dispositivo",
+      "Tipo de tecnología",
+      "Resolución / Precisión",
+      "Conectividad",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "TOPDON TC001",
+        "Cámara termográfica IR",
+        "256 x 192 px / ±2 °C",
+        "USB-C (Android y PC)",
+        "Imagen térmica nítida y sin batería interna que se descargue"
+      ],
+      [
+        "FLIR ONE Gen 3",
+        "Cámara térmica + óptica MSX",
+        "80 x 60 px IR + cámara visible",
+        "USB-C o Lightning",
+        "Superposición de bordes visibles sobre el mapa térmico"
+      ],
+      [
+        "BroodMinder-TH",
+        "Sensor interno registrador",
+        "±0,2 °C temperatura / ±2 % HR",
+        "Bluetooth (BLE)",
+        "Histórico continuo cada hora sin acercarse a la caja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOPDON TC001 Cámara Térmica para Android",
+      "badge": "Mejor Cámara Térmica Calidad-Precio",
+      "bestFor": "Localizar el racimo invernal desde el exterior sin abrir la colmena",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "Resolución infrarroja real de 256 x 192 píxeles a 25 Hz de refresco",
+        "Rango térmico de -20 °C a 550 °C con sensibilidad de 50 mK",
+        "Alimentación directa desde el smartphone USB-C (consumo muy bajo)"
+      ],
+      "pros": [
+        "Mayor resolución térmica que modelos básicos de la competencia en su rango de precio",
+        "No lleva batería propia: siempre está lista si tu teléfono tiene carga",
+        "Permite tomar fotos térmicas de cada colmena para comparar su evolución semanal"
+      ],
+      "cons": [
+        "Solo compatible con Android USB-C y ordenadores Windows (para iPhone existe el modelo TC002)",
+        "El contraste térmico se aprecia mucho mejor al amanecer o en días nublados sin sol directo"
+      ],
+      "analysis": "Abrir una colmena en enero para comprobar si el racimo sigue vivo puede provocar un enfriamiento brusco y la pérdida de la cría incipiente. La TOPDON TC001 resuelve esta incertidumbre en diez segundos por colmena: al apuntar hacia la pared frontal o lateral de la cámara de cría, sus 256x192 píxeles dibujan con claridad la mancha cálida que irradia el bolo invernal a través de la madera. Gracias a su alta sensibilidad térmica (50 mK), incluso en cajas gruesas de 22 mm se distingue si la colonia está centrada en el nido, si ha subido ya al segundo cuerpo en busca de miel o si el racimo se ha reducido peligrosamente y necesita alimentación de emergencia con pasta proteica o fondant.",
+      "queryES": "TOPDON TC001 camara termica android",
+      "queryUS": "TOPDON TC001 Thermal Camera Android"
+    },
+    {
+      "name": "FLIR ONE Gen 3 Cámara Termográfica",
+      "badge": "Alternativa con Contornos MSX",
+      "bestFor": "Usuarios que prefieren ver los bordes de la colmena superpuestos",
+      "priceRange": "220 – 275 € / USD",
+      "keySpecs": [
+        "Tecnología MSX que combina cámara visible con sensor IR de 80 x 60 px",
+        "Batería interna recargable por USB-C",
+        "Disponible en versión USB-C (Android) y Lightning (iOS)"
+      ],
+      "pros": [
+        "Fácil lectura visual al mostrar las líneas de la tapa y piquera en la foto",
+        "Aplicación móvil muy pulida y sencilla de usar",
+        "Marca muy consolidada con soporte oficial"
+      ],
+      "cons": [
+        "Resolución infrarroja real inferior a la TOPDON TC001",
+        "Su batería interna tiende a agotarse rápido en días de helada"
+      ],
+      "analysis": "La FLIR ONE Gen 3 es la alternativa clásica cuando quieres identificar de inmediato qué parte exacta de la colmena corresponde a cada mancha térmica gracias a su tecnología MSX. Sin embargo, para apicultura en climas muy fríos, su menor resolución infrarroja (80x60 frente a 256x192 de la TOPDON) y la dependencia de una batería interna que sufre bajo cero la dejan un paso por detrás frente a la TC001 en nitidez pura del racimo.",
+      "queryES": "FLIR ONE Gen 3 camara termica",
+      "queryUS": "FLIR ONE Gen 3 Thermal Camera"
+    },
+    {
+      "name": "BroodMinder-TH Sensor de Temperatura y Humedad",
+      "badge": "Complemento de Registro Continuo",
+      "bestFor": "Medir la curva exacta de temperatura de cría sin salir de casa",
+      "priceRange": "45 – 60 € / USD",
+      "keySpecs": [
+        "Registro automático horario durante más de un año con pila botón",
+        "Sincronización Bluetooth a distancia desde el exterior de la colmena",
+        "Grosor mínimo para colocar sobre los cabezales de los cuadros"
+      ],
+      "pros": [
+        "Detecta con precisión el inicio de la puesta de cría (34-35 °C estables)",
+        "No requiere abrir la tapa para descargar los datos en el móvil",
+        "Coste bajo para equipar colmenas testigo del apiario"
+      ],
+      "cons": [
+        "Hay que colocarlo sobre los marcos antes de que llegue el frío",
+        "No ofrece una imagen espacial de en qué cuadro está el racimo"
+      ],
+      "analysis": "Mientras la cámara térmica TOPDON TC001 te da una radiografía instantánea de todo el colmenar en una visita, el sensor BroodMinder-TH complementa el diagnóstico registrando la evolución térmica hora a hora sobre los cabezales. Combinar ambos sistemas en un par de colmenas testigo te permite saber con certeza cuándo arranca la cría en enero y si el racimo sigue consumiendo reservas con normalidad.",
+      "queryES": "BroodMinder TH sensor temperatura colmena",
+      "queryUS": "BroodMinder-TH beehive temperature sensor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-interpretar-imagen-termica-colmena",
+      "heading": "Cómo interpretar la mancha térmica de una colmena en invierno",
+      "level": 2,
+      "paragraphs": [
+        "En pleno invierno, el interior del bolo apícola se mantiene entre 20 °C y 35 °C (si ya hay cría), mientras que el aire exterior ronda los 0 °C a 8 °C. Esa diferencia calienta ligeramente la madera de la pared más cercana al racimo, creando un gradiente de apenas 1 °C a 3 °C en la superficie exterior que la TOPDON TC001 detecta con claridad.",
+        "Una colmena sana muestra un núcleo cálido compacto y redondeado, generalmente centrado en los cuadros del medio o desplazado hacia el frente junto a la piquera. Si la mancha aparece muy arriba, pegada a la entretapa, es señal de que la colonia ha consumido las reservas inferiores y conviene colocar una torta de fondant sobre el orificio de alimentación."
+      ],
+      "bullets": [
+        "Núcleo cálido centrado y amplio: colonia fuerte con reservas bien situadas.",
+        "Mancha pegada al techo en enero/febrero: riesgo de inanición, requiere alimentación sólida.",
+        "Sin diferencia térmica respecto a una caja vacía: posible baja de la colonia (confirma con estetoscopio o golpe suave)."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Haz siempre las lecturas termográficas antes de que salga el sol o en días completamente nublados. Si el sol da de lleno en la madera, la radiación solar calienta la cara frontal y enmascara el calor interno del racimo."
+      }
+    },
+    {
+      "id": "madera-vs-poliestireno-lectura-ir",
+      "heading": "Limitaciones según el material de la colmena: madera frente a poliestireno",
+      "level": 2,
+      "paragraphs": [
+        "La eficacia de cualquier cámara térmica depende de la conductividad del material de la caja. En colmenas estándar de madera de pino, abeto o cedro de 19 a 22 mm de grosor, el calor del bolo atraviesa la pared con suficiente nitidez como para ubicar el racimo sin problemas.",
+        "En colmenas de poliestireno expandido de alta densidad (EPS), el aislamiento es tan elevado que apenas escapa calor por las paredes laterales. En esos casos, apunta la cámara hacia la piquera inferior, las rendijas de la entretapa o la zona del techo donde el aislamiento suele ser más fino."
+      ],
+      "table": {
+        "headers": [
+          "Material de la colmena",
+          "Nitidez térmica lateral",
+          "Mejor ángulo de lectura con TC001"
+        ],
+        "rows": [
+          [
+            "Madera Langstroth / Dadant (20 mm)",
+            "Alta",
+            "Cara frontal, laterales y zona superior bajo techo"
+          ],
+          [
+            "Núcleos de madera fina (15 mm)",
+            "Muy alta",
+            "Cualquier pared exterior en horas frías"
+          ],
+          [
+            "Poliestireno de alta densidad",
+            "Baja en laterales",
+            "Piquera y unión entre alza y entretapa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "otros-usos-topdon-tc001-apiario",
+      "heading": "Otros usos prácticos de la TOPDON TC001 fuera del invierno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su punto fuerte es el control invernal sin abrir cajas, una cámara térmica también resulta útil el resto del año. Sirve para localizar enjambres ocultos dentro de muros huecos o troncos antes de realizar una extracción, detectando el foco de calor del nido.",
+        "Además, en el taller de envasado permite comprobar de un vistazo la homogeneidad térmica al descristalizar miel en cubos con manta calefactora o al fundir cera, asegurándote de que no existan puntos calientes por encima de los 40 °C que deterioren las enzimas de la miel cruda."
+      ]
+    },
+    {
+      "id": "configuracion-app-topdon",
+      "heading": "Ajustes recomendados en la app móvil para lecturas precisas",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir la aplicación TopInfrared en Android, selecciona la paleta de color 'Ironbow' o 'Rainbow', ya que ofrecen el mayor contraste visual para distinguir variaciones de apenas un grado en la madera. Activa también el marcador de punto máximo (Max Temp) para que la pantalla señale automáticamente el centro exacto del bolo.",
+        "Si el día es muy ventoso, ten en cuenta que la brisa fría enfría la cara expuesta de la colmena y atenúa la señal térmica; en esas condiciones, acércate a menos de un metro de la caja para obtener una lectura fiable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué debes verificar antes de comprar la TOPDON TC001",
+    "paragraphs": [
+      "Lo primero es comprobar la compatibilidad con tu teléfono: la TOPDON TC001 utiliza conector USB-C y funciona con dispositivos Android (habilitando OTG en ajustes si tu móvil no lo activa por defecto) y ordenadores Windows. Si utilizas iPhone con puerto Lightning, deberás optar por su hermana equivalente TOPDON TC002.",
+      "Valora si necesitas únicamente un chequeo visual rápido en tus visitas de invierno —donde la TC001 es imbatible por resolución y precio— o si prefieres añadir un par de sensores internos Bluetooth como BroodMinder para seguir la curva exacta de temperatura de cría desde febrero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La cámara térmica TOPDON TC001 ve a través de la madera como unos rayos X?",
+      "answer": "No atraviesa la madera con rayos X; mide la temperatura superficial exterior de la caja. Como el bolo de abejas calienta la pared más cercana, la cámara detecta esa mancha más cálida en la madera y te permite ubicar el racimo."
+    },
+    {
+      "question": "¿Funciona la TOPDON TC001 en colmenas pintadas de colores oscuros o con chapa metálica?",
+      "answer": "En chapas metálicas brillantes la reflexión térmica puede dar lecturas erróneas, pero en los cuerpos de madera pintada (blanca o colores claros) funciona perfectamente. Para revisar por arriba, levanta solo la tapa metálica exterior sin mover la entretapa."
+    },
+    {
+      "question": "¿Consume mucha batería del teléfono móvil?",
+      "answer": "Su consumo es muy reducido (alrededor de 0,25 W), por lo que en una ronda de inspección de 15 o 20 colmenas apenas gastará un 5 % a 8 % de la batería de un smartphone actual."
+    }
+  ],
+  "relatedSlugs": [
+    "acido-oxalico-apicultura-goteo-vs-sublimacion",
+    "como-medir-infestacion-varroa-lavado-alcohol",
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "broodminder-th-sensor-temperatura-colmena"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": 34,
+  "slug": "como-medir-infestacion-varroa-lavado-alcohol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Cómo Medir la Infestación de Varroa (Lavado con Alcohol vs Azúcar)",
+  "metaDescription": "Guía paso a paso con Varroa EasyCheck sobre 300 abejas nodrizas y tabla de umbrales críticos (>2 % primavera, >3 % otoño) para tratar.",
+  "primaryKeyword": "como medir varroa lavado alcohol azucar glas",
+  "secondaryKeywords": [
+    "como medir varroa lavado alcohol azucar glas guia",
+    "como medir varroa lavado alcohol azucar glas paso a paso",
+    "como medir varroa lavado alcohol azucar glas consejos",
+    "apicultura como medir varroa"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como medir varroa lavado alcohol azucar glas con datos reales.",
+  "amazonBrandsModels": [
+    "Véto-pharma Varroa EasyCheck",
+    "Bandeja Sanitaria Conteo Varroa"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad y Monitoreo",
+    "compatibility": "Todo tipo de colmenas y razas de abejas",
+    "materialGrade": "Copa medidora graduada con cesta filtrante",
+    "idealScale": "Control sanitario en cualquier apiario"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1436,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir con precisión el porcentaje de varroa en una colmena recoge una muestra de aproximadamente 300 abejas nodrizas (100 ml o media taza) de un cuadro de cría abierta tras verificar que la reina no está ahí, agítalas durante 60 segundos en un bote con alcohol isopropílico o líquido limpiaparabrisas (lavado con alcohol) y divide el número de ácaros caídos entre 3 para obtener el porcentaje real.",
+  "products": [
+    {
+      "name": "Véto-pharma Varroa EasyCheck",
+      "badge": "Estándar de Precisión",
+      "bestFor": "Mediciones rápidas y fiables en campo con alcohol o azúcar glas",
+      "priceRange": "20 – 28 € / USD",
+      "keySpecs": [
+        "Marcas calibradas para 200 y 300 abejas",
+        "Cesta interior perforada que separa abejas y ácaros",
+        "Tapa estanca reutilizable para agitación en campo"
+      ],
+      "pros": [
+        "Permite reutilizar el alcohol varias veces tras colar los ácaros",
+        "Fondo blanco transparente que facilita contar los ácaros de un vistazo",
+        "Compatible tanto con lavado en alcohol como con rodado en azúcar glas"
+      ],
+      "cons": [
+        "El plástico puede opacarse si se deja alcohol dentro semanas",
+        "Requiere llevar líquido limpiaparabrisas o alcohol al apiario"
+      ],
+      "analysis": "El Véto-pharma Varroa EasyCheck es la herramienta de referencia mundial para monitorizar *Varroa destructor* en pocos minutos. Su cesta interior tiene orificios calibrados para retener las abejas mientras deja pasar todos los ácaros desprendidos hacia la copa exterior blanca, evitando errores de conteo que suelen arruinar los botes caseros improvisados.",
+      "queryES": "veto pharma varroa easycheck medidor varroa",
+      "queryUS": "Veto-pharma Varroa EasyCheck tester"
+    },
+    {
+      "name": "Bandeja Sanitaria Conteo Varroa",
+      "badge": "Control Pasivo",
+      "bestFor": "Seguimiento de caída natural y eficacia post-tratamiento",
+      "priceRange": "15 – 25 € / USD",
+      "keySpecs": [
+        "Lámina cuadriculada lavable para fondo sanitario",
+        "Superficie blanca de alto contraste",
+        "Compatible con vaselina o aceite para fijar ácaros"
+      ],
+      "pros": [
+        "No sacrifica ninguna abeja de la muestra",
+        "Ideal para comprobar si un tratamiento ha hecho efecto en 48 horas",
+        "Se instala sin abrir la cámara de cría"
+      ],
+      "cons": [
+        "Mucho menos precisa que el lavado con alcohol como predictor",
+        "Solo funciona en colmenas con fondo sanitario de rejilla"
+      ],
+      "analysis": "Como complemento al lavado directo, las bandejas sanitarias cuadriculadas permiten observar la caída natural diaria sobre el fondo de malla o verificar cuántos ácaros caen tras aplicar ácido oxálico o timol. Aunque no sustituyen al porcentaje exacto sobre 300 abejas, aportan una lectura visual muy útil sin enfriar la cría.",
+      "queryES": "bandeja sanitaria conteo varroa fondo colmena",
+      "queryUS": "varroa mite sticky board grid beekeeping"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-contar-varroa-no-esperar-sintomas",
+      "heading": "Por qué no puedes esperar a ver varroas sobre las abejas",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso en sanidad apícola es pensar que una colmena está limpia solo porque no ves ácaros caminando sobre el tórax de las abejas al abrir la tapa. Entre el 70 % y el 85 % de las varroas presentes en una colmena en primavera o verano están escondidas dentro de las celdillas operculadas reproduciéndose sobre las pupas.",
+        "Cuando empiezas a ver abejas con las alas deformes arrastrándose por la piquera o varios ácaros visibles a simple vista sobre las obreras, la infestación suele superar ya el 8 % o el 10 %. En ese punto, aunque apliques el mejor tratamiento del mercado, las abejas de invierno ya habrán nacido dañadas por virus y la colmena corre un riesgo altísimo de colapsar antes de marzo."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Antes de recoger las 300 abejas del cuadro de cría abierta, localiza a la reina o revisa las dos caras del panal con calma para asegurarte de que no está ahí. Sacrificar 300 nodrizas de una colmena de 30.000 abejas es irrelevante, pero perder a la reina arruina la colonia."
+      }
+    },
+    {
+      "id": "lavado-alcohol-vs-azucar-glas",
+      "heading": "Lavado con alcohol frente a azúcar glas: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos métodos activos estandarizados para desprender los ácaros foréticos de las abejas adultas: el lavado con alcohol (o líquido limpiaparabrisas con etanol/metanol y detergente) y el rodado con azúcar glas. El lavado con alcohol sacrifica las 300 abejas de la muestra, pero consigue desprender entre el 95 % y el 98 % de todas las varroas presentes, ofreciendo un dato científico repetible.",
+        "El método con azúcar glas no mata a las abejas si se realiza en seco y con suavidad, ya que el polvo fino impide que las ventosas de las patas de la varroa se adhieran a la cutícula de la abeja y además estimula el acicalamiento. Sin embargo, en días húmedos el azúcar se apelmaza, su eficacia de desprendimiento cae al 70-80 % y con frecuencia subestima infestaciones peligrosas en otoño."
+      ],
+      "table": {
+        "headers": [
+          "Criterio",
+          "Lavado con alcohol / limpiaparabrisas",
+          "Rodado con azúcar glas"
+        ],
+        "rows": [
+          [
+            "Eficacia de detección",
+            "Muy alta (95 - 98 %)",
+            "Media (70 - 85 %, baja con humedad)"
+          ],
+          [
+            "Supervivencia de la muestra",
+            "Sacrifica ~300 abejas (< 1 % de colmena)",
+            "Libera las abejas vivas (alta supervivencia)"
+          ],
+          [
+            "Tiempo por colmena",
+            "2 minutos",
+            "4 - 5 minutos (espera + agitado)"
+          ],
+          [
+            "Fiabilidad en otoño húmedo",
+            "Excelente",
+            "Baja (el azúcar se hace pasta con el néctar)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-300-abejas",
+      "heading": "Protocolo exacto con 300 abejas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para que la muestra sea representativa, debes tomar abejas nodrizas de un cuadro que contenga larvas abiertas (no de un cuadro de miel ni de la piquera), ya que las nodrizas concentran la mayor parte de la varroa forética recién salida de las celdas. Una vez confirmado que la reina no está en ese panal, sacude suavemente las abejas dentro de un cubo o barreño liso y blanco: las pecoreadoras volarán enseguida y quedarán abajo las nodrizas jóvenes.",
+        "Recoge con el vaso medidor hasta la marca de 300 abejas (aproximadamente 100 ml o media taza rasante) y pásalas a la cesta del medidor lleno de alcohol suficiente para cubrirlas por completo. Tapa con firmeza, agita en círculos suaves durante 60 segundos, deja reposar otros 30 segundos y cuenta todos los ácaros marrones rojizos que han caído al fondo blanco."
+      ],
+      "bullets": [
+        "Fórmula rápida: número de varroas contadas ÷ 3 = porcentaje de infestación (ej. 9 ácaros = 3 %).",
+        "Si usas líquido limpiaparabrisas azul de invierno (-20 °C), evita que haga demasiada espuma al agitar.",
+        "Muestrea al menos el 20 % de las colmenas de cada apiario, eligiendo tanto las más fuertes como alguna media."
+      ]
+    },
+    {
+      "id": "umbrales-criticos-cuando-tratar",
+      "heading": "Tabla de umbrales críticos: cuándo debes tratar sin demora",
+      "level": 2,
+      "paragraphs": [
+        "Interpretar el porcentaje obtenido depende por completo de la época del año y de cuánta cría operculada tenga la colmena en ese momento. Un 2 % en mayo, cuando la colonia está creciendo rápido y tiene miles de celdas cerradas llenas de ácaros reproduciéndose, significa que en julio puedes superar el 6 % y entrar en fase de colapso.",
+        "En cambio, a finales de verano o principios de otoño (cuando la puesta disminuye), cualquier lectura por encima del 2 % o 3 % exige intervención inmediata tras retirar las alzas melarias. No te fíes de que una colmena parezca fuerte: las colmenas muy pobladas suelen ser las que más varroa acumulan por deriva y pillaje de colmenas vecinas moribundas."
+      ],
+      "table": {
+        "headers": [
+          "Época del año",
+          "Nivel bajo (< 1 %)",
+          "Nivel de alerta (1 - 2 %)",
+          "Umbral crítico (tratar ya)"
+        ],
+        "rows": [
+          [
+            "Primavera temprana",
+            "Seguro: repetir en 4-6 semanas",
+            "Vigilar cada 3 semanas",
+            ">= 2 % (6 o más ácaros)"
+          ],
+          [
+            "Verano (post-cosecha)",
+            "Aceptable tras quitar alzas",
+            "Programar tratamiento próximo",
+            ">= 2 - 3 % (6-9 ácaros)"
+          ],
+          [
+            "Otoño (cría invernal)",
+            "Óptimo para invernar",
+            "Tratar si sigue subiendo",
+            ">= 2 % (proteger abejas de invierno)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "verificar-eficacia-despues-tratamiento",
+      "heading": "El paso olvidado: volver a medir 14 días después de tratar",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar un tratamiento contra la varroa sin comprobar posteriormente si ha funcionado es trabajar a ciegas. Las resistencias de los ácaros a ciertos acaricidas de síntesis, las temperaturas inadecuadas para el ácido fórmico o el timol, o la presencia de cría operculada durante una aplicación única de ácido oxálico pueden dejar el porcentaje por encima del umbral peligroso.",
+        "Realiza un nuevo lavado con alcohol unas dos semanas después de finalizar el ciclo del tratamiento. Si el conteo ha bajado por debajo del 0,5 % (0 o 1 ácaro en 300 abejas), puedes dar la colonia por saneada; si sigue por encima del 2 %, deberás cambiar de principio activo siguiendo la normativa sanitaria vigente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua con jabón normal en lugar de alcohol para el lavado?",
+      "answer": "El agua con detergente líquido puede usarse en una emergencia, pero es menos eficaz que el alcohol o el limpiaparabrisas porque genera mucha espuma que dificulta contar los ácaros en el fondo y tarda más en desprenderlos de la cutícula de las abejas."
+    },
+    {
+      "question": "¿Por qué no sirve coger abejas de la piquera para medir varroa?",
+      "answer": "Las abejas de la piquera son pecoreadoras viejas y guardianas que llevan mucha menos carga de varroa que las nodrizas del nido de cría. Medir en la piquera arroja falsos negativos y te hará creer que la colmena está sana cuando el nido ya está muy parasitado."
+    },
+    {
+      "question": "¿Es verdad que el conteo en bandeja sanitaria es igual de fiable?",
+      "answer": "No. La caída natural en el fondo depende del tamaño de la colonia, de la cantidad de cría que nace ese día y de si las hormigas se llevan los ácaros caídos. El lavado de 300 abejas es mucho más preciso y estandarizado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "tratamiento-varroa-timol-acido-formico-temperatura",
+    "varroa-destructor-ciclo-sintomas-control"
+  ]
+}

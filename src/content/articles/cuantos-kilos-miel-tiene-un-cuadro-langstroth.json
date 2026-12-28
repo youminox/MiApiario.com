@@ -1,0 +1,194 @@
+{
+  "id": 169,
+  "slug": "cuantos-kilos-miel-tiene-un-cuadro-langstroth",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Cuántos Kilos de Miel Produce Cada Cuadro y Alza Langstroth",
+  "metaDescription": "Pesos reales de miel operculada por cuadro profundo (2,5–3 kg), mediano (1,6–2 kg) y alza completa de 9 o 10 cuadros.",
+  "primaryKeyword": "cuantos kilos miel da un cuadro langstroth",
+  "secondaryKeywords": [
+    "cuantos kilos miel da un cuadro langstroth guia",
+    "cuantos kilos miel da un cuadro langstroth paso a paso",
+    "cuantos kilos miel da un cuadro langstroth consejos",
+    "apicultura cuantos kilos miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cuantos kilos miel da un cuadro langstroth con datos reales.",
+  "amazonBrandsModels": [
+    "VEVOR 4/8 Electric",
+    "Báscula Comercial Inox 30 kg"
+  ],
+  "apiarySpecBadge": {
+    "category": "Rendimiento y Cosecha",
+    "compatibility": "Cuadros Langstroth Profundo, Mediano y Medio",
+    "materialGrade": "Cálculo de peso neto de miel operculada",
+    "idealScale": "Planificación de cosecha y envasado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cuadro Langstroth profundo (23,2 cm de alto) operculado al 90-100% contiene entre 2,5 y 3,0 kg netos de miel extraíble, mientras que un cuadro mediano o 3/4 (15,9 cm) rinde entre 1,5 y 2,0 kg. Por tanto, un alza profunda completa de 10 cuadros aporta de 25 a 29 kg de miel, y un alza mediana de 9 cuadros espaciados produce entre 14 y 18 kg netos.",
+  "products": [
+    {
+      "name": "VEVOR Extractor de Miel Eléctrico 4/8 Cuadros Acero Inoxidable",
+      "badge": "Extractor versátil",
+      "bestFor": "Extraer tanto cuadros profundos como medianos Langstroth sin cambiar de máquina",
+      "priceRange": "185 – 260 € / USD",
+      "keySpecs": [
+        "Tambor de acero inoxidable 201/304 de grado alimentario",
+        "Cesta convertible para 4 cuadros profundos o 8 cuadros medianos",
+        "Motor eléctrico de velocidad regulable y válvula inferior"
+      ],
+      "pros": [
+        "Permite centrifugar 8 cuadros medianos por tanda, reduciendo a la mitad el tiempo en sala",
+        "Velocidad progresiva que protege la cera estirada nueva frente a roturas",
+        "Fácil de limpiar tras cada jornada de cosecha"
+      ],
+      "cons": [
+        "El motor eléctrico hace ruido moderado en interiores cerrados"
+      ],
+      "analysis": "Saber cuántos kilos vas a cosechar determina directamente la capacidad del extractor que necesitas. El modelo eléctrico de 4/8 cuadros de VEVOR encaja muy bien para apiarios de entre 3 y 15 colmenas que combinan alzas profundas y medianas. Al poder alojar cuatro cuadros profundos (unos 10-12 kg de miel por tanda) u ocho cuadros medianos de golpe, evita cuellos de botella durante la extracción y extrae prácticamente hasta la última gota adherida al opérculo.",
+      "queryES": "VEVOR extractor miel electrico 4 8 cuadros acero inoxidable",
+      "queryUS": "VEVOR electric honey extractor 4 8 frame"
+    },
+    {
+      "name": "Báscula Comercial Inox 30 kg",
+      "badge": "Control de rendimiento",
+      "bestFor": "Pesar alzas llenas antes y después de centrifugar para medir kilos netos reales",
+      "priceRange": "45 – 70 € / USD",
+      "keySpecs": [
+        "Capacidad hasta 30 kg con precisión de 1-5 g",
+        "Plato de acero inoxidable amplio para apoyar alzas enteras",
+        "Función Tara instantánea"
+      ],
+      "pros": [
+        "Permite calcular el peso exacto de miel de cada colmena sin esperar al envasado",
+        "Soporta alzas profundas llenas (que superan los 32 kg brutas en algunos casos, por lo que conviene pesar en dos tandas o por cubos)"
+      ],
+      "cons": [
+        "Un alza profunda de 10 cuadros muy llena con madera húmeda puede acercarse al límite de 30 kg"
+      ],
+      "analysis": "Medir el rendimiento real por colmena es la mejor forma de seleccionar tus mejores reinas reproductoras. Con una báscula de plataforma de 30 kg puedes tarar los cubos de decantación o pesar los cuadros por lotes antes y después del extractor. Así sabrás con exactitud cuántos kilos netos ha producido cada colmena y cuántos tarros necesitarás comprar antes de empezar a filtrar.",
+      "queryES": "bascula comercial acero inoxidable 30 kg",
+      "queryUS": "commercial stainless steel digital scale 30kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pesos-reales-por-formato-cuadro",
+      "heading": "Pesos reales de miel neta según el tamaño del cuadro Langstroth",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un apicultor estima su cosecha, suele confundir el peso bruto del cuadro (que incluye el listón de madera, los alambres, la cera de la lámina y los opérculos) con el peso neto de miel que terminará dentro del tarro. Un cuadro Langstroth profundo estándar de madera con cera estirada vacía pesa ya entre 450 y 550 gramos; además, tras el centrifugado siempre queda una fina película de miel adherida a las paredes hexagonales y otra fracción retenida en los opérculos cortados.",
+        "De media, en un cuadro profundo estándar (48,3 x 23,2 cm) operculado en ambas caras, la miel extraíble oscila entre 2,5 y 3,0 kilogramos. Si el cuadro ha sido espaciado a 9 cuadros por alza en lugar de 10, las abejas alargan las celdillas hacia afuera ('panales gordos') y cada marco individual puede superar fácilmente los 3,2 kilos netos."
+      ],
+      "table": {
+        "headers": [
+          "Formato de cuadro / alza",
+          "Altura del cuadro",
+          "Miel neta por cuadro",
+          "Miel neta por alza (9-10 cuadros)"
+        ],
+        "rows": [
+          [
+            "Langstroth Profundo (Estándar)",
+            "23,2 cm (9 1/8\")",
+            "2,5 – 3,0 kg",
+            "24 – 29 kg"
+          ],
+          [
+            "Langstroth Mediano (3/4)",
+            "15,9 cm (6 1/4\")",
+            "1,5 – 2,0 kg",
+            "14 – 19 kg"
+          ],
+          [
+            "Langstroth Medio (1/2)",
+            "13,7 cm (5 3/8\")",
+            "1,1 – 1,5 kg",
+            "10 – 14 kg"
+          ],
+          [
+            "Dadant Alza (Media alza)",
+            "15,9 – 17,0 cm",
+            "1,5 – 2,1 kg",
+            "14 – 19 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-9-vs-10-cuadros",
+      "heading": "El truco de espaciar a 9 cuadros en las alzas melarias",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una caja Langstroth estándar tiene capacidad para 10 cuadros con espaciado Hoffman de 35 mm, muchos apicultores profesionales colocan únicamente 9 cuadros (e incluso 8 en alzas ya estiradas) en las alzas de miel. Al aumentar ligeramente la distancia entre los cabezales, las obreras construyen celdillas más profundas que sobresalen del listón de madera.",
+        "Esta técnica no solo mantiene prácticamente idéntico el volumen total de miel por alza (entre 16 y 18 kg en alza mediana, y unos 27 kg en profunda), sino que facilita enormemente el desoperculado: al sobresalir la cera operculada por encima del borde de la madera, el cuchillo desliza en una sola pasada limpia sin tropezar con los listones."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Usa espaciado de 10 cuadros únicamente cuando coloques láminas de cera estampada nuevas para obligar a las abejas a estirar panales rectos. Una vez estirados y en la segunda campaña, puedes pasar a 9 cuadros en las alzas melarias (nunca en la cámara de cría)."
+      }
+    },
+    {
+      "id": "peso-bruto-ergonomia-espalda",
+      "heading": "Peso bruto que levantas en el campo: cuidado con tu espalda",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir si trabajarás con alzas profundas o alzas medianas para cosechar miel, haz la suma completa del peso que tendrás que levantar a pulso desde el colmenar hasta la furgoneta. Un cuerpo profundo de madera de pino vacío pesa alrededor de 4,5 kg; los 10 cuadros con cera suman otros 5 kg; y la miel operculada añade entre 25 y 29 kg adicionales.",
+        "Eso significa que un alza profunda llena ronda los 35 a 39 kilos de peso muerto. Levantar diez de esas cajas en una tarde de agosto a 32 °C multiplica el riesgo de lesiones lumbares. Por el contrario, un alza mediana (3/4) llena pesa entre 21 y 25 kg en total, un rango mucho más manejable para trabajar solo y sin grúas."
+      ],
+      "bullets": [
+        "Alza profunda llena (10 cuadros): 35 – 39 kg brutos (aprox. 26 kg netos de miel).",
+        "Alza mediana llena (10 cuadros): 21 – 25 kg brutos (aprox. 16 kg netos de miel).",
+        "Miel retenida en opérculos: supone entre un 5% y un 8% adicional que recuperarás tras escurrir o prensar la cera."
+      ]
+    },
+    {
+      "id": "factores-que-cambian-el-peso",
+      "heading": "Por qué dos cuadros aparentemente llenos pueden pesar distinto",
+      "level": 2,
+      "paragraphs": [
+        "No todos los panales operculados rinden lo mismo en la báscula. El primer factor es la densidad floral de la miel y su humedad: una miel densa de encina o brezo con un 16,5% de humedad pesa ligeramente más por centímetro cúbico que una miel de romero o naranjo con un 18,5% de agua.",
+        "El segundo factor es la presencia de polen almacenado (pan de abeja) en las esquinas inferiores del cuadro, especialmente frecuente si no usaste excluidor de reinas o si subiste algún cuadro desde la cámara de cría. El pan de abeja añade peso al marco al levantarlo, pero no sale al centrifugar, reduciendo el rendimiento neto esperado en un 15% o 20%."
+      ]
+    },
+    {
+      "id": "como-calcular-tarros-antes-cosechar",
+      "heading": "Cómo calcular el número de tarros antes de abrir la sala de extracción",
+      "level": 2,
+      "paragraphs": [
+        "Conociendo estas medias reales, puedes planificar con precisión la compra de envases y cubos antes de bajar las alzas del apiario. Cuenta los cuadros operculados en al menos el 75% de su superficie durante la inspección previa a la cosecha y multiplica por 2,6 kg si son profundos o por 1,7 kg si son medianos.",
+        "Aplica un descuento conservador del 6% correspondiente a la miel que quedará impregnada en los opérculos y las paredes del extractor (que luego aprovecharás lavando o escurriendo aparte). Por ejemplo, si tienes 40 cuadros medianos bien llenos, obtendrás unos 64 kilos netos listos para madurador, lo que equivale exactamente a 128 tarros de 500 gramos o 64 tarros de 1 kilogramo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos tarros de 1 kilo salen de un alza Langstroth mediana llena?",
+      "answer": "Un alza mediana de 10 cuadros bien operculada rinde entre 15 y 18 kilos netos de miel extraída, lo que equivale a unos 15 a 18 tarros de 1 kg (o entre 30 y 36 tarros de 500 gramos)."
+    },
+    {
+      "question": "¿Se puede cosechar miel de un cuadro que no está 100% operculado?",
+      "answer": "Solo si al menos el 75-80% de las celdas están selladas con cera y has comprobado con un refractómetro que la humedad de las celdas abiertas está por debajo del 18,5%. Si la miel supera el 20% de humedad, fermentará en el tarro."
+    },
+    {
+      "question": "¿Cuánta miel producen los cuadros de plástico frente a los de madera con cera?",
+      "answer": "Una vez que las abejas han estirado por completo la base plástica encerada, la capacidad de almacenamiento de miel es exactamente la misma (2,5-3 kg en profundo y 1,6-2 kg en mediano), ya que el grosor del panal terminado es idéntico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "miel-en-panal-comb-honey-como-producirla",
+    "cuanta-miel-dejar-a-las-abejas-al-cosechar"
+  ]
+}

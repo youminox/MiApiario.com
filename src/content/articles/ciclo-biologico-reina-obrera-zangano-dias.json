@@ -1,0 +1,206 @@
+{
+  "id": 115,
+  "slug": "ciclo-biologico-reina-obrera-zangano-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ahumadores-herramientas-manejo",
+  "title": "Ciclo Biológico de Reina, Obrera y Zángano (16, 21 y 24 Días)",
+  "metaDescription": "Tabla exacta de huevo, larva y pupa operculada clave para calcular nacimientos de reinas, divisiones y tratamientos sin cría.",
+  "primaryKeyword": "ciclo biologico abeja reina obrera zangano",
+  "secondaryKeywords": [
+    "ciclo biologico abeja reina obrera zangano guia",
+    "ciclo biologico abeja reina obrera zangano paso a paso",
+    "ciclo biologico abeja reina obrera zangano consejos",
+    "apicultura ciclo biologico abeja"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver ciclo biologico abeja reina obrera zangano con datos reales.",
+  "amazonBrandsModels": [
+    "Nicot Queen Rearing Kit",
+    "Hoover Hives HH10-2D1M"
+  ],
+  "apiarySpecBadge": {
+    "category": "Biología Apícola y Cría de Reinas",
+    "compatibility": "Apis mellifera (todas las subespecies europeas)",
+    "materialGrade": "Datos cronológicos de desarrollo metamórfico",
+    "idealScale": "Planificación de divisiones, enjambrazón y control de varroa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El desarrollo completo desde la puesta del huevo hasta la emergencia del adulto dura 16 días en la abeja reina, 21 días en la obrera y 24 días en el zángano. Las tres castas comparten exactamente 3 días en fase de huevo; las diferencias radican en la duración de la alimentación larval y, sobre todo, en los días que permanecen bajo el opérculo de cera (7,5 días en reina, 12 en obrera y 14,5 en zángano).",
+  "products": [
+    {
+      "name": "Nicot Queen Rearing Kit (Sistema Completo de Cría de Reinas)",
+      "badge": "Precisión en Cría de Reinas",
+      "bestFor": "Controlar el día exacto de puesta y nacimiento al criar reinas sin traslarve manual",
+      "priceRange": "45 – 68 € / USD",
+      "keySpecs": [
+        "Cúpulas plásticas reutilizables y caja aisladora de reina",
+        "Permite saber con exactitud de horas cuándo eclosiona cada huevo",
+        "Incluye portacúpulas y protectores de celdas reales"
+      ],
+      "pros": [
+        "Elimina la incertidumbre del calendario al programar nacimientos en el día 15–16",
+        "No requiere aguja de traslarve ni buena vista para mover larvas diminutas"
+      ],
+      "cons": [
+        "Las piezas plásticas deben mantenerse limpias y aromatizadas con cera antes de usar"
+      ],
+      "analysis": "Cuando planificas divisiones o cría de reinas basándote en el ciclo de 16 días, un desfase de 24 horas puede hacer que la primera reina nacida destruya el resto de celdas reales. El sistema Nicot confina temporalmente a la reina madre para que ponga en cúpulas desmontables el mismo día, garantizando fechas de nacimiento exactas.",
+      "queryES": "Nicot kit cria de reinas apicultura",
+      "queryUS": "Nicot queen rearing kit beekeeping"
+    },
+    {
+      "name": "Hoover Hives HH10-2D1M (Colmena Completa 10 Cuadros)",
+      "badge": "Cámara y Alzas Estándar",
+      "bestFor": "Alojar colonias fuertes y realizar divisiones ordenadas en primavera",
+      "priceRange": "210 – 260 € / USD",
+      "keySpecs": [
+        "2 cuerpos profundos de cría + 1 alza melaria Langstroth",
+        "Madera encerada lista para campo sin pintura",
+        "Incluye cuadros con lámina de cera negra para ver huevos blancos al instante"
+      ],
+      "pros": [
+        "Las láminas negras facilitan distinguir huevos de 1–3 días de larvas recién eclosionadas",
+        "Permite dividir colonias en primavera aprovechando el ciclo de 16 días"
+      ],
+      "cons": [
+        "Para núcleos pequeños de fecundación conviene añadir un divisor interno"
+      ],
+      "analysis": "Para aplicar en campo los conocimientos del ciclo biológico, poder ver con claridad si un huevo está vertical (día 1) o inclinado (día 2–3) es fundamental. Las láminas de cera negra incluidas en la Hoover Hives ofrecen un contraste visual excelente que acelera el diagnóstico de puesta.",
+      "queryES": "Hoover Hives colmena 10 cuadros madera encerada",
+      "queryUS": "Hoover Hives 10 frame beehive wax dipped"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-cronologica-exacta",
+      "heading": "Tabla cronológica exacta: huevo, larva y pupa día a día",
+      "level": 2,
+      "paragraphs": [
+        "Memorizar la regla 3-5-8 de la reina (o la tabla completa de 16, 21 y 24 días) convierte las inspecciones de primavera en decisiones precisas en lugar de suposiciones. Durante los primeros 3 días todas las castas son huevos idénticos; la reina y la obrera proceden de huevos fecundados (diploides), mientras que el zángano nace de un huevo sin fecundar (haploide) por partenogénesis.",
+        "Al cuarto día el huevo eclosiona y la larva comienza a flotar en alimento. Es en este punto donde la alimentación con jalea real pura durante todo el periodo larval transforma una larva femenina en reina en apenas 16 días, frente a los 21 días de una obrera alimentada con papilla de polen y miel a partir del tercer día larval."
+      ],
+      "table": {
+        "headers": [
+          "Fase del desarrollo",
+          "Reina (16 días)",
+          "Obrera (21 días)",
+          "Zángano (24 días)"
+        ],
+        "rows": [
+          [
+            "Huevo",
+            "Días 1 – 3 (3 días)",
+            "Días 1 – 3 (3 días)",
+            "Días 1 – 3 (3 días)"
+          ],
+          [
+            "Larva abierta (alimentación)",
+            "Días 4 – 8,5 (5,5 días)",
+            "Días 4 – 9 (6 días)",
+            "Días 4 – 10 (7 días)"
+          ],
+          [
+            "Operculado (celda cerrada)",
+            "Día 8,5 – 9",
+            "Día 9",
+            "Día 10"
+          ],
+          [
+            "Prepupa y pupa (bajo opérculo)",
+            "Días 9 – 15 (7,5 días)",
+            "Días 10 – 20 (12 días)",
+            "Días 11 – 23 (14,5 días)"
+          ],
+          [
+            "Nacimiento del adulto",
+            "Día 16",
+            "Día 21",
+            "Día 24"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-practica-huevos-para-reinas",
+      "heading": "Cómo calcular la fecha de nacimiento de una celda real encontrada en la colmena",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres una colmena huérfana o en fiebre de enjambrazón y encuentras celdas reales operculadas, sabes con certeza que esa celda tiene al menos 8,5 o 9 días desde la puesta del huevo y que la nueva reina nacerá en un máximo de 7 días. Si la celda aún está abierta con una larva grande nadando en jalea real blanca, le quedan entre 8 y 11 días para emerger.",
+        "También puedes estimar la edad exacta de los huevos mirando su inclinación en el fondo de la celdilla: el día 1 el huevo está completamente vertical (90°); el día 2 se inclina unos 45°; y el día 3 yace horizontal sobre el fondo justo antes de eclosionar."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si haces un núcleo ciego (sin reina) con huevos del día, las obreras elegirán larvas recién nacidas (día 4) para construir celdas de emergencia. Eso significa que tu nueva reina nacerá 12 días después de hacer la división (16 menos 4), y empezará a poner huevos fecundados unos 10 a 14 días tras su nacimiento."
+      }
+    },
+    {
+      "id": "aplicacion-control-varroa-sin-cria",
+      "heading": "Aplicación sanitaria: calcular la ventana sin cría para tratar la varroa",
+      "level": 2,
+      "paragraphs": [
+        "El ciclo de 21 días de la obrera y 24 días del zángano es la clave biológica que explica por qué el ácaro Varroa destructor se reproduce más rápido en celdas de zángano: esos 2,5 días adicionales bajo el opérculo permiten que nazcan más ácaros hijos viables en cada ciclo reproductivo.",
+        "Además, conocer estos plazos resulta vital para aplicar ácido oxálico con eficacia superior al 90 %. Como el oxálico no penetra el opérculo de cera, si enjaulas a la reina durante 21–24 días (o si aprovechas una división reciente donde la reina virgen tarda 24 días en volver a tener cría operculada), toda la varroa queda expuesta sobre las abejas adultas en un punto exacto del calendario."
+      ],
+      "bullets": [
+        "Día 0: Enjaulado de reina o creación de núcleo huérfano.",
+        "Día 21: Nacen las últimas obreras operculadas; solo quedan zánganos si los hubiera.",
+        "Día 24: Colmena 100 % libre de cría operculada; momento óptimo para sublimar o gotear ácido oxálico."
+      ]
+    },
+    {
+      "id": "tiempos-post-nacimiento-fecundacion",
+      "heading": "Qué pasa después del día 16: vuelos de fecundación y primeros huevos",
+      "level": 2,
+      "paragraphs": [
+        "Que la reina nazca el día 16 no significa que empiece a poner el día 17. Durante los primeros 5 a 7 días de vida adulta madura sexualmente dentro de la colmena y realiza breves vuelos de orientación. Entre los días 6 y 12 tras su nacimiento realiza los vuelos nupciales para aparearse en el aire con 10 a 20 zánganos.",
+        "Si el tiempo meteorológico acompaña (sol, poco viento y más de 20 °C), suele iniciar la puesta entre el día 10 y el 14 después de emerger (es decir, unos 26 a 30 días desde que se puso el huevo original). Por ello, tras hacer un núcleo de fecundación, evita abrir demasiado la colmena entre el día 18 y el 28 para no estresar a la reina virgen."
+      ]
+    },
+    {
+      "id": "factores-que-alteran-el-ciclo",
+      "heading": "Variaciones térmicas que pueden adelantar o retrasar un día el nacimiento",
+      "level": 2,
+      "paragraphs": [
+        "Los plazos de 16, 21 y 24 días se cumplen con precisión casi matemática cuando el nido de cría mantiene su temperatura fisiológica constante entre 34,5 °C y 35,5 °C. Sin embargo, en primaveras frías dentro de núcleos débiles con pocas nodrizas para calentar los cuadros exteriores, el desarrollo pupal puede alargarse entre 12 y 24 horas.",
+        "A la inversa, en veranos muy calurosos o en líneas genéticas africanizadas o seleccionadas por rapidez higiénica, algunas reinas pueden emerger a los 15 días y medio. Ten siempre un margen de seguridad de 24 horas al cosechar celdas reales maduras para no llegar tarde."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo llevar estos números al campo sin errores",
+    "paragraphs": [
+      "Anota en la tapa de cada colmena o en una libreta de apiario la fecha exacta en que ves huevos, celdas reales abiertas o en que realizas una división. Sumar 16, 21 o 24 días te permitirá saber de antemano qué encontrarás en la siguiente visita antes incluso de encender el ahumador.",
+      "Si te animas a criar tus propias reinas para renovar colmenas viejas, herramientas sencillas como el kit Nicot o cuadros con lámina negra te darán el control visual y cronológico necesario para trabajar con seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué la reina tarda menos días en nacer que la obrera si es más grande?",
+      "answer": "Gracias a que recibe jalea real pura en abundancia durante toda su fase larval sin cambio de dieta a polen y miel, lo que acelera su metabolismo y acorta significativamente su fase de pupa bajo el opérculo."
+    },
+    {
+      "question": "¿Cuánto tiempo vive cada casta después de nacer?",
+      "answer": "Una obrera de primavera-verano vive entre 35 y 45 días por el desgaste del pecoreo; una obrera de invierno (abeja grasa) vive de 4 a 6 meses. Los zánganos viven unas 8–10 semanas en temporada y son expulsados antes del invierno. Una reina sana puede vivir entre 2 y 5 años."
+    },
+    {
+      "question": "¿Si han pasado 25 días desde que dividí una colmena y no veo huevos, está huérfana?",
+      "answer": "No necesariamente. Si partiste de huevo, la reina tardó unos 12–16 días en nacer y necesita otros 10–14 días para fecundarse e iniciar la puesta. Conviene esperar hasta el día 28–30 desde la división antes de darla por perdida."
+    }
+  ],
+  "relatedSlugs": [
+    "dadant-m00927-ahumador-profesional-acero-inoxidable",
+    "mejores-ahumadores-apicultura-acero-inoxidable",
+    "codigo-colores-marcar-abeja-reina-ano",
+    "celdas-reales-enjambrazon-reemplazo-emergencia"
+  ]
+}

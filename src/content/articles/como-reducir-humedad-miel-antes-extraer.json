@@ -1,0 +1,191 @@
+{
+  "id": 237,
+  "slug": "como-reducir-humedad-miel-antes-extraer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "envasado-filtrado-cera",
+  "title": "Cómo Bajar la Humedad de la Miel en Alzas Antes de Extraer",
+  "metaDescription": "Truco profesional de sala con deshumidificador, ventilación forzada y torre de alzas para bajar de 19,5 % a 17,5 % en 48 horas.",
+  "primaryKeyword": "como bajar humedad de la miel en alzas",
+  "secondaryKeywords": [
+    "como bajar humedad de la miel en alzas guia",
+    "como bajar humedad de la miel en alzas paso a paso",
+    "como bajar humedad de la miel en alzas consejos",
+    "apicultura como bajar humedad"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver como bajar humedad de la miel en alzas con datos reales.",
+  "amazonBrandsModels": [
+    "ATAGO PAL-22S",
+    "VEVOR ATC Refractometer"
+  ],
+  "apiarySpecBadge": {
+    "category": "Control de Calidad y Maduración",
+    "compatibility": "Alzas melarias Langstroth y Dadant",
+    "materialGrade": "Refractómetro óptico/digital + Deshumidificador",
+    "idealScale": "Salas de extracción domésticas y profesionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para bajar la humedad de la miel antes de extraer sin calentarla ni degradar sus enzimas, apila las alzas en torres cruzadas o sobre un soporte elevado dentro de una habitación cerrada y seca (30-35 °C y humedad relativa inferior al 40 %) con un deshumidificador de compresor y un ventilador que impulse aire a través de los panales. En 24 a 48 horas, la miel sin opercular puede perder entre un 1,5 % y un 2,5 % de agua, bajando de 19,5 % a un seguro 17,5 %.",
+  "comparisonTable": {
+    "caption": "Rango de humedad de la miel y riesgo real de fermentación",
+    "headers": [
+      "Humedad medida",
+      "Estado de conservación",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Menos de 17,5 %",
+        "Excelente (estable años)",
+        "Extraer y envasar directamente"
+      ],
+      [
+        "17,5 % – 18,5 %",
+        "Bueno (estándar comercial)",
+        "Extraer normalmente en sala seca"
+      ],
+      [
+        "18,6 % – 20,0 %",
+        "Riesgo moderado de fermentación",
+        "Deshumidificar en alzas 24-48 h antes de extraer"
+      ],
+      [
+        "Más de 20,0 %",
+        "Alto riesgo de levaduras activas",
+        "Secado intensivo en sala o uso en hidromiel"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ATAGO PAL-22S",
+      "badge": "Refractómetro digital de precisión",
+      "bestFor": "Medir humedad exacta en segundos en sala de extracción",
+      "priceRange": "260 – 330 € / USD",
+      "keySpecs": [
+        "Rango específico para miel de 12,0 % a 30,0 % de humedad",
+        "Compensación automática de temperatura (ATC) y pantalla digital",
+        "Cuerpo lavable IP65 con solo dos gotas de muestra"
+      ],
+      "pros": [
+        "Lectura numérica directa sin errores de interpretación ocular",
+        "Repetibilidad altísima para lotes comerciales",
+        "Muy rápido al muestrear varias alzas seguidas"
+      ],
+      "cons": [
+        "Inversión elevada para colmenares muy pequeños",
+        "Funciona con pilas AAA que conviene vigilar antes de cosecha"
+      ],
+      "analysis": "El ATAGO PAL-22S es el estándar de laboratorio portátil utilizado por cooperativas y envasadores que no pueden permitirse errores de lectura. Basta depositar una gota de miel de las celdas abiertas en el prisma y pulsar un botón para conocer en tres segundos si el alza está lista para entrar al extractor o necesita un día extra de ventilación seca.",
+      "queryES": "ATAGO PAL-22S refractometro miel",
+      "queryUS": "ATAGO PAL-22S digital honey refractometer"
+    },
+    {
+      "name": "VEVOR ATC Refractometer",
+      "badge": "Mejor refractómetro óptico económico",
+      "bestFor": "Apicultores aficionados y semiprofesionales",
+      "priceRange": "18 – 28 € / USD",
+      "keySpecs": [
+        "Escala triple: humedad (12-27 %), Brix y grados Baumé",
+        "Compensación automática de temperatura entre 10 °C y 30 °C",
+        "Incluye pipeta, destornillador de calibración y estuche rígido"
+      ],
+      "pros": [
+        "Precio muy accesible para cualquier presupuesto",
+        "No necesita pilas ni electrónica delicada",
+        "Precisión más que suficiente para evitar fermentaciones"
+      ],
+      "cons": [
+        "Requiere buena luz natural o lámpara blanca para leer la línea azul",
+        "Conviene calibrarlo con aceite de oliva virgen extra o bloque de referencia"
+      ],
+      "analysis": "Si todavía no tienes un refractómetro en tu sala de extracción, el modelo óptico ATC de VEVOR cuesta menos que dos tarros de miel y te ahorra el disgusto de perder toda una cosecha por fermentación. Con él compruebas en segundos si los cuadros parcialmente operculados están por debajo del 18 % antes de empezar a desopercular.",
+      "queryES": "VEVOR refractometro miel ATC",
+      "queryUS": "VEVOR honey refractometer ATC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fermenta-miel-humeda",
+      "heading": "Por qué la miel con más de 18,5 % de agua acaba fermentando en el tarro",
+      "level": 2,
+      "paragraphs": [
+        "Toda miel cruda contiene de forma natural levaduras osmófilas tolerantes al azúcar que permanecen dormidas mientras la humedad es baja. Cuando el contenido de agua supera el 18,5 % —y especialmente por encima del 19,5 %—, esas levaduras despiertan en cuanto sube la temperatura de la despensa, consumen azúcares y producen gas carbónico, alcohol y sabor agrio.",
+        "El problema suele aparecer en primaveras lluviosas o cuando nos vemos obligados a retirar alzas con solo un 50 % o 60 % de celdas operculadas para evitar que se mezclen dos floraciones distintas."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca intentes bajar la humedad de la miel una vez ya extraída en el bidón calentándola al baño María: destruirás las enzimas (diastasa e invertasa), elevarás el HMF y apenas evaporarás agua por la baja superficie de contacto."
+      }
+    },
+    {
+      "id": "sistema-torre-alzas-deshumidificador",
+      "heading": "Cómo montar la torre de deshumidificación de alzas en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "La única forma eficiente de evaporar agua de la miel sin calentarla es hacerlo cuando todavía está extendida en película fina dentro de miles de celdas abiertas de los panales. Cierra una habitación pequeña de la sala de extracción (sin ventanas abiertas) y apila las alzas en columnas sobre dos listones de madera que las separen del suelo, dejando un espacio de aire debajo.",
+        "Coloca en la sala un deshumidificador doméstico potente (mínimo 20 litros/día) ajustado al 35-40 % de humedad relativa y un ventilador de pie o de suelo que fuerce el aire seco a circular de abajo arriba a través de las columnas."
+      ],
+      "bullets": [
+        "Apila las alzas en cruz (giradas ligeramente) o usa un ventilador superior de extracción.",
+        "Mantén la temperatura de la sala entre 28 °C y 34 °C (nunca más de 36 °C para no reblandecer la cera).",
+        "Separa ligeramente los cuadros dentro del alza (de 10 a 9 u 8) para que el aire fluya mejor."
+      ]
+    },
+    {
+      "id": "tiempos-control-refractometro",
+      "heading": "Cuánto tarda en bajar 2 puntos de humedad y cómo comprobarlo",
+      "level": 2,
+      "paragraphs": [
+        "En una sala cerrada con un buen deshumidificador y flujo de aire constante a 30 °C, la miel en celdas abiertas suele perder entre 0,8 % y 1,2 % de humedad cada 24 horas. Es decir, un lote que entró con 19,5 % puede bajar a un seguro 17,5 % en apenas día y medio o dos días.",
+        "Toma muestras con el refractómetro cada 12 horas en distintos cuadros de la parte media y superior de la torre. Recuerda que la miel ya operculada bajo la tapa de cera apenas pierde agua, por lo que este método actúa principalmente sobre las celdas abiertas que aún estaban madurando."
+      ]
+    },
+    {
+      "id": "errores-habituales-sala-extraccion",
+      "heading": "Errores que vuelven a subir la humedad durante la extracción",
+      "level": 2,
+      "paragraphs": [
+        "La miel es fuertemente higroscópica: absorbe humedad del aire con la misma facilidad con la que la pierde. Si deshumidificas las alzas durante dos días y luego las extraes en un garaje húmedo al 70 % con el suelo recién fregado, la miel pulverizada contra las paredes del extractor volverá a captar agua en minutos.",
+        "Mantén el deshumidificador encendido también durante todo el proceso de desoperculado, centrifugado y decantación, y cierra herméticamente los cubos maduradores en cuanto termines."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo para controlar la humedad en tu sala",
+    "paragraphs": [
+      "Un refractómetro calibrado es la herramienta más rentable de la sala de extracción: te dice con certeza matemática si puedes envasar tranquilo o si necesitas 24 horas de secado previo. El modelo óptico VEVOR ATC cubre sobradamente las necesidades de un apiario pequeño.",
+      "Si ya tienes más de diez colmenas o vives en zona húmeda de costa o montaña, sumar un deshumidificador de compresor de 20 L/día amortiza su coste en la primera cosecha que salvas de fermentar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un ventilador sin deshumidificador para secar las alzas?",
+      "answer": "Solo si vives en un clima muy seco donde la humedad ambiental de la sala esté por debajo del 40-45 %. Si el aire exterior está al 65 % o más, el ventilador por sí solo puede incluso empeorar la humedad de la miel."
+    },
+    {
+      "question": "¿Atraerá abejas pilladoras tener las alzas ventilándose dos días?",
+      "answer": "Sí, si la habitación tiene rendijas o mosquiteras mal cerradas. La sala de deshumidificación debe ser completamente estanca a insectos para evitar pillaje."
+    },
+    {
+      "question": "¿Qué temperatura máxima soporta la sala sin que se caigan los panales?",
+      "answer": "No superes los 34-35 °C. Por encima de 38 °C la cera de abeja empieza a reblandecerse y los cuadros llenos de miel pueden descolgarse del alambre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad",
+    "como-fabricar-laminas-cera-estampada-propias",
+    "que-es-la-jalea-real-como-se-produce"
+  ]
+}

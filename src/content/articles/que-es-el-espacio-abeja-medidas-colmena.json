@@ -1,0 +1,195 @@
+{
+  "id": 50,
+  "slug": "que-es-el-espacio-abeja-medidas-colmena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "colmenas-nucleos-cuadros",
+  "title": "Qué es el Espacio Abeja y Por Qué Define Toda tu Colmena",
+  "metaDescription": "Descubre la medida biológica de 6 a 9 mm que evita puentes de cera, propoleo excesivo y aplastamiento de abejas al revisar cuadros.",
+  "primaryKeyword": "espacio abeja medidas colmena langstroth",
+  "secondaryKeywords": [
+    "espacio abeja medidas colmena langstroth guia",
+    "espacio abeja medidas colmena langstroth paso a paso",
+    "espacio abeja medidas colmena langstroth consejos",
+    "apicultura espacio abeja medidas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver espacio abeja medidas colmena langstroth con datos reales.",
+  "amazonBrandsModels": [
+    "BeeCastle Cuadros Langstroth",
+    "Mann Lake HD565"
+  ],
+  "apiarySpecBadge": {
+    "category": "Diseño de Colmenas",
+    "compatibility": "Langstroth, Dadant y Layens",
+    "materialGrade": "Guía técnica de medidas",
+    "idealScale": "Carpintería y compra de cajas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El espacio abeja es la holgura libre comprendida entre 6 y 9 mm (idealmente 7,5–8 mm, o 3/8 de pulgada) que Lorenzo Langstroth descubrió en 1851: cualquier hueco menor de 5 mm es sellado por las abejas con propóleo, y cualquier hueco mayor de 10 mm es rellenado con panales falsos o puentes de cera, permitiendo mantener cuadros móviles limpios y manejables.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "BeeCastle Juego de Cuadros Langstroth Estándar con Cera Estampada",
+      "badge": "Tolerancia Precisa",
+      "bestFor": "Reposición de marcos con espaciado Hoffman exacto",
+      "priceRange": "40 – 65 € / USD (10 uds)",
+      "keySpecs": [
+        "Cabezales y laterales Hoffman mecanizados a 35 mm de ancho",
+        "Compatibles con cámaras Langstroth estándar de 8 y 10 cuadros",
+        "Láminas de cera estampada alimentaria incluidas"
+      ],
+      "pros": [
+        "Mantiene el espacio abeja de 8 mm entre cabezales y paredes",
+        "Evita que los cuadros se peguen con puentes de cera",
+        "Fácil montaje con ranura superior y cuña o ranura inferior"
+      ],
+      "cons": [
+        "Conviene reforzar las esquinas con cola D3 y clavos o grapas",
+        "No compatible con cajas Dadant de 435 x 300 mm"
+      ],
+      "analysis": "Un milímetro de error en el hombro Hoffman de diez cuadros seguidos se convierte en un centímetro de desajuste al final de la caja. Los cuadros BeeCastle mantienen cortes consistentes que respetan el espacio abeja tanto en los laterales frente a la pared de la caja como entre las caras de cría contiguas.",
+      "queryES": "BeeCastle cuadros langstroth madera con cera",
+      "queryUS": "BeeCastle Langstroth beehive frames foundation"
+    },
+    {
+      "name": "Mann Lake HD565 Cuadros Acabado Preciso para Cámara",
+      "badge": "Estándar Profesional",
+      "bestFor": "Apicultores exigentes con carpintería uniforme sin rebabas",
+      "priceRange": "45 – 75 € / USD (10 uds)",
+      "keySpecs": [
+        "Madera de pino seleccionada con espaciadores Hoffman exactos",
+        "Dimensiones estándar norteamericanas (482,6 x 231,8 mm)",
+        "Hombros rectos para deslizamiento suave con espátula"
+      ],
+      "pros": [
+        "Tolerancias de carpintería muy estables entre lotes",
+        "Reduce el aplastamiento de abejas al devolver cuadros",
+        "Durabilidad superior bajo extracción mecánica repetida"
+      ],
+      "cons": [
+        "Precio ligeramente superior a lotes genéricos sin marca",
+        "Requiere alambrado o base plástica compatible según versión"
+      ],
+      "analysis": "Cuando mezclas cajas de distintos fabricantes, el respeto al estándar dimensional marca la diferencia entre revisar una colmena en cinco minutos o pelearte con la palanca. Los marcos Mann Lake respetan fielmente las cotas Langstroth originales para preservar el espacio abeja en todo el perímetro.",
+      "queryES": "Mann Lake cuadros langstroth madera pino",
+      "queryUS": "Mann Lake HD565 Langstroth frames"
+    }
+  ],
+  "sections": [
+    {
+      "id": "descubrimiento-y-regla-biologica",
+      "heading": "La regla de los 6 a 9 mm que revolucionó la apicultura moderna",
+      "level": 2,
+      "paragraphs": [
+        "Hasta mediados del siglo XIX, cosechar miel implicaba cortar panales fijos en colmenas de corcho o troncos huecos, destruyendo a menudo la colonia. En 1851, Lorenzo Langstroth observó que las obreras respetan religiosamente un corredor de paso equivalente al grosor de su propio tórax más un mínimo margen de cruce: entre 6 y 9 mm (alrededor de 8 mm de media).",
+        "Si el apicultor deja un hueco inferior a 4,5 mm por el que no cabe una abeja, la colonia lo percibe como una grieta que deja pasar corrientes de aire o parásitos y lo sella con propóleo pegajoso. Si, por el contrario, queda un hueco superior a 10–11 mm, las abejas lo consideran espacio desperdiciado y construyen puentes de cera o panales irregulares que sueldan los cuadros entre sí y al techo."
+      ],
+      "table": {
+        "headers": [
+          "Medida del hueco",
+          "Comportamiento de la colonia",
+          "Efecto al revisar la colmena"
+        ],
+        "rows": [
+          [
+            "< 4,5 mm",
+            "Rellenado con propóleo duro",
+            "Cuadros soldados; golpes secos al despegar"
+          ],
+          [
+            "6,0 – 9,0 mm (Ideal: 8 mm)",
+            "Corredor libre permanente",
+            "Cuadros móviles limpios y sin aplastamientos"
+          ],
+          [
+            "> 10,5 mm",
+            "Construcción de cera puente y zángano",
+            "Rotura de panales y derrame de miel al abrir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-debe-cumplirse-en-la-colmena",
+      "heading": "Los cuatro puntos críticos donde debe cumplirse el espacio abeja",
+      "level": 2,
+      "paragraphs": [
+        "No basta con que los cuadros tengan la anchura correcta; el espacio abeja debe respetarse en las cuatro fronteras tridimensionales del marco dentro de la caja. El primer punto es entre los cabezales inferiores de un alza y los superiores de la cámara de abajo: si ese salto supera los 10 mm, las abejas unirán ambos pisos con puentes de cera que rasgan los panales y aplastan abejas cada vez que levantas un alza.",
+        "El segundo punto es entre los listones laterales de cada cuadro y la pared interior delantera y trasera de la caja (7,5–9 mm por lado). El tercero es entre el cuadro exterior número 1 y 10 y las paredes laterales de la colmena, y el cuarto es la distancia centro a centro entre panales contiguos, fijada en 35 mm gracias al ensanchamiento de los hombros Hoffman."
+      ]
+    },
+    {
+      "id": "errores-de-fabricacion-y-mezcla-de-cajas",
+      "heading": "Errores comunes al mezclar marcas, maderas o fabricar cajas caseras",
+      "level": 2,
+      "paragraphs": [
+        "El problema más habitual en colmenares pequeños aparece al comprar cajas de un proveedor económico y cuadros de otro distinto, o al construir alzas caseras sin calibrar el rebaje (galce) donde apoyan las orejas de los marcos. Un rebaje de 2 mm más profundo o más somero desplaza todos los cuadros hacia arriba o hacia abajo, arruinando el espacio entre pisos.",
+        "También ocurre con el uso de excluidores de reina planos sin marco perimetral apoyados directamente sobre los cabezales, o con entretapas mal diseñadas que dejan 15 mm de hueco bajo la tapa. En ambos casos, las abejas llenan el espacio extra con cera de zángano que atrapa a la reina o bloquea la apertura."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si dejas solo 9 cuadros en un alza melaria de 10 para conseguir panales más gruesos y fáciles de desopercular, repártelos de forma uniforme con un espaciador de 9 marcos. Hacerlo solo en cámara de cría deforma los panales y provoca cría irregular."
+      }
+    },
+    {
+      "id": "medidas-exactas-langstroth-y-dadant",
+      "heading": "Cotas de referencia en colmenas Langstroth y Dadant Blatt",
+      "level": 2,
+      "paragraphs": [
+        "En una colmena Langstroth estándar de 10 cuadros, la caja mide por fuera 505 x 412 mm y por dentro unos 465 x 372 mm, con una altura de 242–244 mm para cámara de cría. El cuadro mide 480 mm de longitud superior (con orejas), 448 mm de cuerpo y 232 mm de alto, dejando unos 8,5 mm de holgura en cada extremo y unos 8–10 mm respecto al piso inferior.",
+        "En el estándar europeo Dadant Blatt de 10 cuadros, la caja interior ronda los 450 x 380 mm y la altura alcanza los 310 mm para albergar cuadros más altos (435 x 300 mm en cuerpo). Aunque cambian las dimensiones generales del marco, el principio biológico de 7,5 a 8 mm de corredor libre alrededor de cada cuadro permanece exactamente igual."
+      ],
+      "bullets": [
+        "Distancia centro a centro en cría: 35 mm (hombro Hoffman estándar).",
+        "Holgura entre cabezal y entretapa: 7 a 8 mm de espacio superior.",
+        "Raspa con la espátula los pequeños puentes de cera en cada revisión para conservar la limpieza."
+      ]
+    },
+    {
+      "id": "como-revisar-sin-aplastar-abejas",
+      "heading": "Cómo usar el espacio abeja a tu favor durante las inspecciones",
+      "level": 2,
+      "paragraphs": [
+        "Cuando devuelves los cuadros a la cámara tras una inspección, desliza siempre los hombros Hoffman suavemente apretándolos unos contra otros en bloque con la ayuda de la espátula. Si dejas un cuadro ligeramente separado 4 mm del vecino, las abejas lo propolizarán y en la siguiente visita te costará el doble despegarlo.",
+        "Asegúrate también de empujar los 10 cuadros centrados dejando un pequeño margen simétrico en las paredes laterales exteriores, evitando que el cuadro 1 o el 10 queden pegados a la madera sin espacio de paso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar colmenas y cuadros nuevos",
+    "paragraphs": [
+      "Antes de montar un lote nuevo de cuadros o alzas, mide con un metro o calibre el hueco entre el borde superior de la caja y el cabezal del marco apoyado en el rebaje: debe respetar el estándar de tu sistema (top bee space o bottom bee space) para no chocar con los pisos contiguos.",
+      "Prioriza cuadros con hombros Hoffman bien mecanizados y cajas de un mismo estándar dimensional para que cualquier alza encaje sin escalones en todo tu colmenar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es exactamente la medida del espacio abeja en milímetros?",
+      "answer": "El rango biológico aceptado va de 6 a 9 mm, siendo 7,5–8 mm (aproximadamente 3/8 de pulgada) la medida óptima de trabajo en colmenas Langstroth y Dadant para que las abejas circulen cómodamente sin construir cera ni propolizar."
+    },
+    {
+      "question": "¿Qué pasa si pongo 9 cuadros en lugar de 10 en la cámara de cría?",
+      "answer": "En la cámara de cría no es recomendable dejar 9 cuadros porque las abejas ensanchan en exceso las celdas de miel superiores, deforman el nido y construyen panales irregulares entre marcos. El truco de los 9 cuadros se reserva únicamente para las alzas melarias con marcos ya estirados."
+    },
+    {
+      "question": "¿Por qué mis abejas pegan la entretapa a los cuadros de arriba?",
+      "answer": "Si la entretapa queda a menos de 5 mm de los cabezales la pegarán con propóleo; si queda a más de 10 mm construirán puentes de cera. Comprueba la profundidad del rebaje de la caja y el grosor del marco perimetral de tu entretapa."
+    }
+  ],
+  "relatedSlugs": [
+    "beecastle-colmena-langstroth-10-cuadros-ventana",
+    "flow-hive-2-plus-colmena-autodrenante",
+    "como-armar-colmena-langstroth-paso-a-paso",
+    "donde-ubicar-un-colmenar-orientacion-viento"
+  ]
+}

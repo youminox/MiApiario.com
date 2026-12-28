@@ -1,0 +1,197 @@
+{
+  "id": 180,
+  "slug": "diferencia-miel-cruda-vs-miel-pasteurizada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "envasado-filtrado-cera",
+  "title": "Miel Cruda vs Miel Pasteurizada: Qué Cambia en Calidad y Precio",
+  "metaDescription": "Efecto térmico sobre enzimas, antioxidantes y aromas volátiles, y cómo educar a tu cliente final para valorar la miel cruda.",
+  "primaryKeyword": "diferencia miel cruda y miel pasteurizada",
+  "secondaryKeywords": [
+    "diferencia miel cruda y miel pasteurizada guia",
+    "diferencia miel cruda y miel pasteurizada paso a paso",
+    "diferencia miel cruda y miel pasteurizada consejos",
+    "apicultura diferencia miel cruda"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver diferencia miel cruda y miel pasteurizada con datos reales.",
+  "amazonBrandsModels": [
+    "Tarros Hexagonales 500g",
+    "ATAGO PAL-22S"
+  ],
+  "apiarySpecBadge": {
+    "category": "Calidad y Envasado",
+    "compatibility": "Miel de extractor / Bodega",
+    "materialGrade": "Control HMF y Diastasa",
+    "idealScale": "Venta directa y envasado artesanal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1341,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La miel cruda se extrae, decanta y envasa sin superar los 35–40 °C, conservando intactas sus enzimas (diastasa e invertasa), granos de polen, antioxidantes y aromas florales. La miel pasteurizada se somete a 70–80 °C y ultrafiltrado para retrasar la cristalización en supermercados, lo que destruye gran parte de su actividad enzimática, dispara el hidroximetilfurfural (HMF) y reduce su valor nutricional y comercial.",
+  "products": [
+    {
+      "name": "ATAGO PAL-22S Refractómetro Digital para Miel",
+      "badge": "Control de Calidad Profesional",
+      "bestFor": "Medir humedad exacta (15–20 %) antes de envasar miel cruda sin pasteurizar",
+      "priceRange": "240 – 310 € / USD",
+      "keySpecs": [
+        "Rango de humedad del 12,0 % al 30,0 % con precisión ±0,2 %",
+        "Compensación automática de temperatura (ATC)",
+        "Protección IP65 lavable bajo el grifo"
+      ],
+      "pros": [
+        "Garantiza que la miel cruda tenga menos del 18 % de humedad para evitar fermentación",
+        "Lectura digital instantánea en 3 segundos con una sola gota",
+        "Calibración directa con agua o patrón sin errores de lectura óptica"
+      ],
+      "cons": [
+        "Inversión elevada frente a refractómetros ópticos manuales",
+        "Requiere pila AAA de repuesto en temporada de cosecha"
+      ],
+      "analysis": "Cuando decides vender miel cruda sin pasteurizar, el control de la humedad es tu mayor seguro contra la fermentación en tarro. Las levaduras osmófilas presentes de forma natural en la miel cruda permanecen inactivas por debajo del 18 % de humedad, pero pueden reactivarse si cosechas cuadros sin opercular por encima del 19,5 %. El refractómetro digital ATAGO PAL-22S elimina las dudas de interpretación visual y permite comprobar lote a lote en segundos antes de llenar los maduradores.",
+      "queryES": "ATAGO PAL-22S refractometro digital miel",
+      "queryUS": "ATAGO PAL-22S digital honey moisture refractometer"
+    },
+    {
+      "name": "Lote de Tarros Hexagonales de Cristal 500 g (Pack Venta Directa)",
+      "badge": "Presentación Artesanal",
+      "bestFor": "Diferenciar miel cruda de cosecha propia frente a envases industriales",
+      "priceRange": "24 – 38 € / USD (pack 24-30 uds)",
+      "keySpecs": [
+        "Vidrio grueso transparente apto para uso alimentario",
+        "Tapa Twist-Off hermética TO63 o TO66 con sellado seguro",
+        "Capacidad nominal de 370–380 ml (equivale a 500 g de miel)"
+      ],
+      "pros": [
+        "Permite apreciar la cristalización natural y el color auténtico del néctar",
+        "El cierre hermético impide que la miel cruda absorba humedad ambiental",
+        "Aumenta la percepción de calidad artesanal frente al bote plástico"
+      ],
+      "cons": [
+        "Mayor peso y fragilidad en envíos por paquetería frente al PET",
+        "Conviene añadir precinto de garantía en la tapa para venta en tiendas"
+      ],
+      "analysis": "Un tarro hexagonal de cristal limpio y bien etiquetado comunica al instante que el producto no ha pasado por una línea industrial de pasteurización. Al trabajar con miel cruda, el vidrio es el material ideal porque no transfiere olores, resiste sin deformarse si el cliente decide entibiar el tarro al baño María suave en casa y sella completamente contra la humedad del aire.",
+      "queryES": "tarros cristal hexagonales miel 500g tapa twist off",
+      "queryUS": "hexagonal glass honey jars 12 oz 16 oz bulk"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ocurre-al-calentar-la-miel",
+      "heading": "Qué ocurre dentro de la miel cuando se somete a pasteurización",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la colmena, las abejas mantienen el nido de cría y la maduración del néctar en torno a los 34–36 °C. Esa es la temperatura biológica para la que están diseñadas sus enzimas. Cuando la industria envasadora aplica tratamientos térmicos de 70 a 80 °C durante varios minutos para licuar mezclas de distintas procedencias y retrasar la cristalización, se produce una desnaturalización proteica irreversible.",
+        "La invertasa, responsable de desdoblar la sacarosa del néctar en glucosa y fructosa, empieza a degradarse con rapidez por encima de los 45 °C. Lo mismo sucede con la glucosa oxidasa, la enzima que genera pequeñas cantidades de peróxido de hidrógeno y explica gran parte de la capacidad antibacteriana de la miel cruda. A la vez, los compuestos aromáticos volátiles responsables del perfume a romero, azahar o castaño se evaporan, dejando un dulzor plano y caramelizado."
+      ]
+    },
+    {
+      "id": "indicadores-quimicos-hmf-diastasa",
+      "heading": "HMF y actividad diastásica: los dos marcadores de laboratorio",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si una miel ha sido sobrecalentada o almacenada demasiado tiempo a altas temperaturas, los laboratorios analizan dos parámetros regulados por la normativa europea y el Codex Alimentarius: el índice de diastasa (escala Schade) y el contenido en hidroximetilfurfural (HMF).",
+        "El HMF es un compuesto que se forma por deshidratación de los azúcares en medio ácido. En una miel recién extraída en frío su valor suele situarse por debajo de 5 mg/kg. Si se pasteuriza o se mantiene semanas en naves calurosas, el HMF se dispara por encima de los 40 mg/kg permitidos como límite máximo legal, mientras que la diastasa cae en picado."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro",
+          "Miel Cruda (< 38 °C)",
+          "Miel Pasteurizada (70–80 °C)",
+          "Impacto para el consumidor"
+        ],
+        "rows": [
+          [
+            "HMF (mg/kg)",
+            "< 5 a 10 mg/kg",
+            "25 a > 40 mg/kg",
+            "Indica frescura vs daño térmico"
+          ],
+          [
+            "Actividad diastásica",
+            "Alta (> 15–30 Schade)",
+            "Baja o casi nula (< 8 Schade)",
+            "Pérdida de enzimas bioactivas"
+          ],
+          [
+            "Polen en suspensión",
+            "Presente (trazabilidad floral)",
+            "Eliminado por microfiltrado",
+            "Pérdida de identidad botánica"
+          ],
+          [
+            "Cristalización",
+            "Natural según flora (semanas/meses)",
+            "Retrasada 12–24 meses",
+            "Textura genuina vs aspecto siempre líquido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cristalizacion-como-argumento-de-venta",
+      "heading": "Por qué la cristalización demuestra autenticidad y no defecto",
+      "level": 2,
+      "paragraphs": [
+        "El principal motivo comercial por el que las grandes superficies exigen miel pasteurizada y ultrafiltrada es puramente estético: un tarro líquido en el lineal vende más rápido ante un público desinformado que asocia los cristales de glucosa con azúcar añadido. Sin embargo, toda miel cruda rica en glucosa —como la de romero, girasol, colza o milflores de primavera— cristaliza de forma natural en pocas semanas o meses.",
+        "Al eliminar los microcristales y granos de polen que actúan como núcleos de cristalización mediante filtros de presión y calor intenso, la miel industrial permanece líquida durante más de un año, pero a costa de perder su textura cremosa y su perfil nutricional vivo."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Incluye una pequeña nota en la contraetiqueta de tus tarros explicando que la cristalización es la garantía física de que tu miel es cruda y no ha sido sobrecalentada. Si el cliente la prefiere fluida, indícale que basta sumergir el tarro al baño María por debajo de 40 °C."
+      }
+    },
+    {
+      "id": "como-defender-el-precio-de-la-miel-cruda",
+      "heading": "Cómo justificar la diferencia de precio frente a la miel de supermercado",
+      "level": 2,
+      "paragraphs": [
+        "Competir en precio contra mezclas pasteurizadas de importación que se venden a cinco euros el kilo es inviable para un apicultor artesanal. Tu ventaja competitiva no está en el descuento, sino en la transparencia de origen, la cosecha monovarietal y la conservación íntegra del alimento.",
+        "Cuando explicas al comprador que tu miel se extrae en frío, se decanta por gravedad en maduradores de acero inoxidable durante 48 horas y conserva su polen natural sin mezclas de terceros países, el cliente entiende de inmediato por qué un tarro de 500 g vale entre 8 y 14 euros según la floración."
+      ],
+      "bullets": [
+        "Destaca en la etiqueta la fecha exacta de cosecha y el paraje o comarca de recolección.",
+        "Ofrece degustación comparativa entre miel cruda de cosecha reciente y miel comercial.",
+        "Controla la humedad por debajo del 18 % con refractómetro para evitar fermentaciones en tarro."
+      ]
+    },
+    {
+      "id": "manejo-en-bodega-para-mantenerla-cruda",
+      "heading": "Buenas prácticas en bodega para no echar a perder una miel cruda",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve evitar el pasteurizador si luego se descuida el almacenamiento. Si guardas tus bidones o cubos en una cochera que alcanza los 38 °C en agosto, la miel sufrirá una degradación térmica lenta equivalente a un calentamiento suave, oscureciéndose y perdiendo aroma.",
+        "Si necesitas descristalizar un bidón de 25 kg para envasar en invierno, utiliza una manta térmica o cámara caliente regulada estrictamente a 38–40 °C con termostato digital, removiendo suavemente para acortar el tiempo de exposición al calor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A partir de qué temperatura deja de considerarse miel cruda?",
+      "answer": "El umbral de referencia en apicultura artesanal se sitúa entre 38 °C y 40 °C, que es la temperatura máxima que alcanzan las abejas dentro de la colmena en verano. Superar los 45 °C de forma sostenida ya provoca pérdida medible de invertasa y aumento del HMF."
+    },
+    {
+      "question": "¿La miel cruda es segura para cualquier persona?",
+      "answer": "Es totalmente segura para adultos y niños mayores de un año. Al igual que ocurre con cualquier miel —incluida la pasteurizada, ya que la pasteurización comercial no destruye las esporas de Clostridium botulinum—, nunca debe administrarse a bebés menores de 12 meses."
+    },
+    {
+      "question": "¿Por qué algunas mieles crudas tardan mucho más en cristalizar que otras?",
+      "answer": "Depende de la proporción natural entre fructosa y glucosa propia de cada floración. Las mieles altas en fructosa, como la de acacia o castaño, pueden permanecer líquidas más de un año en estado crudo, mientras que las de colza o romero cristalizan en semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mejores-refractometros-miel-humedad",
+    "como-recolectar-secar-polen-apicola",
+    "como-recolectar-propoleo-y-hacer-tintura"
+  ]
+}

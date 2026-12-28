@@ -1,0 +1,279 @@
+{
+  "id": 174,
+  "slug": "mejores-coladores-filtros-miel-acero-nylon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "envasado-filtrado-cera",
+  "title": "Mejores Coladores y Filtros de Miel (Inox y 200-400 Micras)",
+  "metaDescription": "Guía de filtrado en dos etapas: colador doble tamiz de acero inoxidable 304 vs filtros cónicos de nylon alimentario sin retener polen.",
+  "primaryKeyword": "mejores coladores filtros miel acero inoxidable",
+  "secondaryKeywords": [
+    "mejores coladores filtros miel acero inoxidable amazon",
+    "mejores coladores filtros miel acero inoxidable opiniones",
+    "mejores coladores filtros miel acero inoxidable precio",
+    "vivo bee-v104 apicultura"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar mejores coladores filtros miel acero inoxidable con análisis técnico y enlaces a Amazon ES/US.",
+  "amazonBrandsModels": [
+    "VIVO BEE-V104",
+    "Mann Lake Double Sieve",
+    "Filtros Cónicos Nylon 400 Micras",
+    "GoodLand Bee Supply Stainless Steel Double Sieve"
+  ],
+  "apiarySpecBadge": {
+    "category": "Filtrado de Miel Cruda",
+    "compatibility": "Cubos de 20 L y Maduradores Inox",
+    "materialGrade": "Acero Inoxidable 304 / Nylon Alimentario",
+    "idealScale": "Miel cruda sin microfiltrar (200-600 micras)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1839,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para obtener miel cruda limpia de cera y restos sin eliminar el polen beneficioso (que mide entre 15 y 100 micras), la opción más práctica es un colador doble de acero inoxidable 304 extensible como el VIVO BEE-V104 o el Mann Lake Double Sieve (malla superior gruesa de 1.800 micras e inferior fina de ~600 micras). Si deseas un acabado más brillante para venta gourmet sin saturar el tamiz metálico, combínalo con un filtro cónico de nylon de 400 micras.",
+  "comparisonTable": {
+    "caption": "Comparativa de coladores de acero inoxidable y filtros de nylon para miel",
+    "headers": [
+      "Modelo / Tipo",
+      "Material",
+      "Apertura de malla",
+      "Ajuste a cubos",
+      "Velocidad de flujo"
+    ],
+    "rows": [
+      [
+        "VIVO BEE-V104 Doble Tamiz",
+        "Acero inoxidable",
+        "1.800 µm / 650 µm",
+        "Brazos extensibles (24–40 cm)",
+        "Rápida (ideal bajo extractor)"
+      ],
+      [
+        "Mann Lake Double Sieve",
+        "Acero inoxidable 304",
+        "1.500 µm / 600 µm",
+        "Soporte universal para cubos 5 gal",
+        "Rápida y muy estable"
+      ],
+      [
+        "Filtros Cónicos Nylon 400 Micras",
+        "Nylon alimentario lavable",
+        "400 µm",
+        "Aro metálico o banda elástica",
+        "Media (retiene partículas finas)"
+      ],
+      [
+        "GoodLand Bee Supply Double Sieve",
+        "Acero inoxidable 304",
+        "1.870 µm / 650 µm",
+        "Brazos extensibles reforzados",
+        "Rápida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIVO BEE-V104 Colador Doble de Miel en Acero Inoxidable",
+      "badge": "Más vendido",
+      "bestFor": "Colar la miel directamente a la salida del extractor hacia cubos de 20 litros",
+      "priceRange": "22 – 32 € / USD",
+      "keySpecs": [
+        "Doble cesta apilable con malla gruesa arriba y fina abajo",
+        "Brazos laterales extensibles hasta 40 cm de diámetro",
+        "Acero inoxidable resistente a la corrosión de ácidos de la miel"
+      ],
+      "pros": [
+        "Se apoya firmemente sobre casi cualquier cubo alimentario o tambor madurador sin caerse por el peso",
+        "La doble etapa evita que las escamas grandes de opérculo saturen la malla fina al instante",
+        "Fácil de desmontar y limpiar con agua fría y un cepillo suave"
+      ],
+      "cons": [
+        "Con mieles muy densas o frías (< 22 °C) conviene raspar suavemente el fondo para mantener el flujo",
+        "Deja pasar microcristales o partículas finas menores a 600 micras (lo que requiere decantación posterior)"
+      ],
+      "analysis": "El VIVO BEE-V104 es el estándar de entrada en miles de salas de extracción domésticas por una razón sencilla: su arquitectura de dos cestas independientes resuelve el atasco prematuro. Cuando abres la válvula del extractor, la cesta superior retiene las láminas grandes de opérculo, trozos de propóleo y alguna abeja caída, dejando que la malla inferior de ~650 micras trabaje únicamente con las impurezas medianas. Sus brazos telescópicos se ajustan desde cubos estrechos de 24 cm hasta maduradores anchos de 40 cm sin necesidad de sujetarlo con la mano.",
+      "queryES": "VIVO colador doble miel acero inoxidable extensible",
+      "queryUS": "VIVO BEE-V104 stainless steel double honey strainer"
+    },
+    {
+      "name": "Mann Lake Double Sieve (Tamiz Doble Profesional 304)",
+      "badge": "Mejor calidad constructiva",
+      "bestFor": "Uso intensivo en campañas de varias toneladas o salas comerciales",
+      "priceRange": "35 – 52 € / USD",
+      "keySpecs": [
+        "Acero inoxidable 304 de grado alimentario con soldadura perimetral limpia",
+        "Doble malla calibrada resistente a deformación bajo peso",
+        "Diseñado específicamente para encajar en cubos de 5 galones (19-20 L)"
+      ],
+      "pros": [
+        "La malla inferior mantiene su tensión tras cientos de lavados sin hundirse ni abrir el poro",
+        "Bordes redondeados que no cortan los dedos al limpiar la cera adherida",
+        "No transfiere sabores metálicos a mieles ácidas como el eucalipto o castaño"
+      ],
+      "cons": [
+        "Sin brazos extensibles largos en la versión estándar fija; verifica el diámetro de tu madurador"
+      ],
+      "analysis": "En coladores económicos, el punto de fallo habitual tras dos o tres temporadas es el desprendimiento de la malla en el borde o el hundimiento del fondo cuando el tamiz se llena con cinco kilos de miel densa. Mann Lake fabrica su Double Sieve en acero inoxidable 304 auténtico con un tejido de alambre más grueso y soldaduras reforzadas. Su profundidad permite trabajar con mayor columna de miel, acelerando el filtrado por gravedad sin desbordamientos accidentales.",
+      "queryES": "Mann Lake colador doble miel acero inoxidable",
+      "queryUS": "Mann Lake double honey sieve stainless steel"
+    },
+    {
+      "name": "Filtros Cónicos de Nylon 400 Micras (Pack con Aro Soporte)",
+      "badge": "Mejor acabado visual",
+      "bestFor": "Segunda etapa de filtrado fino tras el colador metálico o previo al envasado",
+      "priceRange": "14 – 24 € / USD",
+      "keySpecs": [
+        "Malla monofilamento de nylon alimentario de 400 micras",
+        "Forma cónica profunda de gran superficie filtrante",
+        "Reutilizables y lavables con agua tibia"
+      ],
+      "pros": [
+        "Atrapa finísimas partículas de cera que escapan al colador metálico de 600 micras",
+        "Conserva intacto el 100% del polen natural y las enzimas de la miel cruda",
+        "Su forma cónica ofrece mucha mayor área de paso que un disco plano"
+      ],
+      "cons": [
+        "Se satura rápido si se usa directamente bajo el extractor sin un pre-filtrado grueso",
+        "La miel debe estar al menos a 25-28 °C para fluir con soltura a través de 400 micras"
+      ],
+      "analysis": "Si quieres presentar tarros de miel cruda cristalina y libre de puntitos blancos de cera en la superficie pero te niegas a calentar o microfiltrar tu cosecha, el filtro cónico de nylon de 400 micras es el equilibrio técnico perfecto. Colocado sobre el madurador justo después del primer tamiz grueso de acero inoxidable, retiene todas las esquirlas microscópicas de opérculo mientras deja pasar libremente los granos de polen floral (que miden entre 15 y 100 micras).",
+      "queryES": "filtro conico nylon 400 micras miel apicultura",
+      "queryUS": "400 micron nylon cone honey filter"
+    },
+    {
+      "name": "GoodLand Bee Supply Stainless Steel Double Honey Strainer",
+      "badge": "Alternativa robusta",
+      "bestFor": "Extractores grandes y cubos anchos con necesidad de soporte extra",
+      "priceRange": "28 – 38 € / USD",
+      "keySpecs": [
+        "Acero inoxidable 304 con asas extensibles de bloqueo firme",
+        "Malla superior #10 (1870 µm) e inferior #25 (650 µm)",
+        "Cesta inferior profunda de gran volumen"
+      ],
+      "pros": [
+        "Las asas extensibles tienen topes rígidos que evitan que el colador resbale dentro del cubo",
+        "Excelente acabado pulido fácil de higienizar"
+      ],
+      "cons": [
+        "Precio ligeramente superior al VIVO manteniendo prestaciones muy similares"
+      ],
+      "analysis": "GoodLand Bee Supply ofrece una variante muy cuidada del clásico doble tamiz extensible, destacando especialmente por la rigidez de sus brazos deslizantes. Cuando el colador se llena de miel densa y pesa más de cuatro kilos, un brazo endeble puede flexionarse y volcar todo el contenido sobre la mesa. Este modelo mantiene el apoyo plano y estable incluso en cubos de boca ancha.",
+      "queryES": "colador doble miel acero inoxidable 304 apicultura",
+      "queryUS": "GoodLand Bee Supply double honey strainer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "escala-micras-sin-perder-polen",
+      "heading": "La regla de las micras: cómo limpiar la miel sin destruir su valor de miel cruda",
+      "level": 2,
+      "paragraphs": [
+        "Existe una confusión habitual entre 'filtrar' la miel artesanalmente (colado) y 'microfiltrar' industrialmente. Los granos de polen botánico que certifican el origen floral de una miel miden entre 15 y 100 micras, mientras que las partículas de cera, patas o restos de propóleo que ensucian el aspecto del tarro miden por encima de 300 micras.",
+        "Por tanto, utilizar mallas de 400 a 600 micras limpia por completo la miel de impurezas visibles manteniendo el 100% de su polen, enzimas y propiedades biológicas. Bajar de 200 micras (o usar filtros de papel/presión por debajo de 100 micras) elimina el polen y convierte legalmente el producto en 'miel filtrada', haciéndole perder su trazabilidad botánica."
+      ],
+      "table": {
+        "headers": [
+          "Apertura de malla",
+          "Qué retiene",
+          "Qué deja pasar",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "1.500 – 2.000 µm (Gruesa)",
+            "Opérculos grandes, restos de madera/abeja",
+            "Miel, polen, cera fina",
+            "Primera cesta bajo el grifo del extractor"
+          ],
+          [
+            "600 – 650 µm (Media Inox)",
+            "Escamas medianas de cera",
+            "Miel cruda, polen, micro-partículas",
+            "Segunda cesta del colador doble"
+          ],
+          [
+            "400 µm (Nylon Fino)",
+            "Polvillo fino de cera",
+            "Miel cruda limpia y todo el polen",
+            "Paso previo al madurador"
+          ],
+          [
+            "200 µm (Nylon Ultrafino)",
+            "Casi toda impureza sólida",
+            "Polen pequeño (lento en frío)",
+            "Solo mieles muy fluidas a 30 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "flujo-en-dos-etapas-mas-decantacion",
+      "heading": "El sistema en dos etapas + decantación: el secreto de los profesionales",
+      "level": 2,
+      "paragraphs": [
+        "Intentar pasar miel recién salida del extractor directamente por un filtro fino de 200 o 400 micras es garantía de atasco en cinco minutos. La cera triturada forma una película impermeable sobre el nylon y detiene el chorro por completo. El flujo profesional siempre divide el trabajo en pasos progresivos.",
+        "Primero, coloca el colador doble de acero inoxidable sobre un cubo limpio debajo del extractor para retirar el grueso de la cera. Después, vierte esa miel pre-colada a través de un filtro cónico de nylon de 400 micras hacia el madurador inoxidable, y déjala reposar allí entre 48 y 72 horas a temperatura ambiente (22-26 °C). Las burbujas de aire y las últimas micras de cera flotarán solas a la superficie formando una fina espuma blanca que retirarás antes de envasar."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Sumerge el extremo inferior del filtro cónico ligeramente en la miel que ya está dentro del cubo o apoya el chorro contra la pared interna del madurador. Así evitarás que la miel caiga desde mucha altura rompiendo en gotas e incorporando miles de microburbujas de aire."
+      }
+    },
+    {
+      "id": "como-limpiar-coladores-sin-derretir-cera",
+      "heading": "Cómo limpiar mallas de acero y filtros de nylon sin obstruir el poro",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo al limpiar un filtro de miel es meterlo bajo el grifo de agua hirviendo. Si superas los 62 °C, la cera retenida se funde en líquido, penetra dentro de los cruces de alambre o fibras de nylon y, al enfriarse de nuevo, sella los agujeros de forma casi irreversible.",
+        "La técnica correcta es enjuagar primero con agua fría o templada (máximo 35 °C) usando un chorro a presión suave desde el exterior hacia el interior para expulsar la cera hacia atrás. Si aún queda algo de cera pegada en el nylon, deja secar el filtro y sacúdelo en seco o congélalo unos minutos para que las escamas salten solas."
+      ],
+      "bullets": [
+        "Ten siempre dos filtros cónicos de nylon en rotación: mientras uno escurre o se lava, el otro sigue trabajando.",
+        "Nunca uses estropajos metálicos sobre las mallas finas de acero porque abrirás el calibre del tejido."
+      ]
+    },
+    {
+      "id": "temperatura-ideal-filtrado",
+      "heading": "Temperatura de la sala y viscosidad: por qué a veces no baja la miel",
+      "level": 2,
+      "paragraphs": [
+        "La viscosidad de la miel varía drásticamente con apenas cinco grados de diferencia. A 18 °C una miel densa de montaña parece alquitrán y tarda horas en atravesar 400 micras; entre 26 °C y 30 °C fluye como aceite ligero sin sufrir ningún daño térmico en sus enzimas (diastasa e invertasa) ni aumentar su HMF.",
+        "Extrae y filtra la miel el mismo día que retiras las alzas del apiario, aprovechando que los panales conservan el calor natural de la colmena (30-34 °C). Si las alzas se enfriaron durante la noche en el almacén, calienta la sala cerrada con un calefactor ambiental a 28 °C durante unas horas antes de empezar a centrifugar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué combinación de filtros elegir según tu cosecha",
+    "paragraphs": [
+      "Para cualquier apicultor con entre 1 y 15 colmenas, la combinación ganadora es un colador doble de acero inoxidable con brazos extensibles (VIVO BEE-V104 o Mann Lake Double Sieve) colocado bajo el extractor, complementado con un par de filtros cónicos de nylon de 400 micras para la entrada al madurador.",
+      "Si únicamente buscas un proceso sencillo para autoconsumo y no te importa dejar decantar la miel tres días en el madurador, el colador doble de acero inoxidable por sí solo es eterno, higiénico y más que suficiente para conseguir tarros limpios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El filtro de 400 micras elimina el polen de la miel?",
+      "answer": "No. La inmensa mayoría de los granos de polen miden entre 15 y 100 micras, por lo que atraviesan sin dificultad mallas de 400 o 600 micras mientras la cera y los restos visibles quedan retenidos."
+    },
+    {
+      "question": "¿Es mejor un colador de acero inoxidable o uno de plástico con nylon?",
+      "answer": "Para la primera etapa bajo el extractor, el acero inoxidable 304 es muy superior porque soporta el peso de las escamas de cera sin romperse y dura décadas. El nylon cónico funciona mejor como segunda etapa de afinado."
+    },
+    {
+      "question": "¿Puedo usar un colador de cocina normal para filtrar miel?",
+      "answer": "Los coladores de cocina estándar tienen una malla demasiado gruesa (generalmente entre 1.000 y 1.500 micras) y suelen carecer de brazos extensibles estables para cubos de 20 litros, dejando pasar bastante cera fina."
+    }
+  ],
+  "relatedSlugs": [
+    "como-filtrar-y-decantar-miel-sin-quitar-polen",
+    "como-saber-si-miel-es-pura-o-adulterada",
+    "mejores-fundidores-cera-abejas-electricos-solares",
+    "mann-lake-fundidor-solar-cera"
+  ]
+}

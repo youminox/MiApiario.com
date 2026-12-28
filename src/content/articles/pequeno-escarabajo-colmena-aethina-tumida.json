@@ -1,0 +1,195 @@
+{
+  "id": 117,
+  "slug": "pequeno-escarabajo-colmena-aethina-tumida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Pequeño Escarabajo de la Colmena (Aethina tumida): Detección",
+  "metaDescription": "Cómo reconocer larvas y adultos antes de que fermenten tus alzas, uso de trampas de aceite y manejo de colmenares soleados.",
+  "primaryKeyword": "pequeno escarabajo colmena aethina tumida control",
+  "secondaryKeywords": [
+    "pequeno escarabajo colmena aethina tumida control guia",
+    "pequeno escarabajo colmena aethina tumida control paso a paso",
+    "pequeno escarabajo colmena aethina tumida control consejos",
+    "apicultura pequeno escarabajo colmena"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver pequeno escarabajo colmena aethina tumida control con datos reales.",
+  "amazonBrandsModels": [
+    "Beetle Blaster Traps",
+    "Mini Beetle Jail"
+  ],
+  "apiarySpecBadge": {
+    "category": "Sanidad Apícola y Plagas Cuarentenarias",
+    "compatibility": "Colmenas Langstroth, Dadant y núcleos",
+    "materialGrade": "Trampas mecánicas con aceite vegetal o vinagre de manzana",
+    "idealScale": "Monitoreo preventivo y control en zonas húmedas/cálidas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pequeño escarabajo de la colmena (Aethina tumida) es un coleóptero de 5 a 7 mm cuyas larvas se alimentan de polen, cría y miel, provocando la fermentación viscosa ('slime') de los panales y la deserción de la colonia. Su control sin químicos se basa en mantener colonias fuertes sin espacio vacío, ubicar el apiario al sol sobre suelo seco, usar trampas de aceite entre cabezales y cosechar rápido las alzas.",
+  "products": [
+    {
+      "name": "Beetle Blaster Traps (Pack Trampas Entre Cuadros)",
+      "badge": "Monitoreo y Captura Estándar",
+      "bestFor": "Atrapar escarabajos adultos que huyen de las abejas hacia la parte superior de los cuadros",
+      "priceRange": "14 – 22 € / USD (pack 12 uds)",
+      "keySpecs": [
+        "Depósito estrecho de plástico translúcido con ranuras de entrada superiores de 3 mm",
+        "Se encaja entre los cabezales de los cuadros en cámara de cría o alza",
+        "Funciona con aceite vegetal común (girasol/canola) o vinagre de manzana"
+      ],
+      "pros": [
+        "Las abejas persiguen al escarabajo y lo obligan a caer dentro de la trampa",
+        "Cero químicos ni residuos en la miel o la cera"
+      ],
+      "cons": [
+        "No llenar demasiado para evitar derrames de aceite sobre el nido de cría al mover cuadros"
+      ],
+      "analysis": "Las trampas Beetle Blaster aprovechan el comportamiento defensivo natural de Apis mellifera: como el exoesqueleto duro del escarabajo impide que las abejas lo piquen, las obreras lo acosan hasta arrinconarlo en grietas oscuras. Al colocar estas trampas llenas hasta la mitad con aceite vegetal entre los dos cuadros exteriores de la caja, los adultos caen y mueren ahogados al instante.",
+      "queryES": "trampas escarabajo colmena beetle blaster apicultura",
+      "queryUS": "Beetle Blaster small hive beetle traps"
+    },
+    {
+      "name": "Mini Beetle Jail Baitable Trap",
+      "badge": "Trampa Reutilizable con Cebo",
+      "bestFor": "Colmenares en zonas húmedas con alta presión de Aethina tumida",
+      "priceRange": "18 – 28 € / USD",
+      "keySpecs": [
+        "Diseño compartimentado reutilizable con cámara central para vinagre de manzana",
+        "Cámaras laterales con aceite mineral o vegetal para captura",
+        "Cierre seguro que evita el acceso de las abejas al líquido"
+      ],
+      "pros": [
+        "El aroma del vinagre de manzana atrae eficazmente a los adultos al interior",
+        "Fácil de vaciar, lavar y reutilizar durante años"
+      ],
+      "cons": [
+        "Requiere revisión periódica cada 2–3 semanas para limpiar restos y reponer aceite"
+      ],
+      "analysis": "En regiones subtropicales o muy húmedas donde el escarabajo tiene varias generaciones al año, una trampa con cámara de cebo independiente como la Mini Beetle Jail aumenta la tasa de captura sin ocupar espacio de puesta. El olor ácido del vinagre atrae al escarabajo hacia las ranuras laterales donde queda atrapado en el aceite.",
+      "queryES": "Mini Beetle Jail trampa escarabajo colmena",
+      "queryUS": "Mini Beetle Jail small hive beetle trap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificacion-adulto-vs-larva",
+      "heading": "Cómo identificar al adulto y distinguir sus larvas de la polilla de la cera",
+      "level": 2,
+      "paragraphs": [
+        "El adulto de Aethina tumida mide entre 5 y 7 mm de largo (aproximadamente un tercio del tamaño de una abeja obrera), tiene forma ovalada ancha, color marrón oscuro o negro mate y unas antenas características terminadas en maza. Cuando levantas la entretapa en una inspección, los adultos suelen correr rápidamente hacia la oscuridad entre los cabezales o las esquinas del fondo.",
+        "El verdadero daño lo causan sus larvas de color blanco crema, que alcanzan unos 10–11 mm y pueden confundirse a primera vista con larvas de polilla de la cera (Galleria mellonella). Distinguirlas es sencillo si observas sus patas y comportamiento: la larva del escarabajo tiene solo tres pares de patas delanteras diminutas, espinas dorsales, NO teje telarañas sedosas y produce una fermentación líquida espumosa de olor agrio a fruta podrida."
+      ],
+      "table": {
+        "headers": [
+          "Rasgo clave",
+          "Larva de Escarabajo (Aethina tumida)",
+          "Larva de Polilla de la Cera (Galleria)"
+        ],
+        "rows": [
+          [
+            "Patas",
+            "Solo 3 pares delanteros (sin falsas patas atrás)",
+            "3 pares delanteros + falsas patas abdominales"
+          ],
+          [
+            "Telarañas / seda",
+            "Ninguna",
+            "Abundantes túneles de seda y excrementos secos"
+          ],
+          [
+            "Aspecto del panal",
+            "Miel fermentada, espumosa y viscosa ('slime')",
+            "Panal seco roído y destruido"
+          ],
+          [
+            "Dónde pupa",
+            "Sale de la colmena al suelo exterior",
+            "Pupa en la madera dentro de la colmena"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ciclo-en-el-suelo-y-ubicacion",
+      "heading": "El eslabón débil del escarabajo: la pupación en el suelo húmedo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la varroa o la polilla, Aethina tumida no completa su ciclo dentro de la colmena. Cuando las larvas terminan de alimentarse en los panales, abandonan la colmena en masa ('fase errante') por la piquera, caen al suelo y se entierran entre 5 y 20 cm de profundidad para pupar durante 3 a 4 semanas.",
+        "Este detalle biológico es tu mejor aliado: las pupas necesitan suelos húmedos, sombreados y sueltos para sobrevivir. Los colmenares situados a pleno sol, sobre suelo seco, compacto o con grava gruesa alrededor de las patas reducen drásticamente el éxito de emergencia de nuevos escarabajos adultos frente a colmenares bajo sombra densa y hojarasca húmeda."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Si detectas Aethina tumida en tu región (o vives en zonas donde es plaga endémica como América o el sur de Italia), recuerda que en Europa continental fuera de zonas cuarentenarias su aparición es de declaración obligatoria inmediata ante las autoridades veterinarias."
+      }
+    },
+    {
+      "id": "manejo-preventivo-sin-quimicos",
+      "heading": "Manejo preventivo: colonias compactas y cero alzas abandonadas",
+      "level": 2,
+      "paragraphs": [
+        "Una colonia fuerte con alta densidad de obreras patrullando todos los cuadros mantiene a los escarabajos adultos confinados en las esquinas superiores ('cárceles de propóleo') impidiéndoles poner huevos en el polen y la cría. El colapso aparece cuando el apicultor deja cuadros sin cubrir o almacena alzas con miel y polen sin extraer durante días en la sala de extracción.",
+        "Nunca dejes alzas cosechadas más de 48 horas antes de centrifugar: las hembras de escarabajo pueden haber puesto cientos de huevos microscópicos en los cuadros justo antes de retirarlos de la colmena, y en tres días las larvas pueden echar a perder toda la cosecha de la sala."
+      ],
+      "bullets": [
+        "Reduce piqueras en núcleos y colonias medianas para facilitar la defensa de la entrada.",
+        "Evita aplastar abejas o dejar tortas proteicas demasiado grandes que las obreras tarden más de una semana en consumir.",
+        "Mantén el fondo de la colmena limpio de detritos y usa trampas de aceite revisadas cada 15 días."
+      ]
+    },
+    {
+      "id": "uso-correcto-trampas-aceite",
+      "heading": "Cómo colocar trampas de aceite sin derramar dentro del nido",
+      "level": 2,
+      "paragraphs": [
+        "Las trampas tipo Beetle Blaster deben llenarse solo hasta la mitad o dos tercios de su capacidad con aceite vegetal común (girasol o maíz). Coloca dos trampas por cuerpo: una entre los cuadros 1 y 2, y otra entre los cuadros 9 y 10, presionando suavemente hasta que queden enrasadas con los cabezales.",
+        "Ten precaución al usar el ahumador o sacar los cuadros vecinos: si inclinas la trampa y el aceite cae sobre las obreras o la cría, puede asfixiar a las abejas por contacto. Retira primero las trampas con cuidado antes de empezar a mover los cuadros de la cámara."
+      ]
+    },
+    {
+      "id": "que-hacer-si-fermenta-un-panal",
+      "heading": "Qué hacer si un panal ya ha fermentado ('slime')",
+      "level": 2,
+      "paragraphs": [
+        "La miel fermentada por larvas de Aethina tumida no es apta para consumo humano ni para alimentar a otras colmenas, y las abejas la rechazan por completo. Retira de inmediato los cuadros afectados, congélalos 48 horas para matar huevos y larvas, y lava los marcos con agua caliente y lejía diluida (enjuagando muy bien después) o destruye la cera contaminada.",
+        "Si la colonia ha perdido más de la mitad de su población, traslada las abejas y los cuadros sanos a una caja limpia y estrecha para ayudarles a recuperar el control defensivo del espacio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Estrategia integral contra Aethina tumida",
+    "paragraphs": [
+      "El control eficaz del pequeño escarabajo combina tres pilares sencillos: sol directo y suelo seco bajo las colmenas, colonias fuertes ajustadas a su tamaño real y trampeo mecánico continuo con trampas de aceite entre cabezales.",
+      "Complementa estas medidas cosechando y extrayendo tus alzas en menos de 48 horas y evitando acumular tortas proteicas sobrantes dentro de la cámara de cría."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El pequeño escarabajo de la colmena está presente en toda España y Latinoamérica?",
+      "answer": "En América está ampliamente distribuido en gran parte de EE. UU., México, Centroamérica y Sudamérica. En Europa está bajo estricta vigilancia cuarentenaria (con focos históricos localizados en el sur de Italia), por lo que cualquier sospecha en España debe notificarse de inmediato a sanidad animal."
+    },
+    {
+      "question": "¿Pueden las trampas de aceite matar a las abejas?",
+      "answer": "No si están bien diseñadas (ranuras de unos 3 mm). Las abejas son demasiado grandes para entrar en la cámara de aceite, pero si el aceite se derrama por descuido al manipular el cuadro sí puede impregnar y ahogar a las abejas."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el aceite de las trampas?",
+      "answer": "Conviene vaciarlas, limpiarlas y rellenarlas cada 2 a 4 semanas, o antes si ves muchos escarabajos acumulados o si el aceite se ha espesado con propóleo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "como-combatir-avispa-asiatica-vespa-velutina",
+    "polilla-de-la-cera-galleria-mellonella-control"
+  ]
+}

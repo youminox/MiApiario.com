@@ -1,0 +1,206 @@
+{
+  "id": 40,
+  "slug": "cuantos-kilos-miel-produce-colmena-al-ano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "negocio-kits-rentabilidad",
+  "title": "Cuántos Kilos de Miel Produce una Colmena al Año en Realidad",
+  "metaDescription": "Promedios reales según apicultura fija, doble floración y trashumancia, y factores que explican diferencias entre 15 kg y 55 kg.",
+  "primaryKeyword": "cuantos kilos miel produce una colmena al ano",
+  "secondaryKeywords": [
+    "cuantos kilos miel produce una colmena al ano guia",
+    "cuantos kilos miel produce una colmena al ano paso a paso",
+    "cuantos kilos miel produce una colmena al ano consejos",
+    "apicultura cuantos kilos miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver cuantos kilos miel produce una colmena al ano con datos reales.",
+  "amazonBrandsModels": [
+    "BroodMinder-W",
+    "VEVOR 4/8 Electric"
+  ],
+  "apiarySpecBadge": {
+    "category": "Producción y Rendimiento",
+    "compatibility": "Langstroth, Dadant y Layens",
+    "materialGrade": "Guía técnica de rendimiento",
+    "idealScale": "1 a 100+ colmenas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1649,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una colmena bien manejada produce de media entre 15 y 25 kg de miel al año en apicultura estante (fija) con una sola floración principal, entre 25 y 38 kg si aprovecha dos floraciones seguidas en la misma comarca, y entre 40 y 60 kg en trashumancia profesional siguiendo néctares de montaña, romero, azahar o girasol. Estas cifras corresponden a excedente cosechable tras dejar reservas de invierno.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "BroodMinder-W Báscula Bluetooth para Colmena",
+      "badge": "Control de Flujo",
+      "bestFor": "Medir ganancia diaria de néctar sin abrir la colmena",
+      "priceRange": "170 – 210 € / USD",
+      "keySpecs": [
+        "Registro continuo de peso cada hora vía Bluetooth",
+        "Soporte hasta 150 kg bajo colmena Langstroth o Dadant",
+        "Historial de curvas de mielada en app móvil"
+      ],
+      "pros": [
+        "Detecta el día exacto en que arranca o se corta la mielada",
+        "Evita visitas innecesarias que enfrían el nido de cría",
+        "Batería de larga duración apta para toda la campaña"
+      ],
+      "cons": [
+        "Requiere teléfono cerca para volcar datos si no usas hub celular",
+        "Inversión pensada para colmena testigo, no para todo el colmenar"
+      ],
+      "analysis": "Colocar una báscula BroodMinder-W bajo tu colmena más representativa cambia por completo la estimación de cosecha. En lugar de adivinar cuándo subir otra alza melaria, ves en gramos la entrada neta de néctar frente al consumo nocturno de la colonia. Cuando la gráfica muestra ganancias de 800 g a 2 kg diarios durante tres días seguidos, sabes que toca añadir cuadros estirados antes de que bloqueen la cámara de cría.",
+      "queryES": "BroodMinder W bascula colmena apicultura",
+      "queryUS": "BroodMinder W beehive scale"
+    },
+    {
+      "name": "VEVOR 4/8 Extractor de Miel Eléctrico Inoxidable",
+      "badge": "Cosecha Eficiente",
+      "bestFor": "Extraer alzas rápidas sin romper panales nuevos",
+      "priceRange": "240 – 330 € / USD",
+      "keySpecs": [
+        "Cuba en acero inoxidable grado alimentario 304",
+        "Capacidad para 4 cuadros grandes o 8 medios cuadros",
+        "Control de velocidad variable para desoperculado limpio"
+      ],
+      "pros": [
+        "Recupera cuadros estirados intactos para la siguiente floración",
+        "Reduce a la mitad el tiempo de extracción frente a modelos manuales",
+        "Grifo de guillotina inferior para vaciado directo a madurador"
+      ],
+      "cons": [
+        "Necesita toma de corriente o generador en la sala de extracción",
+        "El tambor ocupa espacio fijo de almacenaje fuera de temporada"
+      ],
+      "analysis": "El salto de 18 kg a 30 kg por colmena muchas veces no depende de las flores, sino de devolver cuadros vacíos y estirados a tiempo. Un extractor eléctrico como el VEVOR 4/8 te permite centrifugar un alza melaria en minutos y reintroducir los marcos esa misma tarde para que las obreras no gasten energía ni miel fabricando cera nueva desde cero.",
+      "queryES": "VEVOR extractor miel electrico 4 8 cuadros inoxidable",
+      "queryUS": "VEVOR 4 8 frame electric honey extractor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "promedios-reales-segun-manejo",
+      "heading": "Promedios reales de miel por colmena según el sistema de manejo",
+      "level": 2,
+      "paragraphs": [
+        "Hablar de una cifra única es engañoso porque una colonia en un jardín suburbano no compite en igualdad de condiciones con un colmenar trashumante. En apicultura fija o estante, donde las colmenas permanecen todo el año en el mismo asentamiento, lo habitual en la península ibérica y zonas templadas de Latinoamérica es cosechar entre 15 y 25 kg de miel cruda por colmena adulta en años meteorológicamente normales. Si el primer año partes de un núcleo de 5 cuadros en primavera, es frecuente cosechar entre 0 y 8 kg porque la colonia prioriza estirar cera y consolidar población.",
+        "Cuando el asentamiento combina dos picos florales bien diferenciados —por ejemplo, primavera temprana de frutales o romero seguida de verano con castaño, zarzamora o girasol—, la horquilla sube a 25–38 kg anuales. Finalmente, los profesionales que practican trashumancia moviendo sus cajas entre 3 y 4 floraciones escalonadas alcanzan promedios de 40 a 60 kg, superando puntualmente los 70 kg en campañas excepcionales de eucalipto o trébol."
+      ],
+      "table": {
+        "headers": [
+          "Sistema de manejo",
+          "Cosecha anual media",
+          "Alzas melarias habituales",
+          "Condición clave"
+        ],
+        "rows": [
+          [
+            "Núcleo de primer año",
+            "0 – 10 kg",
+            "0 – 1 media alza",
+            "Prioridad en cría y cera estirada"
+          ],
+          [
+            "Apiario estante (1 floración)",
+            "15 – 25 kg",
+            "1 – 2 medias alzas",
+            "Reserva invernal intacta en cámara"
+          ],
+          [
+            "Apiario estante (2 floraciones)",
+            "25 – 38 kg",
+            "2 – 3 medias alzas",
+            "Extracción intermedia sin estrés"
+          ],
+          [
+            "Trashumancia (3+ floraciones)",
+            "40 – 60 kg",
+            "3 – 5 medias alzas",
+            "Reinas jóvenes y control de enjambrazón"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-multiplican-o-frenan-cosecha",
+      "heading": "Por qué una colmena da 15 kg y la de al lado supera los 45 kg",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia rara vez está en la marca de la caja, sino en la sincronización biológica entre el pico de pecoreadoras y la apertura floral. Una colmena necesita alrededor de 40 días desde la puesta del huevo hasta que esa obrera sale al campo a recolectar néctar. Si la reina arranca la puesta tarde por falta de polen temprano o por una infestación invernal de Varroa, la población máxima llegará cuando las flores ya estén marchitas.",
+        "Otro factor decisivo es la disponibilidad de cuadros ya estirados en las alzas melarias. Las abejas consumen entre 6 y 8 kg de miel para segregar 1 kg de cera nueva. Si colocas láminas de cera estampada en plena mielada en lugar de panales construidos, gran parte del néctar que entra se desvía a construir celdas en vez de almacenarse como excedente."
+      ],
+      "bullets": [
+        "Edad y genética de la reina: reinas de primer y segundo año mantienen puestas compactas y menor tendencia a enjambrar.",
+        "Carga parasitaria de Varroa destructor: superar el 2 % de infestación en primavera reduce la longevidad de las pecoreadoras.",
+        "Disponibilidad de agua cercana: si vuelan más de 500 metros solo a por agua para refrigerar el nido, pierden viajes de néctar.",
+        "Espacio anticipado: añadir el alza cuando la cámara tiene 7 u 8 cuadros cubiertos de cría y reservas evita bloqueos del nido."
+      ]
+    },
+    {
+      "id": "cuanta-miel-tiene-cada-alza-y-cuadro",
+      "heading": "Peso real de miel por cuadro y por alza según el formato de colmena",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular tu cosecha antes de pasar por el extractor conviene conocer el rendimiento neto de cada cuadro completamente operculado. En colmena Langstroth estándar, un cuadro de cámara (480 x 232 mm) lleno de miel aporta entre 2,2 y 2,6 kg netos, mientras que un medio cuadro de alza melaria (480 x 137 mm) rinde entre 1,2 y 1,5 kg. Así, un alza Langstroth de 10 medios cuadros entrega entre 12 y 15 kg de miel ya filtrada.",
+        "En formato Dadant Blatt de 10 cuadros en alza, cada cuadro de media alza almacena alrededor de 1,4 a 1,7 kg, sumando unos 15 kg por alza completa. Por su parte, la colmena Layens de 12 cuadros horizontales no separa alzas por pisos; el apicultor extrae entre 4 y 6 cuadros laterales operculados por corte, obteniendo unos 14 a 20 kg por intervención."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Nunca calcules la cosecha contando cuadros antes de opercular. Un marco lleno de néctar fresco puede tener un 35 % de humedad y perder casi una cuarta parte de su peso cuando las abejas lo ventilan y sellan por debajo del 18 %."
+      }
+    },
+    {
+      "id": "reservas-para-invierno-sin-comprometer-supervivencia",
+      "heading": "Cuánto debes dejar en la colmena para no perder la colonia en invierno",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro de un apicultor nuevo es apurar la extracción de la cámara de cría para inflar los kilos del primer año. Una colonia fuerte necesita entre 12 y 18 kg de miel operculada en zonas de invierno suave, y hasta 22–28 kg en áreas de montaña con heladas prolongadas donde las abejas forman bola invernal durante cuatro meses sin poder pecorear.",
+        "Cosecha únicamente los cuadros de las alzas melarias que superen el 75 % de opérculo y respeta íntegros los marcos laterales de miel y pan de abeja de la cámara inferior. Dejar miel propia de buena calidad reduce el gasto en jarabes de rescate, evita humedades excesivas dentro del nido y garantiza un arranque explosivo en primavera."
+      ]
+    },
+    {
+      "id": "como-aumentar-produccion-sin-forzar-abejas",
+      "heading": "Cuatro palancas prácticas para subir un 30 % la producción anual",
+      "level": 2,
+      "paragraphs": [
+        "Subir el rendimiento por caja sin multiplicar las horas de campo empieza por llevar registro de peso o de floraciones locales. Anotar la fecha exacta en que florecen especies clave de tu radio de 3 km —como almendro, romero, lavanda, eucalipto o castaño— te permite estimular la colonia con antelación o dividir las colmenas más propensas a enjambrar antes de que partan con la mitad de la fuerza pecoreadora.",
+        "La segunda palanca es el control de enjambrazón: una colmena que enjambra en abril pierde entre el 50 % y el 60 % de sus obreras justo antes de la mielada principal, cayendo su cosecha casi a cero. Igualar colmenas débiles con cuadros de cría operculada de las más fuertes, renovar reinas cada dos años y mantener el suelo del colmenar seco y soleado por la mañana consolidan cosechas estables año tras año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué equipo ayuda a medir y aprovechar cada kilo de mielada",
+    "paragraphs": [
+      "Si quieres pasar de estimaciones a datos exactos, empieza incorporando una báscula bajo una colmena testigo de vigor medio; verás en tiempo real cuándo conviene ampliar espacio o frenar revisiones invasivas. Para la sala de extracción, prioriza extractores de acero inoxidable con velocidad regulable que protejan la integridad de tus cuadros estirados.",
+      "Recuerda que conservar un banco de alzas con panales ya construidos, protegido de la polilla de la cera en invierno, equivale a regalar a tus colonias decenas de kilos de néctar ahorrado cada primavera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta miel produce una colmena en su primer año?",
+      "answer": "Si empiezas en primavera con un núcleo de 5 cuadros, lo normal es cosechar entre 0 y 8 kg el primer año, ya que la colonia destina su energía a estirar cera nueva y completar los 10 cuadros de la cámara. Solo con floraciones muy largas y cuadros ya estirados supera los 12 kg."
+    },
+    {
+      "question": "¿Cuántos kilos de miel tiene un alza Langstroth completa?",
+      "answer": "Una media alza Langstroth de 10 cuadros operculados produce entre 12 y 15 kg netos de miel tras el desoperculado y filtrado. Si utilizas alzas profundas de cámara como melarias, el peso neto asciende a 22–25 kg, aunque resultan muy pesadas para manipular en campo."
+    },
+    {
+      "question": "¿Qué meses se cosecha la miel en España y Latinoamérica?",
+      "answer": "En el hemisferio norte las cosechas principales van de mayo a septiembre según altitud y floración (azahar y romero en primavera; milflores, castaño o brezo en verano). En el hemisferio sur, los cortes principales se realizan entre noviembre y marzo, coincidiendo con su primavera y verano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-apicultura-completos",
+    "mejores-libros-manuales-apicultura-espanol",
+    "cuanto-cuesta-empezar-negocio-apicultura-colmenas",
+    "es-rentable-la-apicultura-ganancias-por-colmena"
+  ]
+}

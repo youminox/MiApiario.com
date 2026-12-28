@@ -1,0 +1,199 @@
+{
+  "id": 240,
+  "slug": "extraccion-miel-frio-que-significa-ventajas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "extractores-desoperculado",
+  "title": "Qué Significa Miel Extraída en Frío y Cómo Garantizarlo",
+  "metaDescription": "Límites térmicos reales (<35–40 °C), conservación de diastasa e invertasa, y cómo comunicar este valor al comprador gourmet.",
+  "primaryKeyword": "que es miel extraida en frio propiedades",
+  "secondaryKeywords": [
+    "que es miel extraida en frio propiedades guia",
+    "que es miel extraida en frio propiedades paso a paso",
+    "que es miel extraida en frio propiedades consejos",
+    "apicultura que es miel"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver que es miel extraida en frio propiedades con datos reales.",
+  "amazonBrandsModels": [
+    "ATAGO PAL-22S",
+    "VEVOR Bucket Heater"
+  ],
+  "apiarySpecBadge": {
+    "category": "Cosecha y Calidad de Miel",
+    "compatibility": "Cualquier sistema de extracción centrífuga",
+    "materialGrade": "Control térmico < 35 °C – 40 °C",
+    "idealScale": "Productores artesanales y venta directa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La miel extraída en frío es aquella que durante todo su proceso de desoperculado, centrifugado, filtrado y envasado nunca supera la temperatura natural del interior de la colmena, situada entre 35 °C y 40 °C. Este límite térmico preserva intactas las enzimas vivas como la diastasa y la invertasa, mantiene bajo el hidroximetilfurfural (HMF) y conserva los compuestos aromáticos volátiles de la flora de origen.",
+  "products": [
+    {
+      "name": "ATAGO PAL-22S",
+      "badge": "Control de humedad en frío",
+      "bestFor": "Verificar madurez antes de extraer sin calentar",
+      "priceRange": "290 – 340 € / USD",
+      "keySpecs": [
+        "Rango de medición de humedad de 12,0 % a 30,0 %",
+        "Compensación automática de temperatura de 10 °C a 40 °C",
+        "Lectura digital instantánea en 3 segundos con 2 gotas"
+      ],
+      "pros": [
+        "Evita extraer miel verde con más del 18 % de humedad",
+        "Elimina la necesidad de deshumidificar con aire caliente",
+        "Protección IP65 lavable bajo el grifo tras la jornada"
+      ],
+      "cons": [
+        "Inversión elevada para menos de cinco colmenas",
+        "Requiere pila AAA alcalina de repuesto en cosecha"
+      ],
+      "analysis": "Garantizar una extracción verdaderamente en frío empieza en el colmenar antes de cortar los opérculos. Si cosechas cuadros sin madurar con 19 % o 20 % de humedad, te verás tentado a aplicar calor para evitar la fermentación. Con el refractómetro digital ATAGO PAL-22S compruebas en tres segundos el porcentaje exacto de agua en el panal abierto y solo llevas a sala de extracción los cuadros por debajo del 17,5 % – 18 %, asegurando estabilidad microbiológica sin tocar la temperatura.",
+      "queryES": "ATAGO PAL-22S refractometro miel digital",
+      "queryUS": "ATAGO PAL-22S digital honey refractometer"
+    },
+    {
+      "name": "VEVOR Bucket Heater",
+      "badge": "Control térmico suave",
+      "bestFor": "Deshacer cristalización sin superar los 38 °C",
+      "priceRange": "75 – 110 € / USD",
+      "keySpecs": [
+        "Manta calefactora envolvente para cubos de 20 litros / 5 galones",
+        "Termostato digital regulable con precisión de 1 °C",
+        "Aislamiento térmico uniforme que evita puntos de sobrecalentamiento"
+      ],
+      "pros": [
+        "Permite trabajar mieles densas en otoño a 34 °C – 36 °C exactos",
+        "Evita los picos térmicos agresivos de resistencias sumergidas",
+        "Fácil de colocar y retirar alrededor del madurador o bidón"
+      ],
+      "cons": [
+        "Requiere paciencia: ablandar un bidón a 36 °C lleva 24 a 36 horas",
+        "Si se programa por encima de 42 °C pierde la condición de proceso en frío"
+      ],
+      "analysis": "La extracción en frío no prohíbe templar ligeramente un cubo si necesitas envasar una miel de brezo o colza que ya empezó a cristalizar en el madurador, siempre que el control térmico sea estricto. Esta manta calefactora con termostato digital de VEVOR permite fijar el corte a 35 °C exactos, reproduciendo el calor del nido de cría para devolver fluidez a la miel sin degradar su índice de diastasa ni disparar el HMF.",
+      "queryES": "VEVOR manta calefactora bidon miel termostato",
+      "queryUS": "VEVOR honey bucket heater blanket digital thermostat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limite-termico-real-colmena",
+      "heading": "El límite biológico de los 35 °C – 40 °C: por qué existe esta frontera",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de una colmena activa, las obreras regulan con precisión la temperatura del nido de cría entre 34 °C y 35,5 °C, mientras que en las alzas melarias superiores durante los días más cálidos del verano el ambiente puede rozar los 38 °C o 40 °C. Por eso, en apicultura profesional se establece que cualquier manipulación mecánica por debajo de ese umbral respeta la integridad biológica original de la miel.",
+        "Cuando la industria envasadora somete la miel a pasteurización rápida (entre 65 °C y 78 °C) para disolver cristales y facilitar el paso por microfiltros a alta presión, destruye en minutos lo que la colmena tardó semanas en construir. La miel sigue siendo dulce, pero pierde su perfil enzimático vivo y parte de sus notas florales más delicadas."
+      ],
+      "callout": {
+        "label": "Dato Técnico de Laboratorio",
+        "text": "Por encima de 45 °C comienza la desnaturalización acelerada de la invertasa y la glucosa oxidasa; a partir de 60 °C el hidroximetilfurfural (HMF) se multiplica exponencialmente, delatando el daño térmico en cualquier analítica."
+      }
+    },
+    {
+      "id": "que-enzimas-y-aromas-se-conservan",
+      "heading": "Enzimas, polen y volátiles: qué gana el consumidor con la extracción en frío",
+      "level": 2,
+      "paragraphs": [
+        "Las dos enzimas principales que certifican la frescura de una miel cruda son la diastasa (amilasa) y la invertasa (sacarasa). La invertasa es especialmente sensible al calor y se degrada mucho antes que la diastasa. Mantener todo el circuito de extracción a temperatura ambiente de sala (22 °C – 28 °C) garantiza niveles de actividad enzimática máximos al llegar al tarro.",
+        "Además de las enzimas, las mieles monoflorales de azahar, lavanda, romero o tomillo deben su aroma característico a terpenos y ésteres volátiles que se evaporan con facilidad al calentar el producto. Una miel extraída en frío conserva ese golpe olfativo fresco al abrir el tarro y mantiene intactos los granos de polen en suspensión cuando se acompaña de un filtrado grueso por gravedad."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro de calidad",
+          "Extracción en frío (<38 °C)",
+          "Pasteurizada industrial (>65 °C)"
+        ],
+        "rows": [
+          [
+            "Índice de Diastasa (Schade)",
+            "Alto (>15 – 30 unidades)",
+            "Bajo o degradado (<8 unidades)"
+          ],
+          [
+            "HMF (Hidroximetilfurfural)",
+            "Muy bajo (<5 – 10 mg/kg)",
+            "Elevado (>25 – 40 mg/kg)"
+          ],
+          [
+            "Cristalización natural",
+            "Sí, cristaliza según su flora",
+            "Retrasada artificialmente meses"
+          ],
+          [
+            "Compuestos aromáticos",
+            "Intactos y complejos",
+            "Notas planas o ligeramente caramelizadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puntos-criticos-donde-se-calienta-sin-querer",
+      "heading": "Dónde se rompe sin querer la cadena de frío en el obrador",
+      "level": 2,
+      "paragraphs": [
+        "Muchos apicultores creen extraer en frío simplemente porque su extractor centrífugo no lleva resistencia térmica, pero descuidan dos momentos críticos del proceso. El primero es el desoperculado con cuchillo eléctrico o máquina de cuchillas calentadas a 70 °C – 85 °C: si se trabaja lento, el metal caliente quema una fina capa superficial de miel y genera sabores tostados en la cera de opérculo.",
+        "El segundo error frecuente ocurre en la sala de extracción durante las noches frías de finales de verano o en el descristalizado posterior. Dejar los bidones junto a una estufa sin termostato o sumergir una resistencia directa en el madurador puede elevar la miel en contacto con el metal por encima de 55 °C, arruinando todo el lote."
+      ],
+      "bullets": [
+        "Usa cuchillo eléctrico con termostato regulado al mínimo necesario o peine desoperculador manual.",
+        "Extrae los cuadros el mismo día de retirarlos de la colmena, cuando conservan unos 30 °C naturales.",
+        "Si la sala está por debajo de 20 °C, calienta la habitación a 26 °C antes de centrifugar en lugar de calentar la miel."
+      ]
+    },
+    {
+      "id": "como-extraer-miel-densa-sin-calor",
+      "heading": "Cómo trabajar mieles densas y tixotrópicas sin pasarse de temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Algunas mieles como la de brezo (calluna) presentan comportamiento tixotrópico: son gelatinosas en reposo y solo fluyen cuando reciben agitación mecánica. En lugar de aplicar calor excesivo para sacarlas del panal, el método correcto consiste en pasar un rodillo de púas o picador de brezo celda por celda tras desopercular, agitando el gel para que salga en el extractor a 28 °C.",
+        "Para el filtrado en frío conviene abandonar los filtros de nylon demasiado cerrados (por debajo de 200 micras), que se taponan al instante con miel fresca. Un doble tamiz de acero inoxidable (malla gruesa de 1.000 micras y malla fina de 400-500 micras) permite limpiar restos de cera por gravedad y pasar al madurador para decantar burbujas durante 72 horas."
+      ]
+    },
+    {
+      "id": "como-comunicar-extraccion-en-frio-al-cliente",
+      "heading": "Cómo explicar la extracción en frío y la cristalización al comprador gourmet",
+      "level": 2,
+      "paragraphs": [
+        "En la venta directa, el término «extraída en frío» es un argumento comercial potente, pero exige educar al cliente sobre su consecuencia directa: la cristalización. Quien está acostumbrado a la miel líquida eterna de supermercado suele desconfiar cuando un tarro artesanal se vuelve sólido y opaco en invierno.",
+        "Incluir en la contraetiqueta una nota breve explicando que la cristalización garantiza que la miel no ha sido pasteurizada ni sobrecalentada por encima de los 38 °C de la colmena transforma una posible queja en una prueba de autenticidad. Si además acompañas tus lotes con una analítica anual de HMF y diastasa, justificas con datos objetivos un precio gourmet."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para certificar tu extracción en frío",
+    "paragraphs": [
+      "Mide la humedad de los cuadros antes de cosechar para no superar el 18 % y evitar tratamientos térmicos correctivos posteriores.",
+      "Mantén la sala de extracción entre 24 °C y 28 °C y utiliza mallas de filtrado de 400 micras seguidas de decantación en madurador durante 3 días."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es lo mismo miel cruda que miel extraída en frío?",
+      "answer": "Están estrechamente ligadas: toda miel cruda genuina debe ser extraída en frío (por debajo de 40 °C) y sin microfiltrado extremo que elimine el polen. Sin embargo, una miel extraída en frío podría calentarse después al envasar si no se controla el descristalizado."
+    },
+    {
+      "question": "¿A qué temperatura se estropea definitivamente la miel?",
+      "answer": "A partir de 45 °C las enzimas empiezan a perder actividad de forma notable y desde los 60 °C el deterioro del HMF y los aromas es rápido e irreversible. Mantenerse por debajo de 35 °C – 38 °C es la zona segura."
+    },
+    {
+      "question": "¿Se puede usar un cuchillo eléctrico caliente y seguir llamándolo extracción en frío?",
+      "answer": "Sí, siempre que el contacto sea breve al deslizar la hoja por los opérculos y la temperatura de la masa de miel caída en la bandeja no supere los 38 °C. Lo que hay que evitar son cuchillos al rojo que caramelizan la miel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-desoperculadores-electricos",
+    "mejores-extractores-miel-electricos",
+    "errores-comunes-primera-cosecha-miel",
+    "mantenimiento-motor-rodamientos-extractor-miel"
+  ]
+}

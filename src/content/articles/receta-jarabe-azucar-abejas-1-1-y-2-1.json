@@ -1,0 +1,199 @@
+{
+  "id": 53,
+  "slug": "receta-jarabe-azucar-abejas-1-1-y-2-1",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sanidad-alimentacion-monitoreo",
+  "title": "Receta Exacta de Jarabe para Abejas: 1:1 Estimulante vs 2:1 Invernada",
+  "metaDescription": "Proporciones exactas de agua y azúcar blanca refinada, temperatura sin caramelizar (evitar HMF tóxico) y cuándo usar cada uno.",
+  "primaryKeyword": "receta jarabe azucar abejas 1 1 y 2 1",
+  "secondaryKeywords": [
+    "receta jarabe azucar abejas 1 1 y 2 1 guia",
+    "receta jarabe azucar abejas 1 1 y 2 1 paso a paso",
+    "receta jarabe azucar abejas 1 1 y 2 1 consejos",
+    "apicultura receta jarabe azucar"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa basada en tendencias para resolver receta jarabe azucar abejas 1 1 y 2 1 con datos reales.",
+  "amazonBrandsModels": [
+    "Mann Lake Top Hive Feeder",
+    "Mann Lake Frame Feeder"
+  ],
+  "apiarySpecBadge": {
+    "category": "Nutrición Apícola",
+    "compatibility": "Langstroth, Dadant y núcleos",
+    "materialGrade": "Recetas y manejo alimentario",
+    "idealScale": "Todo tipo de apiarios"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El jarabe 1:1 (1 kg de azúcar blanca refinada por cada 1 litro de agua) imita al néctar fresco y se usa en primavera o en núcleos para estimular la puesta de la reina y estirar cera. El jarabe 2:1 (2 kg de azúcar blanca por 1 litro de agua) se administra en otoño para completar reservas de invierno sin añadir humedad excesiva. Disuelve siempre por debajo de 65 °C sin hervir.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Mann Lake Alimentador Superior de Colmena (Top Hive Feeder)",
+      "badge": "Ideal Invernada 2:1",
+      "bestFor": "Suministrar grandes dosis rápidas en otoño sin pillaje",
+      "priceRange": "32 – 48 € / USD",
+      "keySpecs": [
+        "Capacidad de 8 a 12 litros en bandeja superior sobre la cámara",
+        "Malla o flotador central que impide el ahogamiento de abejas",
+        "Compatible con cajas Langstroth de 10 cuadros"
+      ],
+      "pros": [
+        "Permite rellenar jarabe 2:1 sin molestar el nido de cría",
+        "Reduce al mínimo el riesgo de pillaje externo frente a piquera",
+        "Aporta dosis altas de reserva en apenas 2 o 3 visitas"
+      ],
+      "cons": [
+        "Requiere espacio superior bajo el techo o un alza vacía",
+        "En colmenas muy débiles con frío extremo las abejas suben menos"
+      ],
+      "analysis": "Cuando necesitas completar las reservas de invierno en octubre con jarabe 2:1, un alimentador superior como el Mann Lake Top Hive Feeder te permite aportar hasta 10 litros de una sola vez dentro de la colmena protegida, evitando el robo entre colonias que provocan los alimentadores de piquera.",
+      "queryES": "alimentador superior colmena langstroth techo",
+      "queryUS": "Mann Lake top hive feeder Langstroth"
+    },
+    {
+      "name": "Mann Lake Alimentador Interno Tipo Cuadro (Frame Feeder)",
+      "badge": "Ideal Primavera y Núcleos",
+      "bestFor": "Alimentación estimulante 1:1 junto al nido de cría",
+      "priceRange": "12 – 22 € / USD",
+      "keySpecs": [
+        "Ocupa el espacio de 1 o 2 cuadros Langstroth dentro de la cámara",
+        "Capacidad de 2,5 a 4 litros con paredes estriadas antiahogamiento",
+        "Polímero alimentario rígido fácil de lavar"
+      ],
+      "pros": [
+        "Mantiene el jarabe templado por el propio calor de la colonia",
+        "Perfecto para núcleos de 5 cuadros en primavera temprana",
+        "Cero atracción de abejas saqueadoras del exterior"
+      ],
+      "cons": [
+        "Hay que abrir la tapa o entretapa para rellenarlo",
+        "Resta espacio de un cuadro de madera dentro de la cámara"
+      ],
+      "analysis": "En primavera fresca o al levantar núcleos recién formados, las abejas no siempre suben a un alimentador superior durante la noche. El alimentador interno tipo cuadro de Mann Lake sitúa el jarabe 1:1 pegado al racimo de cría para que lo consuman rápido y estimulen la puesta.",
+      "queryES": "alimentador interno cuadro langstroth abejas",
+      "queryUS": "Mann Lake frame feeder Langstroth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-jarabe-1-1-y-2-1",
+      "heading": "Jarabe 1:1 frente a 2:1: proporciones exactas por peso y cuándo usar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos apicultores miden por volumen, la forma más precisa de preparar jarabe es por peso (teniendo en cuenta que 1 litro de agua pesa exactamente 1 kg). La proporción 1:1 lleva 1 kg de azúcar blanca refinada por 1 litro de agua (concentración al 50 %): su fluidez recuerda al néctar de primavera, activa las glándulas cereras y envía a la reina la señal biológica de que hay entrada de alimento abundante para ampliar la puesta.",
+        "Por su parte, la receta 2:1 utiliza 2 kg de azúcar blanca por 1 litro de agua (concentración al 66,7 %). Al contener mucha menos agua, las abejas apenas gastan energía ventilando para deshidratarlo y lo almacenan rápidamente en las celdas como reserva invernal cuando las temperaturas otoñales ya no permiten evaporar humedad con facilidad."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de jarabe",
+          "Proporción (Azúcar : Agua)",
+          "Época de uso",
+          "Objetivo biológico"
+        ],
+        "rows": [
+          [
+            "Estimulante 1:1",
+            "1 kg : 1 L (50 %)",
+            "Primavera / Núcleos nuevos",
+            "Arrancar puesta, estirar cera, sostener enjambres"
+          ],
+          [
+            "Invernada 2:1",
+            "2 kg : 1 L (66,7 %)",
+            "Final de verano / Otoño",
+            "Completar reservas sin elevar humedad interna"
+          ],
+          [
+            "Rescate ligero",
+            "1,5 kg : 1 L (60 %)",
+            "Cortes bruscos de floración",
+            "Evitar hambre de cría en semanas de lluvia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tipo-de-azucar-obligatorio",
+      "heading": "Por qué debes usar siempre azúcar blanca refinada y nunca azúcar moreno",
+      "level": 2,
+      "paragraphs": [
+        "En alimentación apícola lo más puro y refinado es lo más seguro para el intestino de la abeja. Utiliza exclusivamente azúcar blanco cristalino de caña o remolacha (sacarosa al 99,8 %). El azúcar moreno, panela, melaza, azúcar mascabo o miel desconocida contienen cenizas, minerales y sólidos no digeribles que las obreras no pueden procesar durante los meses de invierno.",
+        "Si alimentas en otoño con azúcar sin refinar, esos residuos se acumulan en la ampolla rectal de las abejas mientras permanecen encerradas por el frío sin vuelos de limpieza, provocando diarrea invernal, disentería y un terreno abonado para Nosema."
+      ]
+    },
+    {
+      "id": "preparacion-sin-hervir-ni-crear-hmf",
+      "heading": "Cómo preparar el jarabe paso a paso sin generar HMF tóxico",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al cocinar jarabe en casa es poner el agua y el azúcar juntos a hervir en una olla y añadir zumo de limón o vinagre. La combinación de calor por encima de 85–100 °C y acidez rompe la sacarosa generando hidroximetilfurfural (HMF), un compuesto tóxico para las abejas que daña su epitelio intestinal y acorta drásticamente su esperanza de vida.",
+        "El método seguro es sencillo: calienta el agua limpia hasta unos 60–65 °C (caliente al tacto, sin llegar nunca a hervir), apaga el fuego, añade el azúcar blanca poco a poco y remueve durante 3–5 minutos hasta que quede completamente transparente. Deja enfriar el jarabe por debajo de 30 °C antes de verterlo en los alimentadores."
+      ],
+      "callout": {
+        "label": "Consejo de Colmenar",
+        "text": "Prepara solo el jarabe 1:1 que tus colmenas vayan a consumir en 4 o 5 días. Con calor primaveral, el jarabe diluido al 50 % fermenta rápido en garrafas o alimentadores creando moho negro perjudicial."
+      }
+    },
+    {
+      "id": "como-evitar-el-pillaje-al-alimentar",
+      "heading": "Protocolo de campo para alimentar sin desencadenar pillaje",
+      "level": 2,
+      "paragraphs": [
+        "Verter jarabe cerca de un colmenar en época de escasez floral puede desatar en diez minutos un pillaje feroz donde las colmenas fuertes saquean y destruyen a los núcleos débiles. Para evitarlo, alimenta siempre al atardecer cuando baja la intensidad de vuelo, usa alimentadores internos o superiores bajo techo bien sellado y nunca derrames gotas por fuera de las cajas.",
+        "Reduce además la piquera de las colonias receptoras a 2–3 cm si están en fase de crecimiento o si hay avispas merodeando. Si ves abejas peleándose en la plancha de vuelo al día siguiente, suspende el suministro líquido y recurre a pasta sólida (candi o fondant) colocada directamente sobre los cabezales."
+      ],
+      "bullets": [
+        "No alimentes nunca si tienes alzas melarias colocadas para cosecha humana (adulterarías la miel).",
+        "Cuando bajen de 10 °C de temperatura nocturna, cambia de jarabe líquido a pasta sólida.",
+        "Lava los alimentadores con agua tibia y unas gotas de lejía alimentaria (enjuagando muy bien) si aparece fermentación."
+      ]
+    },
+    {
+      "id": "cuando-dejar-de-alimentar-antes-de-alzas",
+      "heading": "Cuándo cortar el jarabe para no contaminar la miel de cosecha",
+      "level": 2,
+      "paragraphs": [
+        "El jarabe de azúcar sirve para salvar colonias de la inanición, levantar núcleos jóvenes o asegurar reservas invernales, jamás para aumentar los kilos en las alzas. Debes retirar cualquier alimentador con jarabe al menos 2 o 3 semanas antes de colocar las alzas melarias de primavera.",
+        "Si una colmena ya tiene 3 o 4 cuadros llenos de jarabe en los extremos de la cámara, marcarlos o vigilar que ese alimento quede en el nido de cría garantiza que la miel que coseches en las alzas superiores proceda al 100 % de néctar floral auténtico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué alimentador elegir según la estación del año",
+    "paragraphs": [
+      "Para primavera y formación de núcleos, los alimentadores internos tipo cuadro mantienen el jarabe 1:1 justo al lado de la cría y evitan que el viento frío enfríe el alimento.",
+      "Para completar reservas de invierno en otoño con jarabe 2:1 en colmenas adultas, un alimentador superior (Top Hive Feeder) te permite aportar 6–10 litros de forma rápida, higiénica y sin abrir el nido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede guardar el jarabe 2:1 varios días sin que fermente?",
+      "answer": "Sí, gracias a su alta concentración de azúcar (66,7 %), el jarabe 2:1 se conserva estable durante 2 a 3 semanas en garrafas limpias y cerradas en un lugar fresco y oscuro, mucho más tiempo que el jarabe 1:1."
+    },
+    {
+      "question": "¿Cuánto jarabe 1:1 hay que darle a un núcleo recién instalado?",
+      "answer": "Un núcleo de 5 cuadros en primavera suele consumir entre 500 ml y 1 litro cada 3 o 4 días si no hay entrada fuerte de néctar. Conviene dar dosis pequeñas que consuman en 48 horas para que no fermenten ni bloqueen celdas de puesta."
+    },
+    {
+      "question": "¿Puedo darle miel vieja diluida con agua en lugar de jarabe de azúcar?",
+      "answer": "Solo si procede de tus propias colmenas 100 % sanas. Nunca alimentes con miel comprada o de origen desconocido porque puede transmitir esporas de loque americana (Paenibacillus larvae), una enfermedad letal que obliga a quemar colmenas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sublimadores-acido-oxalico-varroa",
+    "mejores-alimentadores-colmenas-abejas",
+    "tratamiento-varroa-timol-acido-formico-temperatura",
+    "varroa-destructor-ciclo-sintomas-control"
+  ]
+}
