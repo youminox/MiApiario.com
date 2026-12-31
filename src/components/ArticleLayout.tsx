@@ -1,8 +1,26 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData, type ArticleTable } from "@/lib/types";
+
+const STATIC_PRICE_HEADER_RE =
+  /^(precio(\s|$|\.)|rango\s+de\s+precio|coste\s+unitario)/i;
+
+function sanitizeComparisonTable(table?: ArticleTable): ArticleTable | null {
+  if (!table || !table.headers?.length || !table.rows?.length) return null;
+  const keepIndices = table.headers
+    .map((h, i) => ({ h: h.trim(), i }))
+    .filter(({ h }) => !STATIC_PRICE_HEADER_RE.test(h))
+    .map(({ i }) => i);
+
+  if (keepIndices.length === 0) return null;
+  return {
+    caption: table.caption,
+    headers: keepIndices.map((i) => table.headers[i]),
+    rows: table.rows.map((row) => keepIndices.map((i) => row[i] ?? "")),
+  };
+}
 
 function slugifyId(text: string, idx: number): string {
   const base = text
@@ -25,12 +43,13 @@ export default function ArticleLayout({
   isPublished: boolean;
 }) {
   const cluster = getClusterById(article.cluster);
+  const sanitizedComparisonTable = sanitizeComparisonTable(article.comparisonTable);
   const showImage = Boolean(
     article.type === "transactional" && article.requiresImage && article.image
   );
 
   const tocItems: { id: string; label: string }[] = [];
-  if (article.comparisonTable?.rows?.length) {
+  if (sanitizedComparisonTable?.rows?.length) {
     tocItems.push({ id: "tabla-comparativa", label: "Tabla comparativa rápida" });
   }
   if (article.products && article.products.length > 0) {
@@ -338,16 +357,16 @@ export default function ArticleLayout({
             </nav>
           )}
 
-          {article.comparisonTable && article.comparisonTable.rows.length > 0 && (
+          {sanitizedComparisonTable && sanitizedComparisonTable.rows.length > 0 && (
             <section id="tabla-comparativa" className="mt-10 scroll-mt-24">
               <h2 className="text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                {article.comparisonTable.caption || "Tabla comparativa rápida"}
+                {sanitizedComparisonTable.caption || "Tabla comparativa rápida"}
               </h2>
               <div className="mt-4 overflow-x-auto rounded-2xl border border-[#100d0c]/15 bg-white shadow-sm">
                 <table className="w-full min-w-[600px] border-collapse text-left text-sm">
                   <thead>
                     <tr className="bg-[#100d0c] text-[#ece0d8]">
-                      {article.comparisonTable.headers.map((h, i) => (
+                      {sanitizedComparisonTable.headers.map((h, i) => (
                         <th key={i} className="px-4 py-3.5 font-mono text-xs uppercase tracking-wide">
                           {h}
                         </th>
@@ -355,7 +374,7 @@ export default function ArticleLayout({
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#100d0c]/10">
-                    {article.comparisonTable.rows.map((row, rIdx) => (
+                    {sanitizedComparisonTable.rows.map((row, rIdx) => (
                       <tr key={rIdx} className="hover:bg-[#faf5f2]">
                         {row.map((cell, cIdx) => (
                           <td
@@ -376,22 +395,18 @@ export default function ArticleLayout({
           )}
 
           {article.products && article.products.length > 0 && (
-            <section id="modelos-analizados" className="mt-12 scroll-mt-24 space-y-5">
-              <h2 className="text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                {article.type === "transactional"
+            <AmazonLiveComparisonBlock
+              products={article.products}
+              heading={
+                article.type === "transactional"
                   ? article.transactionalSubtype === "single-product"
                     ? "Ficha del modelo y alternativas reales en Amazon"
                     : article.transactionalSubtype === "vs-comparison"
                       ? "Modelos enfrentados en detalle"
                       : "Análisis individual de los mejores equipos en Amazon"
-                  : "Equipamiento recomendado en Amazon para aplicar esta guía"}
-              </h2>
-              <div className="space-y-5">
-                {article.products.map((prod, idx) => (
-                  <AmazonProductCard key={`${prod.name}-${idx}`} product={prod} index={idx} />
-                ))}
-              </div>
-            </section>
+                  : "Equipamiento recomendado en Amazon para aplicar esta guía"
+              }
+            />
           )}
 
           <div className="mt-12 space-y-10">

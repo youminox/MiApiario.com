@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelApiaryScrollFilm from "@/components/home/RavelApiaryScrollFilm";
 import RavelApiaryShowcaseSection from "@/components/home/RavelApiaryShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import ApiaryProfitCalculator from "@/components/ApiaryProfitCalculator";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Apiary Investment, Maintenance & Profitability Calculator */}
       <ApiaryProfitCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3.5. Live Amazon ES Flagship Apiary Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
